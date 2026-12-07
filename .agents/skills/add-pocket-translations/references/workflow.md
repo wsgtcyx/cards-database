@@ -22,7 +22,7 @@ npx tsx scripts/tmp/scan-pocket-batch.ts \
 - 依据 `scripts/tmp/<batch>-todo.json` 去重翻译列表。
 - 优先官方来源；不确定的条目标注 TODO，不要硬落机翻。
 
-从固定的官方页面、游戏字典或审定卡面收集候选，保存 URL、版本/时间、源字节 SHA-256 和逐字段证据。历史 `scripts/tmp/translate-pocket-batch.ts` 调用机器翻译且可能返回英文，只能用于隔离的未审定候选，不能生成官方译名或直接更新生产映射。
+从固定的官方页面、游戏字典或审定卡面收集候选，保存 URL、版本/时间、源字节 SHA-256 和逐字段证据。直接请求上游遇 403/Cloudflare 且用户当次明确预授权时，可切换 `ego-browser` 抓源并固定时间、URL 与响应体 SHA-256（不保存 Cookie/授权头）；当缺失语种（如 `de`/`it`）缺字典或本地 OCR 受限/限流，且用户当次明确预授权复用现有 OpenAI API key 时，可直接切换多模态图像模型视觉转录并结合官方卡面与独立源交叉核验，仍按 `persist-ocr-directory.mjs` 绑定证据并剥离凭据。历史 `scripts/tmp/translate-pocket-batch.ts` 调用机器翻译且可能返回英文，只能用于隔离的未审定候选，不能生成官方译名或直接更新生产映射。
 
 有 canonical/localizations 时，按本批次配置导出规则映射（不会静默丢弃 `ja/ko`）：
 

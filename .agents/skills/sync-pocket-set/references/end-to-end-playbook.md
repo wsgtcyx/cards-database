@@ -1,7 +1,16 @@
 # 新卡集端到端门禁
 
 本页记录一次新 Pokémon TCG Pocket 卡集从发现到 API、R2 和下游应用可用的稳定
-完成条件。它是跨 set 规则，不保存某个 set 的卡号、来源 commit 或人工裁决值。
+完成条件。它是跨 set 规则，不保存某个 set 的卡号、来源 commit 或人工裁决值。如需 Day-0 极简启动参数或 T−24h 只读预检操作清单，请配合读取 [Day-0 发布与 T−24h 预检](day0-launch-playbook.md)。
+
+## 0. T−24h 战前只读预检（可选）
+
+开服前 24 小时可执行一次只读预检，提前暴露凭据或基线冲突（详情见 [Day-0 发布与 T−24h 预检](day0-launch-playbook.md#3-t24h-战前只读预检模式可选)）：
+
+- 确认 `wsgtcyx/cards-database`（`master`）与 `wsgtcyx/tcgp`（`main`）各自干净对齐最新远端默认分支，必要时预留隔离 worktree 与证据目录；
+- 复核官方 T0、语言矩阵、单/多包结构、数据源可达性与官方高清 16:9 横幅/图标素材；
+- 只读验证 R2 目标 bucket、前缀、S3 API 访问权限与现有视觉转录凭据可用性（严禁写入任何密钥或提前写对象）；
+- 核对 `tcgp` 当日每日 `deck-meta` 调度窗口，确认错峰合入顺序（先合新包双仓并完成生产验收，再从最新 `main` 跑当日 Meta）。
 
 ## 1. 来源矩阵，而不是单一上游
 
@@ -17,6 +26,8 @@
 
 PokeOS、搜索摘要或单一社区站点不能独占整套数据。每个 canonical 字段都要能回答
 “值来自哪里、为什么选它、冲突如何裁决”。
+
+**403 / Cloudflare 实时抓源切换**：直接 HTTP 请求 PokeOS、RaenonX 或官方页面遇到 403 / Cloudflare 挑战时，只要用户当次启动已明确预授权使用 `ego-browser`，立即切换 `ego-browser` 抓取实时页面或响应，并固定抓取时间、最终 URL、字节数与响应体 SHA-256（剥离 Cookie 与授权头），不改变来源许可证与 validation-only 边界。
 
 GitHub release 或下载归档还要固定真实 asset 名、最终 URL、字节数和 SHA-256，并用 HEAD/GET
 验证。不要从旧版本猜 `release.zip`、`dist.zip` 等名字；tag 可访问不代表猜测路径存在。
@@ -45,7 +56,7 @@ rarity。pilot 必须验证：
   `<language>/tcgp/<set>/<number>/`，不能把英文图伪装成本地化图。
 - 缺少某语言图片时显式记录 fallback 和缺口；若用户要求本地化图片，该 set 在缺口
   解决前不得宣称完整。
-- 上传必须有 object manifest、碰撞预检、逐对象 receipt 与公网验证：**R2 全量校验绕过 Cloudflare Challenge**——全量数千对象使用 S3 API `HeadObject`/receipt 校验完整字节数、SHA-256、`Content-Type` 与 `Cache-Control`（避免数千并发公网 `curl` 触发 Cloudflare Challenge），再配合浏览器对每种语言的代表卡做公网 CDN 抽检。
+- 上传必须有 object manifest、碰撞预检、逐对象 receipt 与公网验证：**R2 全量校验绕过 Cloudflare Challenge**——全量数千对象使用 **S3 API `GetObject` 逐对象读回全部字节流式计算真实 SHA-256**，核对字节数、`Content-Type`、WebP magic 与 `Cache-Control` 并保存不含凭据的台账（**绝不把 `ETag` 直接当作内容 hash**；避免数千并发公网 `curl` 触发 Cloudflare Challenge，公网 `verify-r2.mjs` 仅用于少量代表卡和 booster 抽检），再配合浏览器对每种语言的代表卡做公网 CDN 抽检。
 
 ## 4. metadata 与本地化
 
@@ -90,7 +101,7 @@ rarity。pilot 必须验证：
 - set/pack 配置（含 `lib/config/pack-odds.ts` 中 `PACK_ODDS_PROFILE_IDS` 概率档位）、单包 `isSharePack` 或多包归属；
 - `cardRarity.additions.json` 与 runtime loader；
 - 卡片详情 metadata、catalog filter、collection 排序、gacha 卡池、`scripts/check-set-species.mjs` 新卡对已有物种页反链核验，以及 `/{lang}/tools/pack-picker` / `/{lang}/meta/{setSlug}` 联动；
-- **Day-0 并行窗口与 Deck Meta 避让**：在 `cards-database` API CI 与 Docker 部署等待窗口内，可预先在 `tcgp` 隔离 worktree 起草十语 `sets.ts`/`packs.ts`/`pack-odds.ts` 与文章升级稿；合入顺序须避开每日 `deck-meta` 活跃合入窗口（先合新卡包 PR，再跑当日 Meta），并在上线后通过 `tcgp` 侧 `scripts/verify-set-release-production.mjs`（见 `doc/agent-guides/new-set-day0-launch-sop.md`）完成生产核验与 IndexNow 推送。
+- **Day-0 并行窗口与 Deck Meta 避让**：在 `cards-database` API CI 与 Docker 部署等待窗口内，可预先在 `tcgp` 隔离 worktree 起草十语 `sets.ts`/`packs.ts`/`pack-odds.ts` 与文章升级稿（若已存在同 slug 预告文章，须原地升级并保留原已发布 URL）；合入顺序须避开每日 `deck-meta` 活跃合入窗口（先合新卡包 PR，再跑当日 Meta），并在上线后通过 `tcgp` 侧 `scripts/verify-set-release-production.mjs`（见 `doc/agent-guides/new-set-day0-launch-sop.md` 与 [tcgp 下游交付契约](tcgp-downstream.md#4-强制断言)）完成生产核验与分层 IndexNow 推送。
 - card entity 与 filter index 三方 key contract，以及 filter 数据对 cards-database HEAD/响应
   SHA-256 的真实绑定；expected hash 不匹配必须失败。
 - home hero、set icon、pack image；hero 必须使用不放大的清晰横向素材，并做桌面/移动页面实测。

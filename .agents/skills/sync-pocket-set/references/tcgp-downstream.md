@@ -21,6 +21,7 @@
 - `data/decks/card-entities.json` 与 `card-filter-index.json`：与英语卡表保持同一完整 key 集；
   filter index 绑定 cards-database repository、HEAD 与响应 digest。
 - 已有物种页反链与程序化页面联动：运行 `scripts/check-set-species.mjs` 核对新卡与现有 `data/pokemon-decks/` 物种页的归属与反链；确认新常规扩充包同步进入 `/{lang}/tools/pack-picker`，并确认 `/{lang}/meta/{setSlug}` 在 Limitless 出现首套含该包核心宝可梦的锦标赛卡组后自动点亮（无需手工改写竞技快照）。
+- **同 slug 预告文章原地升级（如有）**：若 `tcgp` 在发售前已发布 `locales/post/<set-slug>/` 预告攻略，Day-0 同步时须通过 `tcgp` 侧 `$optimize-tcgp-post` **保留原已发布 URL** 并原地升级为发售日全卡攻略（同步十语正文、`data/posts/*.json`、`public/llms.txt` 与 Set/Pack/Card 双向内链），严禁另建重复 slug 或把未核实的未来预测留作事实。
 - QR 只在实际使用的 entity mapping digest 变化时重生成；完整实体表新增但 QR 子集不变时，只更新
   可复算的 mapping provenance，不做无意义远端写入。
 - Day-0 流程与线上核验入口：遵循 `tcgp` 仓库 `doc/agent-guides/new-set-day0-launch-sop.md`（包含并行窗口起草与每日 `deck-meta` 避让原则：先合新包、再跑当日 Meta），并在合入上线后运行 `scripts/verify-set-release-production.mjs` 完成多语生产核验与 IndexNow 分层推送。
@@ -47,7 +48,11 @@
 4. set/pack/catalog/collection/card-detail/deck-builder 测试通过，并运行 `node scripts/check-set-species.mjs <set-id>` 枚举候选，随后在独立生产预览执行二阶段物种反链核验（`node scripts/check-set-species.mjs <set-id> <review.json> <preview-origin>`），同步确认 `/{lang}/tools/pack-picker`（以及在已有匹配锦标赛卡组时的 `/{lang}/meta/{setSlug}`）渲染正常。
 5. 从 tcgp 根目录运行 `pnpm test`、`pnpm run lint`、`pnpm run type-check`、`pnpm run build`。用独立工作树构建和启动，避免覆盖正在使用的 `dist/`。
 6. 用 `pnpm run start` 验证 TanStack Start 的 SSR 动态路由。按 tcgp 仓库 `.agents/skills/add-set-pack-metadata/references/project-contract.md` 的“路由验收”检查本次 set 和每个 pack；构建文件和预热列表均不能证明新 slug 实际可用。
-7. 合并至 `main` 并部署上线后，按 `tcgp` 仓库 `doc/agent-guides/new-set-day0-launch-sop.md` 运行 `scripts/verify-set-release-production.mjs`，核验线上 `/healthz`、`/robots.txt`、`/sitemap.xml`、十语 Set/Pack/Post/代表卡及 `Pack Picker` 返回 HTTP 200 与正确 canonical/本地化标题，再执行分层 IndexNow 推送。
+7. 合并至 `main` 并部署上线后，按 `tcgp` 仓库 `doc/agent-guides/new-set-day0-launch-sop.md` 运行 `scripts/verify-set-release-production.mjs` 完成上线验收与分层 IndexNow 提交：
+   - `verify` 与 `submit` 必须共用同一 `--merge-sha`、本次发布专用 `--out-dir` 及同一组目标参数（`--set-slug`、`--packs`、`--cards` 传站点单卡路由 `localId`、`--post-slug`、`--include-pack-picker`、`--include-home`；不在本次范围的类别省略对应参数，Meta 页上线时补充 `--meta-slug`）。
+   - `verify` 先轮询 `/healthz` 确认 `commitSha` 已切换（`--wait-healthz`），再核对 `/robots.txt`、sitemap（单卡查 `/sitemap.xml` 列出的 `core*.xml`，若索引包含 `cards*.xml` 也一并核验）、HTTP 200、可索引性、单 H1 与 canonical（英文首页归一为 `/`，其余语言用 `/{lang}`），并将 100 条/批的清单固化至 `deployment-verified.json`（Priority 1 = Set/Pack/Post/Meta/Pack Picker/Home；Priority 2 = 单卡）。
+   - `submit` 从 `public/*.txt` 发现同源 key 并在线核验，严格按 `deployment-verified.json` 顺序依次提交 Priority 1 与 Priority 2，保存 `indexnow-receipt.json` 与 `indexnow-batch-<n>.json`（`200` 与 `202` 均计为接口受理，实际搜索收录另行跟踪）。
+   - **止损与不重发规则**：出现 `429` 时记录 `Retry-After` 后再评估重试；出现拒绝、连接中断或 `UNKNOWN` 批次时，**立即停止后续批次**并优先核对服务端与本地收据，严禁盲目重发已受理或结果未明的 URL。
 
 commit/push 分仓授权：cards-database 和 tcgp 分别复核分支、HEAD、远端、staged paths 和测试；
 只有用户明确要求对应仓库的 commit/push 才执行，不因一个仓库获批推送另一个。

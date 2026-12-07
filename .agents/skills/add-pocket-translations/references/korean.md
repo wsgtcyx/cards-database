@@ -40,7 +40,7 @@ API/R2 locale 使用 `ko`；RaenonX 使用 `ko`，Centro 游戏导出使用 `ko_
 
 - 每个编号绑定实际韩语卡图、源哈希、输出对象和 locale；重印复用原图仍要核对身份。high 保留原生尺寸，low 按现有最宽 245px 且不放大。OCR 是语言检测和候选证据，不等同于人工逐张校读；唯一规则证据来自卡图时必须复核所用字段。
 - 卡集 logo、通用 symbol、各 booster logo 和实际包装正面一起核对。方形纹理不等于包装正面；英文覆盖字幕的重制图不能称韩语原生图。通用无语言素材需明确标记。
-- R2 prepare → 不可变碰撞 preflight → 条件创建 → 逐对象回读核对字节/SHA-256/格式/cache headers。旧 key 不同内容保留，用内容哈希新 key 并同步 metadata URL；不因“补韩语”覆盖其他版本。
+- R2 prepare → 不可变碰撞 preflight → 条件创建 → 使用 S3 API `GetObject` 逐对象读回全部字节流式校验 SHA-256/字节数/格式/cache headers（**绝不把 `ETag` 直接当作内容 hash**）。旧 key 不同内容保留，用内容哈希新 key 并同步 metadata URL；不因“补韩语”覆盖其他版本。
 - 卡片 image 为 `/ko/tcgp/<set>/<number>` 基址；set logo/symbol 基址不带扩展名，booster 使用已核验完整 URL。动态核对对象数，不硬编码某历史卡集总量。
 - 所有已启用语言实际编译。韩语详情、search/options、关系、Set/Booster 和错误响应必须联调；稳定 ID、筛选 value、canonicalName 与协议键保留。计数为 0 的已定义包仍可出现在选项中。
 - 本地与生产编译内容要对齐。`updated` 受 Git 历史/浅克隆影响；同日首次发行的集合可能存在旧排序并列。单独核对这些构建元信息，不能把时间或顺序差异误判为翻译错误，也不能忽略正文、机制或图片地址的差异。

@@ -16,7 +16,7 @@ description: Add multilingual (fr/es/it/de/pt-br/zh-tw/ja/ko) localizations for 
    fallback、CJK 名称拉丁占位、截断/括号不平衡，以及同 canonical 名称的不同 printing
    翻译不一致。
 3) 收集官方译名并更新全局映射 `scripts/tmp/pocket-translations.json`；不确定的条目标注 TODO，不要强行机翻落地。
-   RaenonX 可作为 `fr/es/pt/zh/ja/ko` 的本地化候选源；它不覆盖本项目所需的 `de/it`，且不能替代第二个独立来源。记录抓取 URL/时间/response hash，并对卡名、招式/特性名及规则文本做逐字段交叉验证。
+   RaenonX 可作为 `fr/es/pt/zh/ja/ko` 的本地化候选源；它不覆盖本项目所需的 `de/it`，且不能替代第二个独立来源。直接请求上游遇 403/Cloudflare 且用户当次已明确预授权时，可切换 `ego-browser` 抓取实时源并固定时间、URL 与响应体 SHA-256；当 `de/it` 等语种缺字典、字典路由异常或本地 OCR 受限/限流时，只要用户当次明确预授权复用现有 OpenAI API key，即可直接切换已授权多模态图像模型视觉转录并结合官方卡面交叉核验（严禁未审定机翻）。记录抓取 URL/时间/response hash，并对卡名、招式/特性名及规则文本做逐字段交叉验证。
 4) 先 dry-run 注入缺失语言，再执行写入；保持语言顺序：`en` 在前，追加 `fr/es/it/de/pt-br/zh-tw/ja/ko`。
 5) 复扫确认缺口为 0，并运行语义审计。英文 fallback、TODO/markup、token multiset
    不一致、分隔符错误或同名卡翻译不一致都必须为 0；有逐卡卡面证据的真实 token 排版
