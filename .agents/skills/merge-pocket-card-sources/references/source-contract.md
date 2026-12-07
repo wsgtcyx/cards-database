@@ -28,7 +28,7 @@
 release 归档来源还必须保存真实 asset 名、最终下载 URL、抓取时间、HTTP status/headers、
 字节数和 body SHA-256。先枚举 release assets 再选择文件；猜测出来但返回 404 的 URL 不能
 进入 registry。若同一来源的 card 数据与 set 索引在 pack、数量或名称上冲突，registry/audit
-必须同时保存两份响应 hash 和明确的 adopted/rejected 裁决。
+必须同时保存两份响应 hash 和明确的 adopted/rejected 裁决。若因 403/Cloudflare 在用户当次明确预授权下改用 `ego-browser` 抓取，同样须记录抓取时间、最终 URL、status/headers、字节数和响应体 SHA-256，绝不保存 Cookie 或授权头。
 
 ## Review overlay
 
@@ -65,8 +65,8 @@ release 归档来源还必须保存真实 asset 名、最终下载 URL、抓取�
 
 review 值必须带至少一个证据。纯备注不能消解冲突。
 
-OCR evidence 持久化前必须绑定 `cardId`、`locale`、源图 SHA-256/字节数、原始 blocks 与
-chosen value，并移除 provider URL、job ID、签名 query、token/cookie、用户目录和临时路径。
+OCR 或当次预授权多模态视觉转录的 evidence 持久化前必须同样绑定 `cardId`、`locale`、源图 SHA-256/字节数、原始 blocks 与
+chosen value，并移除 provider URL、job ID、API key、签名 query、token/cookie、用户目录和临时路径。
 
 ## Output invariants
 

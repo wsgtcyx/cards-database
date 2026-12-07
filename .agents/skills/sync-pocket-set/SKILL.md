@@ -13,12 +13,13 @@ locale、图片、R2、API 和下游作为同一条 fail-closed 流水线处理�
 开始前完整读取：
 
 - [端到端门禁](references/end-to-end-playbook.md)：阶段顺序、pilot、来源、OCR、R2、API 与审计；
+- [Day-0 发布与 T−24h 预检](references/day0-launch-playbook.md)：新包/Promo 首发极简点火契约、T−24h 只读预检、时间检查点与双仓发布闭环（用户要求 Day-0 首发或 T−24h 预检时读取）；
 - [manifest](references/manifest.md)：事实字段、配置驱动 importer 和动态对象数；
 - [数据契约](references/data-contract.md)：Card/Set/booster/image/rarity 语义。
 
 若用户要求同步 `tcgp`，还必须读取 [下游契约](references/tcgp-downstream.md)。单一来源不能覆盖
 全部字段或来源冲突时调用 `$merge-pocket-card-sources`；补多语言时调用
-`$add-pocket-translations`；卡图转录时遵循 `$paddleocr-text-recognition`（若遇沙箱限制、空输出、限流或某语种字典错误，且用户首条任务已明确预授权复用 OpenAI API key，可直接切换至已授权多模态图像模型转录 + 跨源交叉核验）。
+`$add-pocket-translations`；直接请求 PokeOS/RaenonX/官方网页遇 403 或 Cloudflare 时，若用户当次任务已明确预授权使用 `ego-browser`，可切换 `ego-browser` 抓取实时源并固定时间、URL 与响应体 SHA-256；卡图转录时遵循 `$paddleocr-text-recognition`（若遇沙箱限制、空输出、限流或某语种字典错误，且用户首条任务已明确预授权复用 OpenAI API key，可直接切换至已授权多模态图像模型转录 + 跨源交叉核验）。
 修改触发描述或职责边界后，用 [路由用例](evals/trigger_cases.json) 回归近邻分流。
 
 ## 执行骨架
@@ -31,11 +32,11 @@ locale、图片、R2、API 和下游作为同一条 fail-closed 流水线处理�
    卡号特判，历史默认只能作为回归兼容。必须达到
    missing/unresolved/TODO/fallback 为 0，并生成 provenance、localization audit 与 final audit。
 4. 动态生成图片对象和 image evidence；按 manifest 执行 prepare → collision preflight → upload
-   → 验证。全量数千对象使用 S3 API `HeadObject`/receipt 校验字节数、SHA-256、`Content-Type` 与 `Cache-Control`（绕过数千并发公网 `curl` 触发 Cloudflare Challenge），再配合浏览器对每语种代表卡做公网 CDN 抽检。无本次 receipt 的既有 key 不覆盖；完全相同且证据齐全才复用。
+   → 验证。全量数千对象使用 **S3 API `GetObject` 逐对象读回全部字节流式计算真实 SHA-256**，核对字节数、SHA-256、`Content-Type`、WebP magic 与 `Cache-Control` 并保存不含凭据的台账（**绝不把 `ETag` 直接当作内容 hash**；绕过数千并发公网 `curl` 触发 Cloudflare Challenge，现有 `verify-r2.mjs` 仅用于少量代表卡和 booster 的公网抽检），再配合浏览器对每语种代表卡做公网 CDN 抽检。无本次 receipt 的既有 key 不覆盖；完全相同且证据齐全才复用。
 5. 运行 set audit、仓库 validate/test/diff check，并本地验证全部名称 locale、完整规则 locale、
    代表卡与 search 精确总数。生产 API 404 是部署边界，不能被下游 fallback 掩盖。
 6. 若包含 `tcgp`，原子同步目标语言 JSON（含已启用的 `ja/ko`）、逐卡 rarity、set/pack、`lib/config/pack-odds.ts`（`PACK_ODDS_PROFILE_IDS` 必填）、entity/filter、QR mapping digest
-   和静态素材；运行 `scripts/check-set-species.mjs`、真实五卡抽包、全量测试/build、桌面/移动端视觉 smoke，并在部署上线后运行 `tcgp` 侧 `scripts/verify-set-release-production.mjs`（遵循 `doc/agent-guides/new-set-day0-launch-sop.md`）验收及推送 IndexNow。在 API CI/Docker 等待窗口可在 `tcgp` 隔离 worktree 预起草十语配置与文章升级稿，并避开每日 `deck-meta` 活跃合入窗口（先合新包，再跑当日 Meta）。竞技 Deck 快照仍由独立自动化维护。
+   和静态素材；若 `tcgp` 已存在同 slug 预告文章（如 `locales/post/<set-slug>/`），按 `tcgp` 侧 `$optimize-tcgp-post` 原地升级为发售日攻略（保留已发布 URL，不新造重复 slug）；运行 `scripts/check-set-species.mjs`、真实五卡抽包、全量测试/build、桌面/移动端视觉 smoke，并在部署上线后按 [下游契约](references/tcgp-downstream.md#4-强制断言) 与 [Day-0 发布与 T−24h 预检](references/day0-launch-playbook.md) 运行 `tcgp` 侧 `scripts/verify-set-release-production.mjs` 验收及分层推送 IndexNow（遵守 `429` 与 `UNKNOWN` 止损规则）。在 API CI/Docker 等待窗口可在 `tcgp` 隔离 worktree 预起草十语配置与文章升级稿，并避开每日 `deck-meta` 活跃合入窗口（先合新包，再跑当日 Meta）。竞技 Deck 快照仍由独立自动化维护。
 
 ## 完成门禁
 
