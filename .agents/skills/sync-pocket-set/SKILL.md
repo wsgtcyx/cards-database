@@ -18,7 +18,7 @@ locale、图片、R2、API 和下游作为同一条 fail-closed 流水线处理�
 
 若用户要求同步 `tcgp`，还必须读取 [下游契约](references/tcgp-downstream.md)。单一来源不能覆盖
 全部字段或来源冲突时调用 `$merge-pocket-card-sources`；补多语言时调用
-`$add-pocket-translations`；卡图转录时遵循 `$paddleocr-text-recognition`。
+`$add-pocket-translations`；卡图转录时遵循 `$paddleocr-text-recognition`（若遇沙箱限制、空输出、限流或某语种字典错误，且用户首条任务已明确预授权复用 OpenAI API key，可直接切换至已授权多模态图像模型转录 + 跨源交叉核验）。
 修改触发描述或职责边界后，用 [路由用例](evals/trigger_cases.json) 回归近邻分流。
 
 ## 执行骨架
@@ -31,12 +31,11 @@ locale、图片、R2、API 和下游作为同一条 fail-closed 流水线处理�
    卡号特判，历史默认只能作为回归兼容。必须达到
    missing/unresolved/TODO/fallback 为 0，并生成 provenance、localization audit 与 final audit。
 4. 动态生成图片对象和 image evidence；按 manifest 执行 prepare → collision preflight → upload
-   → public byte/hash/header verify。无本次 receipt 的既有 key 不覆盖；完全相同且证据齐全才复用。
+   → 验证。全量数千对象使用 S3 API `HeadObject`/receipt 校验字节数、SHA-256、`Content-Type` 与 `Cache-Control`（绕过数千并发公网 `curl` 触发 Cloudflare Challenge），再配合浏览器对每语种代表卡做公网 CDN 抽检。无本次 receipt 的既有 key 不覆盖；完全相同且证据齐全才复用。
 5. 运行 set audit、仓库 validate/test/diff check，并本地验证全部名称 locale、完整规则 locale、
    代表卡与 search 精确总数。生产 API 404 是部署边界，不能被下游 fallback 掩盖。
-6. 若包含 `tcgp`，原子同步目标语言 JSON（含已启用的 `ja/ko`）、逐卡 rarity、set/pack、entity/filter、QR mapping digest
-   和静态素材；运行真实五卡抽包、全量测试/build 与桌面/移动端视觉 smoke。竞技 Deck 快照仍由
-   独立自动化维护。
+6. 若包含 `tcgp`，原子同步目标语言 JSON（含已启用的 `ja/ko`）、逐卡 rarity、set/pack、`lib/config/pack-odds.ts`（`PACK_ODDS_PROFILE_IDS` 必填）、entity/filter、QR mapping digest
+   和静态素材；运行 `scripts/check-set-species.mjs`、真实五卡抽包、全量测试/build、桌面/移动端视觉 smoke，并在部署上线后运行 `tcgp` 侧 `scripts/verify-set-release-production.mjs`（遵循 `doc/agent-guides/new-set-day0-launch-sop.md`）验收及推送 IndexNow。在 API CI/Docker 等待窗口可在 `tcgp` 隔离 worktree 预起草十语配置与文章升级稿，并避开每日 `deck-meta` 活跃合入窗口（先合新包，再跑当日 Meta）。竞技 Deck 快照仍由独立自动化维护。
 
 ## 完成门禁
 
@@ -46,6 +45,6 @@ locale、图片、R2、API 和下游作为同一条 fail-closed 流水线处理�
 
 涉及韩语时，读取 [韩语契约](../add-pocket-translations/references/korean.md)，新 set 同时声明 `nameLocales/ruleLocales` 的 `ko`，审计、原图和 R2 必须一起覆盖。API 支持韩语不代表下游已启用；不因新增韩语修改未授权的 tcgp。
 
-已授权的 TCGP 韩语同步另按[下游韩语契约](references/tcgp-downstream.md#5-韩语下游契约)检查：韩语卡表、自然文案、原生卡图和真实抽包同时覆盖，保留占位符并禁止英语回退；Post 始终排除 `ko`，不能按站点十语批量生成文章。species 的完整韩语 guides 不属于 Post，但新 set 同步不授权改写它们或每日 Meta。
+已授权的 TCGP 韩语同步另按[下游韩语契约](references/tcgp-downstream.md#5-韩语下游契约)检查：韩语卡表、自然文案、原生卡图和真实抽包同时覆盖，保留占位符并禁止英语回退；`tcgp` Post 已按构建期真实 MDX 生成 `data/posts/publication.json` 发布清单（支持原生 `ja`/`ko` 高意图攻略，未译旧文仍返回真实 404 且不生成 `hreflang`），不能凭空批量回译历史文章。`data/pokemon-decks/` 物种页数量按目标仓库实际目录动态读取，完整韩语 species guides 独立存在，但新 set 同步不授权擅自改写既有 guides 或每日 Meta。
 
 涉及日语时，读取 [日语契约](../add-pocket-translations/references/japanese.md)。图片按现有其他语言规格生成，不新增未经用户要求的分辨率门槛。

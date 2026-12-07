@@ -45,7 +45,7 @@ rarity。pilot 必须验证：
   `<language>/tcgp/<set>/<number>/`，不能把英文图伪装成本地化图。
 - 缺少某语言图片时显式记录 fallback 和缺口；若用户要求本地化图片，该 set 在缺口
   解决前不得宣称完整。
-- 上传必须有 object manifest、碰撞预检、逐对象 receipt 和公网 high/low smoke。
+- 上传必须有 object manifest、碰撞预检、逐对象 receipt 与公网验证：**R2 全量校验绕过 Cloudflare Challenge**——全量数千对象使用 S3 API `HeadObject`/receipt 校验完整字节数、SHA-256、`Content-Type` 与 `Cache-Control`（避免数千并发公网 `curl` 触发 Cloudflare Challenge），再配合浏览器对每种语言的代表卡做公网 CDN 抽检。
 
 ## 4. metadata 与本地化
 
@@ -68,6 +68,7 @@ rarity。pilot 必须验证：
   英文规则 fallback、TODO/源标签、括号/分隔符和结构化 token multiset。
 - 若 OCR 是 de/it 等语言唯一的第二证据，pilot 通过后仍要逐卡转录和人工复核；pilot 不能替代
   全量 evidence。每份 OCR 必须绑定 card ID、locale、源图 hash 和 chosen value。
+- **OCR 快速降级策略**：字典优先（RaenonX / Centro / 官方表）；若 PaddleOCR 遇到沙箱限制、空输出、限流或某语种字典错误（例如历史 RaenonX `de`/`it` 路由错返韩语），只要用户首条任务已明确预授权复用 OpenAI API key，即可直接切换至已授权多模态图像模型视觉转录并结合跨源交叉核验，不在本地 OCR 失败重试上重复停顿审批。
 - PokeOS illustrator 等字段遇到 placeholder、乱码或与卡图/OCR/corpus 不一致时失败；只有带
   卡面证据的 reviewed override 能放行。
 
@@ -86,9 +87,10 @@ rarity。pilot 必须验证：
 用户明确把下游纳入范围时，一次同步必须同时覆盖：
 
 - 目标语言 `locales/card/*.json`（日语为 `ja`，韩语为 `ko`）与真实图片语言；
-- set/pack 配置、单包 `isSharePack` 或多包归属；
+- set/pack 配置（含 `lib/config/pack-odds.ts` 中 `PACK_ODDS_PROFILE_IDS` 概率档位）、单包 `isSharePack` 或多包归属；
 - `cardRarity.additions.json` 与 runtime loader；
-- 卡片详情 metadata、catalog filter、collection 排序和 gacha 卡池。
+- 卡片详情 metadata、catalog filter、collection 排序、gacha 卡池、`scripts/check-set-species.mjs` 新卡对已有物种页反链核验，以及 `/{lang}/tools/pack-picker` / `/{lang}/meta/{setSlug}` 联动；
+- **Day-0 并行窗口与 Deck Meta 避让**：在 `cards-database` API CI 与 Docker 部署等待窗口内，可预先在 `tcgp` 隔离 worktree 起草十语 `sets.ts`/`packs.ts`/`pack-odds.ts` 与文章升级稿；合入顺序须避开每日 `deck-meta` 活跃合入窗口（先合新卡包 PR，再跑当日 Meta），并在上线后通过 `tcgp` 侧 `scripts/verify-set-release-production.mjs`（见 `doc/agent-guides/new-set-day0-launch-sop.md`）完成生产核验与 IndexNow 推送。
 - card entity 与 filter index 三方 key contract，以及 filter 数据对 cards-database HEAD/响应
   SHA-256 的真实绑定；expected hash 不匹配必须失败。
 - home hero、set icon、pack image；hero 必须使用不放大的清晰横向素材，并做桌面/移动页面实测。
@@ -122,4 +124,4 @@ QR provenance 绑定其实际使用的 entity mapping 子集。完整实体表�
 
 韩语新增/修正遵循 [韩语契约](../../add-pocket-translations/references/korean.md)。韩语和日语新导入必须同时具备名称与完整规则，不能使用名称专属 fallback 路径。API/下游语言分别从实际配置读取；未要求 tcgp 时，所有下游步骤均不适用。
 
-明确授权的 TCGP 韩语交付按[下游韩语契约](tcgp-downstream.md#5-韩语下游契约)核对卡表、文案、图片和实际五张抽包。Post 不生成韩语文件/入口，完整 species guides 的韩语要求不能借此豁免；本流程仍不授权改写攻略或扩展每日 Deck 数据。
+明确授权的 TCGP 韩语交付按[下游韩语契约](tcgp-downstream.md#5-韩语下游契约)核对卡表、文案、图片和实际五张抽包。`tcgp` Post 已按构建期真实 MDX 自动生成 `data/posts/publication.json` 发布清单（支持原生 `ja`/`ko` 高意图攻略，未译旧文保持真实 404 且不生成 `hreflang`），`data/pokemon-decks/` 下各已发布物种（数量随仓库动态读取）的完整韩语 species guides 要求不能借此豁免；本流程仍不授权擅自改写既有攻略或扩展每日 Deck 数据。
