@@ -48,4 +48,4 @@ API/R2 locale 使用 `ko`；RaenonX 使用 `ko`，Centro 游戏导出使用 `ko_
 
 ## TCGP 下游边界
 
-用户明确把 `tcgp` 纳入本次范围后，读取[下游契约](../../sync-pocket-set/references/tcgp-downstream.md#5-韩语下游契约)与目标仓库 `doc/agent-guides/korean-localization.md`。API `ko` 与下游 `ko` 一一对应，但 API 支持不授予修改下游的权限；未授权仍不得修改 tcgp。授权范围内同步独立韩语卡表、Set/Pack 专名/描述和原生韩语图片，保留占位符和稳定关联身份，缺译不回退英语。TCGP Post 排除 `ko`（404 且无入口），完整韩语 species guides 是独立要求，不能混为文章豁免，也不因本卡库翻译任务擅自重写攻略。
+用户明确把 `tcgp` 纳入本次范围后，读取[下游契约](../../sync-pocket-set/references/tcgp-downstream.md#5-韩语下游契约)与目标仓库 `doc/agent-guides/korean-localization.md`。API `ko` 与下游 `ko` 一一对应，但 API 支持不授予修改下游的权限；未授权仍不得修改 tcgp。授权范围内同步独立韩语卡表、Set/Pack 专名/描述和原生韩语图片，保留占位符和稳定关联身份，缺译不回退英语。`tcgp` 的 Post 已按构建期真实 MDX 生成 `data/posts/publication.json` 发布清单（支持原生 `ko` 高意图攻略，未译旧文仍返回真实 404 且不生成 `hreflang`），不能凭空批量回译历史文章；`data/pokemon-decks/` 下各已发布物种（数量随仓库动态增长）的完整韩语 species guides 是独立玩法要求，新 set 同步不授权擅自改写既有攻略或每日 Meta。
