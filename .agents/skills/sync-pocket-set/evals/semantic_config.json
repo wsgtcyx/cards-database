@@ -1,7 +1,7 @@
 {
   "fallback_positive_concepts": ["set_sync", "r2_api", "downstream", "locales"],
   "positive_concepts": {
-    "set_sync": { "weight": 0.4, "phrases": ["pocket set", "set id", "adding a new pocket set", "repairing an incomplete set release", "添加新的", "添加整个", "整个卡集", "全链路同步", "卡集发布"] },
+    "set_sync": { "weight": 0.4, "phrases": ["$sync-pocket-set", "pocket set", "set id", "promo pack", "adding a new pocket set", "repairing an incomplete set release", "添加新的", "添加整个", "整个卡集", "全链路同步", "卡集发布", "添加扩充包", "预检扩充包", "修复扩充包"] },
     "r2_api": { "weight": 0.22, "phrases": ["r2", "api verification", "上传图片", "receipts", "验证 api"] },
     "downstream": { "weight": 0.2, "phrases": ["tcgp downstream", "tcgp 下游", "同步 tcgp", "下游配置"] },
     "locales": { "weight": 0.18, "phrases": ["localized metadata", "多语言", "七语图片", "locales"] }

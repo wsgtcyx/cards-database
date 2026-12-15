@@ -1,7 +1,7 @@
 interface:
   display_name: "Sync Pocket Set"
-  short_description: "端到端同步并验证一个 Pocket set"
-  default_prompt: "Use $sync-pocket-set to add or repair one Pokémon TCG Pocket set across metadata, locales, R2, API, and requested downstream consumers."
+  short_description: "按 Set ID 预检、添加或修复 Pocket 卡集，协调双仓发布"
+  default_prompt: "$sync-pocket-set 添加 <Set ID>"
 compatibility:
   canonical_format: "agent-skills"
   adapter_targets:

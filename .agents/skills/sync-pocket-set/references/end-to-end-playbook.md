@@ -9,7 +9,7 @@
 
 - 确认 `wsgtcyx/cards-database`（`master`）与 `wsgtcyx/tcgp`（`main`）各自干净对齐最新远端默认分支，必要时预留隔离 worktree 与证据目录；
 - 复核官方 T0、语言矩阵、单/多包结构、数据源可达性与官方高清 16:9 横幅/图标素材；
-- 只读验证 R2 目标 bucket、前缀、S3 API 访问权限与现有视觉转录凭据可用性（严禁写入任何密钥或提前写对象）；
+- 按本次授权只读验证 R2 目标 bucket、前缀、第 3 节的读回通道与视觉转录凭据可用性；
 - 核对 `tcgp` 当日每日 `deck-meta` 调度窗口，确认错峰合入顺序（先合新包双仓并完成生产验收，再从最新 `main` 跑当日 Meta）。
 
 ## 1. 来源矩阵，而不是单一上游
@@ -27,7 +27,7 @@
 PokeOS、搜索摘要或单一社区站点不能独占整套数据。每个 canonical 字段都要能回答
 “值来自哪里、为什么选它、冲突如何裁决”。
 
-**403 / Cloudflare 实时抓源切换**：直接 HTTP 请求 PokeOS、RaenonX 或官方页面遇到 403 / Cloudflare 挑战时，只要用户当次启动已明确预授权使用 `ego-browser`，立即切换 `ego-browser` 抓取实时页面或响应，并固定抓取时间、最终 URL、字节数与响应体 SHA-256（剥离 Cookie 与授权头），不改变来源许可证与 validation-only 边界。
+**实时抓源**。需要浏览器时按[本次授权](day0-launch-playbook.md#1-单次授权)使用 `ego-browser` 访问允许获取的页面。固定抓取时间、最终 URL、字节数与响应体 SHA-256，剥离 Cookie 与授权头。遵守来源许可证、访问限制与 validation-only 边界。
 
 GitHub release 或下载归档还要固定真实 asset 名、最终 URL、字节数和 SHA-256，并用 HEAD/GET
 验证。不要从旧版本猜 `release.zip`、`dist.zip` 等名字；tag 可访问不代表猜测路径存在。
@@ -56,7 +56,9 @@ rarity。pilot 必须验证：
   `<language>/tcgp/<set>/<number>/`，不能把英文图伪装成本地化图。
 - 缺少某语言图片时显式记录 fallback 和缺口；若用户要求本地化图片，该 set 在缺口
   解决前不得宣称完整。
-- 上传必须有 object manifest、碰撞预检、逐对象 receipt 与公网验证：**R2 全量校验绕过 Cloudflare Challenge**——全量数千对象使用 **S3 API `GetObject` 逐对象读回全部字节流式计算真实 SHA-256**，核对字节数、`Content-Type`、WebP magic 与 `Cache-Control` 并保存不含凭据的台账（**绝不把 `ETag` 直接当作内容 hash**；避免数千并发公网 `curl` 触发 Cloudflare Challenge，公网 `verify-r2.mjs` 仅用于少量代表卡和 booster 抽检），再配合浏览器对每种语言的代表卡做公网 CDN 抽检。
+- **先验证读回能力。** 优先 S3 `GetObject`。如果目标仓库或用户明确要求 S3，必须满足该要求。在允许等价校验时，可用已授权的 Cloudflare R2 API 或 Wrangler 读取源对象。先用既有对象验证能取得原始完整字节和同一版本的对象元数据。若 Wrangler 只返回字节，必须另行取得可绑定同一对象版本的存储元数据。缺少任何证据时停在上传前，说明所缺能力。不能用公网响应头代替存储元数据。
+- **碰撞预检。** 用 manifest 推导完整 key 集，与准备清单逐一对齐。核对目标桶、前缀和全部对象，已有 receipt 也要复核。只有确认不存在的 key 可新增。已有对象要有可靠回执且内容和元数据一致才复用。冲突、鉴权失败、读超时或存在性不明时停止。`scripts/preflight-r2.mjs` 仅检查公网 HEAD，不能单独证明源对象不存在。`scripts/upload-r2-object.zsh` 只接收已确认可新增的文件，传入核实过的桶与本次独立目录，避免并发写同一前缀。
+- **验收。** 上传后按清单对每个 key 读回全部字节，流式计算 SHA-256，与本地文件核对字节数、摘要、RIFF/WEBP 签名、`Content-Type` 和 `Cache-Control`。保存不含凭据的逐对象回执、读回通道和对照结果，核对集合与数量。`ETag`、`.ok`、列举成功或代表卡抽样均不能代替全量验收。最后用 `scripts/verify-r2.mjs` 和浏览器抽检每语种代表卡及 booster 的公网 CDN。
 
 ## 4. metadata 与本地化
 
@@ -79,7 +81,7 @@ rarity。pilot 必须验证：
   英文规则 fallback、TODO/源标签、括号/分隔符和结构化 token multiset。
 - 若 OCR 是 de/it 等语言唯一的第二证据，pilot 通过后仍要逐卡转录和人工复核；pilot 不能替代
   全量 evidence。每份 OCR 必须绑定 card ID、locale、源图 hash 和 chosen value。
-- **OCR 快速降级策略**：字典优先（RaenonX / Centro / 官方表）；若 PaddleOCR 遇到沙箱限制、空输出、限流或某语种字典错误（例如历史 RaenonX `de`/`it` 路由错返韩语），只要用户首条任务已明确预授权复用 OpenAI API key，即可直接切换至已授权多模态图像模型视觉转录并结合跨源交叉核验，不在本地 OCR 失败重试上重复停顿审批。
+- **OCR 快速降级策略**。字典优先（RaenonX / Centro / 官方表）。若 PaddleOCR 受限、空输出、限流或某语种字典错误，在本次明确批准的模型、范围及费用内使用视觉转录并跨源复核。用户后续批准同样有效。
 - PokeOS illustrator 等字段遇到 placeholder、乱码或与卡图/OCR/corpus 不一致时失败；只有带
   卡面证据的 reviewed override 能放行。
 
