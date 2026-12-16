@@ -32,6 +32,13 @@ test('name-only locales receive explicit English rules and official English boos
 	const files = renderReviewedSet(config, cards, audit)
 	assert.match(files['Fixture/001.ts'], /fr: "Draw a card\."/)
 	assert.match(files['Fixture.ts'], /fr: "https:\/\/example.test\/en\/tcgp\/T1\/boosters\/one\/artwork_front.webp"/)
+	const localized = { ...config, imagesPolicy: { boosterImageLocales: ['en', 'fr'] }, nonPackIds: [] }
+	const nativeFiles = renderReviewedSet(localized, cards, audit)
+	for (const asset of ['logo', 'logo.webp', 'artwork_front.webp']) {
+		assert(nativeFiles['Fixture.ts'].includes(`fr: "https://example.test/fr/tcgp/T1/boosters/one/${asset}"`))
+	}
+	assert.throws(() => renderReviewedSet({ ...localized, nonPackIds: ['T1-001'] }, cards, audit), /pack membership disagrees/)
+	assert.throws(() => renderReviewedSet({ ...config, imagesPolicy: { boosterImageLocales: ['en', 'xx'] } }, cards, audit), /Invalid booster image locales/)
 	assert.deepEqual(cards['T1-001'].effect, { en: 'Draw a card.' })
 	const modified = structuredClone(cards)
 	modified['T1-001'].effect.en = 'TODO'

@@ -197,7 +197,11 @@ for (let index = 0; index < files.length; index += 1) {
 
   const cardHasBoosters = /^\s+["']?boosters["']?\s*:/m.test(source)
   if (boosterIds.length === 1) {
-    assert.equal(cardHasBoosters, false, `${filename}: single-pack card must omit boosters`)
+    if (setConfig?.nonPackIds?.includes(`${setId}-${cardId}`)) {
+      assert.match(source, /^\s+["']?boosters["']?\s*:\s*\[\s*\]/m, `${filename}: non-pack card must declare an empty booster list`)
+    } else {
+      assert.equal(cardHasBoosters, false, `${filename}: single-pack card must omit boosters`)
+    }
   } else if (boosterIds.length > 1) {
     assert.equal(cardHasBoosters, true, `${filename}: multi-pack card must declare boosters`)
     const boostersMatch = source.match(/(?:["']boosters["']|\bboosters)\s*:\s*\[([^\]]*)\]/s)
