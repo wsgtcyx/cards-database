@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-040",
+  "locale": "it",
+  "sourceImageSha256": "f79a6b5419a4fa4228ab2ddf7baec33b51facc84013d04478de41551670a45b6",
+  "sourceImageBytes": 58476,
+  "chosen": {
+    "name": "Togetic",
+    "evolveFrom": "Togepi",
+    "description": "Si dice che appaia alle persone buone e premurose, inondandole di felicità.",
+    "attacks": [
+      {
+        "name": "Alabattito"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Togetic",
+        "illustrator": "Naomii Sato",
+        "hp": 90,
+        "evolvesFrom": "Togepi",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Alabattito",
+            "damage": "20",
+            "effect": "debolezza [Psychic] +20"
+          },
+          {
+            "name": "ritirata",
+            "damage": null,
+            "effect": "[Colorless]"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Si dice che appaia alle persone buone e premurose, inondandole di felicità.",
+        "uncertain": [
+          "attacks.effect",
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Alabattito",
+        "flavor": "Si dice che appaia alle persone buone e premurose, inondandole di felicità."
+      }
+    }
+  ]
+}

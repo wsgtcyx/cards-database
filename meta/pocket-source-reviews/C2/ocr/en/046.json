@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-046",
+  "locale": "en",
+  "sourceImageSha256": "1a6760118d00c1b8fd7941739ad264e2dcb359a8473d82eb76d1d2e25ede7d8b",
+  "sourceImageBytes": 58136,
+  "chosen": {
+    "name": "Jellicent",
+    "evolveFrom": "Frillish",
+    "description": "Most of this Pokémon's body composition is identical to sea water. It makes sunken ships its lair.",
+    "attacks": [
+      {
+        "name": "Wave Splash"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Jellicent",
+        "illustrator": "Takeshi Nakamura",
+        "hp": 120,
+        "evolvesFrom": "Frillish",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Wave Splash",
+            "damage": "70",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Most of this Pokémon's body composition is identical to sea water. It makes sunken ships its lair.",
+        "uncertain": []
+      }
+    }
+  ]
+}

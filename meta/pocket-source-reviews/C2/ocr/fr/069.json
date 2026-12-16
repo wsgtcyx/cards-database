@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-069",
+  "locale": "fr",
+  "sourceImageSha256": "cbaa47172d3ee24eaf2f3803a903c807098b403ce9f8f869d3f75056c69acf7e",
+  "sourceImageBytes": 65118,
+  "chosen": {
+    "name": "Miaouss de Galar",
+    "description": "Après avoir longtemps vécu avec une tribu de barbares des mers, il est devenu plus musclé, et des éléments métalliques lui ont poussé ici et là.",
+    "attacks": [
+      {
+        "name": "Griffe Acier"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Miaouss de Galar",
+        "illustrator": "kirisAki",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Griffe Acier",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Après avoir longtemps vécu avec une tribu de barbares des mers, il est devenu plus musclé, et des éléments métalliques lui ont poussé ici et là.",
+        "uncertain": [
+          "attacks[0].effect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Griffe Acier",
+        "flavor": "Après avoir longtemps vécu avec une tribu de barbares des mers, il est devenu plus musclé, et des éléments métalliques lui ont poussé ici et là."
+      }
+    }
+  ]
+}

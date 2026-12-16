@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-016",
+  "locale": "de",
+  "sourceImageSha256": "cac2a5e678c67c3dd5d6fe9b8c5f13774fa34306cbba06d1245327ecd40d5d77",
+  "sourceImageBytes": 65050,
+  "chosen": {
+    "name": "Infernopod",
+    "evolveFrom": "Thermopod",
+    "description": "Wenn es Hitze erzeugt, beträgt seine Temperatur etwa 800 ºC. Es bewegt seinen Körper wie eine Peitsche, um dann den Gegner anzuspringen.",
+    "attacks": [
+      {
+        "name": "Hitzekrabbler"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Infernopod",
+        "illustrator": "Shin Nagasawa",
+        "hp": 120,
+        "evolvesFrom": "Thermopod",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Hitzekrabble",
+            "damage": "120",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Wenn es Hitze erzeugt, beträgt seine Temperatur etwa 800 °C. Es bewegt seinen Körper wie eine Peitsche, um dann den Gegner anzuspringen.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Hitzekrabbler",
+        "flavor": "Wenn es Hitze erzeugt, beträgt seine Temperatur etwa 800 °C. Es bewegt seinen Körper wie eine Peitsche, um dann den Gegner anzuspringen."
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-042",
+  "locale": "es",
+  "sourceImageSha256": "0dc441c1c75699ee4df6e8bf1730ed2fa6ab75514d4e9e86de45f0d1e8cfe2bf",
+  "sourceImageBytes": 53954,
+  "chosen": {
+    "name": "Natu",
+    "description": "Trepa con gran habilidad por el tronco de los árboles, donde aprovecha para picotear los brotes nuevos.",
+    "attacks": [
+      {
+        "name": "Triple Impacto",
+        "effect": "Lanza 3 monedas. Este ataque hace 10 puntos de daño por cada cara."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Natu",
+        "illustrator": "ryoma uratsuka",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Triple Impacto",
+            "damage": "10×",
+            "effect": "Lanza 3 monedas. Este ataque hace 10 puntos de daño por cada cara."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Trepa con gran habilidad por el tronco de los árboles, donde aprovecha para picotear los brotes nuevos.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Triple Impacto",
+        "effect0": "Lanza 3 monedas. Este ataque hace 10 puntos de daño por cada cara.",
+        "flavor": "Trepa con gran habilidad por el tronco de los árboles, donde aprovecha para picotear los brotes nuevos."
+      }
+    }
+  ]
+}

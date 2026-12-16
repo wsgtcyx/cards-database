@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-109",
+  "locale": "es",
+  "sourceImageSha256": "55bd89dc0600e987d1f373eefa1083c62acc5ec6085bbd03549b1fc5a1ff3679",
+  "sourceImageBytes": 83208,
+  "chosen": {
+    "name": "Mega-Delphox ex",
+    "evolveFrom": "Braixen",
+    "attacks": [
+      {
+        "name": "Llamarada Mística",
+        "effect": "El Pokémon Activo de tu rival pasa a estar Quemado y Confundido."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Mega-Delphox ex",
+        "illustrator": "Kouki Saitou",
+        "hp": 210,
+        "evolvesFrom": "Evoluciona de Braixen",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Llamarada Mística",
+            "damage": "110",
+            "effect": "El Pokémon Activo de tu rival pasa a estar Quemado y Confundido."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    }
+  ]
+}

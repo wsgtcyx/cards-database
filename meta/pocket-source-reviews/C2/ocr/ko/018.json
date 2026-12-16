@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-018",
+  "locale": "ko",
+  "sourceImageSha256": "c16fbc4ed4c956c5ab03a8575c2ee836e4b1ba2252848686bc6a31c6c415e9a0",
+  "sourceImageBytes": 63130,
+  "chosen": {
+    "name": "시드라",
+    "evolveFrom": "쏘드라",
+    "description": "수컷이 새끼를 키운다. 이때 접근하는 자가 있으면 맹독을 띠는 가시로 쫓아낸다.",
+    "attacks": [
+      {
+        "name": "날카로운 지느러미"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "시드라",
+        "illustrator": "AYUMI ODASHIMA",
+        "hp": 80,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "날카로운 지느러미",
+            "damage": "30",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "수컷이 새끼를 키운다. 이때 접근하는 자가 있으면 엉덩을 따는 가시로 쫓아낸다.",
+        "uncertain": [
+          "attacks.effect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "날카로운 지느러미",
+        "flavor": "수컷이 새끼를 키운다. 이때 접근하는 자가 있으면 엉덩이를 때는 가시로 쫓아낸다."
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-041",
+  "locale": "it",
+  "sourceImageSha256": "91e34fd47c93a5b9429b13b404b77e967b2cfdb76d0e15f353c3d8ace4e2d67a",
+  "sourceImageBytes": 59486,
+  "chosen": {
+    "name": "Togekiss",
+    "evolveFrom": "Togetic",
+    "description": "Non appare dove è in corso un conflitto o un litigio. Di recente non si vede quasi mai.",
+    "attacks": [
+      {
+        "name": "Alaveloce"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Esortazione Ventoincoda",
+        "effect": "Fintanto che questo Pokémon è in gioco, gli attacchi usati dai tuoi Pokémon Base infliggono +30 danni al Pokémon attivo del tuo avversario."
+      }
+    ]
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Togekiss",
+        "illustrator": "Teferi",
+        "hp": 140,
+        "evolvesFrom": "Togetic",
+        "ability": {
+          "name": "Esortazione Ventoincoda",
+          "effect": "Fintanto che questo Pokémon è in gioco, gli attacchi usati dai tuoi Pokémon Base infliggono +30 danni al Pokémon attivo del tuo avversario."
+        },
+        "attacks": [
+          {
+            "name": "Alaveloce",
+            "damage": "60",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Non appare dove è in corso un conflitto o un litigio. Di recente non si vede quasi mai.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "ability0": "Esortazione Ventoincoda",
+        "abilityText0": "Fintanto che questo Pokémon è in gioco, gli attacchi usati dai tuoi Pokémon Base infliggono +30 danni al Pokémon attivo del tuo avversario.",
+        "attack0": "Alaveloce",
+        "flavor": "Non appare dove è in corso un conflitto o un litigio. Di recente non si vede quasi mai."
+      }
+    }
+  ]
+}

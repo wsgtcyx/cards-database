@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-059",
+  "locale": "pt-br",
+  "sourceImageSha256": "8494784b4dfdf842b46353abd17e1111fe6fee7ae4c3c78bf19f8d46df37d32c",
+  "sourceImageBytes": 55572,
+  "chosen": {
+    "name": "Palossand",
+    "evolveFrom": "Sandygast",
+    "description": "O aterrorizante Palossand puxa Pokémon menores para dentro de seu corpo arenoso. Depois de prender as vítimas, absorve a energia vital delas sempre que desejar.",
+    "attacks": [
+      {
+        "name": "Areia Assustadora"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Palossand",
+        "illustrator": "Husky Kouti Satou",
+        "hp": 140,
+        "evolvesFrom": "Sandygast",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Areia Assustadora",
+            "damage": "100",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "O aterrorizante Palossand puxa Pokémon menores para dentro de seu corpo arenoso. Depois de prender as vítimas, absorve a energia vital delas sempre que desejar.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Areia Assustadora",
+        "flavor": "O aterrorizante Palossand puxa Pokémon menores para dentro de seu corpo arenoso. Depois de prender as vítimas, absorve a energia vital delas sempre que desejar."
+      }
+    }
+  ]
+}

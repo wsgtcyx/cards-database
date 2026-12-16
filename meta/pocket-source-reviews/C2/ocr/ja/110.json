@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-110",
+  "locale": "ja",
+  "sourceImageSha256": "6009486b0ce1c0990e9c8dd6d0ab531cf8dcc3a828c6a8eac8d70edea6c25ae0",
+  "sourceImageBytes": 100032,
+  "chosen": {
+    "name": "メガスターミーex",
+    "evolveFrom": "ヒトデマン",
+    "attacks": [
+      {
+        "name": "ギャラクシーナックル",
+        "effect": "このポケモンにも20ダメージ。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "メガスターミーex",
+        "illustrator": "saino misaki",
+        "hp": 190,
+        "evolvesFrom": "ヒトデマン",
+        "ability": {
+          "name": "スターアフェクト",
+          "effect": "スターターがえがカタチつたひきつける"
+        },
+        "attacks": [
+          {
+            "name": "ギャラクシーナックル",
+            "damage": "150",
+            "effect": "このポケモンにも20ダメージ。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [
+          "ability.effect"
+        ]
+      }
+    }
+  ]
+}

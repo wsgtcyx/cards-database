@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-093",
+  "locale": "ko",
+  "sourceImageSha256": "276c5ae4cb209b14f8a8da26681aec749096b8ab1cb7b2ed492abe9e5a219066",
+  "sourceImageBytes": 75646,
+  "chosen": {
+    "name": "토게키스",
+    "evolveFrom": "토게틱",
+    "description": "분쟁이나 다툼이 일어나는 장소에는 모습을 드러내지 않는다. 최근에는 거의 보이지 않는다.",
+    "attacks": [
+      {
+        "name": "스피드윙"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "순풍 엘",
+        "effect": "이 포켓몬이 있는 한, 자신의 기본 포켓몬이 사용하는 기술이 상대의 배틀 포켓몬에게 주는 데미지를 +30한다."
+      }
+    ]
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "토게키스",
+        "illustrator": "Kariyu",
+        "hp": 140,
+        "evolvesFrom": "토게피",
+        "ability": {
+          "name": "순풍 엘",
+          "effect": "이 포켓몬이 없는 한 자신의 기본 포켓몬이 사용하는 기술의 상대의 배틀 포켓몬에게 주는 데미지를 +30한다."
+        },
+        "attacks": [
+          {
+            "name": "스피드윙",
+            "damage": "60",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "행복해지는 포켓몬이라고도 알려져 있습니다. 사람과 함께 생활하는 집도 많습니다. 하지만 사람 앞에 모습을 보이지 않는다.",
+        "uncertain": [
+          "illustrator",
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

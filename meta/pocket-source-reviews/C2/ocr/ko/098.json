@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-098",
+  "locale": "ko",
+  "sourceImageSha256": "f6a9f11c7bdb45f8dc2ccc8db09f71d87f75ffb1e44881abb7e6cdeffb2340a5",
+  "sourceImageBytes": 103416,
+  "chosen": {
+    "name": "땃쭈르",
+    "description": "온화하지만 화가 나게 하면 독이 밴 날카로운 앞니로 물어서 상대를 마비시킨다.",
+    "attacks": [
+      {
+        "name": "분비액뿜기"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "딱쭈르",
+        "illustrator": "kawayoo",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "분비액뿜기",
+            "damage": "20",
+            "effect": "약점 [Fighting] +20 후퇴 [Colorless]"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "천적으로부터 숨을 때에는 가까운 바위나 모래에 몸을 파묻는다.",
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    }
+  ]
+}

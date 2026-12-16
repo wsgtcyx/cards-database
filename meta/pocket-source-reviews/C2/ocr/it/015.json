@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-015",
+  "locale": "it",
+  "sourceImageSha256": "a10907568b24eee7ff4b41a36b3480994143f8fdcbdc754aacf14281c0556a1e",
+  "sourceImageBytes": 59324,
+  "chosen": {
+    "name": "Sizzlipede",
+    "description": "Genera calore grazie ai gas combustibili accumulati nel suo corpo. Le parti gialle del suo addome sono particolarmente calde.",
+    "attacks": [
+      {
+        "name": "Fiammata"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Sizzlipede",
+        "illustrator": "Yuko Morii",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Fiammata",
+            "damage": "40",
+            "effect": null
+          },
+          {
+            "name": "debolezza",
+            "damage": "+20",
+            "effect": null
+          },
+          {
+            "name": "ritirata",
+            "damage": null,
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Genera calore grazie ai gas combustibili accumulati nel suo corpo. Le parti gialle del suo addome sono particolarmente calde.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Fiammata",
+        "flavor": "Genera calore grazie ai gas combustibili accumulati nel suo corpo. Le parti gialle del suo addome sono particolarmente calde."
+      }
+    }
+  ]
+}

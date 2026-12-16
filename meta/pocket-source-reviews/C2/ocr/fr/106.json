@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-106",
+  "locale": "fr",
+  "sourceImageSha256": "a603652ca3da0cb97967bf86fa3ac521d1ae2a31b1337f64f78018c9e962b9e1",
+  "sourceImageBytes": 72786,
+  "chosen": {
+    "name": "Narica",
+    "effect": "Ajoutez au hasard 2 Pokémon {L} de base de votre deck à votre main."
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Narica",
+        "illustrator": "Sano Nikorota",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "Ajoutez au hasard 2 Pokémon 4 de base de votre deck à votre main. Vous ne pouvez jouer qu'une seule carte Supporter pendant votre tour.",
+        "flavor": null,
+        "uncertain": []
+      }
+    }
+  ]
+}

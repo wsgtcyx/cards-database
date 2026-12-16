@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-066",
+  "locale": "en",
+  "sourceImageSha256": "01d039fb7fcf4135a92447dd3bf5e08b8c2826ca5b20dd49eb1d13c4505f6fc7",
+  "sourceImageBytes": 86343,
+  "chosen": {
+    "name": "Kingambit",
+    "evolveFrom": "Bisharp",
+    "description": "Only a Bisharp that stands above all others in its vast army can evolve into Kingambit.",
+    "attacks": [
+      {
+        "name": "Slashing Strike",
+        "effect": "During your next turn, this Pokémon can't use Slashing Strike."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Kingambit",
+        "illustrator": "Ryota Murayama",
+        "hp": 150,
+        "evolvesFrom": "Bisharp",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Slashing Strike",
+            "damage": "130",
+            "effect": "During your next turn, this Pokémon can't use Slashing Strike."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Only a Bisharp that stands above all others in its vast army can evolve into Kingambit.",
+        "uncertain": []
+      }
+    }
+  ]
+}

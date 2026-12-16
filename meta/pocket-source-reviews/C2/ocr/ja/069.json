@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-069",
+  "locale": "ja",
+  "sourceImageSha256": "da0555f0b7b4cd0d5b2e5e312f46863dc600d307f3bb504fcfe4700bf30198c2",
+  "sourceImageBytes": 63836,
+  "chosen": {
+    "name": "ガラルニャース",
+    "description": "戦闘的な 海洋民族と 暮らすうちに 鍛えられ 体の あちこちが 黒鉄に 変化した。",
+    "attacks": [
+      {
+        "name": "メタルクロー"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "ガラル ニャース",
+        "illustrator": "kirisAki",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "メタルクロー",
+            "damage": "20",
+            "effect": "弱点 [Fire] +20"
+          },
+          {
+            "name": "にげる",
+            "damage": null,
+            "effect": "[Colorless][Colorless]"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "戦闘的な　海洋民族と　暮らすうちに、　鍛えられ　体の　あちこちが　黒鉄に　変化した。",
+        "uncertain": [
+          "trainerEffect",
+          "attacks"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "メタルクロー",
+        "flavor": "戦闘的な 海洋民族と 暮らすうちに 鍛えられ 体の あちこちが 鋼鉄に 変化した。"
+      }
+    }
+  ]
+}

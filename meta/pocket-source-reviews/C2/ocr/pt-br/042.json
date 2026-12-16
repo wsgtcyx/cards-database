@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-042",
+  "locale": "pt-br",
+  "sourceImageSha256": "347932a48dc2e55bf9f2dc50acc434c1ac488611cbfb2c78987be449fca2adb3",
+  "sourceImageBytes": 53654,
+  "chosen": {
+    "name": "Natu",
+    "description": "Natu sabe escalar troncos muito bem e gosta de comer os brotos que crescem nas árvores.",
+    "attacks": [
+      {
+        "name": "Golpe Triplo",
+        "effect": "Jogue 3 moedas. Este ataque causa 10 pontos de dano para cada cara."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Natu",
+        "illustrator": "ryoma uratsuka",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Golpe Triplo",
+            "damage": "10×",
+            "effect": "Jogue 3 moedas. Este ataque causa 10 pontos de dano para cada cara."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Natu sabe escalar troncos muito bem e gosta de comer os brotos que crescem nas árvores.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Golpe Triplo",
+        "effect0": "Jogue 3 moedas. Este ataque causa 10 pontos de dano para cada cara.",
+        "flavor": "Natu sabe escalar troncos muito bem e gosta de comer os brotos que crescem nas árvores."
+      }
+    }
+  ]
+}

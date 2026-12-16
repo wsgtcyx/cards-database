@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-014",
+  "locale": "it",
+  "sourceImageSha256": "e7b24f3240bb935402547ba0403700ef5033a31fabb491bbe2dcb402e2cb4e49",
+  "sourceImageBytes": 79806,
+  "chosen": {
+    "name": "Mega Delphox-ex",
+    "evolveFrom": "Braixen",
+    "attacks": [
+      {
+        "name": "Fiammata Mistica",
+        "effect": "Il Pokémon attivo del tuo avversario viene bruciato e confuso."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Mega Delphox ex",
+        "illustrator": "Yuu Nishida",
+        "hp": 210,
+        "evolvesFrom": "Braixen",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Fiammata Mistica",
+            "damage": "110",
+            "effect": "Il Pokémon attivo del tuo avversario viene bruciato e confuso."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [
+          "ability"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Fiammata Mistica",
+        "effect0": "Il Pokémon attivo del tuo avversario viene bruciato e confuso."
+      }
+    }
+  ]
+}

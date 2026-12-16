@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-091",
+  "locale": "ja",
+  "sourceImageSha256": "4a21319833e1213e62db0a2ce2103186c647da66513571acd5295f020b5f7780",
+  "sourceImageBytes": 86420,
+  "chosen": {
+    "name": "テールナー",
+    "evolveFrom": "フォッコ",
+    "description": "尻尾の 木の枝に つけた 火を振って 仲間に 合図を 送る。危険なときは クルクル 回す。",
+    "attacks": [
+      {
+        "name": "さそうひのたま",
+        "effect": "相手のベンチポケモンを1匹選び、バトルポケモンと入れ替える。その後、新しく出てきたポケモンに40ダメージ。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "テールナー",
+        "illustrator": "Kiko Mizuno",
+        "hp": 90,
+        "evolvesFrom": "フォッコ",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "さそうひのたま",
+            "damage": null,
+            "effect": "相手のベンチポケモンを1匹選び、バトルポケモンと入れ替える。その後、新しく出てきたポケモンに40ダメージ。"
+          },
+          {
+            "name": "弱点",
+            "damage": "+20",
+            "effect": null
+          },
+          {
+            "name": "にげる",
+            "damage": null,
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [
+          "attacks"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-045",
+  "locale": "pt-br",
+  "sourceImageSha256": "0b842690a89c26c1d15298e6cd86cab2068a6d60f69cddc89b9e0f41aff15873",
+  "sourceImageBytes": 47860,
+  "chosen": {
+    "name": "Frillish",
+    "description": "Envolve as presas em seus braços parecidos com véus e as arrasta para as profundezas, a 8 km da superfície do oceano.",
+    "attacks": [
+      {
+        "name": "Chuva Borrifante"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Frillish",
+        "illustrator": "miki kudo",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Chuva Borrifante",
+            "damage": "30",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Envolve as presas em seus braços parecidos com véus e as arrasta para as profundezas, a 8 km da superfície do oceano.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Chuva Borrifante",
+        "flavor": "Envolve as presas em seus braços parecidos com véus e as arrasta para as profundezas, a 8 km da superfície do oceano."
+      }
+    }
+  ]
+}

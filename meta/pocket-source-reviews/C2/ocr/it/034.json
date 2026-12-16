@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-034",
+  "locale": "it",
+  "sourceImageSha256": "6e8ac7d6aaa680614c9cd7c860afaa682437a175a3bf6d21a39663c6bca707a4",
+  "sourceImageBytes": 44636,
+  "chosen": {
+    "name": "Tynamo",
+    "description": "La carica elettrica di un Tynamo è debole, ma se più esemplari si uniscono raggiungono la potenza di un fulmine.",
+    "attacks": [
+      {
+        "name": "Tuononda",
+        "effect": "Lancia una moneta. Se esce testa, il Pokémon attivo del tuo avversario viene paralizzato."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Tynamo",
+        "illustrator": null,
+        "hp": 40,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Tuononda",
+            "damage": "10",
+            "effect": "Lancia una moneta. Se esce testa, il Pokémon attivo del tuo avversario viene paralizzato."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "La carica elettrica di un Tynamo è debole, ma se più esemplari si uniscono raggiungono la potenza di un fulmine.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Tuononda",
+        "effect0": "Lancia una moneta. Se esce testa, il Pokémon attivo del tuo avversario viene paralizzato.",
+        "flavor": "La carica elettrica di un Tynamo è debole, ma se più esemplari si uniscono raggiungono la potenza di un fulmine."
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-092",
+  "locale": "pt-br",
+  "sourceImageSha256": "e9ba41a175f4b7dc275b841557a2e76890f37f6785c623ecf35625c889630d27",
+  "sourceImageBytes": 82996,
+  "chosen": {
+    "name": "Wishiwashi",
+    "description": "Quando estão sozinhos, são extremamente fracos. Formam cardumes para confrontar os seus oponentes.",
+    "attacks": [
+      {
+        "name": "Mergulho",
+        "effect": "Jogue uma moeda. Se sair cara, durante o próximo turno do seu oponente, previna todo o dano e os efeitos de ataques causados a este Pokémon."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Wishiwashi",
+        "illustrator": null,
+        "hp": 30,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Mergulho",
+            "damage": "40",
+            "effect": "Jogue uma moeda. Se sair cara, durante o próximo turno do seu oponente, previna todo o dano e os efeitos de ataques causados a este Pokémon."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Comunicador salta nos cardumes, daí o marrom-azulado cruza. Formam cardumes para continuar os seus ataques.",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

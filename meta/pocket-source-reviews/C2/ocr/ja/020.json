@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-020",
+  "locale": "ja",
+  "sourceImageSha256": "fd51259a71b46e36e434a1c530abce639721d464e541586d10b9e11e495f5b28",
+  "sourceImageBytes": 71946,
+  "chosen": {
+    "name": "ヒトデマン",
+    "description": "夏の終わりの 浜辺に 行くと 規則的な リズムで 光る ヒトデマンの 群れが 見られるよ。",
+    "attacks": [
+      {
+        "name": "かいてんアタック"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "ヒトデマン",
+        "illustrator": "Sumiyoshi Kizuki",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "かいてんアタック",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "夏の終わりの　浜辺に　行くと\n規則的な　リズムで　光る\nヒトデマンの　群れが　見られるよ。",
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "かいてんアタック",
+        "flavor": "夏の終わりの 浜辺に 行くと 規則的な リズムで 光る ヒトデマンの 群れが 見られるよ。"
+      }
+    }
+  ]
+}

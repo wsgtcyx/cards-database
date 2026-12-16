@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-122",
+  "locale": "it",
+  "sourceImageSha256": "8bc209b4a17a405f87113027dd41e3bb67f3cd9933d11541fd0eaffc8f49690f",
+  "sourceImageBytes": 68138,
+  "chosen": {
+    "name": "Wailmer",
+    "description": "Gioca spruzzando l’acqua di mare dalle narici situate sopra gli occhi. Mangia una tonnellata di Wishiwashi al giorno.",
+    "attacks": [
+      {
+        "name": "Immobile",
+        "effect": "Cura questo Pokémon da 30 danni."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Wailmer",
+        "illustrator": "MAHOU",
+        "hp": 100,
+        "evolvesFrom": null,
+        "ability": {
+          "name": "Immobile",
+          "effect": "Cura questo Pokémon da 30 danni."
+        },
+        "attacks": [
+          {
+            "name": "debolezza",
+            "damage": "+20",
+            "effect": null
+          },
+          {
+            "name": "ritirata",
+            "damage": null,
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "N° 0320 Pokémon Balenaferro Altezza: 2,0 m Peso: 130,0 kg",
+        "uncertain": []
+      }
+    }
+  ]
+}

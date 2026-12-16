@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-027",
+  "locale": "zh-tw",
+  "sourceImageSha256": "83ea155690bdd8b3074c278d681e76234d0e3a5d283ca7c04408e9078c680627",
+  "sourceImageBytes": 68970,
+  "chosen": {
+    "name": "好壞星",
+    "description": "會在海邊徘徊覓食。不時都會因為要吃啪嚓海膽斷掉的刺而被電得發麻。",
+    "attacks": [
+      {
+        "name": "啄"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "好壞星",
+        "illustrator": "Sanosuke Sakuma",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "啄",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "常在海邊釣場見食，不時都會因為愛吃喀喀海膽，暗褐的剌而被電得發抖。",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "啄",
+        "flavor": "曾在海邊釣過兒食，不時體會因為要吃掉嘴喙磨鈍而掉的剎那後覺得沒辦。"
+      }
+    }
+  ]
+}

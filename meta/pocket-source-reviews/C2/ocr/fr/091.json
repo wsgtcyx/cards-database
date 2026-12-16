@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-091",
+  "locale": "fr",
+  "sourceImageSha256": "70e58a5a4a9f50092296242e35aef2fdcc77ce5ffbe11b7dd888d238fcb4e824",
+  "sourceImageBytes": 88336,
+  "chosen": {
+    "name": "Roussil",
+    "evolveFrom": "Feunnec",
+    "description": "Il envoie des signaux à ses congénères en mettant le feu à la branche de sa queue et en agitant la flamme. En cas de danger, il la fait tourner.",
+    "attacks": [
+      {
+        "name": "Boule de Feu Envoûtante",
+        "effect": "Envoyez un des Pokémon de Banc de votre adversaire sur le Poste Actif. Dans ce cas, cette attaque inflige 40 dégâts au nouveau Pokémon Actif."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Roussil",
+        "illustrator": "Tika Matsuno",
+        "hp": 90,
+        "evolvesFrom": "Feunnec",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Boule de Feu Envoûtante",
+            "damage": null,
+            "effect": "Envoyez un des Pokémon de Banc de votre adversaire sur le Poste Actif. Dans ce cas, cette attaque inflige 40 dégâts au nouveau Pokémon Actif."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Il envoie des signaux à ses congénères en marquant le feu à la branche de sa queue et en agitant la flamèche. En cas de danger, il la fait taire.",
+        "uncertain": []
+      }
+    }
+  ]
+}

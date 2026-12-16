@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-059",
+  "locale": "it",
+  "sourceImageSha256": "65c1fcdb33ef96f5841a708b58fa5022eba50bbd637ec16feb244989d36d4c79",
+  "sourceImageBytes": 56178,
+  "chosen": {
+    "name": "Palossand",
+    "evolveFrom": "Sandygast",
+    "description": "Questo Pokémon spaventoso trascina nel suo corpo sabbioso i Pokémon più piccoli e ne assorbe l’energia vitale quando gli pare.",
+    "attacks": [
+      {
+        "name": "Sabbia Inquietante"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Palossand",
+        "illustrator": "Kouki Saitou",
+        "hp": 140,
+        "evolvesFrom": "Sandygast",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Sabbia Inquietante",
+            "damage": "100",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Questo Pokémon spaventoso trascina nel suo corpo sabbioso i Pokémon più piccoli e ne assorbe l'energia vitale quando gli pare.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Sabbia Inquietante",
+        "flavor": "Questo Pokémon spaventoso trascina nel suo corpo sabbioso i Pokémon più piccoli e ne assorbe l'energia vitale quando gli pare."
+      }
+    }
+  ]
+}

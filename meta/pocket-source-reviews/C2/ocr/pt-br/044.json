@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-044",
+  "locale": "pt-br",
+  "sourceImageSha256": "da02b7e134e8f994f152750270c25740cf78530230fdbadbc7485962433ba150",
+  "sourceImageBytes": 59094,
+  "chosen": {
+    "name": "Sigilyph",
+    "description": "O poder psíquico desses Pokémon permite que voem. Há quem diga que eles eram os guardiões de uma cidade antiga. Outros dizem que, na verdade, eram os emissários dos guardiões.",
+    "attacks": [
+      {
+        "name": "Carga Potente",
+        "effect": "Se o Pokémon Ativo do seu oponente tiver uma Habilidade, este ataque causará 40 pontos de dano a mais."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Sigilyph",
+        "illustrator": "Yuyu Oko",
+        "hp": 80,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Carga Potente",
+            "damage": "10+",
+            "effect": "Se o Pokémon Ativo do seu oponente tiver uma Habilidade, este ataque causará 40 pontos de dano a mais."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "O poder psíquico desses Pokémon permite que voem. Há quem diga que eles eram os guardiões de uma cidade antiga. Outros dizem que, na verdade, eram os emisários dos guardiões.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Carga Potente",
+        "effect0": "Se o Pokémon Ativo do seu oponente tiver uma Habilidade, este ataque causará 40 pontos de dano a mais.",
+        "flavor": "O poder psíquico desses Pokémon permite que voem. Há quem diga que eles eram os guardiões de uma cidade antiga. Outros dizem que, na verdade, eram os emissários dos guardiões."
+      }
+    }
+  ]
+}

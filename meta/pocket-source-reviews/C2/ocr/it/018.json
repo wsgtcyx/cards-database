@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-018",
+  "locale": "it",
+  "sourceImageSha256": "903076755e5c30e0bd8de359053cb4adde90f3286ab1d1bd3fbfedf7597ac0f2",
+  "sourceImageBytes": 62974,
+  "chosen": {
+    "name": "Seadra",
+    "evolveFrom": "Horsea",
+    "description": "Il maschio si occupa dei piccoli e li protegge scacciando con i suoi aculei velenosi chiunque si avvicini.",
+    "attacks": [
+      {
+        "name": "Pinnaffilata"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Seadra",
+        "illustrator": "AYUMI ODASHIMA",
+        "hp": 80,
+        "evolvesFrom": "Horsea",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Pinnaffiata",
+            "damage": "30",
+            "effect": null
+          },
+          {
+            "name": "debolezza",
+            "damage": "+20",
+            "effect": null
+          },
+          {
+            "name": "ritirata",
+            "damage": null,
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Il maschio si occupa dei piccoli e li protegge scacciando con i suoi aculei velenosi chiunque si avvicini.",
+        "uncertain": [
+          "attacks"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Pinnaffilata",
+        "flavor": "Il maschio si occupa dei piccoli e li protegge scacciando con i suoi aculei velenosi chiunque si avvicini."
+      }
+    }
+  ]
+}

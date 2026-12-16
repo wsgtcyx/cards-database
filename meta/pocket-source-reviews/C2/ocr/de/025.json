@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-025",
+  "locale": "de",
+  "sourceImageSha256": "c1b67d27c1002872077d5b689b588a079ac7101086a09908546637ff4c03e517",
+  "sourceImageBytes": 74570,
+  "chosen": {
+    "name": "Plinfa-ex",
+    "attacks": [
+      {
+        "name": "Neckischer Blubber",
+        "effect": "Lege 1 {W}-Energie aus deinem Energiebereich an 1 Pokémon auf deiner Bank an."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Plinfa ex",
+        "illustrator": "PLANETA CG Works",
+        "hp": 120,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Neckischer Blubber",
+            "damage": "40",
+            "effect": "Lege 1 [Water]-Energie aus deinem Energiebereich an 1 Pokémon auf deiner Bank an."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Neckischer Blubber",
+        "effect0": "Lege 1 {W}-Energie aus deinem Energiebereich an 1 Pokémon auf deiner Bank an."
+      }
+    }
+  ]
+}

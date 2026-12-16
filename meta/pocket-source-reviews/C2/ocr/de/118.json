@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-118",
+  "locale": "de",
+  "sourceImageSha256": "5eedfbf78db21729b9ce380208a7c3183168809534d93cdd0732d7fa6e0afd4a",
+  "sourceImageBytes": 60900,
+  "chosen": {
+    "name": "Omot",
+    "evolveFrom": "Bluzuk",
+    "description": "Seine Flügel sind mit staubähnlichen Schuppen überzogen. Mit jedem Flügelschlag verstreut es hochgiftigen Puder.",
+    "attacks": [
+      {
+        "name": "Flattern"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Stechende Schuppen",
+        "effect": "Einmal während deines Zuges kannst du diese Fähigkeit einsetzen. Füge jedem Pokémon deines Gegners, dem bereits Schaden zugefügt wurde, 10 Schadenspunkte zu."
+      }
+    ]
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Omot",
+        "illustrator": "Sowshiro Gunjima",
+        "hp": 80,
+        "evolvesFrom": null,
+        "ability": {
+          "name": "Stechende Schuppen",
+          "effect": "Einmal während deines Zuges kannst du diese Fähigkeit einsetzen. Füge jedem Pokémon deines Gegners, dem bereits Schaden zugefügt wurde, 10 Schadenspunkte zu."
+        },
+        "attacks": [
+          {
+            "name": "Flattern",
+            "damage": "50",
+            "effect": ""
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Seine Flügel sind mit staubähnlichen Schuppen überzogen. Mit jedem Flügelschlag verstreut es hochgiftigen Puder.",
+        "uncertain": []
+      }
+    }
+  ]
+}

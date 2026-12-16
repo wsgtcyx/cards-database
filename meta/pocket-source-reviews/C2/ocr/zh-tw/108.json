@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-108",
+  "locale": "zh-tw",
+  "sourceImageSha256": "94f95eed27752746c28cf5d2a922d2790739e688f6c8df9eb7ac61c997d5b0b4",
+  "sourceImageBytes": 64480,
+  "chosen": {
+    "name": "年輕調查員",
+    "effect": "在下個對手的回合，自己的所有基礎寶可夢受到對手的寶可夢招式的傷害-20點。"
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "年輕調查員",
+        "illustrator": "Ryūichi Kishimoto",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "在下個對手的回合，自己的所有進化寶可夢受到對手的攻擊時，可獲得-20點。",
+        "flavor": null,
+        "uncertain": []
+      }
+    }
+  ]
+}

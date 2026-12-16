@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-081",
+  "locale": "fr",
+  "sourceImageSha256": "360717f534dfe0bbb9de22db600ce94563018b89e1c20bdff37c97737cd355ea",
+  "sourceImageBytes": 57430,
+  "chosen": {
+    "name": "Gribouraigne",
+    "description": "Ce Pokémon est d’un naturel doux, mais lorsqu’il se met en colère, il mord à l’aide de ses incisives acérées et imprégnées de venin paralysant.",
+    "attacks": [
+      {
+        "name": "Fluide Éclaboussant"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Gribouraigne",
+        "illustrator": "Anesaki Dynamic",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Fluide Éclaboussant",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Ce Pokémon est d'un naturel doux, mais lorsqu'il se met en colère, il mord à l'aide de ses incisives acérées et imprégnées de venin paralysant.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Fluide Éclaboussant",
+        "flavor": "Ce Pokémon est d’un naturel doux, mais lorsqu’il se met en colère, il mord à l’aide de ses incisives acérées et imprégnées de venin paralysant."
+      }
+    }
+  ]
+}

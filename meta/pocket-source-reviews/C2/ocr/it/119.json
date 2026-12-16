@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-119",
+  "locale": "it",
+  "sourceImageSha256": "8428589c18dcda3323512363d1780cb6e46e0878eef0b4b70a5c66ec21b6a02a",
+  "sourceImageBytes": 50518,
+  "chosen": {
+    "name": "Wimpod",
+    "description": "Poiché mangia di tutto, anche immondizia e sostanze putrescenti, è detto lo spazzino della natura. Attorno alla sua tana regna la pulizia.",
+    "attacks": [
+      {
+        "name": "Carica"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Wimpod",
+        "illustrator": "Souchirou Gunjima",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Carica",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Poiché mangia di tutto, anche immondizia e sostanze putrescenti, è detto lo spazzino della natura. Attorno alla sua tana regna la pulizia.",
+        "uncertain": [
+          "attack effect"
+        ]
+      }
+    }
+  ]
+}

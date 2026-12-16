@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-120",
+  "locale": "ko",
+  "sourceImageSha256": "bd048f5fcc5d4d19ac585bee5e874d7b3c46920fc4b114ba01bdf9e49df1c54c",
+  "sourceImageBytes": 58642,
+  "chosen": {
+    "name": "갑주무사",
+    "evolveFrom": "꼬시레",
+    "description": "이기기 위해서는 수단을 가리지 않는다. 상대의 빈틈을 찌른 뒤 앞발의 작은 발톱으로 마무리한다.",
+    "attacks": [
+      {
+        "name": "아머프레스",
+        "effect": "상대의 다음 차례에 이 포켓몬이 받는 기술의 데미지를 -30한다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "갑주무사",
+        "illustrator": "Souichirou Gunjima",
+        "hp": 120,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "아머프레스",
+            "damage": "60",
+            "effect": "상대의 다음 차례에 이 포켓몬이 받는 기술의 데미지를 -30한다."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "여기기 위에서는 수면을 가리지 않는다. 상대의 빈틈을 찌른 뒤 앞발의 작은 발톱으로 마무리한다.",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

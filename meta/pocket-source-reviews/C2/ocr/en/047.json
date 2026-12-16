@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-047",
+  "locale": "en",
+  "sourceImageSha256": "6edb13ece0094aa6c9f51e5c262af171230db4ef78ea7b60ff883132b0ef187a",
+  "sourceImageBytes": 82018,
+  "chosen": {
+    "name": "Hoopa",
+    "description": "This troublemaker sends anything and everything to faraway places using its loop, which can warp space.",
+    "attacks": [
+      {
+        "name": "Devilish Hands",
+        "effect": "1 of your opponent's Pokémon is chosen at random 6 times. For each time a Pokémon was chosen, do 20 damage to it."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Hoopa",
+        "illustrator": "Souichirou Gunjima",
+        "hp": 120,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Devilish Hands",
+            "damage": null,
+            "effect": "1 of your opponent's Pokémon is chosen at random 6 times. For each time a Pokémon was chosen, do 20 damage to it."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "This troublemaker sends anything and everything to faraway places using its loops, which can warp space.",
+        "uncertain": []
+      }
+    }
+  ]
+}

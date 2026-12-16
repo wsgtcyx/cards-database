@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-021",
+  "locale": "ja",
+  "sourceImageSha256": "8c250c8f34c31ff2443aa6d8deccbd3dd5a3ba53cf56ebcb091f3fca6ec6ba80",
+  "sourceImageBytes": 83430,
+  "chosen": {
+    "name": "メガスターミーex",
+    "evolveFrom": "ヒトデマン",
+    "attacks": [
+      {
+        "name": "ギャラクシーナックル",
+        "effect": "このポケモンにも20ダメージ。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "メガスターミーex",
+        "illustrator": "5ban Graphics",
+        "hp": 190,
+        "evolvesFrom": "ヒトデマン",
+        "ability": {
+          "name": "スターがメガシンカしたすがた",
+          "effect": null
+        },
+        "attacks": [
+          {
+            "name": "ギャラクシーナックル",
+            "damage": "150",
+            "effect": "このポケモンにも20ダメージ。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [
+          "ability.name"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "ギャラクシーナックル",
+        "effect0": "このポケモンにも20ダメージ。"
+      }
+    }
+  ]
+}

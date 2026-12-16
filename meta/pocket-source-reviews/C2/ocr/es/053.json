@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-053",
+  "locale": "es",
+  "sourceImageSha256": "86d72ea9098036d43d2bbf095b8f153ec1c53858a518217186ff70a96e4d49cf",
+  "sourceImageBytes": 65186,
+  "chosen": {
+    "name": "Barboach",
+    "description": "Sus bigotes son muy sensibles y le sirven de radar. Puede detectar la posición de su presa incluso en el agua turbia de los lodazales.",
+    "attacks": [
+      {
+        "name": "Ligera Intromisión",
+        "effect": "Este Pokémon también se hace 10 puntos de daño a sí mismo."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Barboach",
+        "illustrator": "Scov",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Ligera Intromisión",
+            "damage": "30",
+            "effect": "Este Pokémon también se hace 10 puntos de daño a sí mismo."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Sus bigotes son muy sensibles y le sirven de radar. Puede detectar la posición de su presa incluso en el agua turbia de los lodazales.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Ligera Intromisión",
+        "effect0": "Este Pokémon también se hace 10 puntos de daño a sí mismo.",
+        "flavor": "Sus bigotes son muy sensibles y le sirven de radar. Puede detectar la posición de su presa incluso en el agua turbia de los lodazales."
+      }
+    }
+  ]
+}

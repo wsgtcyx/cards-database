@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-018",
+  "locale": "ja",
+  "sourceImageSha256": "4953609115537a044f08e4b65c725858ce832e47301f599646234fdfca9f60d3",
+  "sourceImageBytes": 63230,
+  "chosen": {
+    "name": "シードラ",
+    "evolveFrom": "タッツー",
+    "description": "オスが 子供を 育てる。そのとき 近づくものは 猛毒のトゲを 使って 追い払う。",
+    "attacks": [
+      {
+        "name": "するどいひれ"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "シードラ",
+        "illustrator": "AYUMI ODASHIMA",
+        "hp": 80,
+        "evolvesFrom": "タッツー",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "するどいひれ",
+            "damage": "30",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "オスが　子供を　育てる。そのとき　近づくものは　猛毒のトゲを　使って　追い払う。",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "するどいひれ",
+        "flavor": "オスが 子供を 育てる。 そのとき 近づくものは 猛毒の トゲを 使って 追い払う。"
+      }
+    }
+  ]
+}

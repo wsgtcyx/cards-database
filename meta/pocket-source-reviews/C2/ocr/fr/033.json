@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-033",
+  "locale": "fr",
+  "sourceImageSha256": "80cb37e097097f55d4425684b009ab76fbbb1cac33830c5e9cf378d1b3e8672f",
+  "sourceImageBytes": 51722,
+  "chosen": {
+    "name": "Motisma",
+    "description": "Son corps semblable à de l’électricité lui permet de prendre le contrôle de certains appareils ménagers pour jouer des tours aux autres.",
+    "attacks": [
+      {
+        "name": "Étincelle Récup",
+        "effect": "Cette attaque inflige 10 dégâts supplémentaires pour chaque carte Objet dans votre pile de défausse."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Motisma",
+        "illustrator": "Fujimoto Gold",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Étincelle Récup",
+            "damage": "10+",
+            "effect": "Cette attaque inflige 10 dégâts supplémentaires pour chaque carte Objet dans votre pile de défausse."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Son corps semblable à de l'électricité lui permet de prendre le contrôle de certains appareils ménagers pour jouer des tours aux autres.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Étincelle Récup",
+        "effect0": "Cette attaque inflige 10 dégâts supplémentaires pour chaque carte Objet dans votre pile de défausse.",
+        "flavor": "Son corps semblable à de l'électricité lui permet de prendre le contrôle de certains appareils ménagers pour jouer des tours aux autres."
+      }
+    }
+  ]
+}

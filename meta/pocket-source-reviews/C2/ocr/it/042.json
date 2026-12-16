@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-042",
+  "locale": "it",
+  "sourceImageSha256": "dda9ea098c30e2d41d5735c411bdeb69392b60c30c802a6ad37eceb845c12510",
+  "sourceImageBytes": 54114,
+  "chosen": {
+    "name": "Natu",
+    "description": "È molto bravo ad arrampicarsi sui tronchi degli alberi per mangiare i germogli appena spuntati.",
+    "attacks": [
+      {
+        "name": "Triplo Colpo",
+        "effect": "Lancia 3 volte una moneta. Questo attacco infligge 10 danni ogni volta che esce testa."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Natu",
+        "illustrator": "ryoma uratsuka",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Triplo Colpo",
+            "damage": "10×",
+            "effect": "Lancia 3 volte una moneta. Questo attacco infligge 10 danni ogni volta che esce testa."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "È molto bravo ad arrampicarsi sui tronchi degli alberi per mangiare i germogli appena spuntati.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Triplo Colpo",
+        "effect0": "Lancia 3 volte una moneta. Questo attacco infligge 10 danni ogni volta che esce testa.",
+        "flavor": "È molto bravo ad arrampicarsi sui tronchi degli alberi per mangiare i germogli appena spuntati."
+      }
+    }
+  ]
+}

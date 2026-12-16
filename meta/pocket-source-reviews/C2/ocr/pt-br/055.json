@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-055",
+  "locale": "pt-br",
+  "sourceImageSha256": "4b7cbaf2b9412ee30a4cd8808a2cbeac2a8cb047671c30eb56ed911fede46ada",
+  "sourceImageBytes": 56606,
+  "chosen": {
+    "name": "Baltoy",
+    "description": "Baltoy costumam girar sobre o seu único pé, mas alguns já foram vistos girando sobre suas cabeças.",
+    "attacks": [
+      {
+        "name": "Spray de Areia"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Baltoy",
+        "illustrator": "Kyoko Umemoto",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Spray de Areia",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Baltoy costumam girar sobre o seu único pé, mas alguns já foram vistos girando sobre suas cabeças.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Spray de Areia",
+        "flavor": "Baltoy costumam girar sobre o seu único pé, mas alguns já foram vistos girando sobre suas cabeças."
+      }
+    }
+  ]
+}

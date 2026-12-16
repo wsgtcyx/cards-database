@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-128",
+  "locale": "fr",
+  "sourceImageSha256": "de87b91ad5e585edb5c7700885c93679b08a5b6df78d7192cb9675a1ab8a9134",
+  "sourceImageBytes": 58452,
+  "chosen": {
+    "name": "Wailord-ex",
+    "evolveFrom": "Wailmer",
+    "attacks": [
+      {
+        "name": "Éclaboussure Miracle",
+        "effect": "Ce Pokémon guérit de tous les États Spéciaux."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Wailord ex",
+        "illustrator": "PLANETA Igarashi",
+        "hp": 250,
+        "evolvesFrom": "Wailmer",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Éclaboussure Miracle",
+            "damage": "100",
+            "effect": "Ce Pokémon guérit de tous les États Spéciaux."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Éclaboussure Miracle",
+        "effect0": "Ce Pokémon guérit de tous les États Spéciaux."
+      }
+    }
+  ]
+}

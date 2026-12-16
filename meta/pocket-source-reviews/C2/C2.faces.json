@@ -1,0 +1,5150 @@
+[
+  {
+    "id": "C2-001",
+    "gameId": "PK_10_023090_00",
+    "en": {
+      "file": "pilot/1.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/1.jpg",
+      "retrievedAt": "2026-12-16T01:22:54.258Z",
+      "status": 200,
+      "bytes": 60931,
+      "sha256": "080e2c4d862f445d3caddf129e585838584c7864297e478aa5f68d16f4b5e82e",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:28 GMT",
+        "etag": "\"6b21e234-ee03\"",
+        "date": "Wed, 16 Dec 2026 01:22:54 GMT",
+        "content-length": "60931"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023090_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023090_00.webp",
+      "retrievedAt": "2026-12-16T01:31:51.773Z",
+      "status": 200,
+      "bytes": 4942,
+      "sha256": "2093ac2fb3809e24bc7317a4fd89c9efb078497ae3bebcd3709085f4a55fe2e5",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"09b259edd2154d3e27faaf5a0208a5641656c633932b5a8ff57c8036c1cb6288\"",
+        "date": "Wed, 16 Dec 2026 01:31:51 GMT",
+        "content-length": "4942"
+      }
+    }
+  },
+  {
+    "id": "C2-002",
+    "gameId": "PK_10_023100_00",
+    "en": {
+      "file": "pilot/2.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/2.jpg",
+      "retrievedAt": "2026-12-16T01:22:54.254Z",
+      "status": 200,
+      "bytes": 81047,
+      "sha256": "9a70cae8b2ad8837d0d0edeb9b6b27b90823978c3c0a446a51b9b550e5258d8a",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:37 GMT",
+        "etag": "\"6b21e23d-13c97\"",
+        "date": "Wed, 16 Dec 2026 01:22:54 GMT",
+        "content-length": "81047"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023100_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023100_00.webp",
+      "retrievedAt": "2026-12-16T01:31:51.792Z",
+      "status": 200,
+      "bytes": 7568,
+      "sha256": "68170b15169759515eea086467e16737a1d7cbe5f6dfbab1f8fafed879f1cb5b",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"2a4c8a2cfd0065e8073b0867cae219e6574b5ffc7edfe70d32036e995d1728e2\"",
+        "date": "Wed, 16 Dec 2026 01:31:51 GMT",
+        "content-length": "7568"
+      }
+    }
+  },
+  {
+    "id": "C2-003",
+    "gameId": "PK_10_023110_00",
+    "en": {
+      "file": "pilot/3.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/3.jpg",
+      "retrievedAt": "2026-12-16T01:22:55.157Z",
+      "status": 200,
+      "bytes": 74985,
+      "sha256": "37406a9499647b1a0d3cd42d1b56e469a72be970485d7dfa523329ea92f86f5d",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:40 GMT",
+        "etag": "\"6b21e240-124e9\"",
+        "date": "Wed, 16 Dec 2026 01:22:54 GMT",
+        "content-length": "74985"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023110_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023110_00.webp",
+      "retrievedAt": "2026-12-16T01:31:52.411Z",
+      "status": 200,
+      "bytes": 6598,
+      "sha256": "3660a5158de01df13ab849b75fcf135ec52659f5869746747838c2e5cbc2db80",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"eee3bbf7ac97d4ee4e18a1f2d9255b23f0f1233f26ac51053a1fb3a5ed5157a9\"",
+        "date": "Wed, 16 Dec 2026 01:31:52 GMT",
+        "content-length": "6598"
+      }
+    }
+  },
+  {
+    "id": "C2-004",
+    "gameId": "PK_10_023120_00",
+    "en": {
+      "file": "faces/4.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/4.jpg",
+      "retrievedAt": "2026-12-16T01:30:58.875Z",
+      "status": 200,
+      "bytes": 62722,
+      "sha256": "2259b19a5e567ca81dc5f50ed95cbf98d8d668c3ae1fe4394772e4b57a840fd8",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:42 GMT",
+        "etag": "\"6b21e242-f502\"",
+        "date": "Wed, 16 Dec 2026 01:30:58 GMT",
+        "content-length": "62722"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023120_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023120_00.webp",
+      "retrievedAt": "2026-12-16T01:31:52.415Z",
+      "status": 200,
+      "bytes": 4964,
+      "sha256": "b73e1f84a439154eb7191eaf4b0d1d8c1afea92b8b212d5d85966e0004210f11",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"2f393b35bd3888dc56f9aee75b05112d2016560de959af9f85af73c3df995dd4\"",
+        "date": "Wed, 16 Dec 2026 01:31:52 GMT",
+        "content-length": "4964"
+      }
+    }
+  },
+  {
+    "id": "C2-005",
+    "gameId": "PK_10_023000_00",
+    "en": {
+      "file": "faces/5.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/5.jpg",
+      "retrievedAt": "2026-12-16T01:30:58.870Z",
+      "status": 200,
+      "bytes": 79266,
+      "sha256": "cc23c639e8f6bbdf4a14474dd0687d416251be6ec238cc17b1753b02c1d0db7e",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:44 GMT",
+        "etag": "\"6b21e244-135a2\"",
+        "date": "Wed, 16 Dec 2026 01:30:58 GMT",
+        "content-length": "79266"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023000_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023000_00.webp",
+      "retrievedAt": "2026-12-16T01:31:51.789Z",
+      "status": 200,
+      "bytes": 6868,
+      "sha256": "8cc4f52a774889cd4f4e4fb343cb87c3840fd9047661a9d7f6312229f4cfb1f7",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"0ce5773bcd402d1bb7ae5a78f4803e34fffbe012c1de8cc79f96ee2cc544642b\"",
+        "date": "Wed, 16 Dec 2026 01:31:51 GMT",
+        "content-length": "6868"
+      }
+    }
+  },
+  {
+    "id": "C2-006",
+    "gameId": "PK_10_023130_00",
+    "en": {
+      "file": "faces/6.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/6.jpg",
+      "retrievedAt": "2026-12-16T01:30:59.343Z",
+      "status": 200,
+      "bytes": 66657,
+      "sha256": "c934a490224f6abdb3bc8cc563c2c7be004936bff8b906856e1f3995e17d9047",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:47 GMT",
+        "etag": "\"6b21e247-10461\"",
+        "date": "Wed, 16 Dec 2026 01:30:58 GMT",
+        "content-length": "66657"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023130_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023130_00.webp",
+      "retrievedAt": "2026-12-16T01:31:52.139Z",
+      "status": 200,
+      "bytes": 5634,
+      "sha256": "f3007135ad20798e39bd60076a52b773e2a56f3657b320cdd42c6b5628965d6b",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"37fb164139f827bdb5748cf58f621184bddfcb3375ec0e1838a5eb122f582dfd\"",
+        "date": "Wed, 16 Dec 2026 01:31:52 GMT",
+        "content-length": "5634"
+      }
+    }
+  },
+  {
+    "id": "C2-007",
+    "gameId": "PK_10_023140_00",
+    "en": {
+      "file": "faces/7.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/7.jpg",
+      "retrievedAt": "2026-12-16T01:30:59.306Z",
+      "status": 200,
+      "bytes": 60502,
+      "sha256": "b6c30bfdb462bc5b6a07bed6db8f8f8c758ed2ac562726ff7712158d5a7788ec",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:49 GMT",
+        "etag": "\"6b21e249-ec56\"",
+        "date": "Wed, 16 Dec 2026 01:30:58 GMT",
+        "content-length": "60502"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023140_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023140_00.webp",
+      "retrievedAt": "2026-12-16T01:31:52.148Z",
+      "status": 200,
+      "bytes": 4654,
+      "sha256": "9550b3aa2b1a505edd3e14fc83d5a672994f475489dbd835cdbd67231f53f5f9",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"ede947960fa26aa7c31ff6d4b7bc3371041392b6eaa7202561c0a26fb98e51e1\"",
+        "date": "Wed, 16 Dec 2026 01:31:52 GMT",
+        "content-length": "4654"
+      }
+    }
+  },
+  {
+    "id": "C2-008",
+    "gameId": "PK_10_023150_00",
+    "en": {
+      "file": "faces/8.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/8.jpg",
+      "retrievedAt": "2026-12-16T01:30:59.496Z",
+      "status": 200,
+      "bytes": 75242,
+      "sha256": "e60bda4bb3e03eb986149c399b9c0162c0c3c62696b0387de25ce70865c3cfca",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:52 GMT",
+        "etag": "\"6b21e24c-125ea\"",
+        "date": "Wed, 16 Dec 2026 01:30:59 GMT",
+        "content-length": "75242"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023150_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023150_00.webp",
+      "retrievedAt": "2026-12-16T01:31:52.149Z",
+      "status": 200,
+      "bytes": 7148,
+      "sha256": "d1145a1fc96657bd8521f71c4e7877fb3e627a95de92aa73e35172239439dd28",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"237899161deb7ce5584eede7fdcaa97dbb1047ba9e533759d6a99c6349d1e122\"",
+        "date": "Wed, 16 Dec 2026 01:31:52 GMT",
+        "content-length": "7148"
+      }
+    }
+  },
+  {
+    "id": "C2-009",
+    "gameId": "PK_10_023160_00",
+    "en": {
+      "file": "faces/9.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/9.jpg",
+      "retrievedAt": "2026-12-16T01:30:59.172Z",
+      "status": 200,
+      "bytes": 72657,
+      "sha256": "d3638b6cde41a197d594ce6b73b3ad11549df1dd5452462f879e06deab245731",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:54 GMT",
+        "etag": "\"6b21e24e-11bd1\"",
+        "date": "Wed, 16 Dec 2026 01:30:59 GMT",
+        "content-length": "72657"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023160_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023160_00.webp",
+      "retrievedAt": "2026-12-16T01:31:52.485Z",
+      "status": 200,
+      "bytes": 5982,
+      "sha256": "c08626b522d3b4f4512a5f1d5cf1ca63cd8b4c494ee2a55ea00b37021195925b",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"e7bc06eaf2405313f2f269fb66068c58ad50c937a6c9aa0652878eec0d956dcb\"",
+        "date": "Wed, 16 Dec 2026 01:31:52 GMT",
+        "content-length": "5982"
+      }
+    }
+  },
+  {
+    "id": "C2-010",
+    "gameId": "PK_10_023170_00",
+    "en": {
+      "file": "faces/10.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/10.jpg",
+      "retrievedAt": "2026-12-16T01:30:59.485Z",
+      "status": 200,
+      "bytes": 66546,
+      "sha256": "e70fb8fba21f7a13b596f14a1073b18a52339262936be94278ef6a5f96845fd2",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:28 GMT",
+        "etag": "\"6b21e234-103f2\"",
+        "date": "Wed, 16 Dec 2026 01:30:59 GMT",
+        "content-length": "66546"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023170_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023170_00.webp",
+      "retrievedAt": "2026-12-16T01:31:52.496Z",
+      "status": 200,
+      "bytes": 4792,
+      "sha256": "0806fa17e80bb8fcb4c2814780b25954a2c318d3058adb108eaf07c08ac2e69f",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"eb36a4c22a6f401e09fe360b1611fed9e43a70a11271c0678a127d01a11ca462\"",
+        "date": "Wed, 16 Dec 2026 01:31:52 GMT",
+        "content-length": "4792"
+      }
+    }
+  },
+  {
+    "id": "C2-011",
+    "gameId": "PK_10_023180_00",
+    "en": {
+      "file": "faces/11.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/11.jpg",
+      "retrievedAt": "2026-12-16T01:30:59.602Z",
+      "status": 200,
+      "bytes": 76840,
+      "sha256": "3a5d7942c2ef9668e5dc97e38ed86efd01d5953e8de793a6e474c926ceb06707",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:31 GMT",
+        "etag": "\"6b21e237-12c28\"",
+        "date": "Wed, 16 Dec 2026 01:30:59 GMT",
+        "content-length": "76840"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023180_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023180_00.webp",
+      "retrievedAt": "2026-12-16T01:31:52.502Z",
+      "status": 200,
+      "bytes": 5832,
+      "sha256": "59e3e46df9e9d32b04bc8abd0f4a2bbad6473a2890d787ef7c65673b494de58e",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"9a070ae5bac6ed33a09758f258860ffaac406d5c22bc65c9a52cefc445acc17d\"",
+        "date": "Wed, 16 Dec 2026 01:31:52 GMT",
+        "content-length": "5832"
+      }
+    }
+  },
+  {
+    "id": "C2-012",
+    "gameId": "PK_10_023060_00",
+    "en": {
+      "file": "faces/12.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/12.jpg",
+      "retrievedAt": "2026-12-16T01:30:59.963Z",
+      "status": 200,
+      "bytes": 73427,
+      "sha256": "9a1d05aac2b5ac87a22b25c1ac90d0d1d537ae3d501d4769c08fe97efe0ca2d9",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:33 GMT",
+        "etag": "\"6b21e239-11ed3\"",
+        "date": "Wed, 16 Dec 2026 01:30:59 GMT",
+        "content-length": "73427"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023060_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023060_00.webp",
+      "retrievedAt": "2026-12-16T01:31:51.791Z",
+      "status": 200,
+      "bytes": 5498,
+      "sha256": "73087be35eb9e551e3881559c6cf0fab76d122c7c730e336662ad157d81a98cb",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"338e7b3ea6c5ca3c3b81b1472df9ca6c224fae6d244b9c97e536341890555ab1\"",
+        "date": "Wed, 16 Dec 2026 01:31:51 GMT",
+        "content-length": "5498"
+      }
+    }
+  },
+  {
+    "id": "C2-013",
+    "gameId": "PK_10_023190_00",
+    "en": {
+      "file": "faces/13.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/13.jpg",
+      "retrievedAt": "2026-12-16T01:30:59.820Z",
+      "status": 200,
+      "bytes": 80755,
+      "sha256": "250d6f43efd3efad490eca1da6c9280b082aafef801ed180f3023fcc9c16cdca",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:35 GMT",
+        "etag": "\"6b21e23b-13b73\"",
+        "date": "Wed, 16 Dec 2026 01:30:59 GMT",
+        "content-length": "80755"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023190_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023190_00.webp",
+      "retrievedAt": "2026-12-16T01:31:52.765Z",
+      "status": 200,
+      "bytes": 5958,
+      "sha256": "92aaae8730f19a2ca2bc39b2541faa8b361c161a635cb7895346428ebc55ee85",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"7853843f9fc7270bf4f1e1ec2282ade0b20d198c9c3ef0a1e3306aa83560bf8f\"",
+        "date": "Wed, 16 Dec 2026 01:31:52 GMT",
+        "content-length": "5958"
+      }
+    }
+  },
+  {
+    "id": "C2-014",
+    "gameId": "PK_10_023200_00",
+    "en": {
+      "file": "pilot/14.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/14.jpg",
+      "retrievedAt": "2026-12-16T01:22:55.159Z",
+      "status": 200,
+      "bytes": 101368,
+      "sha256": "e93f13ee3d661ddbabeed13e62b23c70a61e0b2ba7754e294d94a3949f0fc0be",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:36 GMT",
+        "etag": "\"6b21e23c-18bf8\"",
+        "date": "Wed, 16 Dec 2026 01:22:54 GMT",
+        "content-length": "101368"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023200_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023200_00.webp",
+      "retrievedAt": "2026-12-16T01:31:52.777Z",
+      "status": 200,
+      "bytes": 10222,
+      "sha256": "9bfb9e5ececab2e0531c0f47cdeaf891cc357d31ad71e76ce167e23d032d4318",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"361245d7056cfe90a5ccc73a7818fccb0472ac14eede3a13eb5d753868fbdf57\"",
+        "date": "Wed, 16 Dec 2026 01:31:52 GMT",
+        "content-length": "10222"
+      }
+    }
+  },
+  {
+    "id": "C2-015",
+    "gameId": "PK_10_023210_00",
+    "en": {
+      "file": "faces/15.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/15.jpg",
+      "retrievedAt": "2026-12-16T01:30:59.790Z",
+      "status": 200,
+      "bytes": 70930,
+      "sha256": "11514d185d60c18bf54c7745f9ade86c4e12af40392d2036ed8ca2152fbbdbf6",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:37 GMT",
+        "etag": "\"6b21e23d-11512\"",
+        "date": "Wed, 16 Dec 2026 01:30:59 GMT",
+        "content-length": "70930"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023210_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023210_00.webp",
+      "retrievedAt": "2026-12-16T01:31:52.834Z",
+      "status": 200,
+      "bytes": 5292,
+      "sha256": "6d8d0f0b3ca589d42256342d250143e740daf28e597138f93f742d82785c4902",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"063feac7b7929bff234bdb322cd5593455cf1dd43c96b4a6d57d9b3c1b1e00ed\"",
+        "date": "Wed, 16 Dec 2026 01:31:52 GMT",
+        "content-length": "5292"
+      }
+    }
+  },
+  {
+    "id": "C2-016",
+    "gameId": "PK_10_023220_00",
+    "en": {
+      "file": "faces/16.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/16.jpg",
+      "retrievedAt": "2026-12-16T01:30:59.897Z",
+      "status": 200,
+      "bytes": 76086,
+      "sha256": "57d41dfeede02f224caedf4117245de0d88765cec063df311c831434fea43864",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:37 GMT",
+        "etag": "\"6b21e23d-12936\"",
+        "date": "Wed, 16 Dec 2026 01:30:59 GMT",
+        "content-length": "76086"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023220_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023220_00.webp",
+      "retrievedAt": "2026-12-16T01:31:52.836Z",
+      "status": 200,
+      "bytes": 5976,
+      "sha256": "0bacb493d414e7eb9dd7bd924e7edd12b4b64cb5939528295651ff843ebbb80b",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"5f7e954b67a0cf51a4bc3b92ea473b33e7fc24341ec414aa6e8752d6d31d8a16\"",
+        "date": "Wed, 16 Dec 2026 01:31:52 GMT",
+        "content-length": "5976"
+      }
+    }
+  },
+  {
+    "id": "C2-017",
+    "gameId": "PK_10_023230_00",
+    "en": {
+      "file": "faces/17.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/17.jpg",
+      "retrievedAt": "2026-12-16T01:31:00.108Z",
+      "status": 200,
+      "bytes": 88918,
+      "sha256": "037ac321d3f41f09a4ef478a0aa713d18fb3144b094239bfa8f156099d775fa4",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:37 GMT",
+        "etag": "\"6b21e23d-15b56\"",
+        "date": "Wed, 16 Dec 2026 01:31:00 GMT",
+        "content-length": "88918"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023230_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023230_00.webp",
+      "retrievedAt": "2026-12-16T01:31:52.854Z",
+      "status": 200,
+      "bytes": 7864,
+      "sha256": "cffbefd489152bfb7740210621b839aed50605797f7c35c47c61eb667e1f0537",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"deab6d890d421790a280d7cdb454ed1c0954bfd6875f11b560586505fbf9a3a0\"",
+        "date": "Wed, 16 Dec 2026 01:31:52 GMT",
+        "content-length": "7864"
+      }
+    }
+  },
+  {
+    "id": "C2-018",
+    "gameId": "PK_10_023240_00",
+    "en": {
+      "file": "faces/18.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/18.jpg",
+      "retrievedAt": "2026-12-16T01:31:00.122Z",
+      "status": 200,
+      "bytes": 74083,
+      "sha256": "35282032eddee67fa0472b4b12a662d9aa6874d6307a6816af8def60abc68f27",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:37 GMT",
+        "etag": "\"6b21e23d-12163\"",
+        "date": "Wed, 16 Dec 2026 01:31:00 GMT",
+        "content-length": "74083"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023240_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023240_00.webp",
+      "retrievedAt": "2026-12-16T01:31:53.117Z",
+      "status": 200,
+      "bytes": 5206,
+      "sha256": "d34c78f571a1edf21cf0f581b663e1ed956fd8fe2ea71e8ad2c40a78312a95c4",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"9bf94d47b0f1d62f12eb1342483a8c5328f1d8b5d3c8206be2ef9ec8f954b900\"",
+        "date": "Wed, 16 Dec 2026 01:31:53 GMT",
+        "content-length": "5206"
+      }
+    }
+  },
+  {
+    "id": "C2-019",
+    "gameId": "PK_10_023250_00",
+    "en": {
+      "file": "faces/19.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/19.jpg",
+      "retrievedAt": "2026-12-16T01:31:00.213Z",
+      "status": 200,
+      "bytes": 91127,
+      "sha256": "e9e0cb27784d7d6de19ee08fb229c33771d33d6f91d75a6db1f37ef60cba363a",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:37 GMT",
+        "etag": "\"6b21e23d-163f7\"",
+        "date": "Wed, 16 Dec 2026 01:31:00 GMT",
+        "content-length": "91127"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023250_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023250_00.webp",
+      "retrievedAt": "2026-12-16T01:31:53.125Z",
+      "status": 200,
+      "bytes": 7208,
+      "sha256": "e0e6447c5577efc9aef442f41d4a1ba3bbddc396eedc8ac26a2c0ac01a35c59c",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"2b55d5810bd80ee731736813b44f6495a906ac984fde2a7c24ea8177e8261744\"",
+        "date": "Wed, 16 Dec 2026 01:31:53 GMT",
+        "content-length": "7208"
+      }
+    }
+  },
+  {
+    "id": "C2-020",
+    "gameId": "PK_10_023260_00",
+    "en": {
+      "file": "faces/20.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/20.jpg",
+      "retrievedAt": "2026-12-16T01:31:00.266Z",
+      "status": 200,
+      "bytes": 79991,
+      "sha256": "b4193748f66f555ce51c4f82f5311b0982adb6048b842650e3881b5144b9a0ac",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:38 GMT",
+        "etag": "\"6b21e23e-13877\"",
+        "date": "Wed, 16 Dec 2026 01:31:00 GMT",
+        "content-length": "79991"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023260_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023260_00.webp",
+      "retrievedAt": "2026-12-16T01:31:53.184Z",
+      "status": 200,
+      "bytes": 5934,
+      "sha256": "6caeb0b81f18d45b8ad3e3c628ed78634562349474773befd7da73e35467dcbd",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"8415c8a336bd9e39b0d08f562218dec956cddee490e04b11d06a2fdcbdef6118\"",
+        "date": "Wed, 16 Dec 2026 01:31:53 GMT",
+        "content-length": "5934"
+      }
+    }
+  },
+  {
+    "id": "C2-021",
+    "gameId": "PK_10_023270_00",
+    "en": {
+      "file": "faces/21.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/21.jpg",
+      "retrievedAt": "2026-12-16T01:31:00.932Z",
+      "status": 200,
+      "bytes": 103185,
+      "sha256": "bcb5a7b58e9dfb66ef01203ae3784ff2202919b4e1ffa66ba7389743cb7ec22b",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:38 GMT",
+        "etag": "\"6b21e23e-19311\"",
+        "date": "Wed, 16 Dec 2026 01:31:00 GMT",
+        "content-length": "103185"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023270_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023270_00.webp",
+      "retrievedAt": "2026-12-16T01:31:53.187Z",
+      "status": 200,
+      "bytes": 10100,
+      "sha256": "5263559f142d6c0b6bf3765ff3ec875168948d9b246b98d689c5ec19e1bc2009",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"7da4cd28a3b7e20158c531f1d2edcbb95dfb1b1367d022298d2c0d8645010419\"",
+        "date": "Wed, 16 Dec 2026 01:31:53 GMT",
+        "content-length": "10100"
+      }
+    }
+  },
+  {
+    "id": "C2-022",
+    "gameId": "PK_10_023280_00",
+    "en": {
+      "file": "faces/22.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/22.jpg",
+      "retrievedAt": "2026-12-16T01:31:00.421Z",
+      "status": 200,
+      "bytes": 79597,
+      "sha256": "f92f32869ba80ed1f946fad0a2a1e8e1b19e1a2e1f8d84e627a611ade10b5028",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:38 GMT",
+        "etag": "\"6b21e23e-136ed\"",
+        "date": "Wed, 16 Dec 2026 01:31:00 GMT",
+        "content-length": "79597"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023280_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023280_00.webp",
+      "retrievedAt": "2026-12-16T01:31:53.202Z",
+      "status": 200,
+      "bytes": 5912,
+      "sha256": "94c0e7cf278cc60bf89707d4d4347dbb6c60fe535975ac666a49302897c6481c",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"47a54f71f4f6f9633613efb5602cb8ded3f7606f98184c8295e61c67d0f7a75f\"",
+        "date": "Wed, 16 Dec 2026 01:31:53 GMT",
+        "content-length": "5912"
+      }
+    }
+  },
+  {
+    "id": "C2-023",
+    "gameId": "PK_10_023290_00",
+    "en": {
+      "file": "faces/23.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/23.jpg",
+      "retrievedAt": "2026-12-16T01:31:00.750Z",
+      "status": 200,
+      "bytes": 76246,
+      "sha256": "1e69354ef438c0268d672b4831176b6e280c697e47a38d00419d5018957cc1c7",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:38 GMT",
+        "etag": "\"6b21e23e-129d6\"",
+        "date": "Wed, 16 Dec 2026 01:31:00 GMT",
+        "content-length": "76246"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023290_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023290_00.webp",
+      "retrievedAt": "2026-12-16T01:31:53.465Z",
+      "status": 200,
+      "bytes": 5496,
+      "sha256": "abd860b4914f919850a10ac86075fd12dfa9c74749d68cf50c712412f6720bd0",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"24cf696aed2e4f3998235f9712c8e5a803f3eed7afd12895795a79612992cb97\"",
+        "date": "Wed, 16 Dec 2026 01:31:53 GMT",
+        "content-length": "5496"
+      }
+    }
+  },
+  {
+    "id": "C2-024",
+    "gameId": "PK_10_023300_00",
+    "en": {
+      "file": "faces/24.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/24.jpg",
+      "retrievedAt": "2026-12-16T01:31:00.818Z",
+      "status": 200,
+      "bytes": 82675,
+      "sha256": "0178f6152a301090cdd64f3e39afbfbd8946f02d7bffd4ca67a1eb589fa92681",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:39 GMT",
+        "etag": "\"6b21e23f-142f3\"",
+        "date": "Wed, 16 Dec 2026 01:31:00 GMT",
+        "content-length": "82675"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023300_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023300_00.webp",
+      "retrievedAt": "2026-12-16T01:31:53.487Z",
+      "status": 200,
+      "bytes": 7624,
+      "sha256": "2f1371942d4c70705de64d011a28ac928b43d145be5f9af83699cbae0c181db5",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"dbf988a798dd4c00aab49b882122cfe7a4309fec6c7fec6d56d8f4bad2c2348a\"",
+        "date": "Wed, 16 Dec 2026 01:31:53 GMT",
+        "content-length": "7624"
+      }
+    }
+  },
+  {
+    "id": "C2-025",
+    "gameId": "PK_10_023310_00",
+    "en": {
+      "file": "faces/25.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/25.jpg",
+      "retrievedAt": "2026-12-16T01:31:00.749Z",
+      "status": 200,
+      "bytes": 94448,
+      "sha256": "9e80c17295d0f2d0fff406fc5e265ada473e34a307c592205b9b279ca3ae5ac4",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:39 GMT",
+        "etag": "\"6b21e23f-170f0\"",
+        "date": "Wed, 16 Dec 2026 01:31:00 GMT",
+        "content-length": "94448"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023310_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023310_00.webp",
+      "retrievedAt": "2026-12-16T01:31:53.541Z",
+      "status": 200,
+      "bytes": 8322,
+      "sha256": "94d25b506702f0134462edde0ea147f2c41fed68abf3cc982adfe9a740106fea",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"9374bda0e35416cadad57d658338a335a0d6c630eee2a3178523d758e92b5745\"",
+        "date": "Wed, 16 Dec 2026 01:31:53 GMT",
+        "content-length": "8322"
+      }
+    }
+  },
+  {
+    "id": "C2-026",
+    "gameId": "PK_10_023320_00",
+    "en": {
+      "file": "faces/26.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/26.jpg",
+      "retrievedAt": "2026-12-16T01:31:01.048Z",
+      "status": 200,
+      "bytes": 73316,
+      "sha256": "4c8fbbc56dcb6f7342589f957be4ac3b780ac7b047ec7780b7e2be4070f744ae",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:39 GMT",
+        "etag": "\"6b21e23f-11e64\"",
+        "date": "Wed, 16 Dec 2026 01:31:01 GMT",
+        "content-length": "73316"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023320_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023320_00.webp",
+      "retrievedAt": "2026-12-16T01:31:53.548Z",
+      "status": 200,
+      "bytes": 5234,
+      "sha256": "b271dcb59a2d6e7ae64cc6134b00e2175a217dbdaace71c061f2bed02c671ddc",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"55cf492471b501cca3a075b11b42efd75144cbe02c15eef1f33ecaa8cd026a69\"",
+        "date": "Wed, 16 Dec 2026 01:31:53 GMT",
+        "content-length": "5234"
+      }
+    }
+  },
+  {
+    "id": "C2-027",
+    "gameId": "PK_10_023330_00",
+    "en": {
+      "file": "faces/27.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/27.jpg",
+      "retrievedAt": "2026-12-16T01:31:01.041Z",
+      "status": 200,
+      "bytes": 80070,
+      "sha256": "e04a9a71af2f78efb54df4e4e8f84ea3c4dd41296dd3d9791a39dfffa69dca65",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:39 GMT",
+        "etag": "\"6b21e23f-138c6\"",
+        "date": "Wed, 16 Dec 2026 01:31:01 GMT",
+        "content-length": "80070"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023330_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023330_00.webp",
+      "retrievedAt": "2026-12-16T01:31:53.571Z",
+      "status": 200,
+      "bytes": 6400,
+      "sha256": "dc393d51c9ab38a1b862af9ac8d708de0ba06d156db1d05e5306c2fee37bcc17",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"5663f1a5b30c11c893d51621f54d39802b87779df85b3a1e0985af902d5afd6a\"",
+        "date": "Wed, 16 Dec 2026 01:31:53 GMT",
+        "content-length": "6400"
+      }
+    }
+  },
+  {
+    "id": "C2-028",
+    "gameId": "PK_10_023340_00",
+    "en": {
+      "file": "faces/28.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/28.jpg",
+      "retrievedAt": "2026-12-16T01:31:01.145Z",
+      "status": 200,
+      "bytes": 84099,
+      "sha256": "7a0a5575d7d4f7235a3e48a1d1bf3d549c1eac67da0f6f77b90616d3dcc6328a",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:39 GMT",
+        "etag": "\"6b21e23f-14883\"",
+        "date": "Wed, 16 Dec 2026 01:31:01 GMT",
+        "content-length": "84099"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023340_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023340_00.webp",
+      "retrievedAt": "2026-12-16T01:31:53.812Z",
+      "status": 200,
+      "bytes": 6916,
+      "sha256": "187db0057d473e98f61f3bd63160d3897d6815afddafd488673b5f57209dce5c",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"48454b671d25fc233f19571116faa29cf9f5542ff43baa0263df6c206e287fa2\"",
+        "date": "Wed, 16 Dec 2026 01:31:53 GMT",
+        "content-length": "6916"
+      }
+    }
+  },
+  {
+    "id": "C2-029",
+    "gameId": "PK_10_023350_00",
+    "en": {
+      "file": "faces/29.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/29.jpg",
+      "retrievedAt": "2026-12-16T01:31:01.237Z",
+      "status": 200,
+      "bytes": 76111,
+      "sha256": "78e9a005b3dbdbd5c961fd6417933837d8b4836fa6c3e01b4327dffdbfd8cea6",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:40 GMT",
+        "etag": "\"6b21e240-1294f\"",
+        "date": "Wed, 16 Dec 2026 01:31:01 GMT",
+        "content-length": "76111"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023350_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023350_00.webp",
+      "retrievedAt": "2026-12-16T01:31:53.832Z",
+      "status": 200,
+      "bytes": 6510,
+      "sha256": "b48c2a16dc31964f8561e585d22b94f4da9878f80ddc2b0452f7cfc052c42987",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"14867643cb7ad7aaa9c074727b4cb2fc1e221ed16083e021d5e19a924ae44ea1\"",
+        "date": "Wed, 16 Dec 2026 01:31:53 GMT",
+        "content-length": "6510"
+      }
+    }
+  },
+  {
+    "id": "C2-030",
+    "gameId": "PK_10_023360_00",
+    "en": {
+      "file": "faces/30.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/30.jpg",
+      "retrievedAt": "2026-12-16T01:31:01.676Z",
+      "status": 200,
+      "bytes": 79529,
+      "sha256": "07314aa35f3da5f5d5f53c368081cddb2301c6607659ad66ec4d4a8f92ba83cd",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:40 GMT",
+        "etag": "\"6b21e240-136a9\"",
+        "date": "Wed, 16 Dec 2026 01:31:01 GMT",
+        "content-length": "79529"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023360_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023360_00.webp",
+      "retrievedAt": "2026-12-16T01:31:53.890Z",
+      "status": 200,
+      "bytes": 6478,
+      "sha256": "9605a8921362a300bc4ce07c3f2c1edeacb133c083bc84d94487f6b1fff8a976",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"0e22e4509874c5cd299188f2bad6fd53fff03c4b4480e1fb04cfea9180a4a998\"",
+        "date": "Wed, 16 Dec 2026 01:31:53 GMT",
+        "content-length": "6478"
+      }
+    }
+  },
+  {
+    "id": "C2-031",
+    "gameId": "PK_10_023370_00",
+    "en": {
+      "file": "faces/31.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/31.jpg",
+      "retrievedAt": "2026-12-16T01:31:01.342Z",
+      "status": 200,
+      "bytes": 60878,
+      "sha256": "c7387035b93d4c0d7d604c06ff6ab5a2d8b92291b950091bbcee27b683cbec8e",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:40 GMT",
+        "etag": "\"6b21e240-edce\"",
+        "date": "Wed, 16 Dec 2026 01:31:01 GMT",
+        "content-length": "60878"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023370_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023370_00.webp",
+      "retrievedAt": "2026-12-16T01:31:53.900Z",
+      "status": 200,
+      "bytes": 4294,
+      "sha256": "70e997264c5db3dd386f01ff424663bff2cd3458fb4f823ed08ecd34cccd33c9",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"6e19568fd7aa7a0420d12c0665d584c8a5202357ea5059a21862af4eb387ece8\"",
+        "date": "Wed, 16 Dec 2026 01:31:53 GMT",
+        "content-length": "4294"
+      }
+    }
+  },
+  {
+    "id": "C2-032",
+    "gameId": "PK_10_023380_00",
+    "en": {
+      "file": "faces/32.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/32.jpg",
+      "retrievedAt": "2026-12-16T01:31:01.453Z",
+      "status": 200,
+      "bytes": 77987,
+      "sha256": "8a90268eafc5ea9e5ed7d31ee2bb9a5b7307a9985515c748e9350e3cf96c946a",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:40 GMT",
+        "etag": "\"6b21e240-130a3\"",
+        "date": "Wed, 16 Dec 2026 01:31:01 GMT",
+        "content-length": "77987"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023380_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023380_00.webp",
+      "retrievedAt": "2026-12-16T01:31:53.933Z",
+      "status": 200,
+      "bytes": 6202,
+      "sha256": "bb91fe2691630c8ba04b39ad2f69998a3fdf9031bdfada07c5ed390493680555",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"bf9463de23f283767bb3dd7c8d4ad0feff2399e618510594a00c48d83091f6d9\"",
+        "date": "Wed, 16 Dec 2026 01:31:54 GMT",
+        "content-length": "6202"
+      }
+    }
+  },
+  {
+    "id": "C2-033",
+    "gameId": "PK_10_023390_00",
+    "en": {
+      "file": "faces/33.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/33.jpg",
+      "retrievedAt": "2026-12-16T01:31:01.533Z",
+      "status": 200,
+      "bytes": 70695,
+      "sha256": "8d0ccf5bc2b8e6edfb84ffb0eab09ab32cd4ac9fecf5abedd8249fd038340261",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:41 GMT",
+        "etag": "\"6b21e241-11427\"",
+        "date": "Wed, 16 Dec 2026 01:31:01 GMT",
+        "content-length": "70695"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023390_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023390_00.webp",
+      "retrievedAt": "2026-12-16T01:31:54.155Z",
+      "status": 200,
+      "bytes": 5594,
+      "sha256": "586f0e53fbe51e183c5c189cb6f13d6f78638ed645a56bddedfea8e9abdf4891",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"dae5f88173422a0505158d77b83a55eebb231426aff01b4ce902273ca29db0f6\"",
+        "date": "Wed, 16 Dec 2026 01:31:54 GMT",
+        "content-length": "5594"
+      }
+    }
+  },
+  {
+    "id": "C2-034",
+    "gameId": "PK_10_023400_00",
+    "en": {
+      "file": "faces/34.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/34.jpg",
+      "retrievedAt": "2026-12-16T01:31:01.650Z",
+      "status": 200,
+      "bytes": 65602,
+      "sha256": "7b9b2039e73ea3b7def138d453d9acc9a0780582d12976263da615410e3a98a6",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:41 GMT",
+        "etag": "\"6b21e241-10042\"",
+        "date": "Wed, 16 Dec 2026 01:31:01 GMT",
+        "content-length": "65602"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023400_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023400_00.webp",
+      "retrievedAt": "2026-12-16T01:31:54.188Z",
+      "status": 200,
+      "bytes": 5212,
+      "sha256": "3d58926f8e4859a524ed83942f20085d355a1937a9d7fdd3c3dc60ac0884568e",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"befcc3dee3268eb0b84ec3bbc67babf0f4d39bd54a88052fa62c1578c958f756\"",
+        "date": "Wed, 16 Dec 2026 01:31:54 GMT",
+        "content-length": "5212"
+      }
+    }
+  },
+  {
+    "id": "C2-035",
+    "gameId": "PK_10_023410_00",
+    "en": {
+      "file": "faces/35.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/35.jpg",
+      "retrievedAt": "2026-12-16T01:31:01.738Z",
+      "status": 200,
+      "bytes": 65932,
+      "sha256": "2d5a5b8a145031a465a5bb7a1369ba8afe6d8073d2092f24be7b3b2c57f362e5",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:41 GMT",
+        "etag": "\"6b21e241-1018c\"",
+        "date": "Wed, 16 Dec 2026 01:31:01 GMT",
+        "content-length": "65932"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023410_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023410_00.webp",
+      "retrievedAt": "2026-12-16T01:31:54.249Z",
+      "status": 200,
+      "bytes": 5378,
+      "sha256": "15961c86c0fca4df70f3c5593a484186cdd5a84bcea9d2b921ae364f54d3954a",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"e67ca4c54e296d0e98e0e3523815daa84129050e4da3b94e6fcb064f8f335b28\"",
+        "date": "Wed, 16 Dec 2026 01:31:54 GMT",
+        "content-length": "5378"
+      }
+    }
+  },
+  {
+    "id": "C2-036",
+    "gameId": "PK_10_023420_00",
+    "en": {
+      "file": "faces/36.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/36.jpg",
+      "retrievedAt": "2026-12-16T01:31:02.108Z",
+      "status": 200,
+      "bytes": 99071,
+      "sha256": "5a737bed1bf649a3dad58cdfb1dde4dc972edad0408cc8a1ccf8b45449b2448d",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:41 GMT",
+        "etag": "\"6b21e241-182ff\"",
+        "date": "Wed, 16 Dec 2026 01:31:01 GMT",
+        "content-length": "99071"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023420_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023420_00.webp",
+      "retrievedAt": "2026-12-16T01:31:54.251Z",
+      "status": 200,
+      "bytes": 9506,
+      "sha256": "555f4f1700fb10430c76d892225b59992007590ac38061b5139bda67edf3830e",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"26d4b37dcaed3833fdf941da7325f44e0c94a19c581e5987cf3eb090f72a5c25\"",
+        "date": "Wed, 16 Dec 2026 01:31:54 GMT",
+        "content-length": "9506"
+      }
+    }
+  },
+  {
+    "id": "C2-037",
+    "gameId": "PK_10_023430_00",
+    "en": {
+      "file": "faces/37.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/37.jpg",
+      "retrievedAt": "2026-12-16T01:31:01.971Z",
+      "status": 200,
+      "bytes": 80097,
+      "sha256": "1dfd59af6fc746ff87beecb49b2761dded0291a8e4936fd021f954695510e180",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:42 GMT",
+        "etag": "\"6b21e242-138e1\"",
+        "date": "Wed, 16 Dec 2026 01:31:02 GMT",
+        "content-length": "80097"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023430_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023430_00.webp",
+      "retrievedAt": "2026-12-16T01:31:54.283Z",
+      "status": 200,
+      "bytes": 6900,
+      "sha256": "5985b194b943d0553fe0b81d63c6029ef78ff32b25244853d2956855a4dab2ac",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"7a66f4579353b45763c7aec87f4f687ebf16249554e1e82fa25a8a8dd3acfcd5\"",
+        "date": "Wed, 16 Dec 2026 01:31:54 GMT",
+        "content-length": "6900"
+      }
+    }
+  },
+  {
+    "id": "C2-038",
+    "gameId": "PK_10_023440_00",
+    "en": {
+      "file": "faces/38.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/38.jpg",
+      "retrievedAt": "2026-12-16T01:31:01.973Z",
+      "status": 200,
+      "bytes": 70576,
+      "sha256": "63d3775dcf82cc7197bf3b06411d13788711eace8c52e42a5cf21c6e8b5ea188",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:42 GMT",
+        "etag": "\"6b21e242-113b0\"",
+        "date": "Wed, 16 Dec 2026 01:31:02 GMT",
+        "content-length": "70576"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023440_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023440_00.webp",
+      "retrievedAt": "2026-12-16T01:31:54.512Z",
+      "status": 200,
+      "bytes": 5736,
+      "sha256": "58de494a7dbd228c923dced4f757552d60ede96ed5baea99494a877fb9762713",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"a9b1c2ba4bf71646b7200ea0ca9ce505928ba46b9c3b34563460141fd814b573\"",
+        "date": "Wed, 16 Dec 2026 01:31:54 GMT",
+        "content-length": "5736"
+      }
+    }
+  },
+  {
+    "id": "C2-039",
+    "gameId": "PK_10_022960_00",
+    "en": {
+      "file": "faces/39.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/39.jpg",
+      "retrievedAt": "2026-12-16T01:31:02.475Z",
+      "status": 200,
+      "bytes": 70072,
+      "sha256": "6f19fdb7218a5c62fe3e0adfee1fcbb6ec30926ed93167bf55c0bf7612f6dc27",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:42 GMT",
+        "etag": "\"6b21e242-111b8\"",
+        "date": "Wed, 16 Dec 2026 01:31:02 GMT",
+        "content-length": "70072"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_022960_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_022960_00.webp",
+      "retrievedAt": "2026-12-16T01:31:51.770Z",
+      "status": 200,
+      "bytes": 6634,
+      "sha256": "c31d2c61cdc3e36916a69ea1bd2b47718c8f422047079728feb9910574a706fe",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"7b40f07f6ac41bd65ee74bf82746ba8c7f50d99279be56fc48556fb53e9c4c4c\"",
+        "date": "Wed, 16 Dec 2026 01:31:51 GMT",
+        "content-length": "6634"
+      }
+    }
+  },
+  {
+    "id": "C2-040",
+    "gameId": "PK_10_023450_00",
+    "en": {
+      "file": "faces/40.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/40.jpg",
+      "retrievedAt": "2026-12-16T01:31:02.293Z",
+      "status": 200,
+      "bytes": 63093,
+      "sha256": "abba97789823df9a0636cfd52fe3f1f7252de3c9b456589c07e6b762f2fe11f9",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:42 GMT",
+        "etag": "\"6b21e242-f675\"",
+        "date": "Wed, 16 Dec 2026 01:31:02 GMT",
+        "content-length": "63093"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023450_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023450_00.webp",
+      "retrievedAt": "2026-12-16T01:31:54.538Z",
+      "status": 200,
+      "bytes": 4926,
+      "sha256": "47c2e4109f2c0323f906812121033eeb677d1effc17a4a2e8af1fe8d0d132e79",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"0afdc866f5a26d4ab543b1c257d58c9a3e6de0d7c647f0e16d7798cb547e77a1\"",
+        "date": "Wed, 16 Dec 2026 01:31:54 GMT",
+        "content-length": "4926"
+      }
+    }
+  },
+  {
+    "id": "C2-041",
+    "gameId": "PK_10_023460_00",
+    "en": {
+      "file": "pilot/41.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/41.jpg",
+      "retrievedAt": "2026-12-16T01:22:55.480Z",
+      "status": 200,
+      "bytes": 72369,
+      "sha256": "5de2e7dc2a5574bd26f09f8e74c52da4169190f7dc97e16e662f4c9756ecf8d3",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:43 GMT",
+        "etag": "\"6b21e243-11ab1\"",
+        "date": "Wed, 16 Dec 2026 01:22:55 GMT",
+        "content-length": "72369"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023460_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023460_00.webp",
+      "retrievedAt": "2026-12-16T01:31:54.594Z",
+      "status": 200,
+      "bytes": 6384,
+      "sha256": "aaa6fb6260896565b31b4fe8c6e7d2f2f458dadb50e0b9b14a86424eacbc17e7",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"0cf708a739ff3e5a324a50b3f79fa2a1d0a740ca188882c619c4d14602d2d515\"",
+        "date": "Wed, 16 Dec 2026 01:31:54 GMT",
+        "content-length": "6384"
+      }
+    }
+  },
+  {
+    "id": "C2-042",
+    "gameId": "PK_10_023470_00",
+    "en": {
+      "file": "faces/42.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/42.jpg",
+      "retrievedAt": "2026-12-16T01:31:02.519Z",
+      "status": 200,
+      "bytes": 64183,
+      "sha256": "f7fb2f228ca1237e8f1c85b47daf8853df3eae3948ef416db73737b2ea1d09e5",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:43 GMT",
+        "etag": "\"6b21e243-fab7\"",
+        "date": "Wed, 16 Dec 2026 01:31:02 GMT",
+        "content-length": "64183"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023470_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023470_00.webp",
+      "retrievedAt": "2026-12-16T01:31:54.606Z",
+      "status": 200,
+      "bytes": 4974,
+      "sha256": "5d1f25661ca866ec04f56979adc20fcb0cea6424e9ac245364c2f4fc25b479f7",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"92b71508730b76064eae079f41483369f1a51b3ca3c09cfe42a771f5b3092dfd\"",
+        "date": "Wed, 16 Dec 2026 01:31:54 GMT",
+        "content-length": "4974"
+      }
+    }
+  },
+  {
+    "id": "C2-043",
+    "gameId": "PK_10_023480_00",
+    "en": {
+      "file": "faces/43.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/43.jpg",
+      "retrievedAt": "2026-12-16T01:31:02.406Z",
+      "status": 200,
+      "bytes": 68140,
+      "sha256": "dc9dab5ec60f1ad0b542e5a5c0fe00ed950732e5b65b736bc5a0c8cea73ca850",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:43 GMT",
+        "etag": "\"6b21e243-10a2c\"",
+        "date": "Wed, 16 Dec 2026 01:31:02 GMT",
+        "content-length": "68140"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023480_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023480_00.webp",
+      "retrievedAt": "2026-12-16T01:31:54.644Z",
+      "status": 200,
+      "bytes": 5648,
+      "sha256": "8994b1c27540171528bc3a2bf75a7d9b6d33d888ec643eda51a04c100a76df06",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"2e423358ba6c9f3d77df9ef315066f8efda5b538c7880c52924af510d78138c8\"",
+        "date": "Wed, 16 Dec 2026 01:31:54 GMT",
+        "content-length": "5648"
+      }
+    }
+  },
+  {
+    "id": "C2-044",
+    "gameId": "PK_10_023490_00",
+    "en": {
+      "file": "faces/44.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/44.jpg",
+      "retrievedAt": "2026-12-16T01:31:02.614Z",
+      "status": 200,
+      "bytes": 68535,
+      "sha256": "6f3642b94fd59c59af499d12162f4d25483ecbeb7009cbca0e08251f5324803b",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:43 GMT",
+        "etag": "\"6b21e243-10bb7\"",
+        "date": "Wed, 16 Dec 2026 01:31:02 GMT",
+        "content-length": "68535"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023490_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023490_00.webp",
+      "retrievedAt": "2026-12-16T01:31:54.878Z",
+      "status": 200,
+      "bytes": 5408,
+      "sha256": "f57b4f0d8c9194a065bfbc741787c51e6aa543fc537d2a29c6bb79f4f59a45ab",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"cf70d61f63d7c0c5d56a7d898879cb9f55c828e4614818a672c4edca36175fc3\"",
+        "date": "Wed, 16 Dec 2026 01:31:54 GMT",
+        "content-length": "5408"
+      }
+    }
+  },
+  {
+    "id": "C2-045",
+    "gameId": "PK_10_023500_00",
+    "en": {
+      "file": "faces/45.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/45.jpg",
+      "retrievedAt": "2026-12-16T01:31:02.716Z",
+      "status": 200,
+      "bytes": 59330,
+      "sha256": "cb6c6e7fce8eca5711928dcd7db3af3335a7856bdc82fbf9634cdb60199c68ae",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:44 GMT",
+        "etag": "\"6b21e244-e7c2\"",
+        "date": "Wed, 16 Dec 2026 01:31:02 GMT",
+        "content-length": "59330"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023500_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023500_00.webp",
+      "retrievedAt": "2026-12-16T01:31:54.894Z",
+      "status": 200,
+      "bytes": 4308,
+      "sha256": "1db1fe9b8c50bb80523c6bc1d47c15eac5ad265709891aa9f38dbdf4c8851bf4",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"84851c359f5dc0a951cc9bc57e5bdced9bd3986d0d93b170f3882565f53e7eae\"",
+        "date": "Wed, 16 Dec 2026 01:31:54 GMT",
+        "content-length": "4308"
+      }
+    }
+  },
+  {
+    "id": "C2-046",
+    "gameId": "PK_10_023510_00",
+    "en": {
+      "file": "faces/46.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/46.jpg",
+      "retrievedAt": "2026-12-16T01:31:02.771Z",
+      "status": 200,
+      "bytes": 58136,
+      "sha256": "1a6760118d00c1b8fd7941739ad264e2dcb359a8473d82eb76d1d2e25ede7d8b",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:44 GMT",
+        "etag": "\"6b21e244-e318\"",
+        "date": "Wed, 16 Dec 2026 01:31:02 GMT",
+        "content-length": "58136"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023510_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023510_00.webp",
+      "retrievedAt": "2026-12-16T01:31:54.958Z",
+      "status": 200,
+      "bytes": 4542,
+      "sha256": "da9cecc3f8bab00d1f996cfa2116f4208229b70e3e334934de4484d9f22efa9f",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"1d7dd42cc1236394c778db1d318d12cd923d8cbc6b43be0ca26d5372a4303a8a\"",
+        "date": "Wed, 16 Dec 2026 01:31:55 GMT",
+        "content-length": "4542"
+      }
+    }
+  },
+  {
+    "id": "C2-047",
+    "gameId": "PK_10_023520_00",
+    "en": {
+      "file": "faces/47.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/47.jpg",
+      "retrievedAt": "2026-12-16T01:31:03.105Z",
+      "status": 200,
+      "bytes": 82018,
+      "sha256": "6edb13ece0094aa6c9f51e5c262af171230db4ef78ea7b60ff883132b0ef187a",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:44 GMT",
+        "etag": "\"6b21e244-14062\"",
+        "date": "Wed, 16 Dec 2026 01:31:02 GMT",
+        "content-length": "82018"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023520_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023520_00.webp",
+      "retrievedAt": "2026-12-16T01:31:54.962Z",
+      "status": 200,
+      "bytes": 7554,
+      "sha256": "33c90f296f5113d291e942a4f4065892d907bdba8b2bd348a6330edf74d8b64f",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"af4f8dc43f586d92eb4611e71032d91a70a9a420041174bc0e20647352f96e56\"",
+        "date": "Wed, 16 Dec 2026 01:31:55 GMT",
+        "content-length": "7554"
+      }
+    }
+  },
+  {
+    "id": "C2-048",
+    "gameId": "PK_10_023530_00",
+    "en": {
+      "file": "faces/48.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/48.jpg",
+      "retrievedAt": "2026-12-16T01:31:02.913Z",
+      "status": 200,
+      "bytes": 61669,
+      "sha256": "a0cd4c8fec09e17684cf43f7f0bf3648aa1a6ac53c9def4b68501299e1062c9e",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:44 GMT",
+        "etag": "\"6b21e244-f0e5\"",
+        "date": "Wed, 16 Dec 2026 01:31:02 GMT",
+        "content-length": "61669"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023530_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023530_00.webp",
+      "retrievedAt": "2026-12-16T01:31:54.994Z",
+      "status": 200,
+      "bytes": 5042,
+      "sha256": "ace104391911e701a473c0c1275250982386c87a50f852c7559fc00e8fd06efe",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"58844709ab165594ca44f8217302928071308d5c9322598957de32004f27d70f\"",
+        "date": "Wed, 16 Dec 2026 01:31:55 GMT",
+        "content-length": "5042"
+      }
+    }
+  },
+  {
+    "id": "C2-049",
+    "gameId": "PK_10_023540_00",
+    "en": {
+      "file": "faces/49.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/49.jpg",
+      "retrievedAt": "2026-12-16T01:31:03.062Z",
+      "status": 200,
+      "bytes": 71447,
+      "sha256": "67c1fd0be1cb4d951b4a24bb8d8a75990e9679b41f4eb320fd3596423e37969a",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:44 GMT",
+        "etag": "\"6b21e244-11717\"",
+        "date": "Wed, 16 Dec 2026 01:31:03 GMT",
+        "content-length": "71447"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023540_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023540_00.webp",
+      "retrievedAt": "2026-12-16T01:31:55.236Z",
+      "status": 200,
+      "bytes": 6434,
+      "sha256": "31ad8d5a84d0d303077befe2fe696dd856d9d31e267dc28e59ac12e9cb4d45ee",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"5337dc647878788c9c56338b0031fba5aac05aee954da0c6a28c5dbb99f4380d\"",
+        "date": "Wed, 16 Dec 2026 01:31:55 GMT",
+        "content-length": "6434"
+      }
+    }
+  },
+  {
+    "id": "C2-050",
+    "gameId": "PK_10_023550_00",
+    "en": {
+      "file": "faces/50.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/50.jpg",
+      "retrievedAt": "2026-12-16T01:31:03.319Z",
+      "status": 200,
+      "bytes": 72110,
+      "sha256": "1e0b740a0f36fcf7964b32c10193b33eef9628cc7c6c48702a7795484ea28dbd",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:45 GMT",
+        "etag": "\"6b21e245-119ae\"",
+        "date": "Wed, 16 Dec 2026 01:31:03 GMT",
+        "content-length": "72110"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023550_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023550_00.webp",
+      "retrievedAt": "2026-12-16T01:31:55.245Z",
+      "status": 200,
+      "bytes": 5144,
+      "sha256": "56b1ed2070fd257e379d57ac9f4d8cba1da34f547e6a346c90246a92266880a2",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"6a70b5617290b2d5bdbc333fbece030254fa6b4731a02b04de055eed43597006\"",
+        "date": "Wed, 16 Dec 2026 01:31:55 GMT",
+        "content-length": "5144"
+      }
+    }
+  },
+  {
+    "id": "C2-051",
+    "gameId": "PK_10_023560_00",
+    "en": {
+      "file": "faces/51.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/51.jpg",
+      "retrievedAt": "2026-12-16T01:31:03.214Z",
+      "status": 200,
+      "bytes": 75612,
+      "sha256": "abe90346e6e1031127190ec512b892398b41775a8872287d7eb9bb1e4763e4d4",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:45 GMT",
+        "etag": "\"6b21e245-1275c\"",
+        "date": "Wed, 16 Dec 2026 01:31:03 GMT",
+        "content-length": "75612"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023560_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023560_00.webp",
+      "retrievedAt": "2026-12-16T01:31:55.337Z",
+      "status": 200,
+      "bytes": 6066,
+      "sha256": "78eaf2e702458fb24116b1654f4e273005caa2834ed503b01a3b84f6d3c71043",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"a61714b8f6013bb2b1191ea3bde9c3368af392349ca75581417c238772970ab6\"",
+        "date": "Wed, 16 Dec 2026 01:31:55 GMT",
+        "content-length": "6066"
+      }
+    }
+  },
+  {
+    "id": "C2-052",
+    "gameId": "PK_10_023570_00",
+    "en": {
+      "file": "faces/52.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/52.jpg",
+      "retrievedAt": "2026-12-16T01:31:03.358Z",
+      "status": 200,
+      "bytes": 84792,
+      "sha256": "855afe4541b8963514d659e52533f0d9819964a4c397a82d1186c850a50ae871",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:45 GMT",
+        "etag": "\"6b21e245-14b38\"",
+        "date": "Wed, 16 Dec 2026 01:31:03 GMT",
+        "content-length": "84792"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023570_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023570_00.webp",
+      "retrievedAt": "2026-12-16T01:31:55.310Z",
+      "status": 200,
+      "bytes": 7102,
+      "sha256": "f21465ad9cfa120313d82ddfa14a9d156beb403f9315094648bbc14c9ea41dab",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"366596dc3a033dbd563b99f37bdb2de94b2381b3cfcec4e1096a564e44a2d306\"",
+        "date": "Wed, 16 Dec 2026 01:31:55 GMT",
+        "content-length": "7102"
+      }
+    }
+  },
+  {
+    "id": "C2-053",
+    "gameId": "PK_10_023580_00",
+    "en": {
+      "file": "faces/53.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/53.jpg",
+      "retrievedAt": "2026-12-16T01:31:03.397Z",
+      "status": 200,
+      "bytes": 77475,
+      "sha256": "ca538585bba6f4849c6c1753b98a2771e2422664a9f3f9d041e6bca6d7d5cad3",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:45 GMT",
+        "etag": "\"6b21e245-12ea3\"",
+        "date": "Wed, 16 Dec 2026 01:31:03 GMT",
+        "content-length": "77475"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023580_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023580_00.webp",
+      "retrievedAt": "2026-12-16T01:31:55.343Z",
+      "status": 200,
+      "bytes": 6128,
+      "sha256": "5882d4c7809e0841074ce016dc6f5441afed28018083683ff8c182a4ea0432bc",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"9e10f78c86e77b23af358dc9bb1739c283704ed9b3c3399f947e4fdff5cbbccf\"",
+        "date": "Wed, 16 Dec 2026 01:31:55 GMT",
+        "content-length": "6128"
+      }
+    }
+  },
+  {
+    "id": "C2-054",
+    "gameId": "PK_10_023590_00",
+    "en": {
+      "file": "faces/54.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/54.jpg",
+      "retrievedAt": "2026-12-16T01:31:03.952Z",
+      "status": 200,
+      "bytes": 73811,
+      "sha256": "3d6f85dbea920d5c8f8c0df0b0dc1bf350a69faad01bd4e01a68031a10a156b0",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:46 GMT",
+        "etag": "\"6b21e246-12053\"",
+        "date": "Wed, 16 Dec 2026 01:31:03 GMT",
+        "content-length": "73811"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023590_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023590_00.webp",
+      "retrievedAt": "2026-12-16T01:31:55.602Z",
+      "status": 200,
+      "bytes": 5240,
+      "sha256": "b39e429fd804a5effe9f1e7b246a6f58a6ea1ffdedfbf0b628636a4a4e622ff0",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"b006bd12c32f855fdc821791ca48126fd865fcaaefa6fbd640dda252c08ddae1\"",
+        "date": "Wed, 16 Dec 2026 01:31:55 GMT",
+        "content-length": "5240"
+      }
+    }
+  },
+  {
+    "id": "C2-055",
+    "gameId": "PK_10_023600_00",
+    "en": {
+      "file": "faces/55.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/55.jpg",
+      "retrievedAt": "2026-12-16T01:31:03.865Z",
+      "status": 200,
+      "bytes": 68848,
+      "sha256": "fd17c4b69bdd1ec45b7d1a73bd6a18be721d0ce70790683069c0bdd5579710a1",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:46 GMT",
+        "etag": "\"6b21e246-10cf0\"",
+        "date": "Wed, 16 Dec 2026 01:31:03 GMT",
+        "content-length": "68848"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023600_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023600_00.webp",
+      "retrievedAt": "2026-12-16T01:31:55.605Z",
+      "status": 200,
+      "bytes": 4880,
+      "sha256": "b6dcb5c95bebae77810052865ea3ee32846d55daea85b8be51df4b19e1d790da",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"540be68e4ad689219a3512a2ef3980a33eb36b7e6e5638505b584d6791f7e62a\"",
+        "date": "Wed, 16 Dec 2026 01:31:55 GMT",
+        "content-length": "4880"
+      }
+    }
+  },
+  {
+    "id": "C2-056",
+    "gameId": "PK_10_023610_00",
+    "en": {
+      "file": "faces/56.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/56.jpg",
+      "retrievedAt": "2026-12-16T01:31:03.921Z",
+      "status": 200,
+      "bytes": 80783,
+      "sha256": "0edea238adab856d635791c3f8d53bf6a54df136ab336a80c6aab5c2234d90a3",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:46 GMT",
+        "etag": "\"6b21e246-13b8f\"",
+        "date": "Wed, 16 Dec 2026 01:31:03 GMT",
+        "content-length": "80783"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023610_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023610_00.webp",
+      "retrievedAt": "2026-12-16T01:31:55.667Z",
+      "status": 200,
+      "bytes": 6008,
+      "sha256": "2b727e8bfbda21555154df232b579b29682a7139646473585aabac3739513112",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"acd162b807a0f5bdde04a3f1b6e025de3964464a97c3f259673086f8f156e105\"",
+        "date": "Wed, 16 Dec 2026 01:31:55 GMT",
+        "content-length": "6008"
+      }
+    }
+  },
+  {
+    "id": "C2-057",
+    "gameId": "PK_10_023620_00",
+    "en": {
+      "file": "faces/57.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/57.jpg",
+      "retrievedAt": "2026-12-16T01:31:03.689Z",
+      "status": 200,
+      "bytes": 73581,
+      "sha256": "86389d91774ebd894165d33ffb8b8b6a9d6083b86d5ecd7f7d4f5c167d26c329",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:46 GMT",
+        "etag": "\"6b21e246-11f6d\"",
+        "date": "Wed, 16 Dec 2026 01:31:03 GMT",
+        "content-length": "73581"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023620_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023620_00.webp",
+      "retrievedAt": "2026-12-16T01:31:55.683Z",
+      "status": 200,
+      "bytes": 5050,
+      "sha256": "b21555f57d7ab39cb399602b80b0961d2f7ad69fe8e6cf3b53da5aa0ecd110aa",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"b778f83fcc30658df1a40707fd19b7dd5087455e8494e174098f76b40b37e971\"",
+        "date": "Wed, 16 Dec 2026 01:31:55 GMT",
+        "content-length": "5050"
+      }
+    }
+  },
+  {
+    "id": "C2-058",
+    "gameId": "PK_10_023630_00",
+    "en": {
+      "file": "faces/58.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/58.jpg",
+      "retrievedAt": "2026-12-16T01:31:04.236Z",
+      "status": 200,
+      "bytes": 71482,
+      "sha256": "d0f99be8a6408c7526027f9881dbca9c8482817b510bcbbada96b6532f4d5dc0",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:47 GMT",
+        "etag": "\"6b21e247-1173a\"",
+        "date": "Wed, 16 Dec 2026 01:31:04 GMT",
+        "content-length": "71482"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023630_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023630_00.webp",
+      "retrievedAt": "2026-12-16T01:31:55.702Z",
+      "status": 200,
+      "bytes": 5314,
+      "sha256": "a5c25ac526c198e6cd58ba3316e34856a8d79ce0767841ce404437ebb95f7f38",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"04d208e595f15c33ddc261b2e8385c13d561e52a1658c9aca8c140058bc14a87\"",
+        "date": "Wed, 16 Dec 2026 01:31:55 GMT",
+        "content-length": "5314"
+      }
+    }
+  },
+  {
+    "id": "C2-059",
+    "gameId": "PK_10_023640_00",
+    "en": {
+      "file": "faces/59.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/59.jpg",
+      "retrievedAt": "2026-12-16T01:31:04.155Z",
+      "status": 200,
+      "bytes": 66871,
+      "sha256": "623e9a4892fb812689de1942b02dc8b31a60969dcb8049ab0317cd9ac48355cb",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:47 GMT",
+        "etag": "\"6b21e247-10537\"",
+        "date": "Wed, 16 Dec 2026 01:31:04 GMT",
+        "content-length": "66871"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023640_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023640_00.webp",
+      "retrievedAt": "2026-12-16T01:31:55.947Z",
+      "status": 200,
+      "bytes": 4858,
+      "sha256": "e0b82a01056d6b9c89debdce8eb1771eb572928151d3320a06c120ce60680f18",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"dd8541a7310b03417908fc38b4fb9b8ac56269fc6d5e26978da8405ed7ea8146\"",
+        "date": "Wed, 16 Dec 2026 01:31:56 GMT",
+        "content-length": "4858"
+      }
+    }
+  },
+  {
+    "id": "C2-060",
+    "gameId": "PK_10_023650_00",
+    "en": {
+      "file": "faces/60.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/60.jpg",
+      "retrievedAt": "2026-12-16T01:31:04.220Z",
+      "status": 200,
+      "bytes": 77514,
+      "sha256": "6f5506efe74b6a627eeff748f23093272544703ff0b976ced281af3e30fe8f30",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:47 GMT",
+        "etag": "\"6b21e247-12eca\"",
+        "date": "Wed, 16 Dec 2026 01:31:04 GMT",
+        "content-length": "77514"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023650_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023650_00.webp",
+      "retrievedAt": "2026-12-16T01:31:55.961Z",
+      "status": 200,
+      "bytes": 6310,
+      "sha256": "2c24cbcf0d91e710ed3e9250e78d158d7ffe3d7f4c79ab2f2ef76a5a036fc936",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"6e255c9dfa4aa3694341861eaa9f30fcc2c657369b14b20703e569d0f1cfd9cc\"",
+        "date": "Wed, 16 Dec 2026 01:31:56 GMT",
+        "content-length": "6310"
+      }
+    }
+  },
+  {
+    "id": "C2-061",
+    "gameId": "PK_10_023660_00",
+    "en": {
+      "file": "faces/61.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/61.jpg",
+      "retrievedAt": "2026-12-16T01:31:04.254Z",
+      "status": 200,
+      "bytes": 80108,
+      "sha256": "2918879adcef820db6f039e9354040f322a9b859227a7348e9006d2b2b7d89ea",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:47 GMT",
+        "etag": "\"6b21e247-138ec\"",
+        "date": "Wed, 16 Dec 2026 01:31:04 GMT",
+        "content-length": "80108"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023660_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023660_00.webp",
+      "retrievedAt": "2026-12-16T01:31:56.017Z",
+      "status": 200,
+      "bytes": 6776,
+      "sha256": "618f8380ce6be06323732b1fe47ca80c7ab651d2d666b8eae88f6a68c423a71f",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"21b6eb6948024d3c332c327eaf3b4a2326660e5518fda7b4c40ac7b7c38292cc\"",
+        "date": "Wed, 16 Dec 2026 01:31:56 GMT",
+        "content-length": "6776"
+      }
+    }
+  },
+  {
+    "id": "C2-062",
+    "gameId": "PK_10_023670_00",
+    "en": {
+      "file": "faces/62.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/62.jpg",
+      "retrievedAt": "2026-12-16T01:31:04.791Z",
+      "status": 200,
+      "bytes": 72231,
+      "sha256": "19a30e0538949c58648f45e1673da8fd2278e84252932b6d4d7335cca6c4c21f",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:47 GMT",
+        "etag": "\"6b21e247-11a27\"",
+        "date": "Wed, 16 Dec 2026 01:31:04 GMT",
+        "content-length": "72231"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023670_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023670_00.webp",
+      "retrievedAt": "2026-12-16T01:31:56.038Z",
+      "status": 200,
+      "bytes": 5434,
+      "sha256": "15fc6cf8218f94f1fa16fab3ef2d9d0a2792491dfe939536dca821650c88e5fb",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"75046f02e9ea065194ce49719f67d077043229de5ae5e56386663cdde27de997\"",
+        "date": "Wed, 16 Dec 2026 01:31:56 GMT",
+        "content-length": "5434"
+      }
+    }
+  },
+  {
+    "id": "C2-063",
+    "gameId": "PK_10_023680_00",
+    "en": {
+      "file": "faces/63.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/63.jpg",
+      "retrievedAt": "2026-12-16T01:31:04.523Z",
+      "status": 200,
+      "bytes": 72184,
+      "sha256": "aaff6607ed7f8f39bb63adc5ff02a59ec04942e8c5012c38e5f3b85fdf4248ad",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:48 GMT",
+        "etag": "\"6b21e248-119f8\"",
+        "date": "Wed, 16 Dec 2026 01:31:04 GMT",
+        "content-length": "72184"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023680_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023680_00.webp",
+      "retrievedAt": "2026-12-16T01:31:56.054Z",
+      "status": 200,
+      "bytes": 6016,
+      "sha256": "cfc9f8bfef24acdd87821a2b902f943e98a3ef9b8e9c576a667207e3217b4cf4",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"0e74e50a97f2004437cae278b7613aee2c50a1434e8779d0d8edd61f513a11fb\"",
+        "date": "Wed, 16 Dec 2026 01:31:56 GMT",
+        "content-length": "6016"
+      }
+    }
+  },
+  {
+    "id": "C2-064",
+    "gameId": "PK_10_023690_00",
+    "en": {
+      "file": "faces/64.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/64.jpg",
+      "retrievedAt": "2026-12-16T01:31:04.531Z",
+      "status": 200,
+      "bytes": 71657,
+      "sha256": "c092b7b9f1bd9c63c1bba805c92a0adb89fb7499ea0c6d402ef9a91ae9349ebd",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:48 GMT",
+        "etag": "\"6b21e248-117e9\"",
+        "date": "Wed, 16 Dec 2026 01:31:04 GMT",
+        "content-length": "71657"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023690_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023690_00.webp",
+      "retrievedAt": "2026-12-16T01:31:56.298Z",
+      "status": 200,
+      "bytes": 5754,
+      "sha256": "99ada329cc660e66b4c73986acca45b1949a7286e8b950df70efacea7f5d7096",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"8478ad93a0e8a1ef2f8f5c0455101306d8a2597e6b40ea8afca4667c29ea0ee6\"",
+        "date": "Wed, 16 Dec 2026 01:31:56 GMT",
+        "content-length": "5754"
+      }
+    }
+  },
+  {
+    "id": "C2-065",
+    "gameId": "PK_10_023700_00",
+    "en": {
+      "file": "faces/65.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/65.jpg",
+      "retrievedAt": "2026-12-16T01:31:04.789Z",
+      "status": 200,
+      "bytes": 76550,
+      "sha256": "b91c8cb7aba0a430e8786bd495161c42a6ac372958a94f8d7de83ca181c2b46b",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:48 GMT",
+        "etag": "\"6b21e248-12b06\"",
+        "date": "Wed, 16 Dec 2026 01:31:04 GMT",
+        "content-length": "76550"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023700_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023700_00.webp",
+      "retrievedAt": "2026-12-16T01:31:56.314Z",
+      "status": 200,
+      "bytes": 7008,
+      "sha256": "348865b94efe27987f1b263cb7a5c53c9bbc45d125f14c86cc2e8a1a9cfac7fa",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"b0a289da6043dfc0aedb41a480f50fbd728e44ab4a83e442d5de43db155e32ac\"",
+        "date": "Wed, 16 Dec 2026 01:31:56 GMT",
+        "content-length": "7008"
+      }
+    }
+  },
+  {
+    "id": "C2-066",
+    "gameId": "PK_10_023710_00",
+    "en": {
+      "file": "pilot/66.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/66.jpg",
+      "retrievedAt": "2026-12-16T01:22:55.482Z",
+      "status": 200,
+      "bytes": 86343,
+      "sha256": "01d039fb7fcf4135a92447dd3bf5e08b8c2826ca5b20dd49eb1d13c4505f6fc7",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:48 GMT",
+        "etag": "\"6b21e248-15147\"",
+        "date": "Wed, 16 Dec 2026 01:22:55 GMT",
+        "content-length": "86343"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023710_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023710_00.webp",
+      "retrievedAt": "2026-12-16T01:31:56.373Z",
+      "status": 200,
+      "bytes": 7876,
+      "sha256": "c745db4fd6098cfcc675033207c0546dd33446ad4f57b050f7aefdfeada8da9b",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"06d025eef60025d795965a4fa9c13efb15a4f0423480d9fa4f71d8e251a32b6d\"",
+        "date": "Wed, 16 Dec 2026 01:31:56 GMT",
+        "content-length": "7876"
+      }
+    }
+  },
+  {
+    "id": "C2-067",
+    "gameId": "PK_10_023720_00",
+    "en": {
+      "file": "faces/67.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/67.jpg",
+      "retrievedAt": "2026-12-16T01:31:04.836Z",
+      "status": 200,
+      "bytes": 87142,
+      "sha256": "da31d6151256276babe739c0d33b46682fb5db109f9a51c8fb78b8224f94b8db",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:49 GMT",
+        "etag": "\"6b21e249-15466\"",
+        "date": "Wed, 16 Dec 2026 01:31:04 GMT",
+        "content-length": "87142"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023720_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023720_00.webp",
+      "retrievedAt": "2026-12-16T01:31:56.398Z",
+      "status": 200,
+      "bytes": 7140,
+      "sha256": "bf80a1e8762c8e1922a3651ddf935947ac6fce2dcc2072387d2f1f73475c2033",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"d6f14d3598e7a3233ac12e2dde16323a17cd30829486e0492e150c2ce8786e10\"",
+        "date": "Wed, 16 Dec 2026 01:31:56 GMT",
+        "content-length": "7140"
+      }
+    }
+  },
+  {
+    "id": "C2-068",
+    "gameId": "PK_10_023730_00",
+    "en": {
+      "file": "faces/68.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/68.jpg",
+      "retrievedAt": "2026-12-16T01:31:04.834Z",
+      "status": 200,
+      "bytes": 80941,
+      "sha256": "8c945cbb30e03da9f8e6ee7bd0c800b3d9be9efb4371717aafbf0af1318dedbd",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:49 GMT",
+        "etag": "\"6b21e249-13c2d\"",
+        "date": "Wed, 16 Dec 2026 01:31:04 GMT",
+        "content-length": "80941"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023730_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023730_00.webp",
+      "retrievedAt": "2026-12-16T01:31:56.415Z",
+      "status": 200,
+      "bytes": 6914,
+      "sha256": "6a0251f5485f89acdb72e783d66a9935560a2c735e590eaeabd6f42e812a0a7e",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"5b2561e9fe2f31dcecc09b8eefedc6c05dbcc25a25d6bdaa293ae39f09a2a89a\"",
+        "date": "Wed, 16 Dec 2026 01:31:56 GMT",
+        "content-length": "6914"
+      }
+    }
+  },
+  {
+    "id": "C2-069",
+    "gameId": "PK_10_023740_00",
+    "en": {
+      "file": "faces/69.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/69.jpg",
+      "retrievedAt": "2026-12-16T01:31:05.081Z",
+      "status": 200,
+      "bytes": 65699,
+      "sha256": "d334820ad8f95e1411e11647d4d1c5a46b7a3e2078e5fadeffd56538b80466d6",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:49 GMT",
+        "etag": "\"6b21e249-100a3\"",
+        "date": "Wed, 16 Dec 2026 01:31:05 GMT",
+        "content-length": "65699"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023740_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023740_00.webp",
+      "retrievedAt": "2026-12-16T01:31:56.657Z",
+      "status": 200,
+      "bytes": 5272,
+      "sha256": "74f81a63fe42d8533c5b1d8d7c324b15f8c6ceee0a443b5a6c0df7ca71d6709d",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"7e3ed66f7162f5020bb27d11cbb2407a769074f12808ee8a06739e01a5e859eb\"",
+        "date": "Wed, 16 Dec 2026 01:31:56 GMT",
+        "content-length": "5272"
+      }
+    }
+  },
+  {
+    "id": "C2-070",
+    "gameId": "PK_10_023750_00",
+    "en": {
+      "file": "faces/70.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/70.jpg",
+      "retrievedAt": "2026-12-16T01:31:05.104Z",
+      "status": 200,
+      "bytes": 89255,
+      "sha256": "ea857502bec47e97fd0bb8b34e4f793e7e6cde5b53624cc1c8a8b7bdc1c95325",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:49 GMT",
+        "etag": "\"6b21e249-15ca7\"",
+        "date": "Wed, 16 Dec 2026 01:31:05 GMT",
+        "content-length": "89255"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023750_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023750_00.webp",
+      "retrievedAt": "2026-12-16T01:31:56.677Z",
+      "status": 200,
+      "bytes": 9448,
+      "sha256": "d0b46bc5aab83797607732f5df6f46c1aa9872631ce83907fd53ec1fe693487c",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"b0495a58afa6f3b88ea2d1b0708851700f47d31f47b4b16db93527abc874f2e8\"",
+        "date": "Wed, 16 Dec 2026 01:31:56 GMT",
+        "content-length": "9448"
+      }
+    }
+  },
+  {
+    "id": "C2-071",
+    "gameId": "PK_10_023760_00",
+    "en": {
+      "file": "faces/71.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/71.jpg",
+      "retrievedAt": "2026-12-16T01:31:05.623Z",
+      "status": 200,
+      "bytes": 67006,
+      "sha256": "b8ecb8819495bfefcc6f09a67c54b1b6b4be9310e1de7dafe6f663e1ddc44086",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:50 GMT",
+        "etag": "\"6b21e24a-105be\"",
+        "date": "Wed, 16 Dec 2026 01:31:05 GMT",
+        "content-length": "67006"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023760_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023760_00.webp",
+      "retrievedAt": "2026-12-16T01:31:56.728Z",
+      "status": 200,
+      "bytes": 5418,
+      "sha256": "53d03d8933738f3b7c91d74d69fa4d127d16b343564c3ea04cbc81581c0420ea",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"9ea364b7ee9d05b51aada2dcdf518914f633d294be8b2a1e5588d3d31947515e\"",
+        "date": "Wed, 16 Dec 2026 01:31:56 GMT",
+        "content-length": "5418"
+      }
+    }
+  },
+  {
+    "id": "C2-072",
+    "gameId": "PK_10_023770_00",
+    "en": {
+      "file": "faces/72.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/72.jpg",
+      "retrievedAt": "2026-12-16T01:31:05.128Z",
+      "status": 200,
+      "bytes": 79606,
+      "sha256": "6a4f953b5f06a218866296e8cff42c72339d49e6f15865505b589195665a5580",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:50 GMT",
+        "etag": "\"6b21e24a-136f6\"",
+        "date": "Wed, 16 Dec 2026 01:31:05 GMT",
+        "content-length": "79606"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023770_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023770_00.webp",
+      "retrievedAt": "2026-12-16T01:31:56.791Z",
+      "status": 200,
+      "bytes": 7154,
+      "sha256": "e3bc83a4f0a001155b209d063c2d6fd21134bb5d55ab94bb771774de6a0a42c9",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"52acad60cbb50ac44d71c4866f9a3c2eaa33dfa191647aeff59411ca61ca3186\"",
+        "date": "Wed, 16 Dec 2026 01:31:56 GMT",
+        "content-length": "7154"
+      }
+    }
+  },
+  {
+    "id": "C2-073",
+    "gameId": "PK_10_023780_00",
+    "en": {
+      "file": "faces/73.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/73.jpg",
+      "retrievedAt": "2026-12-16T01:31:05.398Z",
+      "status": 200,
+      "bytes": 76568,
+      "sha256": "222fededf084b85e7598f9f5ff19e7e82214e985315b3b8d6e0894f5e53361e3",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:50 GMT",
+        "etag": "\"6b21e24a-12b18\"",
+        "date": "Wed, 16 Dec 2026 01:31:05 GMT",
+        "content-length": "76568"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023780_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023780_00.webp",
+      "retrievedAt": "2026-12-16T01:31:56.784Z",
+      "status": 200,
+      "bytes": 6566,
+      "sha256": "c477983d2b2cadc0c467e6732b0b6e4ea5daac8d20be0958ea043a61946ecd53",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"41dbc0dfac248efe47e856493a7be161886346131fe06372779f825b09ee29ae\"",
+        "date": "Wed, 16 Dec 2026 01:31:56 GMT",
+        "content-length": "6566"
+      }
+    }
+  },
+  {
+    "id": "C2-074",
+    "gameId": "PK_10_023790_00",
+    "en": {
+      "file": "faces/74.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/74.jpg",
+      "retrievedAt": "2026-12-16T01:31:05.394Z",
+      "status": 200,
+      "bytes": 72917,
+      "sha256": "a681579cfa44060a01b5f653d39d70a72f1247f32e789c630f740c94c827347b",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:50 GMT",
+        "etag": "\"6b21e24a-11cd5\"",
+        "date": "Wed, 16 Dec 2026 01:31:05 GMT",
+        "content-length": "72917"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023790_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023790_00.webp",
+      "retrievedAt": "2026-12-16T01:31:57.019Z",
+      "status": 200,
+      "bytes": 5730,
+      "sha256": "2c5f5590fb74d5ffa5b52b2c13367b81daf859d991068d82cf427a43d2ff12a1",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"a9cc6c1a1e3fcb54b8f46f17084b29210aaa44773995fbfcc3673580fe99ff7d\"",
+        "date": "Wed, 16 Dec 2026 01:31:57 GMT",
+        "content-length": "5730"
+      }
+    }
+  },
+  {
+    "id": "C2-075",
+    "gameId": "PK_10_023800_00",
+    "en": {
+      "file": "faces/75.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/75.jpg",
+      "retrievedAt": "2026-12-16T01:31:05.434Z",
+      "status": 200,
+      "bytes": 75371,
+      "sha256": "a984df4bea58b1508f29f9483ef3220b8ee9cf5b4bbb93161a442fa244ee7281",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:51 GMT",
+        "etag": "\"6b21e24b-1266b\"",
+        "date": "Wed, 16 Dec 2026 01:31:05 GMT",
+        "content-length": "75371"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023800_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023800_00.webp",
+      "retrievedAt": "2026-12-16T01:31:57.026Z",
+      "status": 200,
+      "bytes": 6030,
+      "sha256": "e4928e7cf68c4eb3a60c9bb8d23e21e5f9ace432689491d83c8c1da12dda3386",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"2dc2dc9f059fa2f8c1c18a23133a150263c7b5a8c4a03bc164f0c59944cdc0ef\"",
+        "date": "Wed, 16 Dec 2026 01:31:57 GMT",
+        "content-length": "6030"
+      }
+    }
+  },
+  {
+    "id": "C2-076",
+    "gameId": "PK_10_023810_00",
+    "en": {
+      "file": "faces/76.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/76.jpg",
+      "retrievedAt": "2026-12-16T01:31:06.201Z",
+      "status": 200,
+      "bytes": 62740,
+      "sha256": "4b64b4649f2715f0a9e4d432d783c4678d444826048688422429fcd3101d29a8",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:51 GMT",
+        "etag": "\"6b21e24b-f514\"",
+        "date": "Wed, 16 Dec 2026 01:31:05 GMT",
+        "content-length": "62740"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023810_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023810_00.webp",
+      "retrievedAt": "2026-12-16T01:31:57.083Z",
+      "status": 200,
+      "bytes": 4786,
+      "sha256": "e60bd621cc8cd012b4486e34881c4147c4f0b6083cf2c9d282bb674352ed3be7",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"c3737074900a06e778f4f5ba6a764630203bbee82fe07f3b56665b86288e7b11\"",
+        "date": "Wed, 16 Dec 2026 01:31:57 GMT",
+        "content-length": "4786"
+      }
+    }
+  },
+  {
+    "id": "C2-077",
+    "gameId": "PK_10_023820_00",
+    "en": {
+      "file": "faces/77.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/77.jpg",
+      "retrievedAt": "2026-12-16T01:31:05.693Z",
+      "status": 200,
+      "bytes": 65224,
+      "sha256": "70fdcd36ac6cdc366a683935b595c9d94f5a45793ec092d6d15a98f0d88342e2",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:51 GMT",
+        "etag": "\"6b21e24b-fec8\"",
+        "date": "Wed, 16 Dec 2026 01:31:05 GMT",
+        "content-length": "65224"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023820_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023820_00.webp",
+      "retrievedAt": "2026-12-16T01:31:57.151Z",
+      "status": 200,
+      "bytes": 5684,
+      "sha256": "3533f61d5184bf20dcb114cfbf3e0be073e47b2ea8ee50bb0969065408a185ba",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"86bf1b4efd1e40a77e094dda3ff9349fea6d6e2e80db5c5d840e2fc81c9e3d13\"",
+        "date": "Wed, 16 Dec 2026 01:31:57 GMT",
+        "content-length": "5684"
+      }
+    }
+  },
+  {
+    "id": "C2-078",
+    "gameId": "PK_10_023830_00",
+    "en": {
+      "file": "faces/78.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/78.jpg",
+      "retrievedAt": "2026-12-16T01:31:06.204Z",
+      "status": 200,
+      "bytes": 78789,
+      "sha256": "061814b8188ec1c552ef4f84d5bbf0e8c086dc1150fbb94efdc674fc43f1723d",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:51 GMT",
+        "etag": "\"6b21e24b-133c5\"",
+        "date": "Wed, 16 Dec 2026 01:31:05 GMT",
+        "content-length": "78789"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023830_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023830_00.webp",
+      "retrievedAt": "2026-12-16T01:31:57.171Z",
+      "status": 200,
+      "bytes": 6962,
+      "sha256": "8ecce2a910cbf78101699174a73ccaa548e9f0ca3152201875d3f3209f9b6620",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"fdc31b2c188c4362a4c8eea1decb82f2ab98abd2da04c8a97712fc79f1cb0ae1\"",
+        "date": "Wed, 16 Dec 2026 01:31:57 GMT",
+        "content-length": "6962"
+      }
+    }
+  },
+  {
+    "id": "C2-079",
+    "gameId": "PK_10_023840_00",
+    "en": {
+      "file": "pilot/79.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/79.jpg",
+      "retrievedAt": "2026-12-16T01:22:55.795Z",
+      "status": 200,
+      "bytes": 83907,
+      "sha256": "737ac40c17a31180977eba4a0f2e5e8dbf6077fdeccfad1c39b1c1c561089ce0",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:51 GMT",
+        "etag": "\"6b21e24b-147c3\"",
+        "date": "Wed, 16 Dec 2026 01:22:55 GMT",
+        "content-length": "83907"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023840_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023840_00.webp",
+      "retrievedAt": "2026-12-16T01:31:57.439Z",
+      "status": 200,
+      "bytes": 8482,
+      "sha256": "9f6676a5fcc1581ef26ffeeeedef04dd45fc4ebaffdde16d7a2b31dcd11ccd20",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"0d6b998d077f449536bc12df49dec10a9e4ad9a929903a5eb8f0272eebba6e24\"",
+        "date": "Wed, 16 Dec 2026 01:31:57 GMT",
+        "content-length": "8482"
+      }
+    }
+  },
+  {
+    "id": "C2-080",
+    "gameId": "PK_10_023850_00",
+    "en": {
+      "file": "faces/80.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/80.jpg",
+      "retrievedAt": "2026-12-16T01:31:06.203Z",
+      "status": 200,
+      "bytes": 64796,
+      "sha256": "425ea920fdb5f95247721651c9ea14456456b303c9248361c747f46f46107567",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:52 GMT",
+        "etag": "\"6b21e24c-fd1c\"",
+        "date": "Wed, 16 Dec 2026 01:31:05 GMT",
+        "content-length": "64796"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023850_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023850_00.webp",
+      "retrievedAt": "2026-12-16T01:31:57.467Z",
+      "status": 200,
+      "bytes": 6182,
+      "sha256": "a03a90f0221375133163025e7006728dd087ea77964dcc0b17ade341d4e9c419",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"b8b5e10a5d2e0e36c5b182cf51be2b0f1a2451157065a9adc771a60af968e4ee\"",
+        "date": "Wed, 16 Dec 2026 01:31:57 GMT",
+        "content-length": "6182"
+      }
+    }
+  },
+  {
+    "id": "C2-081",
+    "gameId": "PK_10_023860_00",
+    "en": {
+      "file": "faces/81.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/81.jpg",
+      "retrievedAt": "2026-12-16T01:31:06.183Z",
+      "status": 200,
+      "bytes": 60773,
+      "sha256": "885e01e79b7ed25d87ebfdb3b9fc4c9687e34b4c16d54f7841da14da93ab0ea6",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:52 GMT",
+        "etag": "\"6b21e24c-ed65\"",
+        "date": "Wed, 16 Dec 2026 01:31:06 GMT",
+        "content-length": "60773"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023860_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023860_00.webp",
+      "retrievedAt": "2026-12-16T01:31:57.534Z",
+      "status": 200,
+      "bytes": 5546,
+      "sha256": "8b8b630273e08fba5dbc89a56061eb0d99a128d90632b576459d243b46078aba",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"7e3aac0b9ce9ca6b82196a3e28dbab1bd2d9a70747385b7f0c1bee6c30d10b26\"",
+        "date": "Wed, 16 Dec 2026 01:31:57 GMT",
+        "content-length": "5546"
+      }
+    }
+  },
+  {
+    "id": "C2-082",
+    "gameId": "PK_10_023870_00",
+    "en": {
+      "file": "faces/82.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/82.jpg",
+      "retrievedAt": "2026-12-16T01:31:06.498Z",
+      "status": 200,
+      "bytes": 66820,
+      "sha256": "e82ecfca26575d6e476e3a5c50ddaff03d389cce7d229212d86870ae947ef492",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:52 GMT",
+        "etag": "\"6b21e24c-10504\"",
+        "date": "Wed, 16 Dec 2026 01:31:06 GMT",
+        "content-length": "66820"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_10_023870_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_10_023870_00.webp",
+      "retrievedAt": "2026-12-16T01:31:57.610Z",
+      "status": 200,
+      "bytes": 5922,
+      "sha256": "310ae4ae684b87f6807813bc2ab917530817785baf11913373fc7b2ddb81cfd4",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"b55e27daf07b8165c91901d38b71ad2a350d529e14c77771ed1c19b522269c58\"",
+        "date": "Wed, 16 Dec 2026 01:31:57 GMT",
+        "content-length": "5922"
+      }
+    }
+  },
+  {
+    "id": "C2-083",
+    "gameId": "TR_10_001810_00",
+    "en": {
+      "file": "pilot/83.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/83.jpg",
+      "retrievedAt": "2026-12-16T01:22:55.775Z",
+      "status": 200,
+      "bytes": 56224,
+      "sha256": "eae8c234b087ca19a7192be246e30d18cc24cb2496b13abd1617daf6bd7941f3",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:52 GMT",
+        "etag": "\"6b21e24c-dba0\"",
+        "date": "Wed, 16 Dec 2026 01:22:55 GMT",
+        "content-length": "56224"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/TR_10_001810_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/TR_10_001810_00.webp",
+      "retrievedAt": "2026-12-16T01:32:00.965Z",
+      "status": 200,
+      "bytes": 4832,
+      "sha256": "0fe399bad9304c443c53ecf029546090a020f8f21737db4dbd1edeb84d03b1d9",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"e35b5ece88f69f600931fea1c16a302862f10fff18f04870647c203af158a491\"",
+        "date": "Wed, 16 Dec 2026 01:32:01 GMT",
+        "content-length": "4832"
+      }
+    }
+  },
+  {
+    "id": "C2-084",
+    "gameId": "TR_10_001820_00",
+    "en": {
+      "file": "faces/84.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/84.jpg",
+      "retrievedAt": "2026-12-16T01:31:06.729Z",
+      "status": 200,
+      "bytes": 65802,
+      "sha256": "eb7ffcdb0bbc0b2251bf4adbb8b4468c2b15e9cffeca7f6ef54094acc7417857",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:53 GMT",
+        "etag": "\"6b21e24d-1010a\"",
+        "date": "Wed, 16 Dec 2026 01:31:06 GMT",
+        "content-length": "65802"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/TR_10_001820_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/TR_10_001820_00.webp",
+      "retrievedAt": "2026-12-16T01:32:01.012Z",
+      "status": 200,
+      "bytes": 5892,
+      "sha256": "3602ed38b0bcffd7a2252a3a73e4120cccbcbee4063951fce3882532015a4c75",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"734ca1696da2d23a305fef2458020fed4b81d8b657ee3fca26163e7f088c3940\"",
+        "date": "Wed, 16 Dec 2026 01:32:01 GMT",
+        "content-length": "5892"
+      }
+    }
+  },
+  {
+    "id": "C2-085",
+    "gameId": "TR_10_001830_00",
+    "en": {
+      "file": "faces/85.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/85.jpg",
+      "retrievedAt": "2026-12-16T01:31:07.025Z",
+      "status": 200,
+      "bytes": 56908,
+      "sha256": "12165edc2ee0a8f7aab7e0d025d971da2e305d929acea4918dca5c89cefdfb15",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:53 GMT",
+        "etag": "\"6b21e24d-de4c\"",
+        "date": "Wed, 16 Dec 2026 01:31:06 GMT",
+        "content-length": "56908"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/TR_10_001830_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/TR_10_001830_00.webp",
+      "retrievedAt": "2026-12-16T01:32:01.109Z",
+      "status": 200,
+      "bytes": 5052,
+      "sha256": "f13c4d2246d1a7ad56316017f03d174dcbe712a3aa2e2a8f545ef0073596cca5",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"cfd5772655db787d2c12f9f09e6381e989ceb91bf8becb0fbe6a07f6a07d7f08\"",
+        "date": "Wed, 16 Dec 2026 01:32:01 GMT",
+        "content-length": "5052"
+      }
+    }
+  },
+  {
+    "id": "C2-086",
+    "gameId": "TR_10_001840_00",
+    "en": {
+      "file": "faces/86.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/86.jpg",
+      "retrievedAt": "2026-12-16T01:31:07.231Z",
+      "status": 200,
+      "bytes": 57307,
+      "sha256": "7a63601f7c98978d0aa0344bcc5dbbb92f28aa476d3938ef9150686714540a41",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:53 GMT",
+        "etag": "\"6b21e24d-dfdb\"",
+        "date": "Wed, 16 Dec 2026 01:31:06 GMT",
+        "content-length": "57307"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/TR_10_001840_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/TR_10_001840_00.webp",
+      "retrievedAt": "2026-12-16T01:32:01.090Z",
+      "status": 200,
+      "bytes": 5352,
+      "sha256": "c3cdb2187898dc389c589bbef4fb189a4fbc2e31dc6e823bd9a04111e6984f86",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"b9edd2360a584cca06a405a2a34b62e6d972c8d061dfc1be607cd2e11da2ce08\"",
+        "date": "Wed, 16 Dec 2026 01:32:01 GMT",
+        "content-length": "5352"
+      }
+    }
+  },
+  {
+    "id": "C2-087",
+    "gameId": "TR_10_001850_00",
+    "en": {
+      "file": "faces/87.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/87.jpg",
+      "retrievedAt": "2026-12-16T01:31:06.835Z",
+      "status": 200,
+      "bytes": 66117,
+      "sha256": "67a7a05ca26c729659d54a6bc5d0b0dbfd62c575487dbb64566c2fe4d89fa167",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:53 GMT",
+        "etag": "\"6b21e24d-10245\"",
+        "date": "Wed, 16 Dec 2026 01:31:06 GMT",
+        "content-length": "66117"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/TR_10_001850_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/TR_10_001850_00.webp",
+      "retrievedAt": "2026-12-16T01:32:01.207Z",
+      "status": 200,
+      "bytes": 5748,
+      "sha256": "7153e04c68003f83e222edab891204272266ea5e128c9a266b3f648c1a5b10a5",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"7c5fc01b921fe2f622286b747b2f906424970b696f166055870d84602c1a8a7c\"",
+        "date": "Wed, 16 Dec 2026 01:32:01 GMT",
+        "content-length": "5748"
+      }
+    }
+  },
+  {
+    "id": "C2-088",
+    "gameId": "TR_10_001860_00",
+    "en": {
+      "file": "faces/88.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/88.jpg",
+      "retrievedAt": "2026-12-16T01:31:07.044Z",
+      "status": 200,
+      "bytes": 65875,
+      "sha256": "b365b239a16bd4c6c1ceb55b413ee2ecb65b01ea144dde73b24e3ff49f1f4dd6",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:54 GMT",
+        "etag": "\"6b21e24e-10153\"",
+        "date": "Wed, 16 Dec 2026 01:31:07 GMT",
+        "content-length": "65875"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/TR_10_001860_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/TR_10_001860_00.webp",
+      "retrievedAt": "2026-12-16T01:32:01.325Z",
+      "status": 200,
+      "bytes": 5484,
+      "sha256": "c38a3866d3aea37a6fd88416f52653ba967927e11dcac63bbbad777f9f4f4516",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"769b089959958de92d368b7c42870a5b631844687073ee23b85e65d99a62adf3\"",
+        "date": "Wed, 16 Dec 2026 01:32:01 GMT",
+        "content-length": "5484"
+      }
+    }
+  },
+  {
+    "id": "C2-089",
+    "gameId": "PK_20_023110_00",
+    "en": {
+      "file": "faces/89.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/89.jpg",
+      "retrievedAt": "2026-12-16T01:31:07.159Z",
+      "status": 200,
+      "bytes": 114944,
+      "sha256": "9987729f6006342742e3a14754429e0727f000ab81136fa9293593c5d8028faa",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:54 GMT",
+        "etag": "\"6b21e24e-1c100\"",
+        "date": "Wed, 16 Dec 2026 01:31:07 GMT",
+        "content-length": "114944"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_20_023110_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_20_023110_00.webp",
+      "retrievedAt": "2026-12-16T01:31:58.052Z",
+      "status": 200,
+      "bytes": 10800,
+      "sha256": "e638dde5205cbba197deca2ce4390c244f1fab8361098b96b39d72cb8c536fb2",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"a302e7d4814f01e2739ae27c1adad351f63f05fa96e1a9e672bdf844bba56f9a\"",
+        "date": "Wed, 16 Dec 2026 01:31:58 GMT",
+        "content-length": "10800"
+      }
+    }
+  },
+  {
+    "id": "C2-090",
+    "gameId": "PK_20_023060_00",
+    "en": {
+      "file": "faces/90.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/90.jpg",
+      "retrievedAt": "2026-12-16T01:31:07.363Z",
+      "status": 200,
+      "bytes": 117382,
+      "sha256": "c76a05ca80805e8eaf0fa4175a2fa17a55aee694f95434ec4192c8ac6b83024a",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:54 GMT",
+        "etag": "\"6b21e24e-1ca86\"",
+        "date": "Wed, 16 Dec 2026 01:31:07 GMT",
+        "content-length": "117382"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_20_023060_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_20_023060_00.webp",
+      "retrievedAt": "2026-12-16T01:31:57.978Z",
+      "status": 200,
+      "bytes": 10850,
+      "sha256": "938c84bab635957f3c34369821db4891e96c98168cffa60c1d13c1520e6874c5",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"99954d566033144073c677f44fe54b7b0203ead3f83360995cf66d26ede73648\"",
+        "date": "Wed, 16 Dec 2026 01:31:58 GMT",
+        "content-length": "10850"
+      }
+    }
+  },
+  {
+    "id": "C2-091",
+    "gameId": "PK_20_023190_00",
+    "en": {
+      "file": "faces/91.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/91.jpg",
+      "retrievedAt": "2026-12-16T01:31:07.913Z",
+      "status": 200,
+      "bytes": 111947,
+      "sha256": "481ffa974360e39391f7ed9a23683d1535f4dc4a7f914ea6e6c5c83063df4695",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:55 GMT",
+        "etag": "\"6b21e24f-1b54b\"",
+        "date": "Wed, 16 Dec 2026 01:31:07 GMT",
+        "content-length": "111947"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_20_023190_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_20_023190_00.webp",
+      "retrievedAt": "2026-12-16T01:31:58.340Z",
+      "status": 200,
+      "bytes": 10384,
+      "sha256": "94830c85da1c5525eebb089fa50866ba2a62514e45972fdda7c9045a7b5de7d3",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"52cc5589344dd9dcd2fc04ddf1000114fc02dbae223dfa106ef97df83e388f74\"",
+        "date": "Wed, 16 Dec 2026 01:31:58 GMT",
+        "content-length": "10384"
+      }
+    }
+  },
+  {
+    "id": "C2-092",
+    "gameId": "PK_20_023320_00",
+    "en": {
+      "file": "faces/92.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/92.jpg",
+      "retrievedAt": "2026-12-16T01:31:07.459Z",
+      "status": 200,
+      "bytes": 96283,
+      "sha256": "9d16d00d66f5f790188a3f007a410261413e305a98f0f51187a6176de19eca91",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:55 GMT",
+        "etag": "\"6b21e24f-1781b\"",
+        "date": "Wed, 16 Dec 2026 01:31:07 GMT",
+        "content-length": "96283"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_20_023320_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_20_023320_00.webp",
+      "retrievedAt": "2026-12-16T01:31:59.117Z",
+      "status": 200,
+      "bytes": 9200,
+      "sha256": "0efdf4a0a277ec86505a75d73f2d206f9cc9dc0918c0ac4e6220208c4d133550",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"d6761276531bc3b7509961b84da79b05a381fc352ca6169b5723524afd367e55\"",
+        "date": "Wed, 16 Dec 2026 01:31:59 GMT",
+        "content-length": "9200"
+      }
+    }
+  },
+  {
+    "id": "C2-093",
+    "gameId": "PK_20_023460_00",
+    "en": {
+      "file": "faces/93.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/93.jpg",
+      "retrievedAt": "2026-12-16T01:31:07.531Z",
+      "status": 200,
+      "bytes": 103821,
+      "sha256": "6746aacab2a0e1561dd3ba064fe4c27f3e1c083b884da6982d2c8947093f63db",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:55 GMT",
+        "etag": "\"6b21e24f-1958d\"",
+        "date": "Wed, 16 Dec 2026 01:31:07 GMT",
+        "content-length": "103821"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_20_023460_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_20_023460_00.webp",
+      "retrievedAt": "2026-12-16T01:31:59.818Z",
+      "status": 200,
+      "bytes": 11868,
+      "sha256": "4040f409d8419bd41eba3c47718af29ee9873a3a7221cfa01e0e35adbaa8d439",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"506ee581f11b53268d6641c60c7afa0f27914e50faa008d2a6f1e96a09ea3a8f\"",
+        "date": "Wed, 16 Dec 2026 01:31:59 GMT",
+        "content-length": "11868"
+      }
+    }
+  },
+  {
+    "id": "C2-094",
+    "gameId": "PK_20_023540_00",
+    "en": {
+      "file": "faces/94.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/94.jpg",
+      "retrievedAt": "2026-12-16T01:31:07.721Z",
+      "status": 200,
+      "bytes": 120545,
+      "sha256": "0a792ebf7420fdfedfd94ce749a117ea77ab6d6f381e22a9d907331070cb5d60",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:55 GMT",
+        "etag": "\"6b21e24f-1d6e1\"",
+        "date": "Wed, 16 Dec 2026 01:31:07 GMT",
+        "content-length": "120545"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_20_023540_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_20_023540_00.webp",
+      "retrievedAt": "2026-12-16T01:32:00.025Z",
+      "status": 200,
+      "bytes": 13072,
+      "sha256": "a189c362cba5829491a0596ee8c5176a64c5c62a579afc2b26228cfd60f15a7f",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"ef5ea7bbce0804b344230275561b800c3074a7f6372e985280cb61c0f493aee9\"",
+        "date": "Wed, 16 Dec 2026 01:32:00 GMT",
+        "content-length": "13072"
+      }
+    }
+  },
+  {
+    "id": "C2-095",
+    "gameId": "PK_20_023570_00",
+    "en": {
+      "file": "faces/95.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/95.jpg",
+      "retrievedAt": "2026-12-16T01:31:07.756Z",
+      "status": 200,
+      "bytes": 95314,
+      "sha256": "64a4c9e991d8b84d75a95f117790b6cf2cebecd5791908fb82ede237d4bddde9",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:55 GMT",
+        "etag": "\"6b21e24f-17452\"",
+        "date": "Wed, 16 Dec 2026 01:31:07 GMT",
+        "content-length": "95314"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_20_023570_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_20_023570_00.webp",
+      "retrievedAt": "2026-12-16T01:32:00.150Z",
+      "status": 200,
+      "bytes": 11080,
+      "sha256": "1f13f86835d7edd897bbcbf41ef9380a597c4ec72988564ed61301e66c488a2e",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"fb55adc7725b9088a03a0deb1dbab32fe87d6e075f2ccc816b8ecde7766ce6e0\"",
+        "date": "Wed, 16 Dec 2026 01:32:00 GMT",
+        "content-length": "11080"
+      }
+    }
+  },
+  {
+    "id": "C2-096",
+    "gameId": "PK_20_023680_00",
+    "en": {
+      "file": "faces/96.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/96.jpg",
+      "retrievedAt": "2026-12-16T01:31:07.825Z",
+      "status": 200,
+      "bytes": 101326,
+      "sha256": "a2008903ae5a9a6d50abac5430cd4ecd45157f738a2e62f0b8dd132591a4107c",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:55 GMT",
+        "etag": "\"6b21e24f-18bce\"",
+        "date": "Wed, 16 Dec 2026 01:31:07 GMT",
+        "content-length": "101326"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_20_023680_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_20_023680_00.webp",
+      "retrievedAt": "2026-12-16T01:32:00.178Z",
+      "status": 200,
+      "bytes": 9620,
+      "sha256": "2341c7b5660a475547c10fb6247906d917b0558bc8275bde407701dfc9573675",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"75fb75bf24770dcab6ff1aaeaf11a9475551a35e1ad25fda80d69cee76d2266d\"",
+        "date": "Wed, 16 Dec 2026 01:32:00 GMT",
+        "content-length": "9620"
+      }
+    }
+  },
+  {
+    "id": "C2-097",
+    "gameId": "PK_20_023800_00",
+    "en": {
+      "file": "review/97.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/97.jpg",
+      "retrievedAt": "2026-12-16T01:27:12.282Z",
+      "status": 200,
+      "bytes": 84017,
+      "sha256": "ffad109b11585ffac339eab0cd93b8a5bf1edeebdadfbbbc78178c2a44d098ca",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:56 GMT",
+        "etag": "\"6b21e250-14831\"",
+        "date": "Wed, 16 Dec 2026 01:27:12 GMT",
+        "content-length": "84017"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_20_023800_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_20_023800_00.webp",
+      "retrievedAt": "2026-12-16T01:32:00.529Z",
+      "status": 200,
+      "bytes": 9156,
+      "sha256": "ec289d72793b9ae27135ff3e6d26abf424bab521b7a8f773d56abae8db32a370",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"dade5fe86bb948770bc6c26cb7b7593727b283b808ae6a6e33bbbfad25e9ac31\"",
+        "date": "Wed, 16 Dec 2026 01:32:00 GMT",
+        "content-length": "9156"
+      }
+    }
+  },
+  {
+    "id": "C2-098",
+    "gameId": "PK_20_023860_00",
+    "en": {
+      "file": "faces/98.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/98.jpg",
+      "retrievedAt": "2026-12-16T01:31:08.029Z",
+      "status": 200,
+      "bytes": 110486,
+      "sha256": "7ea953615c9500e530ec6e7244a95845bf6334bfbf054b448c8ca9fb8dd235c4",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:56 GMT",
+        "etag": "\"6b21e250-1af96\"",
+        "date": "Wed, 16 Dec 2026 01:31:08 GMT",
+        "content-length": "110486"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_20_023860_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_20_023860_00.webp",
+      "retrievedAt": "2026-12-16T01:32:00.719Z",
+      "status": 200,
+      "bytes": 16334,
+      "sha256": "19f190157fca76b339dadd00c4398a8c25ed303ae15040b8752e488f2a8b01b7",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"8835f4a14b45d5e295cb0684bdb623fe4824a2bf0fd52977a55a2f0cbbd06774\"",
+        "date": "Wed, 16 Dec 2026 01:32:00 GMT",
+        "content-length": "16334"
+      }
+    }
+  },
+  {
+    "id": "C2-099",
+    "gameId": "TR_20_001810_00",
+    "en": {
+      "file": "faces/99.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/99.jpg",
+      "retrievedAt": "2026-12-16T01:31:08.053Z",
+      "status": 200,
+      "bytes": 83017,
+      "sha256": "f6316d99fe6895caa7900ff20519316e663be3096ab777438fe9247e598c9f4e",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:56 GMT",
+        "etag": "\"6b21e250-14449\"",
+        "date": "Wed, 16 Dec 2026 01:31:08 GMT",
+        "content-length": "83017"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/TR_20_001810_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/TR_20_001810_00.webp",
+      "retrievedAt": "2026-12-16T01:32:01.359Z",
+      "status": 200,
+      "bytes": 6940,
+      "sha256": "d683ddb5fef06ee0eb4e59a174c0f7d628373ee70c71bcecd8b92d590e2a1928",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"04a77cfeac1128d7e247455199ffc5e53f93ea9894c49daf0c4dc1686d27afca\"",
+        "date": "Wed, 16 Dec 2026 01:32:01 GMT",
+        "content-length": "6940"
+      }
+    }
+  },
+  {
+    "id": "C2-100",
+    "gameId": "PK_20_023200_00",
+    "en": {
+      "file": "faces/100.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/100.jpg",
+      "retrievedAt": "2026-12-16T01:31:08.123Z",
+      "status": 200,
+      "bytes": 102967,
+      "sha256": "2385139506adccd16784740a96f36c48d29ef661552d8742a196f5305c4906c1",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:29 GMT",
+        "etag": "\"6b21e235-19237\"",
+        "date": "Wed, 16 Dec 2026 01:31:08 GMT",
+        "content-length": "102967"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_20_023200_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_20_023200_00.webp",
+      "retrievedAt": "2026-12-16T01:31:58.500Z",
+      "status": 200,
+      "bytes": 11646,
+      "sha256": "ef83d772f4d141f7b80da7a546be232c942cd2d8a4629f144758333209d74241",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"c454157f8a38dabfeab98389610758a532d3c1ba4aac8ddf444b546c352aa884\"",
+        "date": "Wed, 16 Dec 2026 01:31:58 GMT",
+        "content-length": "11646"
+      }
+    }
+  },
+  {
+    "id": "C2-101",
+    "gameId": "PK_20_023270_00",
+    "en": {
+      "file": "faces/101.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/101.jpg",
+      "retrievedAt": "2026-12-16T01:31:08.209Z",
+      "status": 200,
+      "bytes": 110638,
+      "sha256": "3a18f5041dba652a62d5e7a5b48dd82fcf95ed38251307f67d929241c16f9dd9",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:29 GMT",
+        "etag": "\"6b21e235-1b02e\"",
+        "date": "Wed, 16 Dec 2026 01:31:08 GMT",
+        "content-length": "110638"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_20_023270_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_20_023270_00.webp",
+      "retrievedAt": "2026-12-16T01:31:58.698Z",
+      "status": 200,
+      "bytes": 12178,
+      "sha256": "e79ad4e2240e1b450571c24d3b577b21beb292afeef10561420b01b7ab37bfb1",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"814849edcaa0f9f3bc304bed1065e5c5411684d93972ee89d70fe6724d4c11aa\"",
+        "date": "Wed, 16 Dec 2026 01:31:58 GMT",
+        "content-length": "12178"
+      }
+    }
+  },
+  {
+    "id": "C2-102",
+    "gameId": "PK_20_023310_00",
+    "en": {
+      "file": "faces/102.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/102.jpg",
+      "retrievedAt": "2026-12-16T01:31:08.648Z",
+      "status": 200,
+      "bytes": 104939,
+      "sha256": "2bd63d91a03a7f10443b0d8019a325003bfa063128e3d5de8c0f79f463586285",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:29 GMT",
+        "etag": "\"6b21e235-199eb\"",
+        "date": "Wed, 16 Dec 2026 01:31:08 GMT",
+        "content-length": "104939"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_20_023310_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_20_023310_00.webp",
+      "retrievedAt": "2026-12-16T01:31:59.040Z",
+      "status": 200,
+      "bytes": 10656,
+      "sha256": "1a265e196f6160eeb76f300d1541bbdad63a7b3ded6420c198e1c116566c3a9e",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"118928bb066f1c44a6ddf997fb59b1fe05202c7dba361f41cc739c01d3bb1fc1\"",
+        "date": "Wed, 16 Dec 2026 01:31:59 GMT",
+        "content-length": "10656"
+      }
+    }
+  },
+  {
+    "id": "C2-103",
+    "gameId": "PK_20_023420_00",
+    "en": {
+      "file": "faces/103.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/103.jpg",
+      "retrievedAt": "2026-12-16T01:31:08.351Z",
+      "status": 200,
+      "bytes": 112060,
+      "sha256": "566810257cca3ffb9eef52b1276c5cbd2e4643c494a1d84c156a3d6daebfa433",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:29 GMT",
+        "etag": "\"6b21e235-1b5bc\"",
+        "date": "Wed, 16 Dec 2026 01:31:08 GMT",
+        "content-length": "112060"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_20_023420_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_20_023420_00.webp",
+      "retrievedAt": "2026-12-16T01:31:59.581Z",
+      "status": 200,
+      "bytes": 12486,
+      "sha256": "ff9f9422c0957cafe1a7ef725fc158c2f8683be3a0bf5cfc611c6af9cab0276a",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"6fad5c8c39a8c99ab9cd234b17b6da456c0d4e8641d25ff47aedcc6d0366bd18\"",
+        "date": "Wed, 16 Dec 2026 01:31:59 GMT",
+        "content-length": "12486"
+      }
+    }
+  },
+  {
+    "id": "C2-104",
+    "gameId": "PK_20_023750_00",
+    "en": {
+      "file": "faces/104.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/104.jpg",
+      "retrievedAt": "2026-12-16T01:31:08.417Z",
+      "status": 200,
+      "bytes": 109372,
+      "sha256": "814fb9ac1f866abf9f686b17a7a0b82ed823b0476193121911394aa8232926ae",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:29 GMT",
+        "etag": "\"6b21e235-1ab3c\"",
+        "date": "Wed, 16 Dec 2026 01:31:08 GMT",
+        "content-length": "109372"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_20_023750_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_20_023750_00.webp",
+      "retrievedAt": "2026-12-16T01:32:00.285Z",
+      "status": 200,
+      "bytes": 12266,
+      "sha256": "8643ecaf0b287f3b1a3169afe55ac44c46612e48e62b3e64e67a8d5526b98ac2",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"0e82731314453a9ad93b847b1f93ad80cef82e5220a869a9087e0d6f461726c3\"",
+        "date": "Wed, 16 Dec 2026 01:32:00 GMT",
+        "content-length": "12266"
+      }
+    }
+  },
+  {
+    "id": "C2-105",
+    "gameId": "PK_20_023840_00",
+    "en": {
+      "file": "faces/105.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/105.jpg",
+      "retrievedAt": "2026-12-16T01:31:08.501Z",
+      "status": 200,
+      "bytes": 103852,
+      "sha256": "87f89ed4b61afc46d0c9361a027d1fb6dd6d27083a0c2c83dbf09910e22d8163",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:30 GMT",
+        "etag": "\"6b21e236-195ac\"",
+        "date": "Wed, 16 Dec 2026 01:31:08 GMT",
+        "content-length": "103852"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_20_023840_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_20_023840_00.webp",
+      "retrievedAt": "2026-12-16T01:32:00.844Z",
+      "status": 200,
+      "bytes": 11316,
+      "sha256": "157d29bc2e0d0e3aed8cd32b389aea94c89bd4a817fa921695efb324c91dc765",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"9f772a31138cb23c2f519fc6c3ab7b13f3f2e30403d9e6c6e186d29be575514b\"",
+        "date": "Wed, 16 Dec 2026 01:32:00 GMT",
+        "content-length": "11316"
+      }
+    }
+  },
+  {
+    "id": "C2-106",
+    "gameId": "TR_20_001830_00",
+    "en": {
+      "file": "faces/106.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/106.jpg",
+      "retrievedAt": "2026-12-16T01:31:08.647Z",
+      "status": 200,
+      "bytes": 98886,
+      "sha256": "819b68b5ca575be0ec6039539f97021ec54f64f9c5879e2647710c3de4f2a1e4",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:30 GMT",
+        "etag": "\"6b21e236-18246\"",
+        "date": "Wed, 16 Dec 2026 01:31:08 GMT",
+        "content-length": "98886"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/TR_20_001830_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/TR_20_001830_00.webp",
+      "retrievedAt": "2026-12-16T01:32:01.460Z",
+      "status": 200,
+      "bytes": 9184,
+      "sha256": "7e6d884098068777e495e6e09fcdad74883dfd1053e5ba18b81177a46ceb0062",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"5548337c2c59b83cc6cce2bd052e7cf4dba602edf8b46107b6a01f672bd4e92a\"",
+        "date": "Wed, 16 Dec 2026 01:32:01 GMT",
+        "content-length": "9184"
+      }
+    }
+  },
+  {
+    "id": "C2-107",
+    "gameId": "TR_20_001840_00",
+    "en": {
+      "file": "faces/107.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/107.jpg",
+      "retrievedAt": "2026-12-16T01:31:08.689Z",
+      "status": 200,
+      "bytes": 88965,
+      "sha256": "fe149b3e8692f9de232b2a593308339d507ab418ac03306a29b2474cd01fdab3",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:30 GMT",
+        "etag": "\"6b21e236-15b85\"",
+        "date": "Wed, 16 Dec 2026 01:31:08 GMT",
+        "content-length": "88965"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/TR_20_001840_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/TR_20_001840_00.webp",
+      "retrievedAt": "2026-12-16T01:32:01.482Z",
+      "status": 200,
+      "bytes": 9170,
+      "sha256": "288d76e247ace0abb66b9b85a0679ba88a8b035906dfb4333b5b3240d8cf1ca2",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"4f05b933a5de0208d8d11009085eb9be8d86ffa24c7a16bbf66e9dcc69d757a3\"",
+        "date": "Wed, 16 Dec 2026 01:32:01 GMT",
+        "content-length": "9170"
+      }
+    }
+  },
+  {
+    "id": "C2-108",
+    "gameId": "TR_20_001850_00",
+    "en": {
+      "file": "faces/108.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/108.jpg",
+      "retrievedAt": "2026-12-16T01:31:08.800Z",
+      "status": 200,
+      "bytes": 90618,
+      "sha256": "12a97bd1402734f708d056dd6a961b88d0da200cd58152d51263fbfcd9f14841",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:30 GMT",
+        "etag": "\"6b21e236-161fa\"",
+        "date": "Wed, 16 Dec 2026 01:31:08 GMT",
+        "content-length": "90618"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/TR_20_001850_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/TR_20_001850_00.webp",
+      "retrievedAt": "2026-12-16T01:32:01.585Z",
+      "status": 200,
+      "bytes": 8510,
+      "sha256": "6f1e09f30028f04b0b733be5b1c71af1c7535dea95e379cf992d41af8b341e99",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"220349ee7c4db6689c5baf495a4b77e4a2cdc339a619401f9b7adbad60d9a302\"",
+        "date": "Wed, 16 Dec 2026 01:32:01 GMT",
+        "content-length": "8510"
+      }
+    }
+  },
+  {
+    "id": "C2-109",
+    "gameId": "PK_20_023200_01",
+    "en": {
+      "file": "faces/109.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/109.jpg",
+      "retrievedAt": "2026-12-16T01:31:08.953Z",
+      "status": 200,
+      "bytes": 115504,
+      "sha256": "27bed2030b32937e7a7e00274a4ef63f36486a58b84fc709681faead5a374e5d",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:30 GMT",
+        "etag": "\"6b21e236-1c330\"",
+        "date": "Wed, 16 Dec 2026 01:31:09 GMT",
+        "content-length": "115504"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_20_023200_01.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_20_023200_01.webp",
+      "retrievedAt": "2026-12-16T01:31:58.756Z",
+      "status": 200,
+      "bytes": 11182,
+      "sha256": "e433c81ff5299bde1eb10503c25105479928d4d0c5a5a92a4695e225451c017c",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"c6d6cdbd28595599bb1e3deb8ee3895f3d7c5d571c631a6ae1a21017c1379938\"",
+        "date": "Wed, 16 Dec 2026 01:31:58 GMT",
+        "content-length": "11182"
+      }
+    }
+  },
+  {
+    "id": "C2-110",
+    "gameId": "PK_20_023270_01",
+    "en": {
+      "file": "faces/110.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/110.jpg",
+      "retrievedAt": "2026-12-16T01:31:08.982Z",
+      "status": 200,
+      "bytes": 124747,
+      "sha256": "0b38ba1c43cfe287f76b98e121a1eccbdbb7095a0fb977bd30ce41bc5d601aaf",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:31 GMT",
+        "etag": "\"6b21e237-1e74b\"",
+        "date": "Wed, 16 Dec 2026 01:31:09 GMT",
+        "content-length": "124747"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_20_023270_01.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_20_023270_01.webp",
+      "retrievedAt": "2026-12-16T01:31:58.746Z",
+      "status": 200,
+      "bytes": 13600,
+      "sha256": "2965c3aa73714476176333f5325cfd16470e3ba9c831040de84f370907d819d4",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"3e3bdee2628fd874759881e670ed355c07179eb75003edbdc47e3bac8036d35c\"",
+        "date": "Wed, 16 Dec 2026 01:31:58 GMT",
+        "content-length": "13600"
+      }
+    }
+  },
+  {
+    "id": "C2-111",
+    "gameId": "PK_20_023310_01",
+    "en": {
+      "file": "faces/111.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/111.jpg",
+      "retrievedAt": "2026-12-16T01:31:08.968Z",
+      "status": 200,
+      "bytes": 85767,
+      "sha256": "fc0e06ec6db5bd3e85ce070893c5c3440d31b9b822b16ca4bf0eb535a3d3e6c8",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:31 GMT",
+        "etag": "\"6b21e237-14f07\"",
+        "date": "Wed, 16 Dec 2026 01:31:09 GMT",
+        "content-length": "85767"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_20_023310_01.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_20_023310_01.webp",
+      "retrievedAt": "2026-12-16T01:31:59.060Z",
+      "status": 200,
+      "bytes": 8314,
+      "sha256": "ad31f47a5b79a81d23964de751e113bf705667f9ba058c34a75226a401175766",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"15e77a9421853152e01d071e661fd47e7eabc74f099da26ffe99b70b9cfc828f\"",
+        "date": "Wed, 16 Dec 2026 01:31:59 GMT",
+        "content-length": "8314"
+      }
+    }
+  },
+  {
+    "id": "C2-112",
+    "gameId": "PK_20_023420_01",
+    "en": {
+      "file": "faces/112.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/112.jpg",
+      "retrievedAt": "2026-12-16T01:31:09.094Z",
+      "status": 200,
+      "bytes": 131930,
+      "sha256": "0ccfe2278ed7c096e0bf3455c9b65896228b09ea10273efd85b69898f4e303b9",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:31 GMT",
+        "etag": "\"6b21e237-2035a\"",
+        "date": "Wed, 16 Dec 2026 01:31:09 GMT",
+        "content-length": "131930"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_20_023420_01.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_20_023420_01.webp",
+      "retrievedAt": "2026-12-16T01:31:59.655Z",
+      "status": 200,
+      "bytes": 13538,
+      "sha256": "dfc2ba3b1b3bb79105c592db96c8196d1d6537c1df32bb6238ca6beb7af362c4",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"86768a1965f1178d6f136eb504789260383315c88067e0eb86d31719f7b89ac0\"",
+        "date": "Wed, 16 Dec 2026 01:31:59 GMT",
+        "content-length": "13538"
+      }
+    }
+  },
+  {
+    "id": "C2-113",
+    "gameId": "PK_20_023750_01",
+    "en": {
+      "file": "faces/113.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/113.jpg",
+      "retrievedAt": "2026-12-16T01:31:09.631Z",
+      "status": 200,
+      "bytes": 121513,
+      "sha256": "0776352a9d937146f4936b2312c6a7dc40051f35f11d33cbc2157840e13bf32b",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:32 GMT",
+        "etag": "\"6b21e238-1daa9\"",
+        "date": "Wed, 16 Dec 2026 01:31:09 GMT",
+        "content-length": "121513"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_20_023750_01.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_20_023750_01.webp",
+      "retrievedAt": "2026-12-16T01:32:00.304Z",
+      "status": 200,
+      "bytes": 14484,
+      "sha256": "23bee301aaef51e1b7421b76544c3721af4bfcbb67d3c05aa54d2ee4b8f415de",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"a172943361303d2f9f0cbd9e231e1947abb6a472af65c2244832614ff1d1aba8\"",
+        "date": "Wed, 16 Dec 2026 01:32:00 GMT",
+        "content-length": "14484"
+      }
+    }
+  },
+  {
+    "id": "C2-114",
+    "gameId": "PK_20_023840_01",
+    "en": {
+      "file": "faces/114.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/114.jpg",
+      "retrievedAt": "2026-12-16T01:31:09.271Z",
+      "status": 200,
+      "bytes": 107018,
+      "sha256": "96dbfc780ec7d05d64c9e089c22f503c6d2521d7b14cd92c28b907caf7a3abeb",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:32 GMT",
+        "etag": "\"6b21e238-1a20a\"",
+        "date": "Wed, 16 Dec 2026 01:31:09 GMT",
+        "content-length": "107018"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_20_023840_01.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_20_023840_01.webp",
+      "retrievedAt": "2026-12-16T01:32:00.648Z",
+      "status": 200,
+      "bytes": 12542,
+      "sha256": "823d1b7a6cb8751e1fd9d809163fe32d3bf5ef693498dea5df0a837797253800",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"0462e4dc1803f10dda684251f240cb2c7da385177cc8b54968e790334e08c8fa\"",
+        "date": "Wed, 16 Dec 2026 01:32:00 GMT",
+        "content-length": "12542"
+      }
+    }
+  },
+  {
+    "id": "C2-115",
+    "gameId": "PK_20_023360_00",
+    "en": {
+      "file": "pilot/115.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/115.jpg",
+      "retrievedAt": "2026-12-16T01:22:56.119Z",
+      "status": 200,
+      "bytes": 92022,
+      "sha256": "0da86613eaa27f3291413dfcb99ea1b54ead63177093c11f685abab042920669",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:32 GMT",
+        "etag": "\"6b21e238-16776\"",
+        "date": "Wed, 16 Dec 2026 01:22:56 GMT",
+        "content-length": "92022"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_20_023360_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_20_023360_00.webp",
+      "retrievedAt": "2026-12-16T01:31:59.313Z",
+      "status": 200,
+      "bytes": 9398,
+      "sha256": "1044a2e3203a8e3351efa59b958bc13b827974123be129102c81915b093764cb",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"8b4be146e09a64a9aeba43d9879ec987956af8275237573bdd190cb0d9f28ecd\"",
+        "date": "Wed, 16 Dec 2026 01:31:59 GMT",
+        "content-length": "9398"
+      }
+    }
+  },
+  {
+    "id": "C2-116",
+    "gameId": "PK_20_023840_02",
+    "en": {
+      "file": "faces/116.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/116.jpg",
+      "retrievedAt": "2026-12-16T01:31:09.276Z",
+      "status": 200,
+      "bytes": 76886,
+      "sha256": "4e25bc1603591d82db8510a04b9ad0e16638da2fb28896263fe02fb6e78fa22a",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:32 GMT",
+        "etag": "\"6b21e238-12c56\"",
+        "date": "Wed, 16 Dec 2026 01:31:09 GMT",
+        "content-length": "76886"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_20_023840_02.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_20_023840_02.webp",
+      "retrievedAt": "2026-12-16T01:32:00.656Z",
+      "status": 200,
+      "bytes": 7634,
+      "sha256": "082f76630561877f047af2be4fba50866f8bd12ff80c425069b4a669b8ad79c2",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"e702bb8a3a9a98f35bcdcb813ca1270e0a0aa261a02927fb8ea5ffd5df7b1119\"",
+        "date": "Wed, 16 Dec 2026 01:32:00 GMT",
+        "content-length": "7634"
+      }
+    }
+  },
+  {
+    "id": "C2-117",
+    "gameId": "PK_20_023120_00",
+    "en": {
+      "file": "faces/117.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/117.jpg",
+      "retrievedAt": "2026-12-16T01:31:09.398Z",
+      "status": 200,
+      "bytes": 66199,
+      "sha256": "8c69af5e1ee4c96cea8a36caa4ebf6fa9bfa6d392435274006af6b7c97210f2a",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:32 GMT",
+        "etag": "\"6b21e238-10297\"",
+        "date": "Wed, 16 Dec 2026 01:31:09 GMT",
+        "content-length": "66199"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_20_023120_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_20_023120_00.webp",
+      "retrievedAt": "2026-12-16T01:31:58.310Z",
+      "status": 200,
+      "bytes": 5592,
+      "sha256": "f149f8bac93c740bb20c219934b53ff54ca545fc383c2a8f1e517013a8fcb371",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"d98419c7a970f56c77a47651b68b69f17349010b89eed8948b22ea7972302db0\"",
+        "date": "Wed, 16 Dec 2026 01:31:58 GMT",
+        "content-length": "5592"
+      }
+    }
+  },
+  {
+    "id": "C2-118",
+    "gameId": "PK_20_023000_00",
+    "en": {
+      "file": "faces/118.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/118.jpg",
+      "retrievedAt": "2026-12-16T01:31:09.546Z",
+      "status": 200,
+      "bytes": 79378,
+      "sha256": "d545232508708af58cbabdb5cfbae784aa9fefe70a3da75117fd6950f7745004",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:33 GMT",
+        "etag": "\"6b21e239-13612\"",
+        "date": "Wed, 16 Dec 2026 01:31:09 GMT",
+        "content-length": "79378"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_20_023000_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_20_023000_00.webp",
+      "retrievedAt": "2026-12-16T01:31:57.867Z",
+      "status": 200,
+      "bytes": 6868,
+      "sha256": "4688d2020d4e17c7ca01d815affd79c7ed51f86da8c8e3e56c7e85cb30c0cbeb",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"5f68e759016b5457b8de68964d33865cb0e15b2000d0651aa1970c9d3de71575\"",
+        "date": "Wed, 16 Dec 2026 01:31:57 GMT",
+        "content-length": "6868"
+      }
+    }
+  },
+  {
+    "id": "C2-119",
+    "gameId": "PK_20_023140_00",
+    "en": {
+      "file": "faces/119.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/119.jpg",
+      "retrievedAt": "2026-12-16T01:31:09.570Z",
+      "status": 200,
+      "bytes": 69452,
+      "sha256": "f4ca38e459df102465b10fbd20ab4452a978bd0b41c674913f213a5a7f12ae78",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:33 GMT",
+        "etag": "\"6b21e239-10f4c\"",
+        "date": "Wed, 16 Dec 2026 01:31:09 GMT",
+        "content-length": "69452"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_20_023140_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_20_023140_00.webp",
+      "retrievedAt": "2026-12-16T01:31:58.321Z",
+      "status": 200,
+      "bytes": 6152,
+      "sha256": "f26947cfdf02f6c1dd9d27f5886a17e56b752bc10db2bead60dab3fe633d7627",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"06c046f5f066813d7bfb44b7be393307923d6b1f8e64a7a1f7c683c9f56de57a\"",
+        "date": "Wed, 16 Dec 2026 01:31:58 GMT",
+        "content-length": "6152"
+      }
+    }
+  },
+  {
+    "id": "C2-120",
+    "gameId": "PK_20_023150_00",
+    "en": {
+      "file": "faces/120.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/120.jpg",
+      "retrievedAt": "2026-12-16T01:31:09.673Z",
+      "status": 200,
+      "bytes": 77623,
+      "sha256": "8f30cd04cfa0d52152538180ad114c0f489bcd3114e6e9e6d4dc0646adc7b255",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:33 GMT",
+        "etag": "\"6b21e239-12f37\"",
+        "date": "Wed, 16 Dec 2026 01:31:09 GMT",
+        "content-length": "77623"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_20_023150_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_20_023150_00.webp",
+      "retrievedAt": "2026-12-16T01:31:58.366Z",
+      "status": 200,
+      "bytes": 7508,
+      "sha256": "e7953e59c946948b76c9318521b1dc6dae4ebbd3c64a8841208262545a007088",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"e764cb803e1cb0d32d877301a092a9951cd14b70b21be4e92a5e5a97a0c211b8\"",
+        "date": "Wed, 16 Dec 2026 01:31:58 GMT",
+        "content-length": "7508"
+      }
+    }
+  },
+  {
+    "id": "C2-121",
+    "gameId": "PK_20_023250_00",
+    "en": {
+      "file": "faces/121.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/121.jpg",
+      "retrievedAt": "2026-12-16T01:31:09.852Z",
+      "status": 200,
+      "bytes": 84067,
+      "sha256": "19c172c29023362562e28feb828713a1265463832c13659cf1c660795a13a67f",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:33 GMT",
+        "etag": "\"6b21e239-14863\"",
+        "date": "Wed, 16 Dec 2026 01:31:09 GMT",
+        "content-length": "84067"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_20_023250_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_20_023250_00.webp",
+      "retrievedAt": "2026-12-16T01:31:58.671Z",
+      "status": 200,
+      "bytes": 6826,
+      "sha256": "f9f318ec8a9a2062171799cd169ad1ce9284e52cfbcf69ddbae30877f1398d62",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"557bebc7e4f44b7ee8cae0b22a565c6a671aa239e3cc722571ba7004b91a4f34\"",
+        "date": "Wed, 16 Dec 2026 01:31:58 GMT",
+        "content-length": "6826"
+      }
+    }
+  },
+  {
+    "id": "C2-122",
+    "gameId": "PK_20_023290_00",
+    "en": {
+      "file": "faces/122.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/122.jpg",
+      "retrievedAt": "2026-12-16T01:31:09.856Z",
+      "status": 200,
+      "bytes": 79674,
+      "sha256": "f1e01eed5f6da63c4feb32f869de3a3b4afd6060627ce2d576fc2c8a3956c821",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:34 GMT",
+        "etag": "\"6b21e23a-1373a\"",
+        "date": "Wed, 16 Dec 2026 01:31:09 GMT",
+        "content-length": "79674"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_20_023290_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_20_023290_00.webp",
+      "retrievedAt": "2026-12-16T01:31:58.858Z",
+      "status": 200,
+      "bytes": 6516,
+      "sha256": "54885db888631130f9af9dd9dd5233c7ec1a86164578c531b99f9659c0f47295",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"a20a6ccc8fed2c6c385e63429dcd5009b8c5fe41ef5201d3a81a871abe680966\"",
+        "date": "Wed, 16 Dec 2026 01:31:58 GMT",
+        "content-length": "6516"
+      }
+    }
+  },
+  {
+    "id": "C2-123",
+    "gameId": "PK_20_023400_00",
+    "en": {
+      "file": "faces/123.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/123.jpg",
+      "retrievedAt": "2026-12-16T01:31:09.923Z",
+      "status": 200,
+      "bytes": 73008,
+      "sha256": "cb6a4dd3a1c41d955aad6e6dcea000afb1a06f5e319d524179af5c518f28cf2c",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:34 GMT",
+        "etag": "\"6b21e23a-11d30\"",
+        "date": "Wed, 16 Dec 2026 01:31:09 GMT",
+        "content-length": "73008"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_20_023400_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_20_023400_00.webp",
+      "retrievedAt": "2026-12-16T01:31:59.426Z",
+      "status": 200,
+      "bytes": 5936,
+      "sha256": "7e9121a078556fa265936ba267fc9c69f7577a0182702477752ca4f976e9f19c",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"d549c1172ef98a2333a9c8d664476578372990f11aa5034d0cb2375a04e1ecbe\"",
+        "date": "Wed, 16 Dec 2026 01:31:59 GMT",
+        "content-length": "5936"
+      }
+    }
+  },
+  {
+    "id": "C2-124",
+    "gameId": "PK_20_023410_00",
+    "en": {
+      "file": "faces/124.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/124.jpg",
+      "retrievedAt": "2026-12-16T01:31:10.119Z",
+      "status": 200,
+      "bytes": 72284,
+      "sha256": "9804c673155f35bc93e9920c1e30010bbe1f5501d87dc3c05437211a3c69ac57",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:34 GMT",
+        "etag": "\"6b21e23a-11a5c\"",
+        "date": "Wed, 16 Dec 2026 01:31:10 GMT",
+        "content-length": "72284"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_20_023410_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_20_023410_00.webp",
+      "retrievedAt": "2026-12-16T01:31:59.443Z",
+      "status": 200,
+      "bytes": 6280,
+      "sha256": "fb13c0bcc6db6cd5f7fd9a909113087e600e7d5a55c693ad30f6e770613082ec",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"17e2c19c82f53235fa0390b3a89250643beb0a4988a6f9985c61e7c96b585b64\"",
+        "date": "Wed, 16 Dec 2026 01:31:59 GMT",
+        "content-length": "6280"
+      }
+    }
+  },
+  {
+    "id": "C2-125",
+    "gameId": "PK_20_023440_00",
+    "en": {
+      "file": "faces/125.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/125.jpg",
+      "retrievedAt": "2026-12-16T01:31:10.154Z",
+      "status": 200,
+      "bytes": 69350,
+      "sha256": "eb8a3be125a509387f23674de72db87c2fba512b04532426ed1a170e4a151a69",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:34 GMT",
+        "etag": "\"6b21e23a-10ee6\"",
+        "date": "Wed, 16 Dec 2026 01:31:10 GMT",
+        "content-length": "69350"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_20_023440_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_20_023440_00.webp",
+      "retrievedAt": "2026-12-16T01:31:59.786Z",
+      "status": 200,
+      "bytes": 5942,
+      "sha256": "7e4d3a6b6bde2405cf970f6325d2601599017c53785b31a06fbaa40d8a7459ad",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"14e0ca4965ae85fea9e25ea703e4661ceaa8a90471c943fa931c4b4c41fc658e\"",
+        "date": "Wed, 16 Dec 2026 01:31:59 GMT",
+        "content-length": "5942"
+      }
+    }
+  },
+  {
+    "id": "C2-126",
+    "gameId": "PK_20_023490_00",
+    "en": {
+      "file": "faces/126.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/126.jpg",
+      "retrievedAt": "2026-12-16T01:31:10.153Z",
+      "status": 200,
+      "bytes": 75274,
+      "sha256": "cf660d09ba4a8d7d45ac67d28ce4e1c0cb375423b229c645b2f8d18df6fe7b63",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:34 GMT",
+        "etag": "\"6b21e23a-1260a\"",
+        "date": "Wed, 16 Dec 2026 01:31:10 GMT",
+        "content-length": "75274"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_20_023490_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_20_023490_00.webp",
+      "retrievedAt": "2026-12-16T01:31:59.936Z",
+      "status": 200,
+      "bytes": 6734,
+      "sha256": "720b4378fee18d2d5ad3274535cfa73fb4c7df223ca14af5bc9a1a7e013e208a",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"272fe01aabe79606593ff7c62c28496dc18bdd28ac557633f3741258be93077e\"",
+        "date": "Wed, 16 Dec 2026 01:32:00 GMT",
+        "content-length": "6734"
+      }
+    }
+  },
+  {
+    "id": "C2-127",
+    "gameId": "PK_20_021820_02",
+    "en": {
+      "file": "faces/127.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/127.jpg",
+      "retrievedAt": "2026-12-16T01:31:10.211Z",
+      "status": 200,
+      "bytes": 96379,
+      "sha256": "18d94282fc7905b9c8dc7e9139c4589cc23d02d5b913842e814977c4e70e1a6a",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:35 GMT",
+        "etag": "\"6b21e23b-1787b\"",
+        "date": "Wed, 16 Dec 2026 01:31:10 GMT",
+        "content-length": "96379"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_20_021820_02.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_20_021820_02.webp",
+      "retrievedAt": "2026-12-16T01:31:57.909Z",
+      "status": 200,
+      "bytes": 9634,
+      "sha256": "51dc21bef77978db7832d37d2d2f4ca7598d946b1785dd8a24a2bd55e2920a29",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"ebaea2ea6ce54c73a7f42bb00baf6623e347bd19906a1b0b1f68e98bde682b0a\"",
+        "date": "Wed, 16 Dec 2026 01:31:57 GMT",
+        "content-length": "9634"
+      }
+    }
+  },
+  {
+    "id": "C2-128",
+    "gameId": "PK_20_019980_02",
+    "en": {
+      "file": "faces/128.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/128.jpg",
+      "retrievedAt": "2026-12-16T01:31:10.429Z",
+      "status": 200,
+      "bytes": 81292,
+      "sha256": "c054fd17921d3a782776fdd4c4f3bc02734fa56a1dcaeb4d76ce79c5ae76c107",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:35 GMT",
+        "etag": "\"6b21e23b-13d8c\"",
+        "date": "Wed, 16 Dec 2026 01:31:10 GMT",
+        "content-length": "81292"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_20_019980_02.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_20_019980_02.webp",
+      "retrievedAt": "2026-12-16T01:31:57.517Z",
+      "status": 200,
+      "bytes": 7644,
+      "sha256": "463fd317ccc78a456bc027cc3e5865fb58177db7968e6f729b40b36b2fe4d008",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"53bee9cfec515b11c128cc9ced96ca6ccd4772471a9df7af35bc7d5eb09efbf4\"",
+        "date": "Wed, 16 Dec 2026 01:31:57 GMT",
+        "content-length": "7644"
+      }
+    }
+  },
+  {
+    "id": "C2-129",
+    "gameId": "PK_20_020160_02",
+    "en": {
+      "file": "faces/129.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/129.jpg",
+      "retrievedAt": "2026-12-16T01:31:10.635Z",
+      "status": 200,
+      "bytes": 84552,
+      "sha256": "f0e90d38edf542497de39d35d8c52ccf9aadfd6828fc500f243654b0592717d3",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:35 GMT",
+        "etag": "\"6b21e23b-14a48\"",
+        "date": "Wed, 16 Dec 2026 01:31:10 GMT",
+        "content-length": "84552"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_20_020160_02.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_20_020160_02.webp",
+      "retrievedAt": "2026-12-16T01:31:57.882Z",
+      "status": 200,
+      "bytes": 8128,
+      "sha256": "917c9428ddd70408ebe057431012c59486d97eacb8bc73195c2c4b384940db99",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"faad0a40b1b9a18212d3fa0fe6eda21de9bc6ca708b47defe6b9672845ee660a\"",
+        "date": "Wed, 16 Dec 2026 01:31:57 GMT",
+        "content-length": "8128"
+      }
+    }
+  },
+  {
+    "id": "C2-130",
+    "gameId": "PK_20_023420_02",
+    "en": {
+      "file": "faces/130.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/130.jpg",
+      "retrievedAt": "2026-12-16T01:31:10.451Z",
+      "status": 200,
+      "bytes": 106146,
+      "sha256": "ee17adc7c141038bdf589d6fb32be796b32f30ee5806ceee8f97b0828180e797",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:36 GMT",
+        "etag": "\"6b21e23c-19ea2\"",
+        "date": "Wed, 16 Dec 2026 01:31:10 GMT",
+        "content-length": "106146"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_20_023420_02.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_20_023420_02.webp",
+      "retrievedAt": "2026-12-16T01:31:59.921Z",
+      "status": 200,
+      "bytes": 11274,
+      "sha256": "27bc478266ffd2f4e3afb528fcf3e204733a4e000393845bcef6e53d231e86ef",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"d25d8aee24df9f2bed014bc258199a9d3c3c044a3be552acb098c741ef2533a3\"",
+        "date": "Wed, 16 Dec 2026 01:31:59 GMT",
+        "content-length": "11274"
+      }
+    }
+  },
+  {
+    "id": "C2-131",
+    "gameId": "PK_20_023310_02",
+    "en": {
+      "file": "faces/131.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/131.jpg",
+      "retrievedAt": "2026-12-16T01:31:10.507Z",
+      "status": 200,
+      "bytes": 97129,
+      "sha256": "c7c11f060509cf4f917e4dae311bb662897e969c76f940ef7ed70992e686fcb0",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:36 GMT",
+        "etag": "\"6b21e23c-17b69\"",
+        "date": "Wed, 16 Dec 2026 01:31:10 GMT",
+        "content-length": "97129"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_20_023310_02.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_20_023310_02.webp",
+      "retrievedAt": "2026-12-16T01:31:59.189Z",
+      "status": 200,
+      "bytes": 9706,
+      "sha256": "f9a2e0b1b1cae2d9f7af48a1f664331cd5e22bcc091bc2f39c20912d474a937b",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"3360d74634bc038d59477f0e599dfbd7740bd3d8353d9ff5f51baf9d1f0827a4\"",
+        "date": "Wed, 16 Dec 2026 01:31:59 GMT",
+        "content-length": "9706"
+      }
+    }
+  },
+  {
+    "id": "C2-132",
+    "gameId": "PK_20_023770_00",
+    "en": {
+      "file": "pilot/132.jpg",
+      "format": "jpeg",
+      "width": 367,
+      "height": 512,
+      "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/132.jpg",
+      "retrievedAt": "2026-12-16T01:22:56.122Z",
+      "status": 200,
+      "bytes": 96741,
+      "sha256": "812a34c9cd8bc58e556110af0fb20ea276ded8979675df01d1b81b450bb93a6f",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 16 Dec 2026 00:58:36 GMT",
+        "etag": "\"6b21e23c-179e5\"",
+        "date": "Wed, 16 Dec 2026 01:22:56 GMT",
+        "content-length": "96741"
+      }
+    },
+    "zh-tw": {
+      "file": "zh/PK_20_023770_00.webp",
+      "format": "webp",
+      "width": 367,
+      "height": 512,
+      "url": "https://raw.githubusercontent.com/mianfeipiao123/PTCG-Pocket-cards/e4e929c9275336dbb625ef72c9e71f6ae0d310f6/C2_web/PK_20_023770_00.webp",
+      "retrievedAt": "2026-12-16T01:32:00.364Z",
+      "status": 200,
+      "bytes": 9928,
+      "sha256": "688cf177faa9371812332b1aa452abe7d618bb486bc3b850f1e908d8f8bab387",
+      "headers": {
+        "content-type": "image/webp",
+        "etag": "W/\"f5a7ec7c965b47e47037278859a16f1f69d2d1a63b0c118b38389d14b6a4cfef\"",
+        "date": "Wed, 16 Dec 2026 01:32:00 GMT",
+        "content-length": "9928"
+      }
+    }
+  }
+]

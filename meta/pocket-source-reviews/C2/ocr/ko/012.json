@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-012",
+  "locale": "ko",
+  "sourceImageSha256": "c2118b8cdf304de1b05ebcc318dd56244a6b4b000bd693685d0b41c03eb3db73",
+  "sourceImageBytes": 56410,
+  "chosen": {
+    "name": "푸호꼬",
+    "description": "흥분하기 쉬운 성격이다. 체온도 과하게 오르기 때문에 귀로 열을 내보내 냉정을 유지한다.",
+    "attacks": [
+      {
+        "name": "할퀴기"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "푸호꼬",
+        "illustrator": "kirisAki",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "할퀴기",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "충분하기 쉬운 성격이다. 체온도 과하게 오르기 때문에 귀로 열을 내보내 냉정을 유지한다.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "할퀴기",
+        "flavor": "흥분하기 쉬운 성격이다. 체온도 과하게 오르기 때문에 귀로 열을 내보내 냉정을 유지한다."
+      }
+    }
+  ]
+}

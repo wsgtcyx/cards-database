@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-034",
+  "locale": "fr",
+  "sourceImageSha256": "32be542b1d515eb1c9e6b2bbe1cfcc8b68af0599a543464bf66d172ad1daaae2",
+  "sourceImageBytes": 45856,
+  "chosen": {
+    "name": "Anchwatt",
+    "description": "Tout seuls, ils ne dégagent pas beaucoup d’électricité, mais un banc d’Anchwatt produit la même puissance qu’un éclair.",
+    "attacks": [
+      {
+        "name": "Cage Éclair",
+        "effect": "Lancez une pièce. Si c'est face, le Pokémon Actif de votre adversaire est maintenant Paralysé."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Anchwatt",
+        "illustrator": "sui",
+        "hp": 40,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Cage Éclair",
+            "damage": "10",
+            "effect": "Lancez une pièce. Si c'est face, le Pokémon Actif de votre adversaire est maintenant Paralysé."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Tout seuls, ils ne dégagent pas beaucoup d'électricité, mais un banc d'Anchwatt produit la même puissance qu'un éclair.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Cage Éclair",
+        "effect0": "Lancez une pièce. Si c'est face, le Pokémon Actif de votre adversaire est maintenant Paralysé.",
+        "flavor": "Tout seuls, ils ne dégagent pas beaucoup d'électricité, mais un banc d'Anchwatt produit la même puissance qu'un éclair."
+      }
+    }
+  ]
+}

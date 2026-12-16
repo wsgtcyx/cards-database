@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-108",
+  "locale": "fr",
+  "sourceImageSha256": "f3d4c74fdf92d272508cfd24f53b82dd288258af5209f5190a1b1a98eb67ac9a",
+  "sourceImageBytes": 69666,
+  "chosen": {
+    "name": "Explorateur Novice",
+    "effect": "Pendant le prochain tour de votre adversaire, tous vos Pokémon de base subissent - 20 dégâts provenant des attaques des Pokémon de votre adversaire."
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Explorateur Novice",
+        "illustrator": "Yuu Nishida",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "Pendant le prochain tour de votre adversaire, tous vos Pokémon de base subissent − 20 dégâts provenant des attaques des Pokémon de votre adversaire.",
+        "flavor": null,
+        "uncertain": [],
+        "type": "Supporter"
+      }
+    }
+  ]
+}

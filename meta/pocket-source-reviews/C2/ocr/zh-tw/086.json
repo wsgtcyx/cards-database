@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-086",
+  "locale": "zh-tw",
+  "sourceImageSha256": "2b1b195885d5c543a586b157a8f87d93c7902d523ca1a6e6007ac7947b2544f1",
+  "sourceImageBytes": 39010,
+  "chosen": {
+    "name": "越橘",
+    "effect": "擲1次硬幣若為正面，則在這個回合，自己的「酷豹」「劈斬司令」使用的招式，對對手的戰鬥寶可夢造成的傷害+100點。"
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "越橘",
+        "illustrator": "hnao",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "攞1次硬幣若為正面，則在這個回合，自己的「酷豹」「勁斬司令」使用的招式，對對手的戰鬥寶可夢造成的傷害+100點。",
+        "flavor": null,
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "trainerEffect": "擲1次硬幣若為正面，則在這個回合，自己的「陸鯊」「劈斬司令」使用的招式，對對手的戰鬥寶可夢造成的傷害＋100點。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-054",
+  "locale": "ko",
+  "sourceImageSha256": "73eaa41c9cec9d7b52d558a812b1fbe0565c4fb3023103c60938b8bab5f14e1c",
+  "sourceImageBytes": 61816,
+  "chosen": {
+    "name": "메깅",
+    "evolveFrom": "미꾸리",
+    "description": "영역 의식이 매우 강하여 외부의 적이 다가오면 격렬하게 지면을 울리며 덤벼든다.",
+    "attacks": [
+      {
+        "name": "되갚기",
+        "effect": "이 포켓몬이 데미지를 받고 있다면 60데미지를 추가한다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "메깅",
+        "illustrator": "kawayoo",
+        "hp": 120,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "뒤깍기",
+            "damage": "40+",
+            "effect": "이 포켓몬이 데미지를 받고 있다면 60데미지를 추가한다."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "잉여 의식이 매우 강하여 외부의 적이 다가오면 재빨리 지면을 올리며 덤벼든다.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "되갚기",
+        "effect0": "이 포켓몬이 데미지를 받고 있다면 60데미지를 추가한다.",
+        "flavor": "영역 의식이 매우 강하여 외부의 적이 다가오면 격렬하게 지면을 흔리며 덤빈다."
+      }
+    }
+  ]
+}

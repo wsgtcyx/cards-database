@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-128",
+  "locale": "ko",
+  "sourceImageSha256": "65ce704525901410ae3219b981a1f0a7112e291c1363b0b3c4edaa5ed33832ee",
+  "sourceImageBytes": 55944,
+  "chosen": {
+    "name": "고래왕 ex",
+    "evolveFrom": "고래왕자",
+    "attacks": [
+      {
+        "name": "미라클첨벙",
+        "effect": "이 포켓몬의 특수 상태를 모두 회복."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "고래왕 ex",
+        "illustrator": "PLANETA CG Works",
+        "hp": 250,
+        "evolvesFrom": "고래왕자의 진화",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "미라클점병",
+            "damage": "100",
+            "effect": "이 포켓몬의 특수 상태는 모두 회복."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [
+          "ability",
+          "attack name"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "미라클청병",
+        "effect0": "이 포켓몬의 특수 상태를 모두 회복."
+      }
+    }
+  ]
+}

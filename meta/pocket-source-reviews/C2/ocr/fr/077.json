@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-077",
+  "locale": "fr",
+  "sourceImageSha256": "c19564ad8236930fda174ca8679b31658e75cd88da013a0c036272f3991788f8",
+  "sourceImageBytes": 58570,
+  "chosen": {
+    "name": "Roucoups",
+    "evolveFrom": "Roucool",
+    "description": "Grâce à ses griffes très puissantes, il est capable de transporter des Noeunoeuf vers un nid éloigné de plus de 100 km.",
+    "attacks": [
+      {
+        "name": "Picore Insectes",
+        "effect": "Si le Pokémon Actif de votre adversaire est un Pokémon {G}, cette attaque inflige 40 dégâts supplémentaires."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Roucoups",
+        "illustrator": "Koniya",
+        "hp": 80,
+        "evolvesFrom": "Roucoups",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Picore Insectes",
+            "damage": "30+",
+            "effect": "Si le Pokémon Actif de votre adversaire est un Pokémon [Darkness], cette attaque inflige 40 dégâts supplémentaires."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Grâce à ses griffes très puissantes, il est capable de transporter des Noeunoeuf vers un nid éloigné de plus de 100 km.",
+        "uncertain": [
+          "evolvesFrom"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Picore Insectes",
+        "effect0": "Si le Pokémon Actif de votre adversaire est un Pokémon ◇, cette attaque inflige 40 dégâts supplémentaires.",
+        "flavor": "Grâce à ses griffes très puissantes, il est capable de transporter des Nœunœuf vers un nid éloigné de plus de 100 km."
+      }
+    }
+  ]
+}

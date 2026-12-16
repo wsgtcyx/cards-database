@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-035",
+  "locale": "ja",
+  "sourceImageSha256": "e45b28dc19e5f0b2519fea1cf919849e5cbe815ac7bddc2231078e40ff40836a",
+  "sourceImageBytes": 46636,
+  "chosen": {
+    "name": "シビビール",
+    "evolveFrom": "シビシラス",
+    "description": "丸い 模様が 発電 器官。相手に 巻きついてから 模様を押しつけて 電気を 流すのだ。",
+    "attacks": [
+      {
+        "name": "バチバチ"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "シビビール",
+        "illustrator": "Uta",
+        "hp": 80,
+        "evolvesFrom": "シビシラス",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "バチバチ",
+            "damage": "30",
+            "effect": "弱点 [闘] +20 にげる [無] 丸い 模様が 発電 器官。相手に 巻きついてから 模様を 押しつけて 電気を 流すのだ。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "丸い 模様が 発電 器官。相手に 巻きついてから 模様を 押しつけて 電気を 流すのだ。",
+        "uncertain": [
+          "effect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "バチバチ",
+        "flavor": "丸い 機様が 発電 器官。 相手に 巻きついてから 機様を 押しつけて 電気を 流すのだ。"
+      }
+    }
+  ]
+}

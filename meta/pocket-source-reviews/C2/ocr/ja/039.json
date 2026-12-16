@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-039",
+  "locale": "ja",
+  "sourceImageSha256": "bd601f1d1d87330930fa1f77247431776dea3dd4b27fbb54356cc99a223f8dff",
+  "sourceImageBytes": 60962,
+  "chosen": {
+    "name": "トゲピー",
+    "description": "殻の中に 幸せが たくさん つまっているらしく 優しくされると 幸運を 分け与える という。",
+    "attacks": [
+      {
+        "name": "ようせいのかぜ"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "トゲピー",
+        "illustrator": "Natsumi Yoshida",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "ようせいのかぜ",
+            "damage": "10",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "殻の中に　幸せが　たくさん\nつまっているらしく　優しくされると\n幸運を　分け与える　という。",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "ようせいのかぜ",
+        "flavor": "殻の中に 幸せが たくさん つまっているらしく 優しくされると 幸運を 分け与える という。"
+      }
+    }
+  ]
+}

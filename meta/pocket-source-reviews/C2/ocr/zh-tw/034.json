@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-034",
+  "locale": "zh-tw",
+  "sourceImageSha256": "3fca9c9ee9cfeec522cd587eec64cb8497538e4f6558d6e72ebf0a411ae8c5fe",
+  "sourceImageBytes": 41998,
+  "chosen": {
+    "name": "麻麻小魚",
+    "description": "１隻的電力雖小，但只要多隻麻麻小魚聚集在一起，威力便可媲美雷電。",
+    "attacks": [
+      {
+        "name": "電磁波",
+        "effect": "擲1次硬幣若為正面，則將對手的戰鬥寶可夢麻痺。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "麻麻小魚",
+        "illustrator": "sui",
+        "hp": 40,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "電磁波",
+            "damage": "10",
+            "effect": "擲1次硬幣若為正面，則將對手的戰鬥寶可夢麻痺。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "1隻的電力蓄小，\n但只要多隻麻麻小魚聚集在一起，\n威力便可從整群產生。",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "電磁波",
+        "effect0": "擲1次硬幣若為正面，則將對手的戰鬥寶可夢麻痺。",
+        "flavor": "1隻的電力雖小，但只要多隻麻麻小魚聚集在一起，威力便可媲美雷電。"
+      }
+    }
+  ]
+}

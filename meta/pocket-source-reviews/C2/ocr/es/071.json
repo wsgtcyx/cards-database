@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-071",
+  "locale": "es",
+  "sourceImageSha256": "504f0219c61d454e28b62bf9ffd4e8c0ca133df1add2b06978a49424828c0940",
+  "sourceImageBytes": 68148,
+  "chosen": {
+    "name": "Mawile",
+    "description": "Con su cara inocente hace que el rival se confíe y, al bajar la guardia, le da un mordisco con sus enormes fauces del que no se puede liberar.",
+    "attacks": [
+      {
+        "name": "Ataque Sorpresa",
+        "effect": "Lanza 1 moneda. Si sale cruz, este ataque no hace nada."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Mawile",
+        "illustrator": "sowsow",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Ataque Sorpresa",
+            "damage": "60",
+            "effect": "Lanza 1 moneda. Si sale cruz, este ataque no hace nada."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Con su cara inocente hace que el rival se confíe y, al bajar la guardia, le da un mordisco con sus enormes fauces del que no se puede liberar.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Ataque Sorpresa",
+        "effect0": "Lanza 1 moneda. Si sale cruz, este ataque no hace nada.",
+        "flavor": "Con su cara inocente hace que el rival se confíe y, al bajar la guardia, le da un mordisco con sus enormes fauces del que no se puede liberar."
+      }
+    }
+  ]
+}

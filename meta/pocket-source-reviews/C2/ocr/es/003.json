@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-003",
+  "locale": "es",
+  "sourceImageSha256": "237371b01ebc30ada01c310e00ad0152511b52a2d80dd6a5f1782933be841a57",
+  "sourceImageBytes": 54808,
+  "chosen": {
+    "name": "Bellossom",
+    "evolveFrom": "Gloom",
+    "description": "Se ha vuelto diurno gracias a la influencia de la Piedra Solar. Le gusta bailar en lugares bañados por el sol.",
+    "attacks": [
+      {
+        "name": "Tormenta Floral",
+        "effect": "Este ataque hace 40 puntos de daño a cada uno de los Pokémon de tu rival."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Bellossom",
+        "illustrator": "Kouki Saitou",
+        "hp": 130,
+        "evolvesFrom": "Gloom",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Tormenta Floral",
+            "damage": null,
+            "effect": "Este ataque hace 40 puntos de daño a cada uno de los Pokémon de tu rival."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Se ha vuelto diurno gracias a la influencia de la Piedra Solar. Le gusta bailar en lugares bañados por el sol.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Tormenta Floral",
+        "effect0": "Este ataque hace 40 puntos de daño a cada uno de los Pokémon de tu rival.",
+        "flavor": "Se ha vuelto diurno gracias a la influencia de la Piedra Solar. Le gusta bailar en lugares bañados por el sol."
+      }
+    }
+  ]
+}

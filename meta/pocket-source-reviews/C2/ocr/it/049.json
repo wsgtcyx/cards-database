@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-049",
+  "locale": "it",
+  "sourceImageSha256": "7c623bb4be07b710d3c367093e62e01cb96717c6c1e25673eb770210e2bda833",
+  "sourceImageBytes": 64596,
+  "chosen": {
+    "name": "Polteageist",
+    "evolveFrom": "Sinistea",
+    "description": "Il suo corpo, costituito di tè, ha un sapore peculiare ma piacevole. Tuttavia, berne troppo può essere fatale.",
+    "attacks": [
+      {
+        "name": "Poltergeist",
+        "effect": "Guarda le carte in mano al tuo avversario. Questo attacco infligge 40 danni per ogni carta Allenatore presente tra quelle carte."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Polteageist",
+        "illustrator": "M. Apios",
+        "hp": 80,
+        "evolvesFrom": "Si evolve da Sinistea",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Poltergeist",
+            "damage": "40×",
+            "effect": "Guarda le carte in mano al tuo avversario. Questo attacco infligge 40 danni per ogni carta Allenatore presente tra quelle carte."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Il suo corpo, costituito di tè, ha un sapore peculiare ma piacevole. Tuttavia, berne troppo può essere fatale.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Poltergeist",
+        "effect0": "Guarda le carte in mano al tuo avversario. Questo attacco infligge 40 danni per ogni carta Allenatore presente tra quelle carte.",
+        "flavor": "Il suo corpo, costituito di tè, ha un sapore peculiare ma piacevole. Tuttavia, berne troppo può essere fatale."
+      }
+    }
+  ]
+}

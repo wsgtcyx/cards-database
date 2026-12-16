@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-089",
+  "locale": "es",
+  "sourceImageSha256": "3074864f43d040fc376cb431a187cf2bf3f651d63ed57ac3b561825c97cdc13e",
+  "sourceImageBytes": 88580,
+  "chosen": {
+    "name": "Bellossom",
+    "evolveFrom": "Gloom",
+    "description": "Se ha vuelto diurno gracias a la influencia de la Piedra Solar. Le gusta bailar en lugares bañados por el sol.",
+    "attacks": [
+      {
+        "name": "Tormenta Floral",
+        "effect": "Este ataque hace 40 puntos de daño a cada uno de los Pokémon de tu rival."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Bellossom",
+        "illustrator": "Atsushi Furusawa",
+        "hp": 130,
+        "evolvesFrom": "Gloom",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Tormenta Floral",
+            "damage": null,
+            "effect": "Este ataque hace 40 puntos de daño a cada uno de los Pokémon de tu rival."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Si lo sientes feliz, gracias a la influencia de la fotosíntesis, las hojas suben y bajan alegremente al bailar con la brisa.",
+        "uncertain": [
+          "illustrator",
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

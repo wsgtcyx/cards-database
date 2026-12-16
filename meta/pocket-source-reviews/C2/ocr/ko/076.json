@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-076",
+  "locale": "ko",
+  "sourceImageSha256": "ddeb3824dc32700c74f40d4871f24d236dcc1c46f51eb3a1adeb11d353ef4907",
+  "sourceImageBytes": 53248,
+  "chosen": {
+    "name": "구구",
+    "description": "숲이나 수풀에 많이 분포해 있다. 땅에서도 격렬한 날갯짓으로 모래를 뿌리기도 한다.",
+    "attacks": [
+      {
+        "name": "전광석화",
+        "effect": "동전을 1번 던져서 앞면이 나오면 20데미지를 추가한다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "구구",
+        "illustrator": "Suwiyoshi Kizuki",
+        "hp": 50,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "전광석화",
+            "damage": "10+",
+            "effect": "동전을 1번 던져서 앞면이 나오면 20데미지를 추가한다."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "숲이나 수풀에 많이 분포해 있다. 땅에서도 격렬한 날갯짓으로 모래를 뿌리기도 한다.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "전광석화",
+        "effect0": "동전을 1번 던져서 앞면이 나오면 20데미지를 추가한다.",
+        "flavor": "숲이나 수풀에 많이 분포해 있다. 땅에서도 격렬한 날갯짓으로 모래를 뿌리기도 한다."
+      }
+    }
+  ]
+}

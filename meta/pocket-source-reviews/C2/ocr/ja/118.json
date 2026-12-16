@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-118",
+  "locale": "ja",
+  "sourceImageSha256": "647685906cc02ede3442325be0699aa1de7239de13a25a882ef81099a0af185d",
+  "sourceImageBytes": 57750,
+  "chosen": {
+    "name": "モルフォン",
+    "evolveFrom": "コンパン",
+    "description": "翅に りんぷんが ついていてヒラヒラと 羽ばたくたびに猛毒の粉を ばらまく。",
+    "attacks": [
+      {
+        "name": "はばたく"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "しみるりんぷん",
+        "effect": "自分の番に1回使える。ダメージを受けている相手のポケモン全員に10ダメージ。"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "モルフォン",
+        "illustrator": "Souichirou Gunjima",
+        "hp": 80,
+        "evolvesFrom": "コンパン",
+        "ability": {
+          "name": "しみるりんぷん",
+          "effect": "自分の番に1回使える。ダメージを受けている相手のポケモン全員に10ダメージ。"
+        },
+        "attacks": [
+          {
+            "name": "はばたく",
+            "damage": "50",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "姐に　りんぷんが　ついていて\nヒラヒラと　羽ばたくたびに\n基準の粉を　ばらまく。",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

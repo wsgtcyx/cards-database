@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-079",
+  "locale": "es",
+  "sourceImageSha256": "23fddc648f41c5466331c07567a52f6d411182a1cdbf14e5c4c122501831a215",
+  "sourceImageBytes": 72650,
+  "chosen": {
+    "name": "Lugia ex",
+    "attacks": [
+      {
+        "name": "Viento Helado"
+      },
+      {
+        "name": "Tormenta del Guardián",
+        "effect": "Descarta todas las Energías de este Pokémon."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Lugia ex",
+        "illustrator": "foriyufu",
+        "hp": 150,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Viento Helado",
+            "damage": "50",
+            "effect": null
+          },
+          {
+            "name": "Tormenta del Guardián",
+            "damage": "200",
+            "effect": "Descarta todas las Energías de este Pokémon."
+          }
+        ],
+        "trainerEffect": "Regla EX Cuando tu Pokémon ex queda Fuera de Combate, tu rival consigue 2 puntos.",
+        "flavor": null,
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Viento Helado",
+        "attack1": "Tormenta del Guardián",
+        "effect1": "Descarta todas las Energías de este Pokémon."
+      }
+    }
+  ]
+}

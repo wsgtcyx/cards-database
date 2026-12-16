@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-042",
+  "locale": "ko",
+  "sourceImageSha256": "6b4754c4db7e40e92c0be5b18029e5eef319ea79fb820d00dc3fe4aae231037a",
+  "sourceImageBytes": 52718,
+  "chosen": {
+    "name": "네이티",
+    "description": "능숙하게 나무줄기를 타고 올라간다. 가지 끝에 새로 자란 나무순을 즐겨 먹는다.",
+    "attacks": [
+      {
+        "name": "삼연속찌르기",
+        "effect": "동전을 3번 던져서 앞면이 나온 수 × 10데미지를 준다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "네이티",
+        "illustrator": "ryoma uratsuka",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "삼연속찌르기",
+            "damage": "10×",
+            "effect": "동전을 3번 던져서 앞면이 나온 수 × 10데미지를 준다."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "농숙하게 나무줄기를 타고 올라간다. 가지 끝에 새로 자란 나무순을 즐겨 먹는다.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "삼연속찌르기",
+        "effect0": "동전을 3번 던져서 앞면이 나온 수 × 10데미지를 준다.",
+        "flavor": "능숙하게 나뭇가지를 타고 올라간다. 가지 끝에 서로 자란 나무순을 즐겨 먹는다."
+      }
+    }
+  ]
+}

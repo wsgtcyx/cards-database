@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-124",
+  "locale": "en",
+  "sourceImageSha256": "9804c673155f35bc93e9920c1e30010bbe1f5501d87dc3c05437211a3c69ac57",
+  "sourceImageBytes": 72284,
+  "chosen": {
+    "name": "Eelektrik",
+    "evolveFrom": "Tynamo",
+    "description": "They coil around foes and shock them with electricity-generating organs that seem simply to be circular patterns.",
+    "attacks": [
+      {
+        "name": "Static Shock"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Eelektrik",
+        "illustrator": "Souichirou Gunjima",
+        "hp": 80,
+        "evolvesFrom": "Tynamo",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Static Shock",
+            "damage": "30",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "They coil around foes and shock them with electricity-generating organs that seem simply to be circular patterns.",
+        "uncertain": []
+      }
+    }
+  ]
+}

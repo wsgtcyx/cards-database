@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-069",
+  "locale": "ko",
+  "sourceImageSha256": "420c50a403d69f8d0561000d23428db9c47f5fff685bf2faed05887fbb62dd0c",
+  "sourceImageBytes": 63474,
+  "chosen": {
+    "name": "가라르 나옹",
+    "description": "전투적인 해양 민족과 지내는 동안 단련되어 몸 여기저기가 강철로 변하였다.",
+    "attacks": [
+      {
+        "name": "메탈클로"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "가라르 나옹",
+        "illustrator": "kirisAki",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "메탈클로",
+            "damage": "20",
+            "effect": "[Fire] +20"
+          },
+          {
+            "name": "후퇴",
+            "damage": null,
+            "effect": "[Colorless][Colorless]"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "전국도감No. 0052 요괴고양이포켓몬 키: 0.4m 몸무게: 7.5kg\n전투적인 해양 민족과 지내는 동안 단련되어 몸 여기저기가 강철로 변해갔다.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "메탈클로",
+        "flavor": "전투적인 해양 민족과 지내는 동안 단련되어 몸 여기저기가 강철로 변하였다."
+      }
+    }
+  ]
+}

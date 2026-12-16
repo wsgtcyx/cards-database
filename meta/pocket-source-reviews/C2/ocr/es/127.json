@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-127",
+  "locale": "es",
+  "sourceImageSha256": "b2426f36f5a7739147918e14c8b86c87744639054424f5a05589bc8b0bc9ff50",
+  "sourceImageBytes": 70066,
+  "chosen": {
+    "name": "Exeggutor de Alola ex",
+    "evolveFrom": "Exeggcute",
+    "attacks": [
+      {
+        "name": "Martilleo Cuellilargo",
+        "effect": "Se elige a un Pokémon en Banca aleatorio de tu rival. Este ataque también le hace 50 puntos de daño."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Exeggutor de Alola ex",
+        "illustrator": "PLANETA CG Works",
+        "hp": 180,
+        "evolvesFrom": "Exeggutor",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Martilleo Cuellilargo",
+            "damage": "100",
+            "effect": "Se elige a un Pokémon en Banca aleatorio de tu rival. Este ataque también le hace 50 puntos de daño."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Martilleo Cuellilargo",
+        "effect0": "Se elige a un Pokémon en Banca aleatorio de tu rival. Este ataque también le hace 50 puntos de daño."
+      }
+    }
+  ]
+}

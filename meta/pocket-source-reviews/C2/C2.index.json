@@ -1,0 +1,1844 @@
+[
+  {
+    "set": "C2",
+    "number": 1,
+    "id": "C2-001",
+    "name": "Oddish",
+    "rarity": "C",
+    "code": "d1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023090_00",
+    "ko": "뚜벅쵸"
+  },
+  {
+    "set": "C2",
+    "number": 2,
+    "id": "C2-002",
+    "name": "Gloom",
+    "rarity": "C",
+    "code": "d1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023100_00",
+    "ko": "냄새꼬"
+  },
+  {
+    "set": "C2",
+    "number": 3,
+    "id": "C2-003",
+    "name": "Bellossom",
+    "rarity": "R",
+    "code": "d3",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023110_00",
+    "ko": "아르코"
+  },
+  {
+    "set": "C2",
+    "number": 4,
+    "id": "C2-004",
+    "name": "Venonat",
+    "rarity": "C",
+    "code": "d1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023120_00",
+    "ko": "콘팡"
+  },
+  {
+    "set": "C2",
+    "number": 5,
+    "id": "C2-005",
+    "name": "Venomoth",
+    "rarity": "R",
+    "code": "d3",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023000_00",
+    "ko": "도나리"
+  },
+  {
+    "set": "C2",
+    "number": 6,
+    "id": "C2-006",
+    "name": "Shuckle",
+    "rarity": "C",
+    "code": "d1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023130_00",
+    "ko": "단단지"
+  },
+  {
+    "set": "C2",
+    "number": 7,
+    "id": "C2-007",
+    "name": "Wimpod",
+    "rarity": "C",
+    "code": "d1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023140_00",
+    "ko": "꼬시레"
+  },
+  {
+    "set": "C2",
+    "number": 8,
+    "id": "C2-008",
+    "name": "Golisopod",
+    "rarity": "U",
+    "code": "d2",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023150_00",
+    "ko": "갑주무사"
+  },
+  {
+    "set": "C2",
+    "number": 9,
+    "id": "C2-009",
+    "name": "Dhelmise",
+    "rarity": "U",
+    "code": "d2",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023160_00",
+    "ko": "타타륜"
+  },
+  {
+    "set": "C2",
+    "number": 10,
+    "id": "C2-010",
+    "name": "Larvesta",
+    "rarity": "C",
+    "code": "d1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023170_00",
+    "ko": "활화르바"
+  },
+  {
+    "set": "C2",
+    "number": 11,
+    "id": "C2-011",
+    "name": "Volcarona",
+    "rarity": "U",
+    "code": "d2",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023180_00",
+    "ko": "불카모스"
+  },
+  {
+    "set": "C2",
+    "number": 12,
+    "id": "C2-012",
+    "name": "Fennekin",
+    "rarity": "C",
+    "code": "d1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023060_00",
+    "ko": "푸호꼬"
+  },
+  {
+    "set": "C2",
+    "number": 13,
+    "id": "C2-013",
+    "name": "Braixen",
+    "rarity": "U",
+    "code": "d2",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023190_00",
+    "ko": "테르나"
+  },
+  {
+    "set": "C2",
+    "number": 14,
+    "id": "C2-014",
+    "name": "Mega Delphox ex",
+    "rarity": "RR",
+    "code": "d4",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023200_00",
+    "ko": "메가마폭시 ex"
+  },
+  {
+    "set": "C2",
+    "number": 15,
+    "id": "C2-015",
+    "name": "Sizzlipede",
+    "rarity": "C",
+    "code": "d1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023210_00",
+    "ko": "태우지네"
+  },
+  {
+    "set": "C2",
+    "number": 16,
+    "id": "C2-016",
+    "name": "Centiskorch",
+    "rarity": "C",
+    "code": "d1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023220_00",
+    "ko": "다태우지네"
+  },
+  {
+    "set": "C2",
+    "number": 17,
+    "id": "C2-017",
+    "name": "Horsea",
+    "rarity": "C",
+    "code": "d1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023230_00",
+    "ko": "쏘드라"
+  },
+  {
+    "set": "C2",
+    "number": 18,
+    "id": "C2-018",
+    "name": "Seadra",
+    "rarity": "U",
+    "code": "d2",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023240_00",
+    "ko": "시드라"
+  },
+  {
+    "set": "C2",
+    "number": 19,
+    "id": "C2-019",
+    "name": "Kingdra",
+    "rarity": "R",
+    "code": "d3",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023250_00",
+    "ko": "킹드라"
+  },
+  {
+    "set": "C2",
+    "number": 20,
+    "id": "C2-020",
+    "name": "Staryu",
+    "rarity": "C",
+    "code": "d1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023260_00",
+    "ko": "별가사리"
+  },
+  {
+    "set": "C2",
+    "number": 21,
+    "id": "C2-021",
+    "name": "Mega Starmie ex",
+    "rarity": "RR",
+    "code": "d4",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023270_00",
+    "ko": "메가아쿠스타 ex"
+  },
+  {
+    "set": "C2",
+    "number": 22,
+    "id": "C2-022",
+    "name": "Lapras",
+    "rarity": "U",
+    "code": "d2",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023280_00",
+    "ko": "라프라스"
+  },
+  {
+    "set": "C2",
+    "number": 23,
+    "id": "C2-023",
+    "name": "Wailmer",
+    "rarity": "C",
+    "code": "d1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023290_00",
+    "ko": "고래왕자"
+  },
+  {
+    "set": "C2",
+    "number": 24,
+    "id": "C2-024",
+    "name": "Wailord",
+    "rarity": "U",
+    "code": "d2",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023300_00",
+    "ko": "고래왕"
+  },
+  {
+    "set": "C2",
+    "number": 25,
+    "id": "C2-025",
+    "name": "Piplup ex",
+    "rarity": "RR",
+    "code": "d4",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023310_00",
+    "ko": "팽도리 ex"
+  },
+  {
+    "set": "C2",
+    "number": 26,
+    "id": "C2-026",
+    "name": "Wishiwashi",
+    "rarity": "C",
+    "code": "d1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023320_00",
+    "ko": "약어리"
+  },
+  {
+    "set": "C2",
+    "number": 27,
+    "id": "C2-027",
+    "name": "Mareanie",
+    "rarity": "C",
+    "code": "d1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023330_00",
+    "ko": "시마사리"
+  },
+  {
+    "set": "C2",
+    "number": 28,
+    "id": "C2-028",
+    "name": "Toxapex",
+    "rarity": "C",
+    "code": "d1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023340_00",
+    "ko": "더시마사리"
+  },
+  {
+    "set": "C2",
+    "number": 29,
+    "id": "C2-029",
+    "name": "Pikachu",
+    "rarity": "C",
+    "code": "d1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023350_00",
+    "ko": "피카츄"
+  },
+  {
+    "set": "C2",
+    "number": 30,
+    "id": "C2-030",
+    "name": "Alolan Raichu",
+    "rarity": "R",
+    "code": "d3",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023360_00",
+    "ko": "알로라 라이츄"
+  },
+  {
+    "set": "C2",
+    "number": 31,
+    "id": "C2-031",
+    "name": "Chinchou",
+    "rarity": "C",
+    "code": "d1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023370_00",
+    "ko": "초라기"
+  },
+  {
+    "set": "C2",
+    "number": 32,
+    "id": "C2-032",
+    "name": "Lanturn",
+    "rarity": "U",
+    "code": "d2",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023380_00",
+    "ko": "랜턴"
+  },
+  {
+    "set": "C2",
+    "number": 33,
+    "id": "C2-033",
+    "name": "Rotom",
+    "rarity": "U",
+    "code": "d2",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023390_00",
+    "ko": "로토무"
+  },
+  {
+    "set": "C2",
+    "number": 34,
+    "id": "C2-034",
+    "name": "Tynamo",
+    "rarity": "C",
+    "code": "d1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023400_00",
+    "ko": "저리어"
+  },
+  {
+    "set": "C2",
+    "number": 35,
+    "id": "C2-035",
+    "name": "Eelektrik",
+    "rarity": "U",
+    "code": "d2",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023410_00",
+    "ko": "저리릴"
+  },
+  {
+    "set": "C2",
+    "number": 36,
+    "id": "C2-036",
+    "name": "Mega Eelektross ex",
+    "rarity": "RR",
+    "code": "d4",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023420_00",
+    "ko": "메가저리더프 ex"
+  },
+  {
+    "set": "C2",
+    "number": 37,
+    "id": "C2-037",
+    "name": "Stunfisk",
+    "rarity": "C",
+    "code": "d1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023430_00",
+    "ko": "메더"
+  },
+  {
+    "set": "C2",
+    "number": 38,
+    "id": "C2-038",
+    "name": "Morpeko",
+    "rarity": "C",
+    "code": "d1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023440_00",
+    "ko": "모르페코"
+  },
+  {
+    "set": "C2",
+    "number": 39,
+    "id": "C2-039",
+    "name": "Togepi",
+    "rarity": "C",
+    "code": "d1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_022960_00",
+    "ko": "토게피"
+  },
+  {
+    "set": "C2",
+    "number": 40,
+    "id": "C2-040",
+    "name": "Togetic",
+    "rarity": "C",
+    "code": "d1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023450_00",
+    "ko": "토게틱"
+  },
+  {
+    "set": "C2",
+    "number": 41,
+    "id": "C2-041",
+    "name": "Togekiss",
+    "rarity": "R",
+    "code": "d3",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023460_00",
+    "ko": "토게키스"
+  },
+  {
+    "set": "C2",
+    "number": 42,
+    "id": "C2-042",
+    "name": "Natu",
+    "rarity": "C",
+    "code": "d1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023470_00",
+    "ko": "네이티"
+  },
+  {
+    "set": "C2",
+    "number": 43,
+    "id": "C2-043",
+    "name": "Xatu",
+    "rarity": "U",
+    "code": "d2",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023480_00",
+    "ko": "네이티오"
+  },
+  {
+    "set": "C2",
+    "number": 44,
+    "id": "C2-044",
+    "name": "Sigilyph",
+    "rarity": "C",
+    "code": "d1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023490_00",
+    "ko": "심보러"
+  },
+  {
+    "set": "C2",
+    "number": 45,
+    "id": "C2-045",
+    "name": "Frillish",
+    "rarity": "C",
+    "code": "d1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023500_00",
+    "ko": "탱그릴"
+  },
+  {
+    "set": "C2",
+    "number": 46,
+    "id": "C2-046",
+    "name": "Jellicent",
+    "rarity": "C",
+    "code": "d1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023510_00",
+    "ko": "탱탱겔"
+  },
+  {
+    "set": "C2",
+    "number": 47,
+    "id": "C2-047",
+    "name": "Hoopa",
+    "rarity": "R",
+    "code": "d3",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023520_00",
+    "ko": "후파"
+  },
+  {
+    "set": "C2",
+    "number": 48,
+    "id": "C2-048",
+    "name": "Sinistea",
+    "rarity": "C",
+    "code": "d1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023530_00",
+    "ko": "데인차"
+  },
+  {
+    "set": "C2",
+    "number": 49,
+    "id": "C2-049",
+    "name": "Polteageist",
+    "rarity": "U",
+    "code": "d2",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023540_00",
+    "ko": "포트데스"
+  },
+  {
+    "set": "C2",
+    "number": 50,
+    "id": "C2-050",
+    "name": "Machop",
+    "rarity": "C",
+    "code": "d1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023550_00",
+    "ko": "알통몬"
+  },
+  {
+    "set": "C2",
+    "number": 51,
+    "id": "C2-051",
+    "name": "Machoke",
+    "rarity": "U",
+    "code": "d2",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023560_00",
+    "ko": "근육몬"
+  },
+  {
+    "set": "C2",
+    "number": 52,
+    "id": "C2-052",
+    "name": "Machamp",
+    "rarity": "R",
+    "code": "d3",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023570_00",
+    "ko": "괴력몬"
+  },
+  {
+    "set": "C2",
+    "number": 53,
+    "id": "C2-053",
+    "name": "Barboach",
+    "rarity": "C",
+    "code": "d1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023580_00",
+    "ko": "미꾸리"
+  },
+  {
+    "set": "C2",
+    "number": 54,
+    "id": "C2-054",
+    "name": "Whiscash",
+    "rarity": "U",
+    "code": "d2",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023590_00",
+    "ko": "메깅"
+  },
+  {
+    "set": "C2",
+    "number": 55,
+    "id": "C2-055",
+    "name": "Baltoy",
+    "rarity": "C",
+    "code": "d1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023600_00",
+    "ko": "오뚝군"
+  },
+  {
+    "set": "C2",
+    "number": 56,
+    "id": "C2-056",
+    "name": "Claydol",
+    "rarity": "U",
+    "code": "d2",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023610_00",
+    "ko": "점토도리"
+  },
+  {
+    "set": "C2",
+    "number": 57,
+    "id": "C2-057",
+    "name": "Relicanth",
+    "rarity": "U",
+    "code": "d2",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023620_00",
+    "ko": "시라칸"
+  },
+  {
+    "set": "C2",
+    "number": 58,
+    "id": "C2-058",
+    "name": "Sandygast",
+    "rarity": "C",
+    "code": "d1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023630_00",
+    "ko": "모래꿍"
+  },
+  {
+    "set": "C2",
+    "number": 59,
+    "id": "C2-059",
+    "name": "Palossand",
+    "rarity": "C",
+    "code": "d1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023640_00",
+    "ko": "모래성이당"
+  },
+  {
+    "set": "C2",
+    "number": 60,
+    "id": "C2-060",
+    "name": "Carvanha",
+    "rarity": "C",
+    "code": "d1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023650_00",
+    "ko": "샤프니아"
+  },
+  {
+    "set": "C2",
+    "number": 61,
+    "id": "C2-061",
+    "name": "Sharpedo",
+    "rarity": "U",
+    "code": "d2",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023660_00",
+    "ko": "샤크니아"
+  },
+  {
+    "set": "C2",
+    "number": 62,
+    "id": "C2-062",
+    "name": "Purrloin",
+    "rarity": "C",
+    "code": "d1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023670_00",
+    "ko": "쌔비냥"
+  },
+  {
+    "set": "C2",
+    "number": 63,
+    "id": "C2-063",
+    "name": "Liepard",
+    "rarity": "C",
+    "code": "d1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023680_00",
+    "ko": "레파르다스"
+  },
+  {
+    "set": "C2",
+    "number": 64,
+    "id": "C2-064",
+    "name": "Pawniard",
+    "rarity": "C",
+    "code": "d1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023690_00",
+    "ko": "자망칼"
+  },
+  {
+    "set": "C2",
+    "number": 65,
+    "id": "C2-065",
+    "name": "Bisharp",
+    "rarity": "U",
+    "code": "d2",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023700_00",
+    "ko": "절각참"
+  },
+  {
+    "set": "C2",
+    "number": 66,
+    "id": "C2-066",
+    "name": "Kingambit",
+    "rarity": "R",
+    "code": "d3",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023710_00",
+    "ko": "대도각참"
+  },
+  {
+    "set": "C2",
+    "number": 67,
+    "id": "C2-067",
+    "name": "Skrelp",
+    "rarity": "C",
+    "code": "d1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023720_00",
+    "ko": "수레기"
+  },
+  {
+    "set": "C2",
+    "number": 68,
+    "id": "C2-068",
+    "name": "Dragalge",
+    "rarity": "U",
+    "code": "d2",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023730_00",
+    "ko": "드래캄"
+  },
+  {
+    "set": "C2",
+    "number": 69,
+    "id": "C2-069",
+    "name": "Galarian Meowth",
+    "rarity": "C",
+    "code": "d1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023740_00",
+    "ko": "가라르 나옹"
+  },
+  {
+    "set": "C2",
+    "number": 70,
+    "id": "C2-070",
+    "name": "Galarian Perrserker ex",
+    "rarity": "RR",
+    "code": "d4",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023750_00",
+    "ko": "가라르 나이킹 ex"
+  },
+  {
+    "set": "C2",
+    "number": 71,
+    "id": "C2-071",
+    "name": "Mawile",
+    "rarity": "C",
+    "code": "d1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023760_00",
+    "ko": "입치트"
+  },
+  {
+    "set": "C2",
+    "number": 72,
+    "id": "C2-072",
+    "name": "Jirachi",
+    "rarity": "R",
+    "code": "d3",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023770_00",
+    "ko": "지라치"
+  },
+  {
+    "set": "C2",
+    "number": 73,
+    "id": "C2-073",
+    "name": "Dreepy",
+    "rarity": "C",
+    "code": "d1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023780_00",
+    "ko": "드라꼰"
+  },
+  {
+    "set": "C2",
+    "number": 74,
+    "id": "C2-074",
+    "name": "Drakloak",
+    "rarity": "U",
+    "code": "d2",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023790_00",
+    "ko": "드래런치"
+  },
+  {
+    "set": "C2",
+    "number": 75,
+    "id": "C2-075",
+    "name": "Dragapult",
+    "rarity": "R",
+    "code": "d3",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023800_00",
+    "ko": "드래펄트"
+  },
+  {
+    "set": "C2",
+    "number": 76,
+    "id": "C2-076",
+    "name": "Pidgey",
+    "rarity": "C",
+    "code": "d1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023810_00",
+    "ko": "구구"
+  },
+  {
+    "set": "C2",
+    "number": 77,
+    "id": "C2-077",
+    "name": "Pidgeotto",
+    "rarity": "C",
+    "code": "d1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023820_00",
+    "ko": "피죤"
+  },
+  {
+    "set": "C2",
+    "number": 78,
+    "id": "C2-078",
+    "name": "Pidgeot",
+    "rarity": "U",
+    "code": "d2",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023830_00",
+    "ko": "피죤투"
+  },
+  {
+    "set": "C2",
+    "number": 79,
+    "id": "C2-079",
+    "name": "Lugia ex",
+    "rarity": "RR",
+    "code": "d4",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023840_00",
+    "ko": "루기아 ex"
+  },
+  {
+    "set": "C2",
+    "number": 80,
+    "id": "C2-080",
+    "name": "Oranguru",
+    "rarity": "C",
+    "code": "d1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023850_00",
+    "ko": "하랑우탄"
+  },
+  {
+    "set": "C2",
+    "number": 81,
+    "id": "C2-081",
+    "name": "Shroodle",
+    "rarity": "C",
+    "code": "d1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023860_00",
+    "ko": "땃쭈르"
+  },
+  {
+    "set": "C2",
+    "number": 82,
+    "id": "C2-082",
+    "name": "Grafaiai",
+    "rarity": "U",
+    "code": "d2",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_10_023870_00",
+    "ko": "태깅구르"
+  },
+  {
+    "set": "C2",
+    "number": 83,
+    "id": "C2-083",
+    "name": "Silver Feather",
+    "rarity": "U",
+    "code": "d2",
+    "category": "Trainer",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "TR_10_001810_00",
+    "ko": "은빛깃털"
+  },
+  {
+    "set": "C2",
+    "number": 84,
+    "id": "C2-084",
+    "name": "Giant Bomb",
+    "rarity": "U",
+    "code": "d2",
+    "category": "Trainer",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "TR_10_001820_00",
+    "ko": "자이언트봄"
+  },
+  {
+    "set": "C2",
+    "number": 85,
+    "id": "C2-085",
+    "name": "Canari",
+    "rarity": "U",
+    "code": "d2",
+    "category": "Trainer",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "TR_10_001830_00",
+    "ko": "카나리"
+  },
+  {
+    "set": "C2",
+    "number": 86,
+    "id": "C2-086",
+    "name": "Grimsley",
+    "rarity": "U",
+    "code": "d2",
+    "category": "Trainer",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "TR_10_001840_00",
+    "ko": "블래리"
+  },
+  {
+    "set": "C2",
+    "number": 87,
+    "id": "C2-087",
+    "name": "Young Expeditioner",
+    "rarity": "U",
+    "code": "d2",
+    "category": "Trainer",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "TR_10_001850_00",
+    "ko": "젊은 조사원"
+  },
+  {
+    "set": "C2",
+    "number": 88,
+    "id": "C2-088",
+    "name": "Sunken Temple",
+    "rarity": "U",
+    "code": "d2",
+    "category": "Trainer",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "TR_10_001860_00",
+    "ko": "가라앉은 신전"
+  },
+  {
+    "set": "C2",
+    "number": 89,
+    "id": "C2-089",
+    "name": "Bellossom",
+    "rarity": "AR",
+    "code": "s1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_20_023110_00",
+    "ko": "아르코"
+  },
+  {
+    "set": "C2",
+    "number": 90,
+    "id": "C2-090",
+    "name": "Fennekin",
+    "rarity": "AR",
+    "code": "s1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_20_023060_00",
+    "ko": "푸호꼬"
+  },
+  {
+    "set": "C2",
+    "number": 91,
+    "id": "C2-091",
+    "name": "Braixen",
+    "rarity": "AR",
+    "code": "s1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_20_023190_00",
+    "ko": "테르나"
+  },
+  {
+    "set": "C2",
+    "number": 92,
+    "id": "C2-092",
+    "name": "Wishiwashi",
+    "rarity": "AR",
+    "code": "s1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_20_023320_00",
+    "ko": "약어리"
+  },
+  {
+    "set": "C2",
+    "number": 93,
+    "id": "C2-093",
+    "name": "Togekiss",
+    "rarity": "AR",
+    "code": "s1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_20_023460_00",
+    "ko": "토게키스"
+  },
+  {
+    "set": "C2",
+    "number": 94,
+    "id": "C2-094",
+    "name": "Polteageist",
+    "rarity": "AR",
+    "code": "s1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_20_023540_00",
+    "ko": "포트데스"
+  },
+  {
+    "set": "C2",
+    "number": 95,
+    "id": "C2-095",
+    "name": "Machamp",
+    "rarity": "AR",
+    "code": "s1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_20_023570_00",
+    "ko": "괴력몬"
+  },
+  {
+    "set": "C2",
+    "number": 96,
+    "id": "C2-096",
+    "name": "Liepard",
+    "rarity": "AR",
+    "code": "s1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_20_023680_00",
+    "ko": "레파르다스"
+  },
+  {
+    "set": "C2",
+    "number": 97,
+    "id": "C2-097",
+    "name": "Dragapult",
+    "rarity": "AR",
+    "code": "s1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_20_023800_00",
+    "ko": "드래펄트"
+  },
+  {
+    "set": "C2",
+    "number": 98,
+    "id": "C2-098",
+    "name": "Shroodle",
+    "rarity": "AR",
+    "code": "s1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_20_023860_00",
+    "ko": "땃쭈르"
+  },
+  {
+    "set": "C2",
+    "number": 99,
+    "id": "C2-099",
+    "name": "Silver Feather",
+    "rarity": "AR",
+    "code": "s1",
+    "category": "Trainer",
+    "pack": [],
+    "gameId": "TR_20_001810_00"
+  },
+  {
+    "set": "C2",
+    "number": 100,
+    "id": "C2-100",
+    "name": "Mega Delphox ex",
+    "rarity": "SR",
+    "code": "s2",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_20_023200_00",
+    "ko": "메가마폭시 ex"
+  },
+  {
+    "set": "C2",
+    "number": 101,
+    "id": "C2-101",
+    "name": "Mega Starmie ex",
+    "rarity": "SR",
+    "code": "s2",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_20_023270_00",
+    "ko": "메가아쿠스타 ex"
+  },
+  {
+    "set": "C2",
+    "number": 102,
+    "id": "C2-102",
+    "name": "Piplup ex",
+    "rarity": "SR",
+    "code": "s2",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_20_023310_00",
+    "ko": "팽도리 ex"
+  },
+  {
+    "set": "C2",
+    "number": 103,
+    "id": "C2-103",
+    "name": "Mega Eelektross ex",
+    "rarity": "SR",
+    "code": "s2",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_20_023420_00",
+    "ko": "메가저리더프 ex"
+  },
+  {
+    "set": "C2",
+    "number": 104,
+    "id": "C2-104",
+    "name": "Galarian Perrserker ex",
+    "rarity": "SR",
+    "code": "s2",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_20_023750_00",
+    "ko": "가라르 나이킹 ex"
+  },
+  {
+    "set": "C2",
+    "number": 105,
+    "id": "C2-105",
+    "name": "Lugia ex",
+    "rarity": "SR",
+    "code": "s2",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_20_023840_00",
+    "ko": "루기아 ex"
+  },
+  {
+    "set": "C2",
+    "number": 106,
+    "id": "C2-106",
+    "name": "Canari",
+    "rarity": "SR",
+    "code": "s2",
+    "category": "Trainer",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "TR_20_001830_00",
+    "ko": "카나리"
+  },
+  {
+    "set": "C2",
+    "number": 107,
+    "id": "C2-107",
+    "name": "Grimsley",
+    "rarity": "SR",
+    "code": "s2",
+    "category": "Trainer",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "TR_20_001840_00",
+    "ko": "블래리"
+  },
+  {
+    "set": "C2",
+    "number": 108,
+    "id": "C2-108",
+    "name": "Young Expeditioner",
+    "rarity": "SR",
+    "code": "s2",
+    "category": "Trainer",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "TR_20_001850_00",
+    "ko": "젊은 조사원"
+  },
+  {
+    "set": "C2",
+    "number": 109,
+    "id": "C2-109",
+    "name": "Mega Delphox ex",
+    "rarity": "SR",
+    "code": "s2",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_20_023200_01",
+    "ko": "메가마폭시 ex"
+  },
+  {
+    "set": "C2",
+    "number": 110,
+    "id": "C2-110",
+    "name": "Mega Starmie ex",
+    "rarity": "SR",
+    "code": "s2",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_20_023270_01",
+    "ko": "메가아쿠스타 ex"
+  },
+  {
+    "set": "C2",
+    "number": 111,
+    "id": "C2-111",
+    "name": "Piplup ex",
+    "rarity": "SR",
+    "code": "s2",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_20_023310_01",
+    "ko": "팽도리 ex"
+  },
+  {
+    "set": "C2",
+    "number": 112,
+    "id": "C2-112",
+    "name": "Mega Eelektross ex",
+    "rarity": "SR",
+    "code": "s2",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_20_023420_01",
+    "ko": "메가저리더프 ex"
+  },
+  {
+    "set": "C2",
+    "number": 113,
+    "id": "C2-113",
+    "name": "Galarian Perrserker ex",
+    "rarity": "SR",
+    "code": "s2",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_20_023750_01",
+    "ko": "가라르 나이킹 ex"
+  },
+  {
+    "set": "C2",
+    "number": 114,
+    "id": "C2-114",
+    "name": "Lugia ex",
+    "rarity": "SR",
+    "code": "s2",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_20_023840_01",
+    "ko": "루기아 ex"
+  },
+  {
+    "set": "C2",
+    "number": 115,
+    "id": "C2-115",
+    "name": "Alolan Raichu",
+    "rarity": "IM",
+    "code": "s3",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_20_023360_00",
+    "ko": "알로라 라이츄"
+  },
+  {
+    "set": "C2",
+    "number": 116,
+    "id": "C2-116",
+    "name": "Lugia ex",
+    "rarity": "IM",
+    "code": "s3",
+    "category": "Pokemon",
+    "pack": [],
+    "gameId": "PK_20_023840_02"
+  },
+  {
+    "set": "C2",
+    "number": 117,
+    "id": "C2-117",
+    "name": "Venonat",
+    "rarity": "S",
+    "code": "h1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_20_023120_00",
+    "ko": "콘팡"
+  },
+  {
+    "set": "C2",
+    "number": 118,
+    "id": "C2-118",
+    "name": "Venomoth",
+    "rarity": "S",
+    "code": "h1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_20_023000_00",
+    "ko": "도나리"
+  },
+  {
+    "set": "C2",
+    "number": 119,
+    "id": "C2-119",
+    "name": "Wimpod",
+    "rarity": "S",
+    "code": "h1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_20_023140_00",
+    "ko": "꼬시레"
+  },
+  {
+    "set": "C2",
+    "number": 120,
+    "id": "C2-120",
+    "name": "Golisopod",
+    "rarity": "S",
+    "code": "h1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_20_023150_00",
+    "ko": "갑주무사"
+  },
+  {
+    "set": "C2",
+    "number": 121,
+    "id": "C2-121",
+    "name": "Kingdra",
+    "rarity": "S",
+    "code": "h1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_20_023250_00",
+    "ko": "킹드라"
+  },
+  {
+    "set": "C2",
+    "number": 122,
+    "id": "C2-122",
+    "name": "Wailmer",
+    "rarity": "S",
+    "code": "h1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_20_023290_00",
+    "ko": "고래왕자"
+  },
+  {
+    "set": "C2",
+    "number": 123,
+    "id": "C2-123",
+    "name": "Tynamo",
+    "rarity": "S",
+    "code": "h1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_20_023400_00",
+    "ko": "저리어"
+  },
+  {
+    "set": "C2",
+    "number": 124,
+    "id": "C2-124",
+    "name": "Eelektrik",
+    "rarity": "S",
+    "code": "h1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_20_023410_00",
+    "ko": "저리릴"
+  },
+  {
+    "set": "C2",
+    "number": 125,
+    "id": "C2-125",
+    "name": "Morpeko",
+    "rarity": "S",
+    "code": "h1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_20_023440_00",
+    "ko": "모르페코"
+  },
+  {
+    "set": "C2",
+    "number": 126,
+    "id": "C2-126",
+    "name": "Sigilyph",
+    "rarity": "S",
+    "code": "h1",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_20_023490_00",
+    "ko": "심보러"
+  },
+  {
+    "set": "C2",
+    "number": 127,
+    "id": "C2-127",
+    "name": "Alolan Exeggutor ex",
+    "rarity": "SSR",
+    "code": "h2",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_20_021820_02",
+    "ko": "알로라 나시 ex"
+  },
+  {
+    "set": "C2",
+    "number": 128,
+    "id": "C2-128",
+    "name": "Wailord ex",
+    "rarity": "SSR",
+    "code": "h2",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_20_019980_02",
+    "ko": "고래왕 ex"
+  },
+  {
+    "set": "C2",
+    "number": 129,
+    "id": "C2-129",
+    "name": "Rotom ex",
+    "rarity": "SSR",
+    "code": "h2",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_20_020160_02",
+    "ko": "로토무 ex"
+  },
+  {
+    "set": "C2",
+    "number": 130,
+    "id": "C2-130",
+    "name": "Mega Eelektross ex",
+    "rarity": "SSR",
+    "code": "h2",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_20_023420_02",
+    "ko": "메가저리더프 ex"
+  },
+  {
+    "set": "C2",
+    "number": 131,
+    "id": "C2-131",
+    "name": "Piplup ex",
+    "rarity": "UR",
+    "code": "cr",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_20_023310_02",
+    "ko": "팽도리 ex"
+  },
+  {
+    "set": "C2",
+    "number": 132,
+    "id": "C2-132",
+    "name": "Jirachi",
+    "rarity": "UR",
+    "code": "cr",
+    "category": "Pokemon",
+    "pack": [
+      "legend-of-the-silver-ocean"
+    ],
+    "gameId": "PK_20_023770_00",
+    "ko": "지라치"
+  }
+]

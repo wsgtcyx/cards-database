@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-081",
+  "locale": "zh-tw",
+  "sourceImageSha256": "a202ff2192179d69a09e8d7151ef4ec19d25d653d39f5930403e652ad77656c4",
+  "sourceImageBytes": 56098,
+  "chosen": {
+    "name": "滋汁鼴",
+    "description": "雖然性情溫馴，但一旦被激怒，就會用滲入了毒素的尖銳門牙過來咬住你，讓你全身麻痺不已。",
+    "attacks": [
+      {
+        "name": "噴汁"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "滋汁鼬",
+        "illustrator": "Aneosaki Dynamic",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "噴汁",
+            "damage": "20",
+            "effect": "對戰點 [Fighting] +20"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "整條性情溫馴，但一旦被激怒， 就會用澎入了毒素的尖銳門牙 迅來咬住生物，跟你全身麻痺不已。",
+        "uncertain": [
+          "illustrator",
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "噴汁",
+        "flavor": "雖然性情活潑，但一旦被激怒，就會用滲入了毒素的尖銳門牙過來咬住你，讓你全身麻痺不已。"
+      }
+    }
+  ]
+}

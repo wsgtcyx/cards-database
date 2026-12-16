@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-083",
+  "locale": "de",
+  "sourceImageSha256": "789c6af4bd2d4e76766a3f2d7976c4f091f0a183785789d2ebab69d6284fed15",
+  "sourceImageBytes": 39828,
+  "chosen": {
+    "name": "Silberflügel",
+    "effect": "Lege 2 {W}-Energien aus deinem Ablagestapel an dein Lugia-ex in der Aktiven Position an."
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Silberflügel",
+        "illustrator": "Toyste Beach",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "Lege 2 [Darkness]-Energien aus deinem Ablagestapel an dein Lugia-ex in der Aktiven Position an.",
+        "flavor": null,
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "trainerEffect": "Lege 2 {W}-Energien aus deinem Ablagestapel an dein Lugia-ex in der Aktiven Position an."
+      }
+    }
+  ]
+}

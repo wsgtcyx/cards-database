@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-129",
+  "locale": "pt-br",
+  "sourceImageSha256": "b745264679d050f06216c27d4aa186a656358e284d99b0b8b6ea9fc6ef0ca031",
+  "sourceImageBytes": 60020,
+  "chosen": {
+    "name": "Rotom ex",
+    "attacks": [
+      {
+        "name": "Fagulha de Tralha",
+        "effect": "Este ataque causa 10 pontos de dano a mais para cada carta de Item na sua pilha de descarte."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Rotom ex",
+        "illustrator": "PLANETA Igarashi",
+        "hp": 120,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Fagulha de Tralha",
+            "damage": "30+",
+            "effect": "Este ataque causa 10 pontos de dano a mais para cada carta de Item na sua pilha de descarte."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [],
+        "resistance": "+20",
+        "retreat": 1
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Fagulha de Tralha",
+        "effect0": "Este ataque causa 10 pontos de dano a mais para cada carta de Item na sua pilha de descarte."
+      }
+    }
+  ]
+}

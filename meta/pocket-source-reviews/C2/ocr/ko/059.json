@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-059",
+  "locale": "ko",
+  "sourceImageSha256": "c7b1b8ee51949d45979d5d1dd33b9bc2f2325f4ddb873039e4614bc9b1588fe7",
+  "sourceImageBytes": 55302,
+  "chosen": {
+    "name": "모래성이당",
+    "evolveFrom": "모래꿍",
+    "description": "작은 포켓몬을 모래로 된 몸 안으로 끌어들인 뒤, 자신이 원할 때 생기를 빨아들이는 무서운 포켓몬.",
+    "attacks": [
+      {
+        "name": "샌드할로우"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "모래성이당",
+        "illustrator": "Koiki Saitou",
+        "hp": 140,
+        "evolvesFrom": "모래뱅이",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "샌드할로우",
+            "damage": "100",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "작은 포켓몬을 모래로 되 감 안으로 끌어들인 뒤, 자신이 원할 때 생기를 빨아들이는 무서운 포켓몬.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "샌드할로우",
+        "flavor": "작은 포켓몬은 모래로 된 몸 안으로 끌어들인 뒤, 자신이 원할 때 생기를 빨아들이는 무서운 포켓몬."
+      }
+    }
+  ]
+}

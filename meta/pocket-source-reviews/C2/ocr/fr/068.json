@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-068",
+  "locale": "fr",
+  "sourceImageSha256": "f64595bbb0ba15727edfd32dda08149915ac20756e5aabb06944b79f38de24fb",
+  "sourceImageBytes": 71958,
+  "chosen": {
+    "name": "Kravarech",
+    "evolveFrom": "Venalgue",
+    "description": "Il attaque tout intrus pénétrant sur son territoire avec un poison si puissant qu’il est capable de dissoudre la coque des bateaux.",
+    "attacks": [
+      {
+        "name": "Brouillard",
+        "effect": "Pendant le prochain tour de votre adversaire, si le Pokémon Défenseur essaie d'utiliser une attaque, votre adversaire lance une pièce. Si c'est pile, l'attaque n'est pas lancée."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Kravarech",
+        "illustrator": "NC Empire",
+        "hp": 90,
+        "evolvesFrom": "Venalgue",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Brouillard",
+            "damage": "40",
+            "effect": "Pendant le prochain tour de votre adversaire, si le Pokémon Défenseur essaie d’utiliser une attaque, votre adversaire lance une pièce. Si c’est pile, l’attaque n’est pas lancée."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Il attaque tout intrus pénétrant sur son territoire avec un poison si puissant qu’il est capable de dissoudre la coque des bateaux.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Brouillard",
+        "effect0": "Pendant le prochain tour de votre adversaire, si le Pokémon Défenseur essaie d'utiliser une attaque, votre adversaire lance une pièce. Si c'est pile, l'attaque n'est pas lancée.",
+        "flavor": "Il attaque tout intrus pénétrant sur son territoire avec un poison si puissant qu'il est capable de dissoudre la coque des bateaux."
+      }
+    }
+  ]
+}

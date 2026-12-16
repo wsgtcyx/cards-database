@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-077",
+  "locale": "ko",
+  "sourceImageSha256": "db03e54bc05d688ccdd3d12e5191f9bed62b4522ba829daae4a98be29f72f104",
+  "sourceImageBytes": 56452,
+  "chosen": {
+    "name": "피죤",
+    "evolveFrom": "구구",
+    "description": "발톱이 발달해 있다. 먹이인 아라리를 잡아 100km 떨어져 있는 둥지까지 나른다.",
+    "attacks": [
+      {
+        "name": "벌레쪼아대기",
+        "effect": "상대의 배틀 포켓몬이 {G}포켓몬이라면 40데미지를 추가한다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "피죤",
+        "illustrator": "Kariya",
+        "hp": 80,
+        "evolvesFrom": "구구",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "벌레쪼아대기",
+            "damage": "30+",
+            "effect": "상대의 벤트 포켓몬이 [Grass]포켓몬이라면 40데미지를 추가한다."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "발톱이 발달해 있다. 먹이인 아라리를 찾아 100km 떨어져 있는 둥지까지 나른다.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "벌레쫓아대기",
+        "effect0": "상대의 배틀 포켓몬이 {G}포켓몬이라면 40데미지를 추가한다.",
+        "flavor": "발톱이 발달해 있다. 먹이인 아라리를 잡아 100km 떨어져 있는 둥지까지 나른다."
+      }
+    }
+  ]
+}

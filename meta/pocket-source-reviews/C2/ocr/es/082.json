@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-082",
+  "locale": "es",
+  "sourceImageSha256": "7c51e3ab5d8f19fe75c665e5ac60963a4eb674f11c2bae61a9776299748ac1fb",
+  "sourceImageBytes": 57656,
+  "chosen": {
+    "name": "Grafaiai",
+    "evolveFrom": "Shroodle",
+    "description": "El color de su saliva venenosa varía según su alimentación. Se embadurna los dedos con ella para pintar motivos en los árboles del bosque.",
+    "attacks": [
+      {
+        "name": "Golpe Venenoso",
+        "effect": "El Pokémon Activo de tu rival pasa a estar Envenenado."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Grafaiai",
+        "illustrator": "Natsumi Miyanoose",
+        "hp": 90,
+        "evolvesFrom": "Shroodle",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Golpe Venenoso",
+            "damage": "50",
+            "effect": "El Pokémon Activo de tu rival pasa a estar Envenenado."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "El color de su saliva venenosa varía según su alimentación. Se embadurna los dedos con ella para pintar motivos en los árboles del bosque.",
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Golpe Venenoso",
+        "effect0": "El Pokémon Activo de tu rival pasa a estar Envenenado.",
+        "flavor": "El color de su saliva venenosa varía según su alimentación. Se embadurna los dedos con ella para pintar motivos en los árboles del bosque."
+      }
+    }
+  ]
+}

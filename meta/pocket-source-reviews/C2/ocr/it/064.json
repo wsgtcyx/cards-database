@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-064",
+  "locale": "it",
+  "sourceImageSha256": "2d5e50d646dc8a16cf15d56ce9ea8e7fd17d1904a81d5e497b174351fcde7265",
+  "sourceImageBytes": 65720,
+  "chosen": {
+    "name": "Pawniard",
+    "description": "Sfida anche i nemici più potenti senza timore. Se necessario, si aggrappa all’avversario e lo trafigge con le lame che ha sul corpo.",
+    "attacks": [
+      {
+        "name": "Taglio"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Pawniard",
+        "illustrator": "HYOGONOSUKE",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Taglio",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Sfida anche i nemici più potenti senza timore. Se necessario, si aggrappa all'avversario e lo trafigge con le lame che ha sul corpo.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Taglio",
+        "flavor": "Sfida anche i nemici più potenti senza timore. Se necessario, si aggrappa all'avversario e lo trafigge con le lame che ha sul corpo."
+      }
+    }
+  ]
+}

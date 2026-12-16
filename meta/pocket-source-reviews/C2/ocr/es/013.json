@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-013",
+  "locale": "es",
+  "sourceImageSha256": "0c76f0f99eac2b71de2569f54b1b97dd87076f7b94f4808949c95cf83522c1aa",
+  "sourceImageBytes": 65518,
+  "chosen": {
+    "name": "Braixen",
+    "evolveFrom": "Fennekin",
+    "description": "Agita la rama candente de la cola para enviar señales a sus compañeros. En caso de peligro, la mueve describiendo una trayectoria circular.",
+    "attacks": [
+      {
+        "name": "Bola de Fuego Cautivadora",
+        "effect": "Cambia 1 de los Pokémon en Banca de tu rival por el Pokémon que esté en el Puesto Activo. Si lo haces, este ataque inflige 40 puntos de daño al nuevo Pokémon Activo."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Braixen",
+        "illustrator": "Ligon",
+        "hp": 90,
+        "evolvesFrom": "Fennekin",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Bola de Fuego Cautivadora",
+            "damage": null,
+            "effect": "Cambia 1 de los Pokémon en Banca de tu rival por el Pokémon que esté en el Puesto Activo. Si lo haces, este ataque inflige 40 puntos de daño al nuevo Pokémon Activo."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Agita la rama candente de la cola para enviar señales a sus compañeros. En caso de peligro, la mueve describiendo una trayectoria circular.",
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Bola de Fuego Cautivadora",
+        "effect0": "Cambia 1 de los Pokémon en Banca de tu rival por el Pokémon que esté en el Puesto Activo. Si lo haces, este ataque inflige 40 puntos de daño al nuevo Pokémon Activo.",
+        "flavor": "Agita la rama candente de la cola para enviar señales a sus compañeros. En caso de peligro, la mueve describiendo una trayectoria circular."
+      }
+    }
+  ]
+}

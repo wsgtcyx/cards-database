@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-009",
+  "locale": "es",
+  "sourceImageSha256": "268c5a2889ec1e5ef0db771c830533fc14e8eeadbf53510704fba5b40334fed3",
+  "sourceImageBytes": 57076,
+  "chosen": {
+    "name": "Dhelmise",
+    "description": "Este Pokémon de tipo Fantasma no es sino la reencarnación de las algas que flotan a la deriva y arrastran consigo vestigios de barcos hundidos.",
+    "attacks": [
+      {
+        "name": "Oprimir",
+        "effect": "Mueve el Pokémon Activo de tu rival a la Banca. (Tu rival elige el nuevo Pokémon Activo)."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Dhelmise",
+        "illustrator": "Midori Harada",
+        "hp": 100,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Oprimir",
+            "damage": "50",
+            "effect": "Mueve el Pokémon Activo de tu rival a la Banca. (Tu rival elige el nuevo Pokémon Activo)."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Este Pokémon de tipo Fantasma no es sino la reencarnación de las algas que flotan a la deriva y arrastran consigo vestigios de barcos hundidos.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Oprimir",
+        "effect0": "Mueve el Pokémon Activo de tu rival a la Banca. (Tu rival elige el nuevo Pokémon Activo).",
+        "flavor": "Este Pokémon de tipo Fantasma no es sino la reencarnación de las algas que flotan a la deriva y arrastran consigo vestigios de barcos hundidos."
+      }
+    }
+  ]
+}

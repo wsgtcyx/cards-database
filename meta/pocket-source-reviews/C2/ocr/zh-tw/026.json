@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-026",
+  "locale": "zh-tw",
+  "sourceImageSha256": "7dfb0bb4a4be517ce7339b1a345325fc2c52ce4af6b8a39061b1e1aeb478a9e2",
+  "sourceImageBytes": 60360,
+  "chosen": {
+    "name": "弱丁魚",
+    "description": "單獨１隻十分弱小，所以學會了透過群體行動，來對抗敵人的能力。",
+    "attacks": [
+      {
+        "name": "潛水",
+        "effect": "擲1次硬幣若為正面，則在下個對手的回合，這隻寶可夢不會受到招式的傷害與效果的影響。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "弱丁魚",
+        "illustrator": "sui",
+        "hp": 30,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "潛水",
+            "damage": "40",
+            "effect": "擲1次硬幣若為正面，則在下個對手的回合，這隻寶可夢可避免受到招式的傷害與效果的影響。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "單獨1隻十分弱小， 所以學會了游泳群體行動， 來到抗敵人的能力。",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "潛水",
+        "effect0": "擲1次硬幣若為正面，則在下個對手的回合，這隻寶可夢不會受到招式的傷害與效果的影響。",
+        "flavor": "單獨1隻十分渺小，所以學會了游泳時結伴行動，來對抗敵人的能力。"
+      }
+    }
+  ]
+}

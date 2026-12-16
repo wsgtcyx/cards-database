@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-015",
+  "locale": "zh-tw",
+  "sourceImageSha256": "d01d14dce78af17c77c80d45037e4939bd82e4fb0c5d2f6d85a5ddf58449c501",
+  "sourceImageBytes": 58264,
+  "chosen": {
+    "name": "燒火蚣",
+    "description": "靠儲存在體內的可燃氣體來發熱。熱度最高的是腹部的黃色部分。",
+    "attacks": [
+      {
+        "name": "火焰"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "燒火蚯",
+        "illustrator": "Yuka Morii",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "火焰",
+            "damage": "40",
+            "effect": "[Fire][Colorless] +20"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "潛藏在體內的可燃氣體來發熱，帶成最高的是腹部的黃色部分。",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "火焰",
+        "flavor": "罪過存在體內的可燃氣體來發熱。體溫最高的是腹部的黃色部分。"
+      }
+    }
+  ]
+}

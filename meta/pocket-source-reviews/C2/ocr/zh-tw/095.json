@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-095",
+  "locale": "zh-tw",
+  "sourceImageSha256": "3373bef1f9edc38fd49cbec9fe8bfe561b602d9a5b6321fe17912be5ac3b03aa",
+  "sourceImageBytes": 87622,
+  "chosen": {
+    "name": "怪力",
+    "evolveFrom": "豪力",
+    "description": "能夠迅速活動４隻手臂，從各種角度毫不停歇地使出拳擊或手刀。",
+    "attacks": [
+      {
+        "name": "神勇撲救劈",
+        "effect": "在下個對手的回合，對手無法得分。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "怪力",
+        "illustrator": "Yoshiyuki Takahashi",
+        "hp": 150,
+        "evolvesFrom": "豪力",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "神勇撲救劈",
+            "damage": "100",
+            "effect": "在下回對手的回合，對手無法使用招式。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": []
+      }
+    }
+  ]
+}

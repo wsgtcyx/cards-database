@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-104",
+  "locale": "ja",
+  "sourceImageSha256": "8208b7c7ebd2af0013272c86ea2015a64292c1c6300ebf8753858b96ee44ee8b",
+  "sourceImageBytes": 82230,
+  "chosen": {
+    "name": "ガラルニャイキングex",
+    "evolveFrom": "ガラルニャース",
+    "attacks": [
+      {
+        "name": "ザクザクネイル",
+        "effect": "コインを2回投げ、オモテの数ぶん、相手のバトルポケモンからエネルギーをランダムにトラッシュ。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "ガラル ニャイキングex",
+        "illustrator": "PLANETA MURAH",
+        "hp": 150,
+        "evolvesFrom": "ガラル ニャース",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "ザクザクネイル",
+            "damage": "70",
+            "effect": "コインを2回投げ、オモテの数ぶん、相手のバトルポケモンか、らエネルギーをランダムにトラッシュ。"
+          }
+        ],
+        "trainerEffect": "弱点 [Fire] +20\nにげる [Colorless][Colorless]\nexルール\nポケモンexがきぜつしたとき、相手は2ポイントとる。",
+        "flavor": null,
+        "uncertain": [
+          "illustrator",
+          "trainerEffect"
+        ]
+      }
+    }
+  ]
+}

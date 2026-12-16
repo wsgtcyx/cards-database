@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-031",
+  "locale": "fr",
+  "sourceImageSha256": "5f95ac818a1d39912249174f902108f7ef6dd746fe8953be4dd64d532d17ac83",
+  "sourceImageBytes": 40766,
+  "chosen": {
+    "name": "Loupio",
+    "description": "Ce Pokémon vit dans les profondeurs marines que le soleil n’atteint pas. Il communique avec ses congénères à l’aide de ses antennes lumineuses.",
+    "attacks": [
+      {
+        "name": "Gifle Douce"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Loupio",
+        "illustrator": "Yuko Morii",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Gifle Douce",
+            "damage": "30",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Ce Pokémon vit dans les profondeurs marines que le soleil n’atteint pas. Il communique avec ses congénères à l’aide de ses antennes lumineuses.",
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Gifle Douce",
+        "flavor": "Ce Pokémon vit dans les profondeurs marines que le soleil n’atteint pas. Il communique avec ses congénères à l’aide de ses antennes lumineuses."
+      }
+    }
+  ]
+}

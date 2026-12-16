@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-040",
+  "locale": "zh-tw",
+  "sourceImageSha256": "61daf61889119983f33f42a652e165f3b6688baf56ff4b7c00014256c6b2e6b7",
+  "sourceImageBytes": 57054,
+  "chosen": {
+    "name": "波克基古",
+    "evolveFrom": "波克比",
+    "description": "據說牠會為了將幸福帶給心地善良的人而現身。",
+    "attacks": [
+      {
+        "name": "羽擊"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "波克基古",
+        "illustrator": "Norumi Sato",
+        "hp": 90,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "羽擊",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "據說牠會為了緩解挫折者心地善良的人而現身。",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "羽擊",
+        "flavor": "據說牠會為了將幸福帶給心地善良的人而現身。"
+      }
+    }
+  ]
+}

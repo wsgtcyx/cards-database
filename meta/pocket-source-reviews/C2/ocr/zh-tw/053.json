@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-053",
+  "locale": "zh-tw",
+  "sourceImageSha256": "1f2292d5bbde0d4a6d1e6f475c17643ee13584d492873e5807e453b1553c1c28",
+  "sourceImageBytes": 63328,
+  "chosen": {
+    "name": "泥泥鰍",
+    "description": "２根鬍子是靈敏的雷達。即使在因為泥濘而渾濁的水中，也能偵查到獵物的位置。",
+    "attacks": [
+      {
+        "name": "撞一下",
+        "effect": "這隻寶可夢也受到10點傷害。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "泥泥鰍",
+        "illustrator": "Scav",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "撞一下",
+            "damage": "30",
+            "effect": "連進寶可夢也受到10點傷害。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "2根鬍子是靈敏的雷達。 即使在因為泥漿而渾濁的水中， 也能找到獵物的位置。",
+        "uncertain": [
+          "illustrator",
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "撞一下",
+        "effect0": "這隻寶可夢也受到10點傷害。",
+        "flavor": "2 根鬍子是靈敏的雷達。 即使在因為泥濘而混濁的水中， 也能感覺到獵物的位置。"
+      }
+    }
+  ]
+}

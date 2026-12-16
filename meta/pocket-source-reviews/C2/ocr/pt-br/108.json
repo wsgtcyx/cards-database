@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-108",
+  "locale": "pt-br",
+  "sourceImageSha256": "8a4a9c01e4d6f984c5fc05ac17d498c1f4dcd39d80b1d686e1e93e8a229798ee",
+  "sourceImageBytes": 72026,
+  "chosen": {
+    "name": "Jovem Expedicionário",
+    "effect": "Durante o próximo turno do seu oponente, todos os seus Pokémon Básicos receberão -20 pontos de dano de ataques dos Pokémon do seu oponente."
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Jovem Expedicionário",
+        "illustrator": "Tomokazu Komiya",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "Durante o próximo turno do seu oponente, todos os seus Pokémon Básicos receberão -20 pontos de dano de ataques dos Pokémon do seu oponente.",
+        "flavor": null,
+        "uncertain": []
+      }
+    }
+  ]
+}

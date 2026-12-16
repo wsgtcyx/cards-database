@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-124",
+  "locale": "de",
+  "sourceImageSha256": "74a03fa055f7f0ee722a9aa96edabf7b05fd50c4437287e5a1912fedab0f72ea",
+  "sourceImageBytes": 49378,
+  "chosen": {
+    "name": "Zapplalek",
+    "evolveFrom": "Zapplardin",
+    "description": "Die runden Flecken sind Organe, die Strom erzeugen. Es schlingt sich um seinen Gegner, presst sie gegen ihn und aktiviert sie.",
+    "attacks": [
+      {
+        "name": "Statischer Schock"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Zapplalek",
+        "illustrator": "Sowachiro Gunjimo",
+        "hp": 80,
+        "evolvesFrom": "Zapplardin",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Statischer Schock",
+            "damage": "30",
+            "effect": ""
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Die runden Flecken sind Organe, die Strom erzeugen. Es schlingt sich um seinen Gegner, presst sie gegen ihn und aktiviert sie.",
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    }
+  ]
+}

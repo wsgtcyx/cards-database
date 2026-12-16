@@ -1,0 +1,9 @@
+{
+  "set": "C2",
+  "expectedObjects": 2394,
+  "preparedManifest": true,
+  "uploadReceipts": true,
+  "publicObjectsChecked": 2394,
+  "publicHashesChecked": 2394,
+  "status": "ok"
+}

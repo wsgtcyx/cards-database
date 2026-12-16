@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-034",
+  "locale": "ja",
+  "sourceImageSha256": "d6998c4fff8e51be974b823bf16da8133ba5651ecb6a23be009a0a6cf3f75463",
+  "sourceImageBytes": 43772,
+  "chosen": {
+    "name": "シビシラス",
+    "description": "１匹の 電力は 小さいがたくさんの シビシラスが つながると雷と 同じ 威力になる。",
+    "attacks": [
+      {
+        "name": "でんじは",
+        "effect": "コインを1回投げオモテなら、相手のバトルポケモンをマヒにする。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "シビシラス",
+        "illustrator": "sui",
+        "hp": 40,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "でんじは",
+            "damage": "10",
+            "effect": "コインを1回投げオモテなら、相手のバトルポケモンをマヒにする。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "1匹の 電力は 小さいが たくさんの シビシラスが つながると 星と 同じ 威力になる。",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "でんじは",
+        "effect0": "コインを1回投げオモテなら、相手のバトルポケモンをマヒにする。",
+        "flavor": "1匹の 電力は 小さいが たくさんの シビシラスが つながると 雷と 同じ 威力になる。"
+      }
+    }
+  ]
+}

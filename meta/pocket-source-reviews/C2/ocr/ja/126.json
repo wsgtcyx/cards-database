@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-126",
+  "locale": "ja",
+  "sourceImageSha256": "4fdcff1371ec03f817bdf1aa79ed614bcc734bedb717009a076d85f2725d15a9",
+  "sourceImageBytes": 62672,
+  "chosen": {
+    "name": "シンボラー",
+    "description": "サイコパワーで 空を 飛ぶ。 古代都市の 守り神 とも その遣いとも いわれている。",
+    "attacks": [
+      {
+        "name": "パワージャック",
+        "effect": "相手のバトルポケモンが特性を持つなら、40ダメージ追加。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "シンボラー",
+        "illustrator": "Toigo Kosai",
+        "hp": 80,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "パワージャック",
+            "damage": "10+",
+            "effect": "相手のバトルポケモンが特性を持つなら、40ダメージ追加。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "サイコパワーで 空を 飛ぶ。古代都市の 守り神 とも その遣いとも いわれている。",
+        "uncertain": []
+      }
+    }
+  ]
+}

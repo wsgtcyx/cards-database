@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-083",
+  "locale": "ja",
+  "sourceImageSha256": "659988d75667db24a92a5e4fa42fa040ee6fc515966ac06b53e6b639d2a24b9a",
+  "sourceImageBytes": 38050,
+  "chosen": {
+    "name": "ぎんいろのはね",
+    "effect": "自分のトラッシュから{W}エネルギーを2個、バトル場の「ルギアex」につける。"
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "ぎんいろのはね",
+        "illustrator": "Toysf Beach",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "自分のトラッシュから[Colorless]エネルギーを2個、バトル場の「ルギアex」につける。",
+        "flavor": "グッズは、自分の番に何枚でも使える。",
+        "uncertain": [
+          "illustrator",
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "trainerEffect": "自分のトラッシュから{D}エネルギーを2個、バトル場の「ルギアex」につける。"
+      }
+    }
+  ]
+}

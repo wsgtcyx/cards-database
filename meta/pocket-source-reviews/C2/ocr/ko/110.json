@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-110",
+  "locale": "ko",
+  "sourceImageSha256": "1e8a58320b590b29878be1ed40c7ba7e15f9dae2a0504538db9027be39eed179",
+  "sourceImageBytes": 99372,
+  "chosen": {
+    "name": "메가아쿠스타 ex",
+    "evolveFrom": "별가사리",
+    "attacks": [
+      {
+        "name": "갤럭시너클",
+        "effect": "이 포켓몬에게도 20데미지를 준다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "메가쿠스타 ex",
+        "illustrator": "Mitsuhiro Arita",
+        "hp": 190,
+        "evolvesFrom": null,
+        "ability": {
+          "name": "어둠스타가 에너지전환 모음",
+          "effect": null
+        },
+        "attacks": [
+          {
+            "name": "갤럭시너트",
+            "damage": "150",
+            "effect": "이 포켓몬에게도 20데미지를 준다."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "메가진화 ex 룰\n메가진화 ex가 기절한 경우 상대는 3포인트를 가져간다.",
+        "uncertain": [
+          "ability.effect"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-019",
+  "locale": "it",
+  "sourceImageSha256": "c0957ce370ca7b8bf7265f7456d0de5a2f0a50c14d2ce37aa454726f94b552a0",
+  "sourceImageBytes": 75772,
+  "chosen": {
+    "name": "Kingdra",
+    "evolveFrom": "Seadra",
+    "description": "Si dice che dorma sul fondo dell’oceano per ricaricarsi di energia e che svegliandosi provochi uragani.",
+    "attacks": [
+      {
+        "name": "Idroscoppio",
+        "effect": "Questo attacco infligge 30 danni per ogni Energia {W} assegnata a questo Pokémon."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Kingdra",
+        "illustrator": "Kozumasa Yasukuni",
+        "hp": 150,
+        "evolvesFrom": "Seadra",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Idroscoppio",
+            "damage": "30×",
+            "effect": "Questo attacco infligge 30 danni per ogni Energia [Water] assegnata a questo Pokémon."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Si dice che dorma sul fondo dell'oceano per ricaricarsi di energia e che svegliandosi provochi uragani.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Idroscoppio",
+        "effect0": "Questo attacco infligge 30 danni per ogni Energia {W} assegnata a questo Pokémon.",
+        "flavor": "Si dice che dorma sul fondo dell'oceano per ricaricarsi di energia e che svegliandosi provochi uragani."
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-056",
+  "locale": "it",
+  "sourceImageSha256": "d3224727e3a760345d7fde9dc0650a3ff8a7ddb599887161071ed7413007911f",
+  "sourceImageBytes": 67288,
+  "chosen": {
+    "name": "Claydol",
+    "evolveFrom": "Baltoy",
+    "description": "Un Pokémon enigmatico nato da una statuetta d’argilla costruita dagli antichi 20.000 anni or sono.",
+    "attacks": [
+      {
+        "name": "Attacco Rotante"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Argilla che Sigilla",
+        "effect": "Fintanto che questo Pokémon è in gioco, nessun giocatore può assegnare delle carte Oggetto Pokémon dalla propria mano."
+      }
+    ]
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Claydol",
+        "illustrator": "Shibuzoh.",
+        "hp": 100,
+        "evolvesFrom": "Baltoy",
+        "ability": {
+          "name": "Argilla che Sigilla",
+          "effect": "Fintanto che questo Pokémon è in gioco, nessun giocatore può assegnare delle carte Oggetto Pokémon dalla propria mano."
+        },
+        "attacks": [
+          {
+            "name": "Attacco Rotante",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Un Pokémon enigmatico nato da una statuetta d'argilla costruita dagli antichi 20.000 anni or sono.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "ability0": "Argilla che Sigilla",
+        "abilityText0": "Fintanto che questo Pokémon è in gioco, nessun giocatore può assegnare delle carte Oggetto Pokémon dalla propria mano.",
+        "attack0": "Attacco Rotante",
+        "flavor": "Un Pokémon enigmatico nato da una statuetta d'argilla costruita dagli antichi 20.000 anni or sono."
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-102",
+  "locale": "en",
+  "sourceImageSha256": "2bd63d91a03a7f10443b0d8019a325003bfa063128e3d5de8c0f79f463586285",
+  "sourceImageBytes": 104939,
+  "chosen": {
+    "name": "Piplup ex",
+    "attacks": [
+      {
+        "name": "Bratty Bubble",
+        "effect": "Take a {W} Energy from your Energy Zone and attach it to 1 of your Benched Pokémon."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Piplup ex",
+        "illustrator": "PLANETA ICG Works",
+        "hp": 120,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Bratty Bubble",
+            "damage": "40",
+            "effect": "Take a [Water] Energy from your Energy Zone and attach it to 1 of your Benched Pokémon."
+          }
+        ],
+        "trainerEffect": "When your Pokémon ex is Knocked Out, your opponent gets 2 points.",
+        "flavor": null,
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    }
+  ]
+}

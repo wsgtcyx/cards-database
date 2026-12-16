@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-046",
+  "locale": "es",
+  "sourceImageSha256": "be2a6c833a889849a76c47352217585e09e0f4cc17ad9732307bf1c1f2684913",
+  "sourceImageBytes": 50002,
+  "chosen": {
+    "name": "Jellicent",
+    "evolveFrom": "Frillish",
+    "description": "Su cuerpo está compuesto en su mayor parte de agua salada. Crea su guarida con navíos hundidos.",
+    "attacks": [
+      {
+        "name": "Chapoteo Ondulante"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Jellicent",
+        "illustrator": "Takeshi Nakamura",
+        "hp": 120,
+        "evolvesFrom": "Frillish",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Chapoteo Ondulante",
+            "damage": "70",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Su cuerpo está compuesto en su mayor parte de agua salada. Crea su guarida con navíos hundidos.",
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Chapoteo Ondulante",
+        "flavor": "Su cuerpo está compuesto en su mayor parte de agua salada. Crea su guarida con navíos hundidos."
+      }
+    }
+  ]
+}

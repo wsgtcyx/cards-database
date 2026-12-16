@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-016",
+  "locale": "es",
+  "sourceImageSha256": "0683baea1a30fd734ca12aa3f76591e68faf927e1ead52164dac973a57b949d8",
+  "sourceImageBytes": 65338,
+  "chosen": {
+    "name": "Centiskorch",
+    "evolveFrom": "Sizzlipede",
+    "description": "Cuando genera calor, su temperatura corporal alcanza aproximadamente los 800 °C. Usa el cuerpo a modo de látigo para lanzarse al ataque.",
+    "attacks": [
+      {
+        "name": "Serpenteo Candente"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Centiskorch",
+        "illustrator": "Shin Nagasawa",
+        "hp": 120,
+        "evolvesFrom": "Sizzlipede",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Serpenteo Candente",
+            "damage": "120",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Cuando genera calor, su temperatura corporal alcanza aproximadamente los 800 °C. Usa el cuerpo a modo de látigo para lanzarse al ataque.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Serpenteo Candente",
+        "flavor": "Cuando genera calor, su temperatura corporal alcanza aproximadamente los 800 ºC. Usa el cuerpo a modo de látigo para lanzarse al ataque."
+      }
+    }
+  ]
+}

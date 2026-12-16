@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-010",
+  "locale": "zh-tw",
+  "sourceImageSha256": "761583a1fbd068119d4693076fd78317c53254cdf5b89456bb5e747e28a8f503",
+  "sourceImageBytes": 54416,
+  "chosen": {
+    "name": "燃燒蟲",
+    "description": "過去被稱為盜日幼蟲。從角噴出來的火焰，就連鐵板都能燒斷。",
+    "attacks": [
+      {
+        "name": "衝撞"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "燃燒蟲",
+        "illustrator": "Kagemaru Himeno",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "衝撞",
+            "damage": "10",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "全國圖鑑NO.0636 火垢寶可夢 身高：1.1m 體重：28.8kg",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "衝撞",
+        "flavor": "過去被稱為整日灼燒。從角噴出來的火焰，就連鐵板都能熔斷。"
+      }
+    }
+  ]
+}

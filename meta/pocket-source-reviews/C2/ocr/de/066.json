@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-066",
+  "locale": "de",
+  "sourceImageSha256": "b478805dc679761a3d2b5f19e9a15296360522005cfaa4ec299a90721c4103eb",
+  "sourceImageBytes": 77938,
+  "chosen": {
+    "name": "Gladimperio",
+    "evolveFrom": "Caesurio",
+    "description": "Allein das Caesurio an der Spitze seiner riesigen Armee kann sich zu Gladimperio entwickeln.",
+    "attacks": [
+      {
+        "name": "Schlitzender Schlag",
+        "effect": "Während deines nächsten Zuges kann dieses Pokémon Schlitzender Schlag nicht einsetzen."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Gladimperio",
+        "illustrator": "Ryota Murayama",
+        "hp": 150,
+        "evolvesFrom": "Cesurio",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Schlitzender Schlag",
+            "damage": "130",
+            "effect": "Während deines nächsten Zuges kann dieses Pokémon Schlitzender Schlag nicht einsetzen."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Nr. 0983 Langschwert-Pokémon Größe: 2,0 m Gewicht: 120,0 kg",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Schlitzender Schlag",
+        "effect0": "Während deines nächsten Zuges kann dieses Pokémon Schlitzender Schlag nicht einsetzen.",
+        "flavor": "Allein das Caesurio an der Spitze seiner riesigen Armee kann sich zu Gladimperio entwickeln."
+      }
+    }
+  ]
+}

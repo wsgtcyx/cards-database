@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-045",
+  "locale": "es",
+  "sourceImageSha256": "b1b68f441888c43b499bb60cc5eb21102720aee1c8d025968a803098ecaad392",
+  "sourceImageBytes": 48016,
+  "chosen": {
+    "name": "Frillish",
+    "description": "Atenaza a las presas con sus tentáculos en forma de velo y las sumerge a 8000 m de profundidad.",
+    "attacks": [
+      {
+        "name": "Golpe de Lluvia"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Frillish",
+        "illustrator": "miki kudo",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Golpe de Lluvia",
+            "damage": "30",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Atenaza a las presas con sus tentáculos en forma de velo y las sumerge a 8000 m de profundidad.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Golpe de Lluvia",
+        "flavor": "Atenaza a las presas con sus tentáculos en forma de velo y las sumerge a 8000 m de profundidad."
+      }
+    }
+  ]
+}

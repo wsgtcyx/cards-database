@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-006",
+  "locale": "pt-br",
+  "sourceImageSha256": "b1d52855b1dea5aedcdc71ef022d0de7e3c162b6bb614f9aef8c5bf4b9d77600",
+  "sourceImageBytes": 47744,
+  "chosen": {
+    "name": "Shuckle",
+    "description": "Guarda frutos no interior de sua concha. Para evitar ataques, esconde-se atrás de rochas e permanece totalmente imóvel.",
+    "attacks": [
+      {
+        "name": "Chicote Duplo",
+        "effect": "Jogue 2 moedas. Este ataque causa 30 pontos de dano para cada cara."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Shuckle",
+        "illustrator": "Kuroto So",
+        "hp": 80,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Chicote Duplo",
+            "damage": "30×",
+            "effect": "Jogue 2 moedas. Este ataque causa 30 pontos de dano para cada cara."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Guarda frutos no interior de sua concha. Para evitar ataques, esconde-se atrás de rochas e permanece totalmente imóvel.",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Chicote Duplo",
+        "effect0": "Jogue 2 moedas. Este ataque causa 30 pontos de dano para cada cara.",
+        "flavor": "Guarda frutos no interior de sua concha. Para evitar ataques, esconde-se atrás de rochas e permanece totalmente imóvel."
+      }
+    }
+  ]
+}

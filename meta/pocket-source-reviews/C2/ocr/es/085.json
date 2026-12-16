@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-085",
+  "locale": "es",
+  "sourceImageSha256": "5f68d5f26d1116c8512248119262d96fbf1efaf5c0853ae312800d12552efd12",
+  "sourceImageBytes": 40658,
+  "chosen": {
+    "name": "Naria",
+    "effect": "Pon 2 Pokémon {L} Básicos aleatorios de tu baraja en tu mano."
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Naria",
+        "illustrator": "Cona Nitando",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "Pon 2 Pokémon [Lightning] Básicos aleatorios de tu baraja en tu mano.",
+        "flavor": null,
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "trainerEffect": "Pon 2 Pokémon {L} Básicos aleatorios de tu baraja en tu mano."
+      }
+    }
+  ]
+}

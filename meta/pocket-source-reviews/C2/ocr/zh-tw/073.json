@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-073",
+  "locale": "zh-tw",
+  "sourceImageSha256": "e4d3d7a400fc65e353c205c6df17004436740e09e43385c94b80c4413fab2e86",
+  "sourceImageBytes": 62474,
+  "chosen": {
+    "name": "多龍梅西亞",
+    "description": "傍晚時會成群結隊飛快地環繞在海上，戳著水裡的寶可夢玩。",
+    "attacks": [
+      {
+        "name": "咬住"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "多龍梅西亞",
+        "illustrator": "Akirō Komayama",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "咬住",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "頑強時會成群結隊\n飛快地朝棲在洞上，\n並尋水裡的寶可夢。",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "咬住",
+        "flavor": "鄉錢時喜歡群結隊 飛快地滑翔在海上，啄著水裡的寶可夢玩。"
+      }
+    }
+  ]
+}

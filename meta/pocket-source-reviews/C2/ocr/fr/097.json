@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-097",
+  "locale": "fr",
+  "sourceImageSha256": "d01290cf08fdd4ad021a98681fe54267ee72008233052464718820babb568268",
+  "sourceImageBytes": 73698,
+  "chosen": {
+    "name": "Lanssorien",
+    "evolveFrom": "Dispareptil",
+    "description": "Il est capable de devenir transparent en se concentrant intensément. Même les Fantyrm nichés dans ses cornes deviennent alors invisibles.",
+    "attacks": [
+      {
+        "name": "Draco-Flèches",
+        "effect": "Cette attaque inflige 60 dégâts à 2 des Pokémon de votre adversaire."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Lanssorien",
+        "illustrator": null,
+        "hp": 150,
+        "evolvesFrom": "Dispareptil",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Draco-Flèches",
+            "damage": null,
+            "effect": "Cette attaque inflige 60 dégâts à 2 des Pokémon de votre adversaire."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Il est capable de décocher d’énormes rafales de sifflement infernal; le Pokémon les plus forts sont sans pitié pour les autres, car ils les utilisent pour s'amuser.",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-032",
+  "locale": "ja",
+  "sourceImageSha256": "101b6a13b846c69d901671fea2be2245ea79d8c9b97d2f0e6108a513e710adc3",
+  "sourceImageBytes": 55014,
+  "chosen": {
+    "name": "ランターン",
+    "evolveFrom": "チョンチー",
+    "description": "エサを 誘き寄せるために眩しく 輝く 部分は背びれの 一部が 変化したもの。",
+    "attacks": [
+      {
+        "name": "アクアスパーク",
+        "effect": "このポケモンに{W}エネルギーがついているなら、60ダメージ追加。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "ランターン",
+        "illustrator": "Gemi",
+        "hp": 120,
+        "evolvesFrom": "チョンチー",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "アクアスパーク",
+            "damage": "60+",
+            "effect": "このポケモンに[Water]エネルギーがついているなら、60ダメージ追加。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "エサを　捕き寄せるために　眩しく　輝く　部分は　背びれの　一部が　変化したもの。",
+        "uncertain": [
+          "trainerEffect",
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "アクアスパーク",
+        "effect0": "このポケモンに{W}エネルギーがついているなら、60ダメージ追加。",
+        "flavor": "エサを 誘き寄せるために 眩しく 輝く 部分は 背びれの 一部が 変化したもの。"
+      }
+    }
+  ]
+}

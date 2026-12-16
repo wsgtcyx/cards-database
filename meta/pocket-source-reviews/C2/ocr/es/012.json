@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-012",
+  "locale": "es",
+  "sourceImageSha256": "01e66d9e398a490a1ca7ca7f9c16661479d3c97c006fe05f63e24d178ab874fb",
+  "sourceImageBytes": 56776,
+  "chosen": {
+    "name": "Fennekin",
+    "description": "Tiende a exaltarse con facilidad. Su temperatura corporal también aumenta en exceso, por lo que expulsa el calor por las orejas para calmarse.",
+    "attacks": [
+      {
+        "name": "Arañazo"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Fennekin",
+        "illustrator": "kirisAki",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Arañazo",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Tiende a exaltarse con facilidad. Su temperatura corporal también aumenta en exceso, por lo que expulsa el calor por las orejas para calmarse.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Arañazo",
+        "flavor": "Tiende a exaltarse con facilidad. Su temperatura corporal también aumenta en exceso, por lo que expulsa el calor por las orejas para calmarse."
+      }
+    }
+  ]
+}

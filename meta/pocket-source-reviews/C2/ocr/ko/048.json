@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-048",
+  "locale": "ko",
+  "sourceImageSha256": "3b84a68fa0a84c2052486f9d9399149e9a5f1e6905c2acce4429d188f3505527",
+  "sourceImageBytes": 52386,
+  "chosen": {
+    "name": "데인차",
+    "description": "외롭게 죽은 자의 영혼이 마시다 남은 홍차에 깃들었다. 호텔이나 민가에 나타난다.",
+    "attacks": [
+      {
+        "name": "듀얼드로",
+        "effect": "서로의 플레이어는 각각 덱을 1장 뽑는다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "데인차",
+        "illustrator": "Kooki Saitou",
+        "hp": 30,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": null,
+        "flavor": "외롭게 죽은 자의 영혼이 마시다 남은 홍차에 깃들었다. 호텔이나 민가에 나타난다.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "듀얼드로",
+        "effect0": "서로의 플레이어는 각각 덱을 1장 뽑는다.",
+        "flavor": "외롭게 죽은 자의 영혼이 마시다 남은 홍차에 깃들었다. 호텔이나 민가에 나타난다."
+      }
+    }
+  ]
+}

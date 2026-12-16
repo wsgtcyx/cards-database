@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-029",
+  "locale": "fr",
+  "sourceImageSha256": "4a38b42a4fcc898fa6e41076b55fa9f6926bf7deac10c4cf0f051104116c53fc",
+  "sourceImageBytes": 49510,
+  "chosen": {
+    "name": "Pikachu",
+    "description": "Quand il s’énerve, il libère instantanément l’énergie emmagasinée dans les poches de ses joues.",
+    "attacks": [
+      {
+        "name": "Change Éclair",
+        "effect": "Échangez ce Pokémon avec un de vos Pokémon {L} de Banc."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Pikachu",
+        "illustrator": "Sanosuke Sakuma",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Change Éclair",
+            "damage": "20",
+            "effect": "Échangez ce Pokémon avec un de vos Pokémon [Lightning] de Banc."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Quand il s’énerve, il libère instantanément l’énergie emmagasinée dans les poches de ses joues.",
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Change Éclair",
+        "effect0": "Échangez ce Pokémon avec un de vos Pokémon {L} de Banc.",
+        "flavor": "Quand il s’énerve, il libère instantanément l’énergie emmagasinée dans les poches de ses joues."
+      }
+    }
+  ]
+}

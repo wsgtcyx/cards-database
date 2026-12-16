@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-041",
+  "locale": "pt-br",
+  "sourceImageSha256": "a79e973c6130d16ff58784edfd94de9ede5a28659cf73a302b7145044b875aff",
+  "sourceImageBytes": 60014,
+  "chosen": {
+    "name": "Togekiss",
+    "evolveFrom": "Togetic",
+    "description": "Estes Pokémon nunca são vistos perto de conflitos ou confusão. Na verdade, têm sido vistos muito raramente em tempos recentes.",
+    "attacks": [
+      {
+        "name": "Asa da Velocidade"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Vento Estimulante",
+        "effect": "Enquanto este Pokémon estiver em jogo, os ataques usados pelos seus Pokémon Básicos causam +30 pontos de dano ao Pokémon Ativo do seu oponente."
+      }
+    ]
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Togekiss",
+        "illustrator": "Mizue",
+        "hp": 140,
+        "evolvesFrom": "Evolui de Togetic",
+        "ability": {
+          "name": "Vento Estimulante",
+          "effect": "Enquanto este Pokémon estiver em jogo, os ataques usados pelos seus Pokémon Básicos causam +30 pontos de dano ao Pokémon Ativo do seu oponente."
+        },
+        "attacks": [
+          {
+            "name": "Asa da Velocidade",
+            "damage": "60",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Esses Pokémon nunca são vistos perto de conflitos ou confusão. Na verdade, têm sido vistos muito raramente em tempos recentes.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "ability0": "Vento Estimulante",
+        "abilityText0": "Enquanto este Pokémon estiver em jogo, os ataques usados pelos seus Pokémon Básicos causam +30 pontos de dano ao Pokémon Ativo do seu oponente.",
+        "attack0": "Asa da Velocidade",
+        "flavor": "Estes Pokémon nunca são vistos perto de conflitos ou confusão. Na verdade, têm sido vistos muito raramente em tempos recentes."
+      }
+    }
+  ]
+}

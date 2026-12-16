@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-030",
+  "locale": "pt-br",
+  "sourceImageSha256": "e01431c723399a3d4001ce7730c83e8033d48d6680476bcae82e86b304a28c9f",
+  "sourceImageBytes": 53784,
+  "chosen": {
+    "name": "Raichu de Alola",
+    "evolveFrom": "Pikachu",
+    "description": "Acredita-se que o clima e a comida da região de Alola desempenham um papel na evolução de Pikachu para esta forma de Raichu.",
+    "attacks": [
+      {
+        "name": "Surfe Eletrizado",
+        "effect": "Durante este turno, se este Pokémon foi movido do seu Banco para o Campo Ativo, o Pokémon Ativo do seu oponente agora estará Paralisado."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Raichu de Alola",
+        "illustrator": "Kouki Saitou",
+        "hp": 110,
+        "evolvesFrom": "Evolui de Pikachu",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Surfe Eletrizado",
+            "damage": "80",
+            "effect": "Durante este turno, se este Pokémon foi movido do seu Banco para o Campo Ativo, o Pokémon Ativo do seu oponente agora estará Paralisado."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Acredita-se que o clima e a comida da região de Alola desempenham um papel na evolução de Pikachu para esta forma de Raichu.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Surfe Eletrizado",
+        "effect0": "Durante este turno, se este Pokémon foi movido do seu Banco para o Campo Ativo, o Pokémon Ativo do seu oponente agora estará Paralisado.",
+        "flavor": "Acredita-se que o clima e a comida da região de Alola desempenham um papel na evolução de Pikachu para esta forma de Raichu."
+      }
+    }
+  ]
+}

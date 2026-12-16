@@ -1,0 +1,222 @@
+{
+  "checkedAt": "2026-12-16T01:27:12.558Z",
+  "cards": 132,
+  "official": 88,
+  "pack": 130,
+  "nonPackIds": [
+    "C2-099",
+    "C2-116"
+  ],
+  "reviewed": [
+    {
+      "id": "C2-001",
+      "name": "Oddish",
+      "source": {
+        "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/1.jpg",
+        "retrievedAt": "2026-12-16T01:22:54.258Z",
+        "status": 200,
+        "bytes": 60931,
+        "sha256": "080e2c4d862f445d3caddf129e585838584c7864297e478aa5f68d16f4b5e82e",
+        "headers": {
+          "content-type": "image/jpeg",
+          "last-modified": "Wed, 16 Dec 2026 00:58:28 GMT",
+          "etag": "\"6b21e234-ee03\"",
+          "date": "Wed, 16 Dec 2026 01:22:54 GMT",
+          "content-length": "60931"
+        }
+      },
+      "high": "45f8869be17d3a479e98493cbebba0cbacde999dd89a1b764289f33b60d7dafb",
+      "low": "da3e250ef69a428f809e4dee471ad34eaeb3becc281c09712285266bf2aea2f4",
+      "use": "Check English card face, core mechanics and conversion only"
+    },
+    {
+      "id": "C2-002",
+      "name": "Gloom",
+      "source": {
+        "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/2.jpg",
+        "retrievedAt": "2026-12-16T01:22:54.254Z",
+        "status": 200,
+        "bytes": 81047,
+        "sha256": "9a70cae8b2ad8837d0d0edeb9b6b27b90823978c3c0a446a51b9b550e5258d8a",
+        "headers": {
+          "content-type": "image/jpeg",
+          "last-modified": "Wed, 16 Dec 2026 00:58:37 GMT",
+          "etag": "\"6b21e23d-13c97\"",
+          "date": "Wed, 16 Dec 2026 01:22:54 GMT",
+          "content-length": "81047"
+        }
+      },
+      "high": "72f1236ad0fd501bd24ed8a689acd7249fd487426c808c875f1e087f261d6b04",
+      "low": "e1b3a55198c00c6afa744197fe952141263694a85af825f9fdcab2ea7f77cad8",
+      "use": "Check English card face, core mechanics and conversion only"
+    },
+    {
+      "id": "C2-003",
+      "name": "Bellossom",
+      "source": {
+        "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/3.jpg",
+        "retrievedAt": "2026-12-16T01:22:55.157Z",
+        "status": 200,
+        "bytes": 74985,
+        "sha256": "37406a9499647b1a0d3cd42d1b56e469a72be970485d7dfa523329ea92f86f5d",
+        "headers": {
+          "content-type": "image/jpeg",
+          "last-modified": "Wed, 16 Dec 2026 00:58:40 GMT",
+          "etag": "\"6b21e240-124e9\"",
+          "date": "Wed, 16 Dec 2026 01:22:54 GMT",
+          "content-length": "74985"
+        }
+      },
+      "high": "6df1ac1d1f8131f97672f891adabc6729f63c78101bf429a8a087116f510dda1",
+      "low": "db222c10d32cc819de6e6d935c6909e7d9f7c17203d12a3cf887d7da007ced07",
+      "use": "Check English card face, core mechanics and conversion only"
+    },
+    {
+      "id": "C2-014",
+      "name": "Mega Delphox ex",
+      "source": {
+        "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/14.jpg",
+        "retrievedAt": "2026-12-16T01:22:55.159Z",
+        "status": 200,
+        "bytes": 101368,
+        "sha256": "e93f13ee3d661ddbabeed13e62b23c70a61e0b2ba7754e294d94a3949f0fc0be",
+        "headers": {
+          "content-type": "image/jpeg",
+          "last-modified": "Wed, 16 Dec 2026 00:58:36 GMT",
+          "etag": "\"6b21e23c-18bf8\"",
+          "date": "Wed, 16 Dec 2026 01:22:54 GMT",
+          "content-length": "101368"
+        }
+      },
+      "high": "f2df9f243c2b342df202cd3fc0f43417d491392175149ff62cb9e2f2e969e926",
+      "low": "cfe04c3fcd8e8ef495fd6f27e033c1758c63202be0c9c2bf97c2cb2a777ea939",
+      "use": "Check English card face, core mechanics and conversion only"
+    },
+    {
+      "id": "C2-041",
+      "name": "Togekiss",
+      "source": {
+        "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/41.jpg",
+        "retrievedAt": "2026-12-16T01:22:55.480Z",
+        "status": 200,
+        "bytes": 72369,
+        "sha256": "5de2e7dc2a5574bd26f09f8e74c52da4169190f7dc97e16e662f4c9756ecf8d3",
+        "headers": {
+          "content-type": "image/jpeg",
+          "last-modified": "Wed, 16 Dec 2026 00:58:43 GMT",
+          "etag": "\"6b21e243-11ab1\"",
+          "date": "Wed, 16 Dec 2026 01:22:55 GMT",
+          "content-length": "72369"
+        }
+      },
+      "high": "d0bca7a216cc2f0e01b40963f1871b309b2ba89d8278c0f4791a83233ba83d96",
+      "low": "0c5a06ead12de00c95ae57584cb92c0ff237e91c5d577e64bb0c08dbfd1d84ff",
+      "use": "Check English card face, core mechanics and conversion only"
+    },
+    {
+      "id": "C2-066",
+      "name": "Kingambit",
+      "source": {
+        "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/66.jpg",
+        "retrievedAt": "2026-12-16T01:22:55.482Z",
+        "status": 200,
+        "bytes": 86343,
+        "sha256": "01d039fb7fcf4135a92447dd3bf5e08b8c2826ca5b20dd49eb1d13c4505f6fc7",
+        "headers": {
+          "content-type": "image/jpeg",
+          "last-modified": "Wed, 16 Dec 2026 00:58:48 GMT",
+          "etag": "\"6b21e248-15147\"",
+          "date": "Wed, 16 Dec 2026 01:22:55 GMT",
+          "content-length": "86343"
+        }
+      },
+      "high": "22a509170525ca9d53185ea057b8b20cd8f9a342352d808af112d7a6c5cf181f",
+      "low": "4e5d122d7b094cd926b4dbb92e2f0f21c33b2df0a66abffbf787799a3d594b57",
+      "use": "Check English card face, core mechanics and conversion only"
+    },
+    {
+      "id": "C2-079",
+      "name": "Lugia ex",
+      "source": {
+        "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/79.jpg",
+        "retrievedAt": "2026-12-16T01:22:55.795Z",
+        "status": 200,
+        "bytes": 83907,
+        "sha256": "737ac40c17a31180977eba4a0f2e5e8dbf6077fdeccfad1c39b1c1c561089ce0",
+        "headers": {
+          "content-type": "image/jpeg",
+          "last-modified": "Wed, 16 Dec 2026 00:58:51 GMT",
+          "etag": "\"6b21e24b-147c3\"",
+          "date": "Wed, 16 Dec 2026 01:22:55 GMT",
+          "content-length": "83907"
+        }
+      },
+      "high": "868f72847191c3637a748703601f59691262236bd020f22743d5db761a5a919a",
+      "low": "b70e3751b6b581e1b7fccecacb0474d6a595180b697ca24d33686bcf938a0560",
+      "use": "Check English card face, core mechanics and conversion only"
+    },
+    {
+      "id": "C2-083",
+      "name": "Silver Feather",
+      "source": {
+        "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/83.jpg",
+        "retrievedAt": "2026-12-16T01:22:55.775Z",
+        "status": 200,
+        "bytes": 56224,
+        "sha256": "eae8c234b087ca19a7192be246e30d18cc24cb2496b13abd1617daf6bd7941f3",
+        "headers": {
+          "content-type": "image/jpeg",
+          "last-modified": "Wed, 16 Dec 2026 00:58:52 GMT",
+          "etag": "\"6b21e24c-dba0\"",
+          "date": "Wed, 16 Dec 2026 01:22:55 GMT",
+          "content-length": "56224"
+        }
+      },
+      "high": "e4d4b5d8274c223bec3fc9a0d7c2c817f60cb6d482218d0bb2f2c68f4c683a1c",
+      "low": "371ac2c52252b39a01b7c726d1a8bdabe7b1fe97dc5d09a789546b64da7f3e79",
+      "use": "Check English card face, core mechanics and conversion only"
+    },
+    {
+      "id": "C2-115",
+      "name": "Alolan Raichu",
+      "source": {
+        "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/115.jpg",
+        "retrievedAt": "2026-12-16T01:22:56.119Z",
+        "status": 200,
+        "bytes": 92022,
+        "sha256": "0da86613eaa27f3291413dfcb99ea1b54ead63177093c11f685abab042920669",
+        "headers": {
+          "content-type": "image/jpeg",
+          "last-modified": "Wed, 16 Dec 2026 00:58:32 GMT",
+          "etag": "\"6b21e238-16776\"",
+          "date": "Wed, 16 Dec 2026 01:22:56 GMT",
+          "content-length": "92022"
+        }
+      },
+      "high": "d60477d502857912db8d34d205c6d11672996042c58167993a6a4cea6055f76a",
+      "low": "12ada6be0dc90517c5dd1a15d4cfa2dd1a1c7b01dd6514820388362bd28ffbc9",
+      "use": "Check English card face, core mechanics and conversion only"
+    },
+    {
+      "id": "C2-132",
+      "name": "Jirachi",
+      "source": {
+        "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/132.jpg",
+        "retrievedAt": "2026-12-16T01:22:56.122Z",
+        "status": 200,
+        "bytes": 96741,
+        "sha256": "812a34c9cd8bc58e556110af0fb20ea276ded8979675df01d1b81b450bb93a6f",
+        "headers": {
+          "content-type": "image/jpeg",
+          "last-modified": "Wed, 16 Dec 2026 00:58:36 GMT",
+          "etag": "\"6b21e23c-179e5\"",
+          "date": "Wed, 16 Dec 2026 01:22:56 GMT",
+          "content-length": "96741"
+        }
+      },
+      "high": "f0c845504a3f2a67321674d2cd7403f1582eced441a9562450a8100fe4fff7dd",
+      "low": "f05befb0a4f963f0469a45079372a0075c9d38b1ed8cdbc4bd29f5955a1a27ac",
+      "use": "Check English card face, core mechanics and conversion only"
+    }
+  ]
+}

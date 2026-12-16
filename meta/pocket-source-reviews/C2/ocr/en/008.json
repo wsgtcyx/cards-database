@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-008",
+  "locale": "en",
+  "sourceImageSha256": "e60bda4bb3e03eb986149c399b9c0162c0c3c62696b0387de25ce70865c3cfca",
+  "sourceImageBytes": 75242,
+  "chosen": {
+    "name": "Golisopod",
+    "evolveFrom": "Wimpod",
+    "description": "It will do anything to win, taking advantage of every opening and finishing opponents off with the small claws on its front legs.",
+    "attacks": [
+      {
+        "name": "Armor Press",
+        "effect": "During your opponent's next turn, this Pokémon takes -30 damage from attacks."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Golisopod",
+        "illustrator": "Masakazu Fukuda",
+        "hp": 120,
+        "evolvesFrom": "Wimpod",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Armor Press",
+            "damage": "60",
+            "effect": "During your opponent's next turn, this Pokémon takes -30 damage from attacks."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "It will do anything to win, taking advantage of every opening and finishing opponents off with the small claws on its front legs.",
+        "uncertain": []
+      }
+    }
+  ]
+}

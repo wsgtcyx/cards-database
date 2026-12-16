@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-086",
+  "locale": "it",
+  "sourceImageSha256": "1a8b893b46a9abf5a1bd1adbb3ac42d0f7bae1ce7aceb884efa786b25366f0e2",
+  "sourceImageBytes": 42354,
+  "chosen": {
+    "name": "Mirton",
+    "effect": "Lancia una moneta. Se esce testa, durante questo turno, gli attacchi usati dal tuo Liepard o Bisharp infliggono +100 danni al Pokémon attivo del tuo avversario."
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Mirton",
+        "illustrator": null,
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "Lancia una moneta. Se esce testa, durante questo turno, gli attacchi usati dal tuo Liepard o Bisharp infliggono +100 danni al Pokémon attivo del tuo avversario.",
+        "flavor": null,
+        "uncertain": [
+          "illustrator",
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "trainerEffect": "Lancia una moneta. Se esce testa, durante questo turno, gli attacchi usati dal tuo Liepard o Bisharp infliggono +100 danni al Pokémon attivo del tuo avversario."
+      }
+    }
+  ]
+}

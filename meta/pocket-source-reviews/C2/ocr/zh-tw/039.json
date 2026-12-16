@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-039",
+  "locale": "zh-tw",
+  "sourceImageSha256": "d80f55fbb7d77810ddb8854fa2f64ea5f0b443d230f3280317aaf275cfac88f3",
+  "sourceImageBytes": 59722,
+  "chosen": {
+    "name": "波克比",
+    "description": "殼內好像塞滿了許多幸福，據說只要溫柔地對待牠，牠就會把幸運分給對方。",
+    "attacks": [
+      {
+        "name": "妖精之風"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "波克比",
+        "illustrator": "Natsumi Yoshida",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "妖精之風",
+            "damage": "10",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "殼內好像塞滿了許多幸運，據說只要溫柔地對待牠，祂就會把幸福分給對方。",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "妖精之風",
+        "flavor": "眼內好像蘊深了許多年福，雖然只要溫柔地招待牠，牠就會把半顆分給對方。"
+      }
+    }
+  ]
+}

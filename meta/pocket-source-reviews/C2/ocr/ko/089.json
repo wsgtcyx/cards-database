@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-089",
+  "locale": "ko",
+  "sourceImageSha256": "3305dccf40683210ac98ecf0e2f5e9af9120a30ebae5e4c13b6f15f72505f4b2",
+  "sourceImageBytes": 86466,
+  "chosen": {
+    "name": "아르코",
+    "evolveFrom": "냄새꼬",
+    "description": "태양의돌의 영향으로 낮에 활동하게 되었다. 양지에서 춤추는 것을 좋아한다.",
+    "attacks": [
+      {
+        "name": "꽃보라",
+        "effect": "상대의 포켓몬 전원에게 40데미지를 준다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "아르코",
+        "illustrator": "sui",
+        "hp": 130,
+        "evolvesFrom": "냄새꼬",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "꽃보라",
+            "damage": null,
+            "effect": "상대의 포켓몬 전원에게 40데미지를 준다."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "태양의 에너지로 살아간다. 밤에 홀로 서 있기도 한다.",
+        "uncertain": [
+          "illustrator",
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

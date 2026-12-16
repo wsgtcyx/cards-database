@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-049",
+  "locale": "de",
+  "sourceImageSha256": "001a42260b9cb4d6f6edea04dd34f14e0bdb48b16fe2c3cf25659c58ce9d2fc5",
+  "sourceImageBytes": 64280,
+  "chosen": {
+    "name": "Mortipot",
+    "evolveFrom": "Fatalitee",
+    "description": "Sein aus Schwarztee bestehender Körper hat ein markantes, doch angenehmes Aroma. Übermäßiger Genuss kann aber zum Tod führen.",
+    "attacks": [
+      {
+        "name": "Poltergeist",
+        "effect": "Schau dir die Hand deines Gegners an. Diese Attacke fügt für jede Trainerkarte, die du dort findest, 40 Schadenspunkte zu."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Mortipot",
+        "illustrator": "Apios",
+        "hp": 80,
+        "evolvesFrom": "Fatalitee",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Poltergeist",
+            "damage": "40×",
+            "effect": "Schau dir die Hand deines Gegners an. Diese Attacke fügt für jede Trainerkarte, die du dort findest, 40 Schadenspunkte zu."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Sein aus Schwarzee bestehender Körper hat ein markantes, doch angenehmes Aroma. Übermäßiger Genuss kann aber zum Tod führen.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Poltergeist",
+        "effect0": "Schau dir die Hand deines Gegners an. Diese Attacke fügt für jede Trainerkarte, die du dort findest, 40 Schadenspunkte zu.",
+        "flavor": "Sein aus Schwarztee bestehender Körper hat ein markantes, doch angenehmes Aroma. Übermäßiger Genuss kann aber zum Tod führen."
+      }
+    }
+  ]
+}

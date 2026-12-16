@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-098",
+  "locale": "fr",
+  "sourceImageSha256": "a5f40ec6e737311c7d2b43c194c9550d8d81cc9f7f9f3e13fe874b2940c7c645",
+  "sourceImageBytes": 104070,
+  "chosen": {
+    "name": "Gribouraigne",
+    "description": "Ce Pokémon est d’un naturel doux, mais lorsqu’il se met en colère, il mord à l’aide de ses incisives acérées et imprégnées de venin paralysant.",
+    "attacks": [
+      {
+        "name": "Fluide Éclaboussant"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Gribouraigne",
+        "illustrator": "Yoshida",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Fluide Eclaboussant",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Ce Pokémon est très patient; pourtant, il ne peut se tenir longtemps à l'écart de la vie aquatique.",
+        "uncertain": [
+          "illustrator",
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

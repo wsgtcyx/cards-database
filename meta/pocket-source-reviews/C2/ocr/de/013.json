@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-013",
+  "locale": "de",
+  "sourceImageSha256": "9c30f9a39fe81a25ba57a0a73ec7236b24f7fc444b9ec24a128bbb3ec37fa452",
+  "sourceImageBytes": 64922,
+  "chosen": {
+    "name": "Rutena",
+    "evolveFrom": "Fynx",
+    "description": "Es entzündet den Zweig aus seinem Schweif und schwenkt ihn, um seinen Artgenossen Signale zu geben. Bei Gefahr lässt es ihn kreisen.",
+    "attacks": [
+      {
+        "name": "Verlockender Feuerball",
+        "effect": "Wechsle 1 Pokémon von der Bank deines Gegners in die Aktive Position ein. Wenn du das machst, fügt diese Attacke dem neuen Aktiven Pokémon 40 Schadenspunkte zu."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Rutena",
+        "illustrator": "Ligtom",
+        "hp": 90,
+        "evolvesFrom": "Fynx",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Verlockender Feuerball",
+            "damage": null,
+            "effect": "Wechsle 1 Pokémon von der Bank deines Gegners in die Aktive Position ein. Wenn du das machst, fügt diese Attacke dem neuen Aktiven Pokémon 40 Schadenspunkte zu."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Es entzündet den Zweig aus seinem Schweif und schwenkt ihn, um seinen Artgenossen Signale zu geben. Bei Gefahr lässt es ihn kreisen.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Verlockender Feuerball",
+        "effect0": "Wechsle 1 Pokémon von der Bank deines Gegners in die Aktive Position ein. Wenn du das machst, fügt diese Attacke dem neuen Aktiven Pokémon 40 Schadenspunkte zu.",
+        "flavor": "Es entzündet den Zweig aus seinem Schweif und schwenkt ihn, um seinen Artgenossen Signale zu geben. Bei Gefahr lässt es ihn kreisen."
+      }
+    }
+  ]
+}

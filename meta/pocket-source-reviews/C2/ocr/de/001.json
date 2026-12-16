@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-001",
+  "locale": "de",
+  "sourceImageSha256": "797f3e858f5abbb228110d7d355f9749a5f6c19d70daf705a1b9f79819e1908b",
+  "sourceImageBytes": 47162,
+  "chosen": {
+    "name": "Myrapla",
+    "description": "Es ist auch als „Oddium Wanderus“ bekannt. Nachts kann es knapp 300 m auf seinen zwei Wurzeln zurücklegen.",
+    "attacks": [
+      {
+        "name": "Zertrampeln"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Myrapla",
+        "illustrator": "Midori Harada",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Zertrampeln",
+            "damage": "20",
+            "effect": ""
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Es ist auch als „Oddium Wanderus“ bekannt. Nachts kann es knapp 300 m auf seinen zwei Wurzeln zurücklegen.",
+        "uncertain": [
+          "attacks.effect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Zertrampeln",
+        "flavor": "Es ist auch als „Oddium Wanderus“ bekannt. Nachts kann es knapp 300 m auf seinen zwei Wurzeln zurücklegen."
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-065",
+  "locale": "ko",
+  "sourceImageSha256": "aa48c812a63c490f5005d974ad459107bba363b8dbefc28c38b61564015ca56c",
+  "sourceImageBytes": 71936,
+  "chosen": {
+    "name": "절각참",
+    "evolveFrom": "자망칼",
+    "description": "자망칼을 거느리며 무리를 만든다. 영역을 건 싸움에서 진 무리는 이긴 쪽에 흡수된다.",
+    "attacks": [
+      {
+        "name": "슬래시다운",
+        "effect": "자신의 다음 차례에 이 포켓몬은 「슬래시다운」을 사용할 수 없다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "절각참",
+        "illustrator": "Konoyoo",
+        "hp": 90,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "슬래시다운",
+            "damage": "90",
+            "effect": "자신의 다음 차례에 이 포켓몬은 「슬래시다운」을 사용할 수 없다."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "자망칼은 깃트리어 무리를 만든다. 양팔을 칼처럼 사용해 잔 부리를 이끌어 움직인다.",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "슬래시다운",
+        "effect0": "자신의 다음 차례에 이 포켓몬은 「슬래시다운」을 사용할 수 없다.",
+        "flavor": "자랑할 줄 기느리아 무리를 먹는다. 염벽을 긴 사간대서 긴 부리는 이긴 쓸어 흡수한다."
+      }
+    }
+  ]
+}

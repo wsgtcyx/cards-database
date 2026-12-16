@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-065",
+  "locale": "it",
+  "sourceImageSha256": "a3bedd54695001ba59f3e11c2a5f90d942769e564299152727d4999e08778441",
+  "sourceImageBytes": 72002,
+  "chosen": {
+    "name": "Bisharp",
+    "evolveFrom": "Pawniard",
+    "description": "Comanda dei gruppi di Pawniard. I gruppi che risultano perdenti nelle lotte per il territorio vengono assorbiti dai vincitori.",
+    "attacks": [
+      {
+        "name": "Lacerattacco",
+        "effect": "Durante il tuo prossimo turno, questo Pokémon non può usare Lacerattacco."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Bisharp",
+        "illustrator": "kowayo",
+        "hp": 90,
+        "evolvesFrom": "Pawniard",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Lacerattacco",
+            "damage": "90",
+            "effect": "Durante il tuo prossimo turno, questo Pokémon non può usare Lacerattacco."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Comanda de gruppi di Pawniard e frega che nascono nelle lotte per il territorio vengono sconfitti dai vincitori.",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Lacerattacco",
+        "effect0": "Durante il tuo prossimo turno, questo Pokémon non può usare Lacerattacco.",
+        "flavor": "Comanda dei gruppi di Pawniard e i gruppi che risultano perdenti nelle lotte per il territorio vengono assorbiti dai vincitori."
+      }
+    }
+  ]
+}

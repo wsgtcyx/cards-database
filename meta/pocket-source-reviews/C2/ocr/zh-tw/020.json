@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-020",
+  "locale": "zh-tw",
+  "sourceImageSha256": "94035eddb811683aa90cd0fbccd5f266c77bc3efea9b1c60c093af020a6df99c",
+  "sourceImageBytes": 72184,
+  "chosen": {
+    "name": "海星星",
+    "description": "在夏天快結束時到海邊，就能看見成群的海星星有規律地一閃一閃發光。",
+    "attacks": [
+      {
+        "name": "迴轉攻擊"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "海星星",
+        "illustrator": "Sumiyoshi Kizuki",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "迴轉攻擊",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "在夏天快結束時到海邊，就能看到成群的海星星有規律地一閃一閃發光。",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "迴轉攻擊",
+        "flavor": "在夏天快結束時到海邊，就能看見成群的海星星有規律地一閃一閃發光。"
+      }
+    }
+  ]
+}

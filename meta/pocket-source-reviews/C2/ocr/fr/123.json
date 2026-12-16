@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-123",
+  "locale": "fr",
+  "sourceImageSha256": "a2e7d392b3f7064133d7b6734087136a7dcafe907bdd41c21380da939bb5aaef",
+  "sourceImageBytes": 50348,
+  "chosen": {
+    "name": "Anchwatt",
+    "description": "Tout seuls, ils ne dégagent pas beaucoup d’électricité, mais un banc d’Anchwatt produit la même puissance qu’un éclair.",
+    "attacks": [
+      {
+        "name": "Cage Éclair",
+        "effect": "Lancez une pièce. Si c'est face, le Pokémon Actif de votre adversaire est maintenant Paralysé."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Anchwatt",
+        "illustrator": "Souichirou Gunjima",
+        "hp": 40,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Cage Éclair",
+            "damage": "10",
+            "effect": "Lancez une pièce. Si c'est face, le Pokémon Actif de votre adversaire est maintenant Paralysé."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Tout seuls, ils ne dégagent pas beaucoup d’électricité, mais un banc d'Anchwatt produit la même puissance qu'un éclair.",
+        "uncertain": []
+      }
+    }
+  ]
+}

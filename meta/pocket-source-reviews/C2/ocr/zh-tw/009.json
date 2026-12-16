@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-009",
+  "locale": "zh-tw",
+  "sourceImageSha256": "f535650ae41b79ea01886eff170eb0fafabeaefc7bc9d1d8a053a69a1877f87f",
+  "sourceImageBytes": 53044,
+  "chosen": {
+    "name": "破破舵輪",
+    "description": "在海底飄蕩的海藻吸收了沉船的零件後轉生而成的幽靈寶可夢。",
+    "attacks": [
+      {
+        "name": "推倒",
+        "effect": "將對手的戰鬥寶可夢與備戰寶可夢互換。[由對手選擇放置於戰鬥場的寶可夢。]"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "破破舵輪",
+        "illustrator": "Midori Harada",
+        "hp": 100,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "推倒",
+            "damage": "50",
+            "effect": "將對手的戰鬥寶可夢與備戰寶可夢互換。[由對手選擇放置於戰鬥場的寶可夢。]"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "在海能量濃郁的海溝\n吸收了沉船的零件後\n蜕生而成的出寶貝可夢。",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "推倒",
+        "effect0": "將對手的戰鬥寶可夢與備戰寶可夢互換。[由對手選擇放置於戰鬥場的寶可夢。]",
+        "flavor": "在海底洞窟的海藻吸收了沉船的零件後誕生而成的幽靈寶可夢。"
+      }
+    }
+  ]
+}

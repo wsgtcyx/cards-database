@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-081",
+  "locale": "it",
+  "sourceImageSha256": "a880bd5331f15e1ec028c1e1e73e4114129dfc05c02d7696be2bd78dae86d87e",
+  "sourceImageBytes": 56404,
+  "chosen": {
+    "name": "Shroodle",
+    "description": "È di natura mite, ma se qualcuno lo fa arrabbiare lo morde con gli incisivi impregnati di un veleno paralizzante.",
+    "attacks": [
+      {
+        "name": "Fluidospray"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Shroodle",
+        "illustrator": "Anesaki Dynamic",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Fluidospray",
+            "damage": "20",
+            "effect": "debolezza [Fighting] +20; ritirata [Colorless]"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "È di natura mite, ma se qualcuno lo fa arrabbiare lo morde con gli incisivi impregnati di un veleno paralizzante.",
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Fluidospray",
+        "flavor": "È di natura mite, ma se qualcuno lo fa arrabbiare lo morde con gli incisivi impregnati di un veleno paralizzante."
+      }
+    }
+  ]
+}

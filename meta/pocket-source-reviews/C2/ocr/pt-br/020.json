@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-020",
+  "locale": "pt-br",
+  "sourceImageSha256": "614222ade319aae254cb09850125a58fba1a1996a3fe11fe44402132440acd6c",
+  "sourceImageBytes": 71030,
+  "chosen": {
+    "name": "Staryu",
+    "description": "Se for à praia perto do fim do verão, você verá grupos de Staryu iluminados em um ritmo contínuo.",
+    "attacks": [
+      {
+        "name": "Ataque Giratório"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Staryu",
+        "illustrator": "Sumiyoshi Kizuki",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Ataque Giratório",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Se for à praia perto do fim do verão, você verá grupos de Staryu iluminados em um ritmo contínuo.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Ataque Giratório",
+        "flavor": "Se for à praia perto do fim do verão, você verá grupos de Staryu iluminados em um ritmo contínuo."
+      }
+    }
+  ]
+}

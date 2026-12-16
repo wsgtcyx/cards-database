@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-061",
+  "locale": "it",
+  "sourceImageSha256": "bd7f04194c2f18ceb2a263f6f85bfc7a8cc4a120ab2fd8ef95ebb0effcf36829",
+  "sourceImageBytes": 72050,
+  "chosen": {
+    "name": "Sharpedo",
+    "evolveFrom": "Carvanha",
+    "description": "Se fiuta l’odore di una preda, la assale alla velocità di 120 km/h, che raggiunge espellendo acqua marina dalla parte posteriore del corpo.",
+    "attacks": [
+      {
+        "name": "Sgranocchio",
+        "effect": "Rimuovi un'Energia a caso dal Pokémon attivo del tuo avversario."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Sharpedo",
+        "illustrator": "Yuuji Matsuno",
+        "hp": 100,
+        "evolvesFrom": "Si evolve da Carvanha",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Sgranocchio",
+            "damage": "70",
+            "effect": "Rimuovi un'Energia a caso dal Pokémon attivo del tuo avversario."
+          },
+          {
+            "name": "debolezza",
+            "damage": "+20",
+            "effect": null
+          },
+          {
+            "name": "ritirata",
+            "damage": null,
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Se tuffa l'odore di una preda, a assale alla velocità e 120 km/h, che mppunge esalando acqua marina dalle parete posteriori del corpo.",
+        "uncertain": [
+          "evolvesFrom",
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Sgranocchio",
+        "effect0": "Rimuovi un'Energia a caso dal Pokémon attivo del tuo avversario.",
+        "flavor": "Se fiuta l'odore di una preda, passa alla velocità di 120 km/h, che raggiunge espellendo acqua marina dalla parte posteriore del corpo."
+      }
+    }
+  ]
+}

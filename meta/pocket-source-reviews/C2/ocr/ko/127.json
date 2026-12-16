@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-127",
+  "locale": "ko",
+  "sourceImageSha256": "d6f77e701ab0108878650a916ba446365a3cf9585ab2176c5025c14e153faaa5",
+  "sourceImageBytes": 67384,
+  "chosen": {
+    "name": "알로라 나시 ex",
+    "evolveFrom": "아라리",
+    "attacks": [
+      {
+        "name": "긴목해머",
+        "effect": "상대의 벤치 포켓몬이 랜덤으로 1번 선택되어 선택된 포켓몬에게도 50데미지를 준다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "알로라 나시 ex",
+        "illustrator": "PLANETA CG Works",
+        "hp": 180,
+        "evolvesFrom": "아라리",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "긴목해머",
+            "damage": "100",
+            "effect": "상대의 벤치 포켓몬이 랜덤으로 1번 선택되어 선택된 포켓몬에게도 50데미지를 준다."
+          },
+          {
+            "name": "약점",
+            "damage": "+20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [
+          "trainerEffect",
+          "attack name/effect separation"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "긴목해머",
+        "effect0": "상대의 벤치 포켓몬이 랜덤으로 1번 선택되어 선택된 포켓몬에게도 50데미지를 준다."
+      }
+    }
+  ]
+}

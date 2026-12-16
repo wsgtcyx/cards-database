@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-084",
+  "locale": "ko",
+  "sourceImageSha256": "3f9c2b8253362a6d4ad48c99bc86ca51bedcb6ddf596e5f2e9da5954537685d5",
+  "sourceImageBytes": 46022,
+  "chosen": {
+    "name": "자이언트봄",
+    "effect": "포켓몬에게 붙어 있는 이 카드는 상대의 차례 마지막에 트래쉬한다. 이 카드를 붙이고 있는 포켓몬이 배틀필드에서 상대의 포켓몬으로부터 120이상의 기술의 데미지를 받았을 때 기술을 사용한 포켓몬에게 80데미지를 준다."
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "자이언트봄",
+        "illustrator": "Studio Bora Inc.",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "포켓몬에게 붙어 있는 이 카드는 상대의 차례 마지막에 트래시한다.\n이 카드를 붙이고 있는 포켓몬이 배틀필드에서 상대의 포켓몬으로부터 120이상의 기술의 데미지를 받았을 때 기술을 사용한 포켓몬에게 80데미지를 준다.",
+        "flavor": null,
+        "uncertain": [
+          "name"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "trainerEffect": "포켓몬에게 붙어 있는 이 카드는 상대의 차례 마지막에 트래쉬한다. 이 카드를 붙이고 있는 포켓몬이 배틀필드에서 상대의 포켓몬으로부터 120이상의 기술의 데미지를 받았을 때 기술을 사용한 포켓몬에게 80데미지를 준다."
+      }
+    }
+  ]
+}

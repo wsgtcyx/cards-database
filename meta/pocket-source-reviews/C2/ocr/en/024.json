@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-024",
+  "locale": "en",
+  "sourceImageSha256": "0178f6152a301090cdd64f3e39afbfbd8946f02d7bffd4ca67a1eb589fa92681",
+  "sourceImageBytes": 82675,
+  "chosen": {
+    "name": "Wailord",
+    "evolveFrom": "Wailmer",
+    "description": "It can sometimes knock out opponents with the shock created by breaching and crashing its big body onto the water.",
+    "attacks": [
+      {
+        "name": "Heavy Impact"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Wailord",
+        "illustrator": "OOYAMA",
+        "hp": 200,
+        "evolvesFrom": "Wailmer",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Heavy Impact",
+            "damage": "100",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "It can sometimes knock out opponents with the shock created by breaching and crashing its big body onto the water.",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

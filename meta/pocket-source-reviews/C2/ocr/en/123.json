@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-123",
+  "locale": "en",
+  "sourceImageSha256": "cb6a4dd3a1c41d955aad6e6dcea000afb1a06f5e319d524179af5c518f28cf2c",
+  "sourceImageBytes": 73008,
+  "chosen": {
+    "name": "Tynamo",
+    "description": "While one alone doesn't have much power, a chain of many Tynamo can be as powerful as lightning.",
+    "attacks": [
+      {
+        "name": "Thunder Wave",
+        "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Tynamo",
+        "illustrator": "Souichirou Gunjima",
+        "hp": 40,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Thunder Wave",
+            "damage": "10",
+            "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "While one alone doesn't have much power, a chain of many Tynamo can be as powerful as lightning.",
+        "uncertain": []
+      }
+    }
+  ]
+}

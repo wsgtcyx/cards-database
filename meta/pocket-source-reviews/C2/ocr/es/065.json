@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-065",
+  "locale": "es",
+  "sourceImageSha256": "0ca247e3350612e5d0038837a8fc440d1a58b9cbbef4ab7f543c9234c47229f6",
+  "sourceImageBytes": 72088,
+  "chosen": {
+    "name": "Bisharp",
+    "evolveFrom": "Pawniard",
+    "description": "Dirige a varios Pawniard para conformar grupos. Tras una disputa territorial, el grupo victorioso incorpora a los vencidos.",
+    "attacks": [
+      {
+        "name": "Golpe Cuchillazo",
+        "effect": "Durante tu próximo turno, este Pokémon no puede usar Golpe Cuchillazo."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Bisharp",
+        "illustrator": "kawayoo",
+        "hp": 90,
+        "evolvesFrom": "Pawniard",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Golpe Cuchillazo",
+            "damage": "90",
+            "effect": "Durante tu próximo turno, este Pokémon no puede usar Golpe Cuchillazo."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Dirige a varios Pawniard para conformar grupos. Tras una disputa territorial, el grupo victorioso incorpora a los vencidos.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Golpe Cuchillazo",
+        "effect0": "Durante tu próximo turno, este Pokémon no puede usar Golpe Cuchillazo.",
+        "flavor": "Dirige a varios Pawniard para conformar grupos. Tras una disputa territorial, el grupo victorioso incorpora a los vencidos."
+      }
+    }
+  ]
+}

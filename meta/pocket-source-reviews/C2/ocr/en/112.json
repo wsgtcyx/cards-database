@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-112",
+  "locale": "en",
+  "sourceImageSha256": "0ccfe2278ed7c096e0bf3455c9b65896228b09ea10273efd85b69898f4e303b9",
+  "sourceImageBytes": 131930,
+  "chosen": {
+    "name": "Mega Eelektross ex",
+    "evolveFrom": "Eelektrik",
+    "attacks": [
+      {
+        "name": "Thunderstrike Cannon",
+        "effect": "If this Pokémon has at least 2 extra {L} Energy attached, this attack does 80 more damage."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Mega Eelektross ex",
+        "illustrator": "Karyu Miki",
+        "hp": 220,
+        "evolvesFrom": "Eelektrik",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Thunderstrike Cannon",
+            "damage": "120+",
+            "effect": "If this Pokémon has at least 2 extra [Lightning] Energy attached, this attack does 80 more damage."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": []
+      }
+    }
+  ]
+}

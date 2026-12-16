@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-008",
+  "locale": "pt-br",
+  "sourceImageSha256": "7de924f624cd3b96dac8cf0349957b33fb367478187a9fd4199429f403f9236a",
+  "sourceImageBytes": 63128,
+  "chosen": {
+    "name": "Golisopod",
+    "evolveFrom": "Wimpod",
+    "description": "É capaz de fazer qualquer coisa pela vitória e aproveita todas as oportunidades para acabar com seus oponentes usando suas pequenas garras em suas patas dianteiras.",
+    "attacks": [
+      {
+        "name": "Compressão de Armadura",
+        "effect": "Durante o próximo turno do seu oponente, este Pokémon receberá -30 pontos de dano de ataques."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Golisopod",
+        "illustrator": "Masakazu Fukuda",
+        "hp": 120,
+        "evolvesFrom": "Wimpod",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Compressão de Armadura",
+            "damage": "60",
+            "effect": "Durante o próximo turno do seu oponente, este Pokémon receberá −30 pontos de dano de ataques."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "É capaz de fazer qualquer coisa pela vitória e aproveita todas as oportunidades para acabar com seus oponentes usando suas pequenas garras em suas patas dianteiras.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Compressão de Armadura",
+        "effect0": "Durante o próximo turno do seu oponente, este Pokémon receberá -30 pontos de dano de ataques.",
+        "flavor": "É capaz de fazer qualquer coisa pela vitória e aproveita todas as oportunidades para acabar com seus oponentes usando suas pequenas garras em suas patas dianteiras."
+      }
+    }
+  ]
+}

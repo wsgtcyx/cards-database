@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-050",
+  "locale": "es",
+  "sourceImageSha256": "b26fe7b888169456ef56de143275ef1f487903e7d816afc7c2c12e3a901d1c8d",
+  "sourceImageBytes": 57810,
+  "chosen": {
+    "name": "Machop",
+    "description": "Es una masa de músculos y, pese a su pequeño tamaño, tiene fuerza de sobra para levantar en brazos a cien personas.",
+    "attacks": [
+      {
+        "name": "Entrenamiento",
+        "effect": "Une 1 Energía {F} de tu área de Energía a este Pokémon."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Machop",
+        "illustrator": "HYOGONOSUKE",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Debilidad",
+            "damage": "+20",
+            "effect": null
+          },
+          {
+            "name": "Retirada",
+            "damage": null,
+            "effect": null
+          }
+        ],
+        "trainerEffect": "Une 1 Energía [Fighting] de tu área de Energía a este Pokémon.",
+        "flavor": "Es una masa de músculos y, pese a su pequeño tamaño, tiene fuerza de sobra para levantar en brazos a 100 personas.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Entrenamiento",
+        "effect0": "Une 1 Energía {F} de tu área de Energía a este Pokémon.",
+        "flavor": "Es una masa de músculos y, pese a su pequeño tamaño, tiene fuerza de sobra para levantar en brazos a 100 personas."
+      }
+    }
+  ]
+}

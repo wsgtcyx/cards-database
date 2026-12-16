@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-065",
+  "locale": "de",
+  "sourceImageSha256": "f5442cfb802457b99e4b602772d353e0e85b5462e11d4805735227fd3e04b22e",
+  "sourceImageBytes": 73754,
+  "chosen": {
+    "name": "Caesurio",
+    "evolveFrom": "Gladiantri",
+    "description": "Es dient als Anführer einer Schar Gladiantri. Nach Revierkämpfen werden die Verlierer in die Gewinnerschar assimiliert.",
+    "attacks": [
+      {
+        "name": "Schlitzender Schlag",
+        "effect": "Während deines nächsten Zuges kann dieses Pokémon Schlitzender Schlag nicht einsetzen."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Caesurio",
+        "illustrator": "Akonyaoo",
+        "hp": 90,
+        "evolvesFrom": "Gladiantri",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Schlitzender Schlag",
+            "damage": "90",
+            "effect": "Während deines nächsten Zuges kann dieses Pokémon Schlitzender Schlag nicht einsetzen."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Es gilt als Anführer einer Schar Gladiantri. Nach Revierkämpfen werden die Verlierer in die Gewinner-Schar assimiliert.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Schlitzender Schlag",
+        "effect0": "Während deines nächsten Zuges kann dieses Pokémon Schlitzender Schlag nicht einsetzen.",
+        "flavor": "Es dient als Anführer einer Schar Gladiantri. Nach Revierkämpfen werden die Verlierer in die Gewinnerschar assimiliert."
+      }
+    }
+  ]
+}

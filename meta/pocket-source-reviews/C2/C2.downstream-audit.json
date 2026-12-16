@@ -1,0 +1,67 @@
+{
+  "set": "C2",
+  "table": {
+    "en": {
+      "total": 4709,
+      "eligible": 130,
+      "draws": 1000
+    },
+    "fr": {
+      "total": 4709,
+      "eligible": 130,
+      "draws": 1000
+    },
+    "es": {
+      "total": 4709,
+      "eligible": 130,
+      "draws": 1000
+    },
+    "it": {
+      "total": 4709,
+      "eligible": 130,
+      "draws": 1000
+    },
+    "de": {
+      "total": 4709,
+      "eligible": 130,
+      "draws": 1000
+    },
+    "pt": {
+      "total": 4709,
+      "eligible": 130,
+      "draws": 1000
+    },
+    "zh-TW": {
+      "total": 4709,
+      "eligible": 130,
+      "draws": 1000
+    },
+    "ja": {
+      "total": 4709,
+      "eligible": 130,
+      "draws": 1000
+    },
+    "ko": {
+      "total": 4709,
+      "eligible": 130,
+      "draws": 1000
+    }
+  },
+  "qr": {
+    "before": {
+      "cards": 339,
+      "sha256": "a4e52d9e7c304783d4183f661d7e487b31d98e1c047a298f9c97321d271f97e5"
+    },
+    "after": {
+      "cards": 339,
+      "sha256": "a4e52d9e7c304783d4183f661d7e487b31d98e1c047a298f9c97321d271f97e5"
+    }
+  },
+  "pool": 130,
+  "exclusions": [
+    "C2-099",
+    "C2-116"
+  ],
+  "mappingSha256": "5151f03a458f78aea841f6f1ef24af5ebd4cbeb23d3019ec9148a022b7f7cb0a",
+  "filterSha256": "18fc30d8cc8919c73e3041da2b14acd479b0a56e5af74f29e7050a24fbed5e69"
+}

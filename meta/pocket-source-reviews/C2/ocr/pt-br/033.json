@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-033",
+  "locale": "pt-br",
+  "sourceImageSha256": "5bea183b65b873bf37f9b8badeafe682a50ab07c4c6946472917aa95c5041abf",
+  "sourceImageBytes": 50336,
+  "chosen": {
+    "name": "Rotom",
+    "description": "Seu corpo elétrico pode penetrar em alguns tipos de máquinas e assumir o controle para fazer malvadezas.",
+    "attacks": [
+      {
+        "name": "Fagulha de Tralha",
+        "effect": "Este ataque causa 10 pontos de dano a mais para cada carta de Item na sua pilha de descarte."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Rotom",
+        "illustrator": "Mitsuji Fujimoto Gold",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Fagulha de Tralha",
+            "damage": "10+",
+            "effect": "Este ataque causa 10 pontos de dano a mais para cada carta de Item na sua pilha de descarte."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Seu corpo elétrico pode penetrar em alguns tipos de máquinas e assumir o controle para fazer maldades.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Fagulha de Tralha",
+        "effect0": "Este ataque causa 10 pontos de dano a mais para cada carta de Item na sua pilha de descarte.",
+        "flavor": "Seu corpo elétrico pode penetrar em alguns tipos de máquinas e assumir o controle para fazer malvadezas."
+      }
+    }
+  ]
+}

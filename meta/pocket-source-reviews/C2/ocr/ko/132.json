@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-132",
+  "locale": "ko",
+  "sourceImageSha256": "2bfe41a1b14d39177f628ac75e93349a6abbd91dc4c010a34a960c95fa582764",
+  "sourceImageBytes": 65384,
+  "chosen": {
+    "name": "지라치",
+    "description": "1000년에 한 번 밝고 맑은 노랫소리를 듣고 7일 동안 눈을 뜬다.",
+    "attacks": [
+      {
+        "name": "파멸의소원",
+        "effect": "이 포켓몬에서 에너지를 모두 트래쉬한다. 상대의 다음 차례 마지막에 이 기술을 받은 포켓몬을 기절시킨다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "지라치",
+        "illustrator": "PLANETA I.G.Works",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": {
+          "name": "파멸의소원",
+          "effect": "이 포켓몬에서 에너지를 모두 트래쉬한다. 상대의 다음 차례 마지막에 이 기술을 받은 포켓몬을 기절시킨다."
+        },
+        "attacks": [
+          {
+            "name": "약점",
+            "damage": "+20",
+            "effect": null
+          },
+          {
+            "name": "후퇴",
+            "damage": "[Colorless]",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "1000년에 1번 잠에서 깨어난다고 전해지는 희망을 부르는 포켓몬이라고도 한다.",
+        "uncertain": [
+          "attack names",
+          "attack damage"
+        ]
+      }
+    }
+  ]
+}

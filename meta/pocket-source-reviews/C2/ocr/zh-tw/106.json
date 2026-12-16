@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-106",
+  "locale": "zh-tw",
+  "sourceImageSha256": "e7474201ee68c2f0e12ae87ba6b467e6e5666bcee0e0107d9d2d32fe1550e020",
+  "sourceImageBytes": 69064,
+  "chosen": {
+    "name": "卡娜莉",
+    "effect": "從自己的牌庫隨機將2張{L}屬性的基礎寶可夢卡加入手牌。"
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "卡娜莉",
+        "illustrator": "Sano Mirando",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "從自己的牌庫隨機將2張[Lightning]屬性的基礎寶可夢卡加入手牌。",
+        "flavor": "在自己的回合時，支援者卡只可使用1張。",
+        "uncertain": [
+          "trainerEffect",
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

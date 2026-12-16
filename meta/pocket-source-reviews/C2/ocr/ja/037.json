@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-037",
+  "locale": "ja",
+  "sourceImageSha256": "0b13a36b08cf998e2a8ea111c247cff9492c9c2b284ed2b1a370d5925b525f6e",
+  "sourceImageBytes": 51662,
+  "chosen": {
+    "name": "マッギョ",
+    "description": "干潟が すみか。 泥に 棲む 細菌に よって 電気を つくる 器官が 発達した。",
+    "attacks": [
+      {
+        "name": "はねまわる"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "トラップボディ",
+        "effect": "このポケモンが、バトル場で相手のポケモンからワザのダメージを受けたとき、ワザを使ったポケモンに20ダメージ。"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "マッギョ",
+        "illustrator": "Shin Nagasawa",
+        "hp": 90,
+        "evolvesFrom": null,
+        "ability": {
+          "name": "トラップボディ",
+          "effect": "このポケモンが、バトル場で相手のポケモンからワザのダメージを受けたとき、ワザを使ったポケモンに20ダメージ。"
+        },
+        "attacks": [
+          {
+            "name": "はねまわる",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "干潟が すみか。 泥に 棲む 祖先に よって 電気を つくる 器官が 発達した。",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "ability0": "トラップボディ",
+        "abilityText0": "このポケモンが、バトル場で相手のポケモンからワザのダメージを受けたとき、ワザを使ったポケモンに20ダメージ。",
+        "attack0": "はねまわる",
+        "flavor": "干潟が すみか。 泥に 棲む 細菌に よって 電気を つくる 器官が 発達した。"
+      }
+    }
+  ]
+}

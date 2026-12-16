@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-121",
+  "locale": "de",
+  "sourceImageSha256": "77b8804411770b3980b9062fc66e9326388ec3d9abb34d0ee2d5c09bda5be915",
+  "sourceImageBytes": 72430,
+  "chosen": {
+    "name": "Seedraking",
+    "evolveFrom": "Seemon",
+    "description": "Es soll tief unten am Meeresboden schlafen, um Kraft zu sammeln. Man sagt, wenn es aufwacht, löse es einen Tornado aus.",
+    "attacks": [
+      {
+        "name": "Aquasalve",
+        "effect": "Diese Attacke fügt für jede an dieses Pokémon angelegte {W}-Energie 30 Schadenspunkte zu."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Seedraking",
+        "illustrator": "Taiga Kasai",
+        "hp": 150,
+        "evolvesFrom": "Seemon",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Aquasalve",
+            "damage": "30×",
+            "effect": "Diese Attacke fügt für jede an dieses Pokémon angelegte [Water]-Energie 30 Schadenspunkte zu."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Es soll tief unten am Meeresboden schlafen, um Kraft zu sammeln. Man sagt, wenn es aufwacht, löse es einen Tornado aus.",
+        "uncertain": []
+      }
+    }
+  ]
+}

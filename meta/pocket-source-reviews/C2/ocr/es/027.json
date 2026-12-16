@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-027",
+  "locale": "es",
+  "sourceImageSha256": "71968981013dbec9241ff88907a011d7d87e471616445e2922e9e7cb690f61d9",
+  "sourceImageBytes": 69732,
+  "chosen": {
+    "name": "Mareanie",
+    "description": "Vaga por las orillas en busca de sustento. Suele llevarse calambrazos al intentar comerse las púas rotas de Pincurchin que encuentra.",
+    "attacks": [
+      {
+        "name": "Picotazo"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Mareanie",
+        "illustrator": "Sanosuke Sakuma",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Picotazo",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Vaga por las orillas en busca de sustento. Suele llevarse calambrazos al intentar comerse las púas rosas de Pincurchin que encuentra.",
+        "uncertain": [
+          "attack 2 name",
+          "attack 2 damage"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Picotazo",
+        "flavor": "Vaga por las orillas en busca de sustento. Suele llevarse calambrazos al intentar comerse las púas rotas de Pincurchin que encuentra."
+      }
+    }
+  ]
+}

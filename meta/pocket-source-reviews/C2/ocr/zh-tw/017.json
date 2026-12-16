@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-017",
+  "locale": "zh-tw",
+  "sourceImageSha256": "0aa39107b124fc110f40a1c36d1ff07fcd7555a3cb88cf9d091931917418dba6",
+  "sourceImageBytes": 82628,
+  "chosen": {
+    "name": "墨海馬",
+    "description": "即使被體型大的對手襲擊，也能操控發達的背鰭，在水中自由自在地逃跑。",
+    "attacks": [
+      {
+        "name": "鰭快刀"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "墨海馬",
+        "illustrator": "Yuriko Akose",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "鯉快刀",
+            "damage": "20",
+            "effect": "弱點 [Lightning] +20　撤退 [Colorless]"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "即使技能型大的海馬號螺：也能操控強烈的龍捲風，在水中自由自在地遨遊。",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "瞄快刀",
+        "flavor": "即使被體型大的對手襲擊，也能操控發達的背鰭在水中自由自在地逃跑。"
+      }
+    }
+  ]
+}

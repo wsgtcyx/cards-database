@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-043",
+  "locale": "es",
+  "sourceImageSha256": "e06d33be440371ed09233143d0f79af93eff6c1c3c9a1edf43d98eb10ddecbf4",
+  "sourceImageBytes": 57672,
+  "chosen": {
+    "name": "Xatu",
+    "evolveFrom": "Natu",
+    "description": "Dicen que se mantiene prácticamente inmóvil y en silencio porque observa el pasado y el futuro al mismo tiempo.",
+    "attacks": [
+      {
+        "name": "Psíquico",
+        "effect": "Este ataque hace 40 puntos de daño más por cada Energía unida al Pokémon Activo de tu rival."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Xatu",
+        "illustrator": "sui",
+        "hp": 80,
+        "evolvesFrom": "Evoluciona de Natu",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Psíquico",
+            "damage": "10+",
+            "effect": "Este ataque hace 40 puntos de daño más por cada Energía unida al Pokémon Activo de tu rival."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Dicen que se mantiene prácticamente inmóvil y en silencio porque observa el pasado y el futuro al mismo tiempo.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Psíquico",
+        "effect0": "Este ataque hace 40 puntos de daño más por cada Energía unida al Pokémon Activo de tu rival.",
+        "flavor": "Dicen que se mantiene prácticamente inmóvil y en silencio porque observa el pasado y el futuro al mismo tiempo."
+      }
+    }
+  ]
+}

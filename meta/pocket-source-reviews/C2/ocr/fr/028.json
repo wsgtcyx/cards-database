@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-028",
+  "locale": "fr",
+  "sourceImageSha256": "afb5485fe37775eee9c25713b09c56f94d7bdf02f7ddb8f76f2db6742b161e23",
+  "sourceImageBytes": 73770,
+  "chosen": {
+    "name": "Prédastérie",
+    "evolveFrom": "Vorastérie",
+    "description": "Il vit sous le dôme formé par ses pattes. Ses pointes lui permettent d’analyser les courants marins et ainsi de surveiller les alentours.",
+    "attacks": [
+      {
+        "name": "Dard-Nuée",
+        "effect": "Lancez 4 pièces. Cette attaque inflige 40 dégâts pour chaque côté face."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Prédastérie",
+        "illustrator": "Masakazu Fukuda",
+        "hp": 110,
+        "evolvesFrom": "Vorastérie",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Dard-Nuée",
+            "damage": "40×",
+            "effect": "Lancez 4 pièces. Cette attaque inflige 40 dégâts pour chaque côté face."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Il vit sous le dôme formé par ses pattes. Ses points lui permettent d'analyser les courants marins et ainsi de surveiller les alentours.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Dard-Nuée",
+        "effect0": "Lancez 4 pièces. Cette attaque inflige 40 dégâts pour chaque côté face.",
+        "flavor": "Il vit sous le dôme formé par ses pattes. Ses pointes lui permettent d'analyser les courants marins et ainsi de surveiller les alentours."
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-084",
+  "locale": "de",
+  "sourceImageSha256": "4cfe66292c61227b4c8e49afcc388dd21a53024d99395cbef24bdf14898022f0",
+  "sourceImageBytes": 51776,
+  "chosen": {
+    "name": "Giga-Bombe",
+    "effect": "Wenn diese Karte an ein Pokémon angelegt ist, lege sie am Ende des Zuges deines Gegners auf deinen Ablagestapel. Wenn das Pokémon, an das diese Karte angelegt ist, in der Aktiven Position ist und durch eine Attacke von Pokémon deines Gegners 120 oder mehr Schadenspunkte erhält, füge dem Angreifenden Pokémon 80 Schadenspunkte zu."
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Giga-Bombe",
+        "illustrator": "Studio Bora Inc.",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "Wenn diese Karte an ein Pokémon angelegt ist, lege sie am Ende des Zuges deines Gegners auf deinen Ablagestapel.\n\nWenn das Pokémon, an das diese Karte angelegt ist, in der Aktiven Position ist und durch eine Attacke von Pokémon deines Gegners 120 oder mehr Schadenspunkte erhält, füge dem angreifenden Pokémon 80 Schadenspunkte zu.",
+        "flavor": null,
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "trainerEffect": "Wenn diese Karte an ein Pokémon angelegt ist, lege sie am Ende des Zuges deines Gegners auf deinen Ablagestapel. Wenn das Pokémon, an das diese Karte angelegt ist, in der Aktiven Position ist und durch eine Attacke von Pokémon deines Gegners 120 oder mehr Schadenspunkte erhält, füge dem Angreifenden Pokémon 80 Schadenspunkte zu."
+      }
+    }
+  ]
+}

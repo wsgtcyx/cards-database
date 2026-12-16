@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-021",
+  "locale": "it",
+  "sourceImageSha256": "15a401f2874d2383827c18c7a097f420c3c772bd2fdef3aab7127d4e56708852",
+  "sourceImageBytes": 84236,
+  "chosen": {
+    "name": "Mega Starmie-ex",
+    "evolveFrom": "Staryu",
+    "attacks": [
+      {
+        "name": "Pugno Galattico",
+        "effect": "Questo Pokémon infligge anche 20 danni a se stesso."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Mega Starmie ex",
+        "illustrator": "5ban Graphics",
+        "hp": 190,
+        "evolvesFrom": "Staryu",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Pugno Galattico",
+            "damage": "150",
+            "effect": "Questo Pokémon infligge anche 20 danni a se stesso."
+          }
+        ],
+        "trainerEffect": "Regola ex Megaevoluzione: quando il tuo Pokémon ex Megaevoluzione va KO, il tuo avversario prende 3 punti.",
+        "flavor": null,
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Pugno Galattico",
+        "effect0": "Questo Pokémon infligge anche 20 danni a se stesso."
+      }
+    }
+  ]
+}

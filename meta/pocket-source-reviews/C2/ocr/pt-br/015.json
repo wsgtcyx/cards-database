@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-015",
+  "locale": "pt-br",
+  "sourceImageSha256": "5a02b81ae766def2a22d0e4a96fd3843b11f97c704b7c10e2ded0154303d47c8",
+  "sourceImageBytes": 59114,
+  "chosen": {
+    "name": "Sizzlipede",
+    "description": "Seu corpo armazena gás inflamável, que usa para gerar calor. As marcas amarelas na sua barriga ficam especialmente quentes.",
+    "attacks": [
+      {
+        "name": "Chama"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Sizzlipede",
+        "illustrator": "Yuko Morii",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Chama",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Seu corpo armazena gás inflamável, que usa para gerar calor. As marcas amarelas na sua barriga ficam especialmente quentes.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Chama",
+        "flavor": "Seu corpo armazena gás inflamável, que usa para gerar calor. As marcas amarelas na sua barriga ficam especialmente quentes."
+      }
+    }
+  ]
+}

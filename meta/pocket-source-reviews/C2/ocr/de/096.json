@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-096",
+  "locale": "de",
+  "sourceImageSha256": "ddf426fc741b9e4643fac152ae687285c56db856e7cc7fdcdfe3cb3fcd4b9c26",
+  "sourceImageBytes": 84568,
+  "chosen": {
+    "name": "Kleoparda",
+    "evolveFrom": "Felilou",
+    "description": "Man wird schnell von seinem schönen Fell und seiner Anmut verleitet, aber es ist ein sehr launisches und gewalttätiges Pokémon.",
+    "attacks": [
+      {
+        "name": "Stachelzug",
+        "effect": "Ziehe 1 Karte."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Kleoparda",
+        "illustrator": "Mika Natsukawa",
+        "hp": 90,
+        "evolvesFrom": "Entwickelt sich aus Felino",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Stachelzug",
+            "damage": "30",
+            "effect": "Ziehe 1 Karte."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Ein sehr sozialer, aggressiver Jäger mit starkem Gefühl und seiner Angst, verjagt zu werden, aber es ist ein eher kompromissloser und gewalttätiger Flegel.",
+        "uncertain": [
+          "ability",
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

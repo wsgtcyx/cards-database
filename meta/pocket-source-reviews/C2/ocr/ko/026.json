@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-026",
+  "locale": "ko",
+  "sourceImageSha256": "0a3f6867e3235858b323879e62260e5b813f1d80fcddb05d8068796b148d3bc5",
+  "sourceImageBytes": 60898,
+  "chosen": {
+    "name": "약어리",
+    "description": "1마리로는 너무나도 허약해서 무리를 지어 상대에게 맞서는 능력을 습득했다.",
+    "attacks": [
+      {
+        "name": "다이빙",
+        "effect": "동전을 1번 던져서 앞면이 나오면 상대의 다음 차례에 이 포켓몬은 기술의 데미지나 효과를 받지 않는다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "약어티",
+        "illustrator": "sui",
+        "hp": 30,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "다이빙",
+            "damage": "40",
+            "effect": "동전을 1번 던져서 앞면이 나오면 상대의 다음 차례에 이 포켓몬은 기술의 데미지나 효과를 받지 않는다."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "10마리로는 너무나도 허약해서 우리를 지어 상대에게 맞서는 농력을 습득했다.",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "다이빙",
+        "effect0": "동전을 1번 던져서 앞면이 나오면 상대의 다음 차례에 이 포켓몬은 기술의 데미지나 효과를 받지 않는다.",
+        "flavor": "1마리로는 너무나도 허약해서 무리를 지어 상대에게 맞서는 능력을 습득했다."
+      }
+    }
+  ]
+}

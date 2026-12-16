@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-094",
+  "locale": "it",
+  "sourceImageSha256": "d12dc493b13ed2bf293e92c6f8a9fb5f9ebe2c0a0a3b062c379a629cdf5bd54d",
+  "sourceImageBytes": 96982,
+  "chosen": {
+    "name": "Polteageist",
+    "evolveFrom": "Sinistea",
+    "description": "Il suo corpo, costituito di tè, ha un sapore peculiare ma piacevole. Tuttavia, berne troppo può essere fatale.",
+    "attacks": [
+      {
+        "name": "Poltergeist",
+        "effect": "Guarda le carte in mano al tuo avversario. Questo attacco infligge 40 danni per ogni carta Allenatore presente tra quelle carte."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Polteageist",
+        "illustrator": null,
+        "hp": 80,
+        "evolvesFrom": "Si evolve da Sinistea",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Poltergeist",
+            "damage": "40×",
+            "effect": "Guarda le carte in mano al tuo avversario. Questo attacco infligge 40 danni per ogni carta Allenatore presente tra quelle carte."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Il tè di una teiera lasciata in un luogo isolato, infuso da tempo con emozioni positive.",
+        "uncertain": [
+          "illustrator",
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-074",
+  "locale": "pt-br",
+  "sourceImageSha256": "b68764f480e02cb45b9a2fc50058e0374524dabfbfd2757762f007e7645bff11",
+  "sourceImageBytes": 59112,
+  "chosen": {
+    "name": "Drakloak",
+    "evolveFrom": "Dreepy",
+    "description": "Este Pokémon voa a mais de 200 km/h. Se um Drakloak for derrotado em batalha, seu Dreepy irá embora sem pensar duas vezes.",
+    "attacks": [
+      {
+        "name": "Cabeçada do Dragão"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Drakloak",
+        "illustrator": "kurumitsu",
+        "hp": 90,
+        "evolvesFrom": "Envolui de Dreepy",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Cabeçada do Dragão",
+            "damage": "60",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Este Pokémon voa a mais de 200 km/h. Se um Drakloak for derrotado em batalha, seu Dreepy irá embora sem pensar duas vezes.",
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Cabeçada do Dragão",
+        "flavor": "Este Pokémon voa a mais de 200 km/h. Se um Drakloak for derrotado em batalha, seu Dreepy irá embora sem pensar duas vezes."
+      }
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-062",
+  "locale": "en",
+  "sourceImageSha256": "19a30e0538949c58648f45e1673da8fd2278e84252932b6d4d7335cca6c4c21f",
+  "sourceImageBytes": 72231,
+  "chosen": {
+    "name": "Purrloin",
+    "description": "It steals things from people just to amuse itself with their frustration. A rivalry exists between this Pokémon and Nickit.",
+    "attacks": [
+      {
+        "name": "Cat Kick"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Purrloin",
+        "illustrator": null,
+        "hp": 50,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Cat Kick",
+            "damage": "30",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "It steals things from people just to amuse itself with their frustration. A rivalry exists between this Pokémon and Nickit.",
+        "uncertain": []
+      }
+    }
+  ]
+}

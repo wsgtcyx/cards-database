@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-024",
+  "locale": "pt-br",
+  "sourceImageSha256": "0f2d170c6c6c4c3cc0469b8ebeea9b74264f845a271bd19b16452c680e6a82c5",
+  "sourceImageBytes": 71492,
+  "chosen": {
+    "name": "Wailord",
+    "evolveFrom": "Wailmer",
+    "description": "Às vezes, nocauteia os oponentes com o choque criado pelo seu corpo gigantesco colidindo com a água.",
+    "attacks": [
+      {
+        "name": "Impacto Pesado"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Wailord",
+        "illustrator": "OOYAMA",
+        "hp": 200,
+        "evolvesFrom": "Evolui de Wailmer",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Impacto Pesado",
+            "damage": "100",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Às vezes, nocautêia os oponentes com o choque criado pelo seu corpo gigantesco colidindo com a água.",
+        "uncertain": [
+          "evolvesFrom"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Impacto Pesado",
+        "flavor": "Às vezes, nocauteia os oponentes com o choque criado pelo seu corpo gigantesco colidindo com a água."
+      }
+    }
+  ]
+}

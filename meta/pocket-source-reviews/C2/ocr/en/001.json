@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-001",
+  "locale": "en",
+  "sourceImageSha256": "080e2c4d862f445d3caddf129e585838584c7864297e478aa5f68d16f4b5e82e",
+  "sourceImageBytes": 60931,
+  "chosen": {
+    "name": "Oddish",
+    "description": "Its scientific name is Oddium wanderus. It is said to cover distances as far as 1,000 feet when night falls, walking on its two roots.",
+    "attacks": [
+      {
+        "name": "Stampede"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Oddish",
+        "illustrator": "Midori Harada",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Stampede",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Its scientific name is Oddium wanderus. It is said to cover distances as far as 1,000 feet when night falls, walking on its two roots.",
+        "uncertain": []
+      }
+    }
+  ]
+}

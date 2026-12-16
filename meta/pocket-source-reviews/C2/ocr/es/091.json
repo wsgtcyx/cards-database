@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-091",
+  "locale": "es",
+  "sourceImageSha256": "f55b837a892a6395a16590fce87d51331e6e2ab5990e356abaf0addd7b766be1",
+  "sourceImageBytes": 90200,
+  "chosen": {
+    "name": "Braixen",
+    "evolveFrom": "Fennekin",
+    "description": "Agita la rama candente de la cola para enviar señales a sus compañeros. En caso de peligro, la mueve describiendo una trayectoria circular.",
+    "attacks": [
+      {
+        "name": "Bola de Fuego Cautivadora",
+        "effect": "Cambia 1 de los Pokémon en Banca de tu rival por el Pokémon que esté en el Puesto Activo. Si lo haces, este ataque inflige 40 puntos de daño al nuevo Pokémon Activo."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Braixen",
+        "illustrator": "Giko Matsumoto",
+        "hp": 90,
+        "evolvesFrom": "Fennekin",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Bola de Fuego Cautivadora",
+            "damage": null,
+            "effect": "Cambia 1 de los Pokémon en Banca de tu rival por el Pokémon que esté en el Puesto Activo. Si lo haces, este ataque inflige 40 puntos de daño al nuevo Pokémon Activo."
+          },
+          {
+            "name": "Debilidad",
+            "damage": "+20",
+            "effect": null
+          },
+          {
+            "name": "Retirada",
+            "damage": null,
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Agita la espuma esponjosa de la cola para, agregar señales a sus compañeros. En caso de peligro, la mueve desdibujando una impresión a su alrededor.",
+        "uncertain": [
+          "attacks"
+        ]
+      }
+    }
+  ]
+}

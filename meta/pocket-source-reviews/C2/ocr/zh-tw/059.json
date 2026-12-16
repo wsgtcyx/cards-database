@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-059",
+  "locale": "zh-tw",
+  "sourceImageSha256": "e8a6f1bc98d541543c9029e3d78e455536f685382fd6aacf8542c4babc533b12",
+  "sourceImageBytes": 55636,
+  "chosen": {
+    "name": "噬沙堡爺",
+    "evolveFrom": "沙丘娃",
+    "description": "會把小型寶可夢吸進沙子構成的身體裡，任憑自己吸取精氣的恐怖寶可夢。",
+    "attacks": [
+      {
+        "name": "沙之陰森"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "噗沙堡爺",
+        "illustrator": "Kouki Saitou",
+        "hp": 140,
+        "evolvesFrom": "噗沙堡可樂",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "沙之陷索",
+            "damage": "100",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "當把小型寶可夢吸引進沙子構成的身體裡，任意自己吸取精氣的恐怖寶可夢。",
+        "uncertain": [
+          "evolvesFrom",
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "沙之陰森",
+        "flavor": "會把小型寶可夢吸進沙子構成的身體裡。任憑自己吸取精氣的恐怖寶可夢。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-004",
+  "locale": "it",
+  "sourceImageSha256": "4de7009c86b430a1ded583e970c098520e78a48c0e0c938e23d360eb825d5717",
+  "sourceImageBytes": 48574,
+  "chosen": {
+    "name": "Venonat",
+    "description": "Da tutto il suo corpo trasuda veleno. Di notte cattura piccoli Pokémon Coleottero attratti dalla luce.",
+    "attacks": [
+      {
+        "name": "Raggio"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Venonat",
+        "illustrator": "Kagemaru Himeno",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Raggio",
+            "damage": "30",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Da tutto il suo corpo trasuda veleno. Di notte cattura piccoli Pokémon Coleottero attirati dalla luce.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Raggio",
+        "flavor": "Da tutto il suo corpo trasuda veleno. Di notte cattura piccoli Pokémon Coleottero attratti dalla luce."
+      }
+    }
+  ]
+}

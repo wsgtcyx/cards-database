@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-061",
+  "locale": "pt-br",
+  "sourceImageSha256": "216b726787630613688a524c4b2237e59033a2767041b047da39ecc7f8e0da5a",
+  "sourceImageBytes": 72170,
+  "chosen": {
+    "name": "Sharpedo",
+    "evolveFrom": "Carvanha",
+    "description": "Assim que sente o cheiro de sua presa, Sharpedo lança jatos de água salgada pelas suas costas, disparando em direção ao seu alvo a uma velocidade de 120 km/h.",
+    "attacks": [
+      {
+        "name": "Mastigada",
+        "effect": "Descarte 1 Energia aleatória do Pokémon Ativo do seu oponente."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Sharpedo",
+        "illustrator": "Tomokazu Matsuno",
+        "hp": 100,
+        "evolvesFrom": "Carvanha",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Mastigada",
+            "damage": "70",
+            "effect": "Descarte 1 Energia aleatória do Pokémon Ativo do seu oponente."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Assim que sente o cheiro de sua presa, Sharpedo lança jatos de água salgada pelas suas costas, e...",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Mastigada",
+        "effect0": "Descarte 1 Energia aleatória do Pokémon Ativo do seu oponente.",
+        "flavor": "Assim que sente o cheiro de sua presa, Sharpedo lança jatos de água salgada pelas suas costas, disparando em direção ao seu alvo a uma velocidade de 120 km/h."
+      }
+    }
+  ]
+}

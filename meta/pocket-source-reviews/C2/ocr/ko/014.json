@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-014",
+  "locale": "ko",
+  "sourceImageSha256": "65ea5bf88489623a76917f40bbf6bad32c85df75bc976b45f18b4cd05c411294",
+  "sourceImageBytes": 76840,
+  "chosen": {
+    "name": "메가마폭시 ex",
+    "evolveFrom": "테르나",
+    "attacks": [
+      {
+        "name": "미스틱플레어",
+        "effect": "상대의 배틀 포켓몬을 화상과 혼란으로 만든다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "메가마폭시 ex",
+        "illustrator": "Katsura Ameno",
+        "hp": 210,
+        "evolvesFrom": "테르나에서 진화",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "미스틱플레어",
+            "damage": "110",
+            "effect": "상대의 배틀 포켓몬을 화상과 혼란으로 만든다."
+          }
+        ],
+        "trainerEffect": "메가진화 ex 룰\n메가진화 ex가 기절했을 경우 상대는 3포인트를 가져간다.",
+        "flavor": "약점 [Water] +20  후퇴 [Colorless]",
+        "uncertain": [
+          "evolvesFrom",
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "미스틱플레이",
+        "effect0": "상대의 배틀 포켓몬을 화상과 혼란으로 만든다."
+      }
+    }
+  ]
+}

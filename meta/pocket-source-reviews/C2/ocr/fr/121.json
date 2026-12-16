@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-121",
+  "locale": "fr",
+  "sourceImageSha256": "be62c8ce930b6db79bd5d60d567c9a65d290e71f6baaa92a327eeafb66a68d0d",
+  "sourceImageBytes": 72052,
+  "chosen": {
+    "name": "Hyporoi",
+    "evolveFrom": "Hypocéan",
+    "description": "On raconte qu’il dort au plus profond de l’océan pour accumuler de l’énergie, et qu’à son réveil, il déclenche une tornade.",
+    "attacks": [
+      {
+        "name": "Éclat Aquatique",
+        "effect": "Cette attaque inflige 30 dégâts pour chaque Énergie {W} attachée à ce Pokémon."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Hyporoi",
+        "illustrator": "Toigo Kasai",
+        "hp": 150,
+        "evolvesFrom": "Hypocéan",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Éclat Aquatique",
+            "damage": "30×",
+            "effect": "Cette attaque inflige 30 dégâts pour chaque Énergie [Water] attachée à ce Pokémon."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "On raconte qu'il dort au plus profond de l'océan pour accumuler de l'énergie, et qu'à son réveil, il déclenche une tornade.",
+        "uncertain": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-088",
+  "locale": "es",
+  "sourceImageSha256": "8a2b5fd49885cb4cc5b6a6f79d5a627b761c7290273cd998d84b1839a20bc85c",
+  "sourceImageBytes": 50404,
+  "chosen": {
+    "name": "Templo Sumergido",
+    "effect": "Evita todo el daño infligido a los Pokémon en Banca (tanto tuyos como de tu rival) por los ataques y habilidades del rival."
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Templo Sumergido",
+        "illustrator": "AYUMI ODASHIMA",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "Evita todo el daño infligido a los Pokémon en Banca (tanto tuyos como de tu rival) por los ataques y habilidades del rival.",
+        "flavor": null,
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "trainerEffect": "Evita todo el daño infligido a los Pokémon en Banca (tanto tuyos como de tu rival) por los ataques y habilidades del rival."
+      }
+    }
+  ]
+}

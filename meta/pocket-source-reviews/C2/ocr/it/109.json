@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-109",
+  "locale": "it",
+  "sourceImageSha256": "ec2ab1b1a127ed1bdaf9e395845caa4f52ce0285121fab1518be07581c9a0793",
+  "sourceImageBytes": 82846,
+  "chosen": {
+    "name": "Mega Delphox-ex",
+    "evolveFrom": "Braixen",
+    "attacks": [
+      {
+        "name": "Fiammata Mistica",
+        "effect": "Il Pokémon attivo del tuo avversario viene bruciato e confuso."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Mega Delphox ex",
+        "illustrator": "Yuko Matsuura",
+        "hp": 210,
+        "evolvesFrom": "Braixen",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Fiammata Mistica",
+            "damage": "110",
+            "effect": "Il Pokémon attivo del tuo avversario viene bruciato e confuso."
+          },
+          {
+            "name": "debolezza",
+            "damage": "+20",
+            "effect": null
+          },
+          {
+            "name": "ritirata",
+            "damage": "☆",
+            "effect": null
+          }
+        ],
+        "trainerEffect": "Regola ex Megaevoluzione: Quando un tuo Pokémon ex Megaevoluzione va KO, il tuo avversario prende 3 punti.",
+        "flavor": "La forma megaevoluta di Delphox.",
+        "uncertain": [
+          "trainerEffect",
+          "attacks"
+        ]
+      }
+    }
+  ]
+}

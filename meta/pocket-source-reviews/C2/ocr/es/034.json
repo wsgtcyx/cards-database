@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-034",
+  "locale": "es",
+  "sourceImageSha256": "5bb66d855d7d9c296e9d294154485c7d58e1386d9560599f1741262aaaca46f9",
+  "sourceImageBytes": 44866,
+  "chosen": {
+    "name": "Tynamo",
+    "description": "La electricidad de uno solo es insignificante, pero, si multitud de Tynamo se conectan, consiguen la potencia de un rayo.",
+    "attacks": [
+      {
+        "name": "Onda Trueno",
+        "effect": "Lanza 1 moneda. Si sale cara, el Pokémon Activo de tu rival pasa a estar Paralizado."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Tynamo",
+        "illustrator": "sui",
+        "hp": 40,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Onda Trueno",
+            "damage": "10",
+            "effect": "Lanza 1 moneda. Si sale cara, el Pokémon Activo de tu rival pasa a estar Paralizado."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "La electricidad de uno solo es insignificante, pero, si multitud de Tynamo se conectan, consiguen la potencia de un rayo.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Onda Trueno",
+        "effect0": "Lanza 1 moneda. Si sale cara, el Pokémon Activo de tu rival pasa a estar Paralizado.",
+        "flavor": "La electricidad de uno solo es insignificante, pero, si multitud de Tynamo se conectan, consiguen la potencia de un rayo."
+      }
+    }
+  ]
+}

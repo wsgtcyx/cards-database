@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-099",
+  "locale": "es",
+  "sourceImageSha256": "6755e6eac650764c7515e8a19ce562c7e495256b4dcc00e4d472881d0e78191c",
+  "sourceImageBytes": 69196,
+  "chosen": {
+    "name": "Pluma Plateada",
+    "effect": "Une 2 Energías {W} de tu pila de descartes a tu Lugia ex Activo."
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Pluma Plateada",
+        "illustrator": "Mitsuhiro Arita",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "Une 2 Energías [Water] de tu pila de descartes a tu Lugia ex Activo.",
+        "flavor": null,
+        "uncertain": [
+          "illustrator",
+          "trainerEffect"
+        ]
+      }
+    }
+  ]
+}

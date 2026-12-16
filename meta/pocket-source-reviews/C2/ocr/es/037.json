@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-037",
+  "locale": "es",
+  "sourceImageSha256": "d302d01b7444c053de0a4afcc41d7a0c0fd10ced1c2453872f761652e1b36595",
+  "sourceImageBytes": 53722,
+  "chosen": {
+    "name": "Stunfisk",
+    "description": "Vive en humedales costeros. Ha desarrollado un órgano que produce electricidad gracias a una bacteria que vive en el lodo.",
+    "attacks": [
+      {
+        "name": "Vuelta"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Trampa Corporal",
+        "effect": "Si este Pokémon está en el Puesto Activo y resulta dañado por un ataque de los Pokémon de tu rival, el Pokémon Atacante sufre 20 puntos de daño."
+      }
+    ]
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Stunfisk",
+        "illustrator": "Shin Nagasawa",
+        "hp": 90,
+        "evolvesFrom": null,
+        "ability": {
+          "name": "Trampa Corporal",
+          "effect": "Si este Pokémon está en el Puesto Activo y resulta dañado por un ataque de los Pokémon de tu rival, el Pokémon Atacante sufre 20 puntos de daño."
+        },
+        "attacks": [
+          {
+            "name": "Vuelta",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Vive en humedales costeros. Ha desarrollado un órgano que produce electricidad gracias a una bacteria que vive en el lodo.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "ability0": "Trampa Corporal",
+        "abilityText0": "Si este Pokémon está en el Puesto Activo y resulta dañado por un ataque de los Pokémon de tu rival, el Pokémon Atacante sufre 20 puntos de daño.",
+        "attack0": "Vuelta",
+        "flavor": "Vive en humedales costeros. Ha desarrollado un órgano que produce electricidad gracias a una bacteria que vive en el lodo."
+      }
+    }
+  ]
+}

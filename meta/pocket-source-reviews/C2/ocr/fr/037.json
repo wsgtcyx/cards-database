@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-037",
+  "locale": "fr",
+  "sourceImageSha256": "44b9cf618de47a7d521adfe7426f523a2c76c9360eb92122221d11230b3709f0",
+  "sourceImageBytes": 53056,
+  "chosen": {
+    "name": "Limonde",
+    "description": "Les vasières sont son habitat de prédilection. Il a développé un organe générant de l’électricité grâce aux bactéries présentes dans la boue.",
+    "attacks": [
+      {
+        "name": "Flop"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Corps Piège",
+        "effect": "Si ce Pokémon est sur le Poste Actif et subit les dégâts d'une attaque d'un Pokémon de votre adversaire, le Pokémon Attaquant subit 20 dégâts."
+      }
+    ]
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Limonde",
+        "illustrator": "Shin Nagasawa",
+        "hp": 90,
+        "evolvesFrom": null,
+        "ability": {
+          "name": "Corps Piège",
+          "effect": "Si ce Pokémon est sur le Poste Actif et subit les dégâts d'une attaque d'un Pokémon de votre adversaire, le Pokémon Attaquant subit 20 dégâts."
+        },
+        "attacks": [
+          {
+            "name": "Flop",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Les vasières sont son habitat de prédilection. Il a développé un organe générant de l'électricité grâce aux bactéries présentes dans la boue.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "ability0": "Corps Piège",
+        "abilityText0": "Si ce Pokémon est sur le Poste Actif et subit les dégâts d'une attaque d'un Pokémon de votre adversaire, le Pokémon Attaquant subit 20 dégâts.",
+        "attack0": "Flop",
+        "flavor": "Les vastières sont son habitat de prédilection. Il a développé un organe générant de l'électricité grâce aux bactéries présentes dans la boue."
+      }
+    }
+  ]
+}

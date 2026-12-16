@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-068",
+  "locale": "pt-br",
+  "sourceImageSha256": "418a79426ee61f4ad432ca8380f164d9e4b51779c7d638cfea5490a3da8b14ac",
+  "sourceImageBytes": 72888,
+  "chosen": {
+    "name": "Dragalge",
+    "evolveFrom": "Skrelp",
+    "description": "Dragalge usa um líquido venenoso para atacar indiscriminadamente qualquer um que invadir seu território. O veneno pode corroer cascos de barcos.",
+    "attacks": [
+      {
+        "name": "Cortina de Fumaça",
+        "effect": "Durante o próximo turno do seu oponente, se o Pokémon Defensor tentar usar um ataque, seu oponente jogará uma moeda. Se sair coroa, aquele ataque não acontecerá."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Dragalge",
+        "illustrator": "Mizue",
+        "hp": 90,
+        "evolvesFrom": "Skrelp",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Cortina de Fumaça",
+            "damage": "40",
+            "effect": "Durante o próximo turno do seu oponente, se o Pokémon Defensor tentar usar um ataque, seu oponente jogará uma moeda. Se sair coroa, aquele ataque não acontecerá."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Dragalge usa um líquido venenoso para atacar indiscriminadamente qualquer um que invadir seu território. O veneno pode corroer cascos de barcos.",
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Cortina de Fumaça",
+        "effect0": "Durante o próximo turno do seu oponente, se o Pokémon Defensor tentar usar um ataque, seu oponente jogará uma moeda. Se sair coroa, aquele ataque não acontecerá.",
+        "flavor": "Dragalge usa um líquido venenoso para atacar indiscriminadamente qualquer um que invadir seu território. O veneno pode corroer cascos de barcos."
+      }
+    }
+  ]
+}

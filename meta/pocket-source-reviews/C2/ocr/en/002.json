@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-002",
+  "locale": "en",
+  "sourceImageSha256": "9a70cae8b2ad8837d0d0edeb9b6b27b90823978c3c0a446a51b9b550e5258d8a",
+  "sourceImageBytes": 81047,
+  "chosen": {
+    "name": "Gloom",
+    "evolveFrom": "Oddish",
+    "description": "The fluid that oozes from its mouth isn't drool. It is a nectar that is used to attract prey.",
+    "attacks": [
+      {
+        "name": "Slap"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Gloom",
+        "illustrator": "Haru Akasaka",
+        "hp": 70,
+        "evolvesFrom": "Oddish",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Slap",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "The fluid that oozes from its mouth isn't drool. It is a nectar that is used to attract prey.",
+        "uncertain": []
+      }
+    }
+  ]
+}

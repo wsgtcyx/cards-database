@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-043",
+  "locale": "it",
+  "sourceImageSha256": "49ef7915d4840d3fa1d6125e1cbb5eb95dd4708bbd0fe13226173c0ea8ab39dd",
+  "sourceImageBytes": 57446,
+  "chosen": {
+    "name": "Xatu",
+    "evolveFrom": "Natu",
+    "description": "Si dice che se ne stia immobile e in silenzio perché sta osservando passato e futuro allo stesso tempo.",
+    "attacks": [
+      {
+        "name": "Psichico",
+        "effect": "Questo attacco infligge 40 danni in più per ogni Energia assegnata al Pokémon attivo del tuo avversario."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Xatu",
+        "illustrator": null,
+        "hp": 80,
+        "evolvesFrom": "Natu",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Psichico",
+            "damage": "10+",
+            "effect": "Questo attacco infligge 40 danni in più per ogni Energia assegnata al Pokémon attivo del tuo avversario."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Si dice che se ne stia immobile e in silenzio perché sta osservando passato e futuro allo stesso tempo.",
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Psichico",
+        "effect0": "Questo attacco infligge 40 danni in più per ogni Energia assegnata al Pokémon attivo del tuo avversario.",
+        "flavor": "Si dice che se ne stia immobile e in silenzio perché sta osservando passato e futuro allo stesso tempo."
+      }
+    }
+  ]
+}

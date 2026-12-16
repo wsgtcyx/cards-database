@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-065",
+  "locale": "ja",
+  "sourceImageSha256": "7eaf675d0951d1da28c97ddc96e507919482516d87d38fe0182a2ea02c7b35e1",
+  "sourceImageBytes": 72680,
+  "chosen": {
+    "name": "キリキザン",
+    "evolveFrom": "コマタナ",
+    "description": "コマタナを 率いて 群れを 成す。縄張りを 賭けて 争い 負けた群れは 吸収されていくのだ。",
+    "attacks": [
+      {
+        "name": "スラッシュダウン",
+        "effect": "次の自分の番、このポケモンは「スラッシュダウン」が使えない。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "キリキザン",
+        "illustrator": "Atsuyoshi Komiya",
+        "hp": 90,
+        "evolvesFrom": "コマタナ",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "スラッシュダウン",
+            "damage": "90",
+            "effect": "次の自分の番、このポケモンは「スラッシュダウン」が使えない。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "コマタナを　両手で　挟める　獲物を　狙って　やいばを　振るえば　狩猟は　吸収されていくのだ。",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "スラッシュダウン",
+        "effect0": "次の自分の番、このポケモンは「スラッシュダウン」が使えない。",
+        "flavor": "コメカミを　干し草　野れを　成す。 緊張りで　向けて　つい　負けた 野れは　吸収されていくのだ。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-053",
+  "locale": "ko",
+  "sourceImageSha256": "bd0554eeb3e8b5049254511bd975d87e0f2acdd91b6bfa8ca1e571c44d0f3236",
+  "sourceImageBytes": 63866,
+  "chosen": {
+    "name": "미꾸리",
+    "description": "2개의 수염은 민감한 레이더이다. 진흙으로 탁해진 물속에서도 먹이의 위치를 감지한다.",
+    "attacks": [
+      {
+        "name": "가벼운돌입",
+        "effect": "이 포켓몬에게도 10데미지를 준다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "미꾸리",
+        "illustrator": "Seov",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "가버운돌입",
+            "damage": "30",
+            "effect": "이 포켓몬에게도 10데미지를 준다."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "2개의 수염은 민감한 레이더이다. 진흙으로 덮혀진 물속에서도 먹이의 위치를 감지한다.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "가벼운돌입",
+        "effect0": "이 포켓몬에게도 10데미지를 준다.",
+        "flavor": "2개의 수염은 민감한 레이더이다. 진흙으로 탁해진 물속에서도 먹이의 위치를 감지한다."
+      }
+    }
+  ]
+}

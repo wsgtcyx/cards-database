@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-037",
+  "locale": "ko",
+  "sourceImageSha256": "5b15e759e694f8da3548fe66b3c390ed3709d1aeefa25d78201c99b01ae40b52",
+  "sourceImageBytes": 51720,
+  "chosen": {
+    "name": "메더",
+    "description": "갯벌이 보금자리다. 진흙 속에 사는 세균에 의해 전기를 만드는 기관이 발달했다.",
+    "attacks": [
+      {
+        "name": "돌아다니며 뛰기"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "트랩 바디",
+        "effect": "이 포켓몬이 배틀필드에서 상대의 포켓몬으로부터 기술의 데미지를 받았을 때 기술을 사용한 포켓몬에게 20데미지를 준다."
+      }
+    ]
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "메더",
+        "illustrator": "Shin Nagasawa",
+        "hp": 90,
+        "evolvesFrom": null,
+        "ability": {
+          "name": "트랩 바티",
+          "effect": "이 포켓몬이 배틀필드에서 상대의 포켓몬으로부터 기술의 데미지를 받았을 때 기술을 사용한 포켓몬에게 20데미지를 준다."
+        },
+        "attacks": [
+          {
+            "name": "돌아다니며 뛰기",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "갯벌의 보급자라다. 진흙 속에 사는 세균에 의해 전기를 만드는 기관이 발달했다.",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "ability0": "트랩 바디",
+        "abilityText0": "이 포켓몬이 배틀필드에서 상대의 포켓몬으로부터 기술의 데미지를 받았을 때 기술을 사용한 포켓몬에게 20데미지를 준다.",
+        "attack0": "돌아다니며 뛰기",
+        "flavor": "것벌이 보금자리다. 진흙 속에 사는 세균에 의해 전기를 만드는 기관이 발견됐다."
+      }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-038",
+  "locale": "es",
+  "sourceImageSha256": "31c2b5c04fdc6034796ae30a98fdd85869472409203daf18f2c611c2b788a81d",
+  "sourceImageBytes": 47760,
+  "chosen": {
+    "name": "Morpeko",
+    "description": "Come semillas continuamente para aplacar el apetito, pero, cuando tiene demasiada hambre, pierde los estribos y se pone hecho una furia.",
+    "attacks": [
+      {
+        "name": "Bola Voltio"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Morpeko",
+        "illustrator": "Sanosuke Sakuma",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Bola Voltio",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Come semillas continuamente para apacigar el apetito, pero, cuando tiene demasiada hambre, pierde los estribos y se pone hecho una furia.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Bola Voltio",
+        "flavor": "Come semillas continuamente para aplacar el apetito, pero, cuando tiene demasiada hambre, pierde los estribos y se pone hecho una furia."
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-127",
+  "locale": "de",
+  "sourceImageSha256": "309449e66d0f19a09e4f3b54f97a9a8687d8af5806fc59062faf50e6334deeba",
+  "sourceImageBytes": 71132,
+  "chosen": {
+    "name": "Alola-Kokowei-ex",
+    "evolveFrom": "Owei",
+    "attacks": [
+      {
+        "name": "Langhalshammer",
+        "effect": "1 Pokémon von der Bank deines Gegners wird zufällig ausgewählt. Diese Attacke fügt auch diesem Pokémon 50 Schadenspunkte zu."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Alola-Kokowei ex",
+        "illustrator": "PLANETA Igarashi",
+        "hp": 180,
+        "evolvesFrom": "Owei",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Langhalshammer",
+            "damage": "100",
+            "effect": "1 Pokémon von der Bank deines Gegners wird zufällig ausgewählt. Diese Attacke fügt auch diesem Pokémon 50 Schadenspunkte zu."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Langhalshammer",
+        "effect0": "1 Pokémon von der Bank deines Gegners wird zufällig ausgewählt. Diese Attacke fügt auch diesem Pokémon 50 Schadenspunkte zu."
+      }
+    }
+  ]
+}

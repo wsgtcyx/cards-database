@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-090",
+  "locale": "de",
+  "sourceImageSha256": "6c9e6911797cab75e6f03572db6b87e648ecd7994004671ca0835d4879d9b7cf",
+  "sourceImageBytes": 94862,
+  "chosen": {
+    "name": "Fynx",
+    "description": "Es regt sich sehr schnell auf. Da dabei auch sein Körper überhitzt, gibt es Wärme über seine Ohren ab, um sich zu beruhigen.",
+    "attacks": [
+      {
+        "name": "Kratzer"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Fynx",
+        "illustrator": "Mika Matsumoto",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Kratzer",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Energisch und sehr schnell. Da Hitze das Fell seines Körpers abtrocknet, gibt er Wärme über seinen Körper an, um sich zu bewegen.",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

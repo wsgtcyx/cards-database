@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-014",
+  "locale": "pt-br",
+  "sourceImageSha256": "3ebe6dc0b27d4922e09ef7a42e4ed2a250efd32eda0758aede31f7d4de3d7785",
+  "sourceImageBytes": 80040,
+  "chosen": {
+    "name": "Mega Delphox ex",
+    "evolveFrom": "Braixen",
+    "attacks": [
+      {
+        "name": "Chama Mística",
+        "effect": "O Pokémon Ativo do seu oponente agora está Queimado e Confuso."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Mega Delphox ex",
+        "illustrator": "Kisuke Ariga",
+        "hp": 210,
+        "evolvesFrom": "Braixen",
+        "ability": {
+          "name": null,
+          "effect": null
+        },
+        "attacks": [
+          {
+            "name": "Chama Mística",
+            "damage": "110",
+            "effect": "O Pokémon Ativo do seu oponente agora está Queimado e Confuso."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Chama Mística",
+        "effect0": "O Pokémon Ativo do seu oponente agora está Queimado e Confuso."
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-028",
+  "locale": "ko",
+  "sourceImageSha256": "663e88825fcd8046cbd3d02b9d554fc558cb88ed35062893ed4f42f2af7c1ab3",
+  "sourceImageBytes": 74588,
+  "chosen": {
+    "name": "더시마사리",
+    "evolveFrom": "시마사리",
+    "description": "자신의 다리로 만든 돔이 보금자리다. 조류를 뿔로 감지해서 주위를 살핀다.",
+    "attacks": [
+      {
+        "name": "바늘미사일",
+        "effect": "동전을 4번 던져서 앞면이 나온 수 × 40데미지를 준다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "더시마사리",
+        "illustrator": "Masakazu Fukuda",
+        "hp": 110,
+        "evolvesFrom": "시마사리",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "바늘미사일",
+            "damage": "40×",
+            "effect": "동전을 4번 던져서 앞면이 나온 수 × 40데미지를 준다."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "자신의 다리로 만든 둥이 보금자리다. 초류를 별로 감지해서 주위를 살핀다.",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "바늘미사일",
+        "effect0": "동전을 4번 던져서 앞면이 나온 수 × 40데미지를 준다.",
+        "flavor": "자신의 다리를 만든 독이 보금자리다. 조류를 빠로 감지해서 주위를 살핀다."
+      }
+    }
+  ]
+}

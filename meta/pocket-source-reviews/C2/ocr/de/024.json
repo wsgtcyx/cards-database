@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-024",
+  "locale": "de",
+  "sourceImageSha256": "7eaa76f872fdd8a42707118048fe59558267cf5a8ef72d179464455a2c5fce7b",
+  "sourceImageBytes": 71798,
+  "chosen": {
+    "name": "Wailord",
+    "evolveFrom": "Wailmer",
+    "description": "Springt es mit seinem gewaltigen Körper von einer Welle ab, kann es Gegner allein mit der Wucht des Aufpralls besiegen.",
+    "attacks": [
+      {
+        "name": "Schwerer Einschlag"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Wailord",
+        "illustrator": "OOYAMA",
+        "hp": 200,
+        "evolvesFrom": "Wailmer",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Schwerer Einschlag",
+            "damage": "100",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Springt es mit seinem gewaltigen Körper von einer Welle ab, kann es Gegner allein mit der Wucht des Aufpralls besiegen.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Schwerer Einschlag",
+        "flavor": "Springt es mit seinem gewaltigen Körper von einer Welle ab, kann es Gegner allein mit der Wucht des Aufpralls besiegen."
+      }
+    }
+  ]
+}

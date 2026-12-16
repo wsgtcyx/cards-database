@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-114",
+  "locale": "pt-br",
+  "sourceImageSha256": "a8caf39efc6263c7c7e2671866ada289409108dfacac7d7e4a3a59584f3b63bb",
+  "sourceImageBytes": 95180,
+  "chosen": {
+    "name": "Lugia ex",
+    "attacks": [
+      {
+        "name": "Vento Dilacerante"
+      },
+      {
+        "name": "Tempestade Oceânica",
+        "effect": "Descarte todas as Energias deste Pokémon."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Lugia ex",
+        "illustrator": "5ban Graphics",
+        "hp": 150,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Vento Dilacerante",
+            "damage": "50",
+            "effect": null
+          },
+          {
+            "name": "Tempestade Oceânica",
+            "damage": "200",
+            "effect": "Descarte todas as Energias deste Pokémon."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": []
+      }
+    }
+  ]
+}

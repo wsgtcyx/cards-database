@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-052",
+  "locale": "de",
+  "sourceImageSha256": "d2829dd2b1e15d1f2d64874378b2ea054e403e24a4b15ea4562d1d445582c9e8",
+  "sourceImageBytes": 71444,
+  "chosen": {
+    "name": "Machomei",
+    "evolveFrom": "Maschock",
+    "description": "Es verwendet seine vier Arme, um seine Gegner unermüdlich mit schnellen Schlägen aus allen Winkeln einzudecken.",
+    "attacks": [
+      {
+        "name": "Rettungshieb",
+        "effect": "Während des nächsten Zuges deines Gegners kann dieser keine Punkte erhalten."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Machomei",
+        "illustrator": "Nisota Niso",
+        "hp": 150,
+        "evolvesFrom": "Machock",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Rettungshieb",
+            "damage": "100",
+            "effect": "Während des nächsten Zuges deines Gegners kann dieser keine Punkte erhalten."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Es verwendet seine vier Arme, um seine Gegner unermüdlich mit schnellen Schlägen aus allen Winkeln einzudecken.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Rettungshieb",
+        "effect0": "Während des nächsten Zuges deines Gegners kann dieser keine Punkte erhalten.",
+        "flavor": "Es verwendet seine vier Arme, um seine Gegner unermüdlich mit schnellen Schlägen aus allen Winkeln einzudecken."
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-047",
+  "locale": "pt-br",
+  "sourceImageSha256": "e536eb305303d57e25c1c268bf73033e589bf23111b2021b0308b912f1addebd",
+  "sourceImageBytes": 69536,
+  "chosen": {
+    "name": "Hoopa",
+    "description": "Este encrenqueiro envia tudo e todos para lugares distantes usando a sua argola, que tem o poder de distorcer o espaço.",
+    "attacks": [
+      {
+        "name": "Mãos Malignas",
+        "effect": "6 vezes, um Pokémon do oponente é escolhido aleatoriamente. Para cada vez que um Pokémon for escolhido, cause 20 pontos de dano a ele."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Hoopa",
+        "illustrator": "Souichirou Gunjima",
+        "hp": 120,
+        "evolvesFrom": null,
+        "ability": {
+          "name": "Mãos Malignas",
+          "effect": "6 vezes, um Pokémon do oponente é escolhido aleatoriamente. Para cada vez que um Pokémon for escolhido, cause 20 pontos de dano a ele."
+        },
+        "attacks": [
+          {
+            "name": "Fraqueza",
+            "damage": "+20",
+            "effect": "[Darkness] [Darkness] [Darkness] [Darkness] [Darkness] [Darkness]"
+          },
+          {
+            "name": "Recuo",
+            "damage": null,
+            "effect": "[Colorless] [Colorless]"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Este encrenqueiro envia tudo e todos para lugares distantes usando a sua argola, que tem o poder de distorcer o espaço.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Mãos Malignas",
+        "effect0": "6 vezes, um Pokémon do oponente é escolhido aleatoriamente. Para cada vez que um Pokémon for escolhido, cause 20 pontos de dano a ele.",
+        "flavor": "Este encrenqueiro envia tudo e todos para lugares distantes usando a sua argola, que tem o poder de distorcer o espaço."
+      }
+    }
+  ]
+}

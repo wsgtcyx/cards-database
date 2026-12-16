@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-117",
+  "locale": "es",
+  "sourceImageSha256": "4150052b1c6c39fef246798dfc81402405e5731972270de2a9fd3a29699f1799",
+  "sourceImageBytes": 49478,
+  "chosen": {
+    "name": "Venonat",
+    "description": "Rezuma veneno por todo su cuerpo. De noche, atrapa y come pequeños Pokémon insecto atraídos por la luz.",
+    "attacks": [
+      {
+        "name": "Transmisión"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Venonat",
+        "illustrator": "Souchirou Gunjima",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Transmisión",
+            "damage": "30",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Rezuma veneno por todo su cuerpo. De noche, atrapa y come pequeños Pokémon insecto atraídos por la luz.",
+        "uncertain": []
+      }
+    }
+  ]
+}

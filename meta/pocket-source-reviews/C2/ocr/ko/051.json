@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-051",
+  "locale": "ko",
+  "sourceImageSha256": "a223860b05e7fba9efbf34527856557bc56216a2a9dbab473ddcb26c064217fe",
+  "sourceImageBytes": 65592,
+  "chosen": {
+    "name": "근육몬",
+    "evolveFrom": "알통몬",
+    "description": "엄청나게 강한 육체를 지녔기 때문에 파워 세이브 벨트를 차서 힘을 제어하고 있다.",
+    "attacks": [
+      {
+        "name": "정권찌르기"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "근육몬",
+        "illustrator": "Shin Nagasawa",
+        "hp": 100,
+        "evolvesFrom": "알통몬에서 진화",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "정권찌르기",
+            "damage": "70",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "엄청나게 강한 육체를 지녔기 때문에 파워 세이브 벨트를 차서 힘을 제어하고 있다.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "정권찌르기",
+        "flavor": "엄청나게 강한 육체를 지녔기 때문에 파워 세이브 밴드를 차서 힘을 제어하고 있다."
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-076",
+  "locale": "fr",
+  "sourceImageSha256": "26d0acc4100ee76da3921dfc45a19ec1d4e34cfcb4efece7ea22a1e3400c0cb8",
+  "sourceImageBytes": 53714,
+  "chosen": {
+    "name": "Roucool",
+    "description": "On l’aperçoit souvent dans les forêts. Avec ses ailes, il brasse l’air près du sol pour projeter du sable.",
+    "attacks": [
+      {
+        "name": "Vive-Attaque",
+        "effect": "Lancez une pièce. Si c'est face, cette attaque inflige 20 dégâts de plus."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Roucool",
+        "illustrator": "Suwyoshi Kizuki",
+        "hp": 50,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Vive-Attaque",
+            "damage": "10+",
+            "effect": "Lancez une pièce. Si c'est face, cette attaque inflige 20 dégâts de plus."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "On l'aperçoit souvent dans les forêts. Avec ses ailes, il brasse l'air près du sol pour projeter du sable.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Vive-Attaque",
+        "effect0": "Lancez une pièce. Si c'est face, cette attaque inflige 20 dégâts de plus.",
+        "flavor": "On l’aperçoit souvent dans les forêts. Avec ses ailes, il brasse l’air près du sol pour projeter du sable."
+      }
+    }
+  ]
+}

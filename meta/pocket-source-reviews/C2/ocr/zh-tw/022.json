@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-022",
+  "locale": "zh-tw",
+  "sourceImageSha256": "4c281321ef634d32fcc98711be312dc7aaf336f888601acff6fb55de5cf2ebef",
+  "sourceImageBytes": 68542,
+  "chosen": {
+    "name": "拉普拉斯",
+    "description": "會把人類載在背上渡過大海。據說在牠心情好的時候，還會用美妙的叫聲來唱歌。",
+    "attacks": [
+      {
+        "name": "龍捲射擊",
+        "effect": "將這隻寶可夢身上的1個{W}能量丟棄，對手的1隻備戰寶可夢也受到30點傷害。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "拉普拉斯",
+        "illustrator": "kodomo",
+        "hp": 100,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "龍捲射擊",
+            "damage": "40",
+            "effect": "將這隻寶可夢身上的1個[Water]能量丟棄，對手的1隻備戰寶可夢可夢也受到30點傷害。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "會把人帶數在背上渡過大海，據說在把心情好的時候，還會用美妙的叫聲來唱歌。",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "龍捲射擊",
+        "effect0": "將這隻寶可夢身上的1個{W}能量丟棄，對手的1隻備戰寶可夢也受到30點傷害。",
+        "flavor": "會把人頭載在背上渡過大海，據說在牠心情好的時候，還會用美妙的叫聲來唱歌。"
+      }
+    }
+  ]
+}

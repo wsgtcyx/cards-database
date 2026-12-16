@@ -1,0 +1,89 @@
+{
+  "set": "C2",
+  "transport": "local HTTP v2",
+  "reviewedCardsSha256": "6b5bf2b4bc71fc17b99b0a55f6f563f3a963c1e209c51afba9d91ff8afcd9bfd",
+  "locales": {
+    "en": {
+      "total": 4709,
+      "sets": 28,
+      "boosters": 60,
+      "set": 132,
+      "pack": 130,
+      "details": 132,
+      "relations": 132
+    },
+    "fr": {
+      "total": 4709,
+      "sets": 28,
+      "boosters": 60,
+      "set": 132,
+      "pack": 130,
+      "details": 132,
+      "relations": 132
+    },
+    "es": {
+      "total": 4709,
+      "sets": 28,
+      "boosters": 60,
+      "set": 132,
+      "pack": 130,
+      "details": 132,
+      "relations": 132
+    },
+    "it": {
+      "total": 4709,
+      "sets": 28,
+      "boosters": 60,
+      "set": 132,
+      "pack": 130,
+      "details": 132,
+      "relations": 132
+    },
+    "de": {
+      "total": 4709,
+      "sets": 28,
+      "boosters": 60,
+      "set": 132,
+      "pack": 130,
+      "details": 132,
+      "relations": 132
+    },
+    "pt-br": {
+      "total": 4709,
+      "sets": 28,
+      "boosters": 60,
+      "set": 132,
+      "pack": 130,
+      "details": 132,
+      "relations": 132
+    },
+    "zh-tw": {
+      "total": 4709,
+      "sets": 28,
+      "boosters": 60,
+      "set": 132,
+      "pack": 130,
+      "details": 132,
+      "relations": 132
+    },
+    "ja": {
+      "total": 4709,
+      "sets": 28,
+      "boosters": 60,
+      "set": 132,
+      "pack": 130,
+      "details": 132,
+      "relations": 132
+    },
+    "ko": {
+      "total": 4709,
+      "sets": 28,
+      "boosters": 60,
+      "set": 132,
+      "pack": 130,
+      "details": 132,
+      "relations": 132
+    }
+  },
+  "passed": true
+}

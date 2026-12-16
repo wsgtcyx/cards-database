@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-025",
+  "locale": "it",
+  "sourceImageSha256": "592988637ed72a751c4a8fea4ef30d6c88c8f5f59a34e7016a27b7040671d04b",
+  "sourceImageBytes": 75424,
+  "chosen": {
+    "name": "Piplup-ex",
+    "attacks": [
+      {
+        "name": "Bolla Birichina",
+        "effect": "Prendi un'Energia {W} dalla tua Zona Energia e assegnala a uno dei tuoi Pokémon in panchina."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Piplup ex",
+        "illustrator": "PLANETA CG Works",
+        "hp": 120,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Bolla Birichina",
+            "damage": "40",
+            "effect": "Prendi un'Energia [Water] dalla tua Zona Energia e assegnala a uno dei tuoi Pokémon in panchina."
+          }
+        ],
+        "trainerEffect": "Il tuo avversario guadagna 2 punti ogni volta che uno dei tuoi Pokémon-ex va KO.",
+        "flavor": null,
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Bolla Birichina",
+        "effect0": "Prendi un'Energia {W} dalla tua Zona Energia e assegnala a uno dei tuoi Pokémon in panchina."
+      }
+    }
+  ]
+}

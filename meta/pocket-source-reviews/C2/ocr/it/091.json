@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-091",
+  "locale": "it",
+  "sourceImageSha256": "24fd5db73e61cc6a1e455a9647f925116d35dbe4bd5e4f43ec605374cdf45da8",
+  "sourceImageBytes": 88524,
+  "chosen": {
+    "name": "Braixen",
+    "evolveFrom": "Fennekin",
+    "description": "Invia segnali ai suoi compagni incendiando e agitando il rametto che ha nella coda. In caso di pericolo lo fa roteare.",
+    "attacks": [
+      {
+        "name": "Palladifuoco Irresistibile",
+        "effect": "Scambia uno dei Pokémon nella panchina del tuo avversario con il suo Pokémon attivo. Se lo fai, questo attacco infligge 40 danni al nuovo Pokémon attivo."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Braixen",
+        "illustrator": "Mika Matsuno",
+        "hp": 90,
+        "evolvesFrom": "Fennekin",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Palladifuoco Irresistibile",
+            "damage": null,
+            "effect": "Scambia uno dei Pokémon nella panchina del tuo avversario con il suo Pokémon attivo. Se lo fai, questo attacco infligge 40 danni al nuovo Pokémon attivo."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Invia segnali ai suoi compagni incendando o agitando il ramoscello che ha nel suo bastone, in caso di pericolo lo fa bruciare.",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-005",
+  "locale": "fr",
+  "sourceImageSha256": "008dcc15d610087cec0efadaa22553609833b209f9e238b0f8fb968bc456c615",
+  "sourceImageBytes": 62084,
+  "chosen": {
+    "name": "Aéromite",
+    "evolveFrom": "Mimitoss",
+    "description": "Ses ailes sont couvertes d’écailles poudreuses. À chaque battement d’ailes, il laisse tomber de la poudre hautement toxique.",
+    "attacks": [
+      {
+        "name": "Battement"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Écailles Urticantes",
+        "effect": "Une fois pendant votre tour, vous pouvez utiliser ce talent. Infligez 10 dégâts à chaque Pokémon de votre adversaire ayant subi des dégâts."
+      }
+    ]
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Aéromite",
+        "illustrator": "Kagemaru Himeno",
+        "hp": 80,
+        "evolvesFrom": "Miminos",
+        "ability": {
+          "name": "Écailles Urticantes",
+          "effect": "Une fois pendant votre tour, vous pouvez utiliser ce talent. Infligez 10 dégâts à chaque Pokémon de votre adversaire ayant subi des dégâts."
+        },
+        "attacks": [
+          {
+            "name": "Battement",
+            "damage": "50",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Ses ailes sont couvertes d'écailles poudreuses. À chaque battement d'ailes, il laisse tomber de la poudre hautement toxique.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "ability0": "Écailles Urticantes",
+        "abilityText0": "Une fois pendant votre tour, vous pouvez utiliser ce talent. Infligez 10 dégâts à chaque Pokémon de votre adversaire ayant subi des dégâts.",
+        "attack0": "Battement",
+        "flavor": "Ses ailes sont couvertes d’écailles poudreuses. À chaque battement d’ailes, il laisse tomber de la poudre hautement toxique."
+      }
+    }
+  ]
+}

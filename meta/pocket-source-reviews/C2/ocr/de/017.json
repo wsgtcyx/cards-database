@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-017",
+  "locale": "de",
+  "sourceImageSha256": "2d783ffa74a881aa666276f5cc4b403566545c02b05e4531913b555b1fd8e566",
+  "sourceImageBytes": 83188,
+  "chosen": {
+    "name": "Seeper",
+    "description": "Auch bei Angriffen durch größere Gegner kann es mühelos davonschwimmen, indem es seine gut ausgebildete Rückenflosse einsetzt.",
+    "attacks": [
+      {
+        "name": "Rasierflosse"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Seeper",
+        "illustrator": "Yuriko Akase",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Rasierflosse",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Auch bei Angriffen durch größere Gegner kann es mühelos davonschwimmen, indem es seine gut ausgebildete Rückenflosse einsetzt.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Rasierflosse",
+        "flavor": "Auch bei Angriffen durch größere Gegner kann es mühelos davonschwimmen, indem es seine gut ausgebildete Rückenflosse einsetzt."
+      }
+    }
+  ]
+}

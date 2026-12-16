@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-097",
+  "locale": "en",
+  "sourceImageSha256": "ffad109b11585ffac339eab0cd93b8a5bf1edeebdadfbbbc78178c2a44d098ca",
+  "sourceImageBytes": 84017,
+  "chosen": {
+    "name": "Dragapult",
+    "evolveFrom": "Drakloak",
+    "description": "Dragapult can make its whole body transparent by clearing its mind and focusing. Even the Dreepy in Dragapult's horns become invisible.",
+    "attacks": [
+      {
+        "name": "Dragon Darts",
+        "effect": "This attack does 60 damage to 2 of your opponent's Pokémon."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Dragapult",
+        "illustrator": null,
+        "hp": 150,
+        "evolvesFrom": "Drakloak",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Dragon Darts",
+            "damage": null,
+            "effect": "This attack does 60 damage to 2 of your opponent's Pokémon."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Dragapult are often seen in urban areas, where they quietly stalk their prey.",
+        "uncertain": [
+          "illustrator",
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

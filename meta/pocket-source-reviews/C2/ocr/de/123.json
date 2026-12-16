@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-123",
+  "locale": "de",
+  "sourceImageSha256": "e109b3188741f6a5615a0c7adffc2d45b9f53f79ae131703cd834e685c634ae9",
+  "sourceImageBytes": 50334,
+  "chosen": {
+    "name": "Zapplardin",
+    "description": "Allein erzeugt es nur wenig Strom, doch wenn sich viele Zapplardin miteinander verbinden, gleicht ihre Kraft der eines Blitzes.",
+    "attacks": [
+      {
+        "name": "Donnerwelle",
+        "effect": "Wirf 1 Münze. Bei Kopf ist das Aktive Pokémon deines Gegners jetzt paralysiert."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Zapplardin",
+        "illustrator": "Sowchirou Gunjimo",
+        "hp": 40,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Donnerwelle",
+            "damage": "10",
+            "effect": "Wirf 1 Münze. Bei Kopf ist das Aktive Pokémon deines Gegners jetzt paralysiert."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Allein erzeugt es nur wenig Strom, doch wenn sich viele Zapplardin miteinander verbinden, gleiche ihre Kraft der eines Blitzes.",
+        "uncertain": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-025",
+  "locale": "pt-br",
+  "sourceImageSha256": "0a115a979c815265c379f48886045c1056c8a7ae56aaa823be5d9e9fd92f2d17",
+  "sourceImageBytes": 74424,
+  "chosen": {
+    "name": "Piplup ex",
+    "attacks": [
+      {
+        "name": "Bolha Sapeca",
+        "effect": "Pegue uma Energia {W} da sua Zona de Energia e ligue-a 1 dos seus Pokémon no Banco."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Piplup ex",
+        "illustrator": "PLANETA CG Works",
+        "hp": 120,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Bolha Sapeca",
+            "damage": "40",
+            "effect": "Pegue uma Energia [Water] da sua Zona de Energia e ligue-a 1 dos seus Pokémon no Banco."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Bolha Sapeca",
+        "effect0": "Pegue uma Energia {W} da sua Zona de Energia e ligue-a 1 dos seus Pokémon no Banco."
+      }
+    }
+  ]
+}

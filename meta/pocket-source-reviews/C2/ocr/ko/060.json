@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-060",
+  "locale": "ko",
+  "sourceImageSha256": "084287ec81475fc13edac44057b4a0a18489d5b79ad7bcc874bbbc95a315d12e",
+  "sourceImageBytes": 67712,
+  "chosen": {
+    "name": "샤프니아",
+    "description": "먹이를 발견해도 혼자일 때는 공격하지 않는다. 동료가 오는 것을 기다린 다음 집단으로 공격한다.",
+    "attacks": [
+      {
+        "name": "어둠엄니"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "샤프니아",
+        "illustrator": "Kyoko Umemoto",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "어둠엄니",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "미이도 발견해도 순차를 때는 응징하지 않는다. 놀랄 정도 없는 것을 기다리던지 잡디도 공격한다.",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "어둠엄니",
+        "flavor": "먹이를 발견해도 혼자일 때는 덤벼들지 않는다. 동료가 오는 것을 기다려 다음 집단으로 공격한다."
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-077",
+  "locale": "es",
+  "sourceImageSha256": "dcad3972146f76bd96bba7071014cb6c6160306b1d675ac12b32ad867c9d5e85",
+  "sourceImageBytes": 58108,
+  "chosen": {
+    "name": "Pidgeotto",
+    "evolveFrom": "Pidgey",
+    "description": "Tiene unas garras desarrolladas. Puede atrapar un Exeggcute y transportarlo desde una distancia de casi 100 km.",
+    "attacks": [
+      {
+        "name": "Picotazos a Insectos",
+        "effect": "Si el Pokémon Activo de tu rival es un Pokémon {G}, este ataque hace 40 puntos de daño más."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Pidgeotto",
+        "illustrator": "Kariya",
+        "hp": 80,
+        "evolvesFrom": "Pidgey",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Picotazos a Insectos",
+            "damage": "30+",
+            "effect": "Si el Pokémon Activo de tu rival es un Pokémon [Grass], este ataque hace 40 puntos de daño más."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Tiene unas garras desarrolladas. Puede atrapar un Exeggcute y transportarlo desde una distancia de casi 100 km.",
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Picotazos a Insectos",
+        "effect0": "Si el Pokémon Activo de tu rival es un Pokémon {G}, este ataque hace 40 puntos de daño más.",
+        "flavor": "Tiene unas garras desarrolladas. Puede atrapar un Exeggcute y transportarlo desde una distancia de casi 100 km."
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-115",
+  "locale": "ko",
+  "sourceImageSha256": "8e16a77e44ba9903ba0bd8f0c8605d5937bb217e3cd5dcbd487d39ce661480f7",
+  "sourceImageBytes": 60980,
+  "chosen": {
+    "name": "알로라 라이츄",
+    "evolveFrom": "피카츄",
+    "description": "알로라지방의 기후와 풍토 그리고 먹이가 이런 모습으로 진화하게 된 원인으로 여겨지고 있다.",
+    "attacks": [
+      {
+        "name": "찌리리서핑",
+        "effect": "이 차례에 이 포켓몬이 벤치에서 배틀필드로 나왔다면 상대의 배틀 포켓몬을 마비로 만든다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "알로라 라이츄",
+        "illustrator": "Yoshida",
+        "hp": 110,
+        "evolvesFrom": "알로라 피카츄",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "찌리리서핑",
+            "damage": "80",
+            "effect": "이 차례에 이 포켓몬이 벤치에서 배틀필드로 나왔다면 상대의 배틀 포켓몬을 마비로 만든다."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "알로라지방의 거주자 포켓몬. 그리고 먹이가 있던 발꼬임을 자신의 몸으로 묶어져 보고 있다.",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

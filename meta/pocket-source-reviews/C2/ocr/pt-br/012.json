@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-012",
+  "locale": "pt-br",
+  "sourceImageSha256": "4b7e1c37ab17be1451a5b49e6c71ceef8f4ee438c466880fe636ea93935bd222",
+  "sourceImageBytes": 56500,
+  "chosen": {
+    "name": "Fennekin",
+    "description": "Este Pokémon fica agitado com facilidade e seu corpo pode superaquecer, então usa suas orelhas para dissipar o calor e se acalmar.",
+    "attacks": [
+      {
+        "name": "Arranhão"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Fennekin",
+        "illustrator": "kirisAki",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Arranhão",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Este Pokémon fica agitado com facilidade e seu corpo pode superaquecer, então usa suas orelhas para dissipar o calor e se acalmar.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Arranhão",
+        "flavor": "Este Pokémon fica agitado com facilidade e seu corpo pode superaquecer, então usa suas orelhas para dissipar o calor e se acalmar."
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-019",
+  "locale": "ko",
+  "sourceImageSha256": "fd399d82bbb25883adfca9ae158a903bf61eb9caa855c80038a1ca3a663ee242",
+  "sourceImageBytes": 76604,
+  "chosen": {
+    "name": "킹드라",
+    "evolveFrom": "시드라",
+    "description": "힘을 비축하기 위해 깊은 해저에서 잠들어 있는 듯하다. 눈을 뜨면 회오리를 일으킨다고 전해진다.",
+    "attacks": [
+      {
+        "name": "아쿠아버스트",
+        "effect": "이 포켓몬의 {W}에너지의 개수 × 30데미지를 준다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "킹드라",
+        "illustrator": "Kazumasa Yasukuni",
+        "hp": 150,
+        "evolvesFrom": "시드라",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "아쿠아버스트",
+            "damage": "30×",
+            "effect": "이 포켓몬의 [Water]에너지의 개수 × 30데미지를 준다."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "깊은 해저에서 잠들어 있는 듯하다. 눈을 뜨면 해오리를 일으킨다고 전해진다.",
+        "uncertain": [
+          "evolvesFrom",
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "아쿠아버스트",
+        "effect0": "이 포켓몬의 {W}에너지의 개수 × 30데미지를 준다.",
+        "flavor": "힘을 비축하기 위해 깊은 해저에서 잠들어 있는 듯하다. 눈을 뜨면 회오리를 일으킨다고 전해진다."
+      }
+    }
+  ]
+}

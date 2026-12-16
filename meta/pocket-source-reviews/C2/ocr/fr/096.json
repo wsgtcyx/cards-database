@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-096",
+  "locale": "fr",
+  "sourceImageSha256": "ca55f0626643860ea2cbae9761836376a1eb5a8d8826a2af5902d18ce3b5f576",
+  "sourceImageBytes": 84694,
+  "chosen": {
+    "name": "Léopardus",
+    "evolveFrom": "Chacripan",
+    "description": "On se laisse facilement éblouir par son pelage magnifique et son allure élégante, mais gare à son caractère imprévisible et agressif.",
+    "attacks": [
+      {
+        "name": "Pique-Pioche",
+        "effect": "Piochez une carte."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Léopardus",
+        "illustrator": "Masaaki Yoshida",
+        "hp": 90,
+        "evolvesFrom": "Chacripan",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Pique-Pioche",
+            "damage": "30",
+            "effect": "Piochez une carte."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "En se battant, le feuillage velouté de son pelage magnifie sa souplesse, rendant son attaque impossible à esquiver.",
+        "uncertain": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-107",
+  "locale": "fr",
+  "sourceImageSha256": "354eed1a28989eac7c64f29ced3adbd28e66be435db7ef826a8fa005a34f2a72",
+  "sourceImageBytes": 70028,
+  "chosen": {
+    "name": "Pieris",
+    "effect": "Lancez une pièce. Si c'est face, pendant ce tour, les attaques utilisées par vos Léopardus ou Scalproie infligent + 100 dégâts au Pokémon Actif de votre adversaire."
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Pieris",
+        "illustrator": "kuro",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "Lancez une pièce. Si c’est face, pendant ce tour, les attaques utilisées par vos Léopardus ou Scalproie infligent + 100 dégâts au Pokémon Actif de votre adversaire.",
+        "flavor": null,
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    }
+  ]
+}

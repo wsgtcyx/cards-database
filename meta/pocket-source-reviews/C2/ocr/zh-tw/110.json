@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-110",
+  "locale": "zh-tw",
+  "sourceImageSha256": "381eff40e4d01e1cda8b73991638b220c50c82a84f20315163e5515f09471c00",
+  "sourceImageBytes": 98558,
+  "chosen": {
+    "name": "超級寶石海星ex",
+    "evolveFrom": "海星星",
+    "attacks": [
+      {
+        "name": "銀河拳擊",
+        "effect": "這隻寶可夢也受到20點傷害。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "超級寶石海星ex",
+        "illustrator": "Mitsuhiro Arita",
+        "hp": 190,
+        "evolvesFrom": "寶石海星",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "銀河拳擊",
+            "damage": "150",
+            "effect": "這招對對手身上每個[Water]能量都造成20點傷害。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [
+          "evolvesFrom",
+          "ability",
+          "attack.effect"
+        ]
+      }
+    }
+  ]
+}

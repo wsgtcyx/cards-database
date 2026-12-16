@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-071",
+  "locale": "zh-tw",
+  "sourceImageSha256": "b94c53df527a422a5e4eb503322c9fade4278851b6e581a8533a102f38caa97c",
+  "sourceImageBytes": 64612,
+  "chosen": {
+    "name": "大嘴娃",
+    "description": "用溫順的長相讓對手大意，然後用大顎一口咬住對手。咬住後就絕不會鬆口。",
+    "attacks": [
+      {
+        "name": "偷襲",
+        "effect": "擲1次硬幣若為反面，則這個招式失敗。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "大嘴娃",
+        "illustrator": "sowsow",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "偷襲",
+            "damage": "60",
+            "effect": "擲1次硬幣若為反面，則這個招式失敗。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "用適度的長相欺騙手大意，然後用大顎一口咬住對手。咬住後絕不會鬆口。",
+        "uncertain": [
+          "evolvesFrom"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "偷襲",
+        "effect0": "擲1次硬幣若為反面，則這個招式失敗。",
+        "flavor": "用溫順的長相讓對手大意， 然後用大顎一口咬住對手。 咬住後就絕不肯鬆口。"
+      }
+    }
+  ]
+}

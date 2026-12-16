@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-068",
+  "locale": "ja",
+  "sourceImageSha256": "58bafff8a2a959c8adbf2031b13023ffccc0de61224cfdc589a887d4b3ba1884",
+  "sourceImageBytes": 71664,
+  "chosen": {
+    "name": "ドラミドロ",
+    "evolveFrom": "クズモー",
+    "description": "縄張りに 入り込んだ 相手を見境なく 毒液で 攻撃。船底を 腐らせる 猛毒だ。",
+    "attacks": [
+      {
+        "name": "えんまく",
+        "effect": "次の相手の番、このワザを受けたポケモンがワザを使うとき、相手はコインを1回投げる。ウラならそのワザは失敗。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "ドラミドロ",
+        "illustrator": "NC Empire",
+        "hp": 90,
+        "evolvesFrom": "クズモー",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "えんまく",
+            "damage": "40",
+            "effect": "次の相手の番、このワザを受けたポケモンがワザを使うとき、相手はコインを1回投げる。ウラならそのワザは失敗。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "全国図鑑NO.691　クサモドキポケモン　高さ：1.8m　重さ：81.5kg",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "えんまく",
+        "effect0": "次の相手の番、このワザを受けたポケモンがワザを使うとき、相手はコインを1回投げる。ウラならそのワザは失敗。",
+        "flavor": "縄張りに　入り込んだ　相手を 見境なく　毒液で　攻撃。船底を　腐らせる　猛毒だ。"
+      }
+    }
+  ]
+}

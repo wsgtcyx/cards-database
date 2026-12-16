@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-106",
+  "locale": "ko",
+  "sourceImageSha256": "39ddfa982d85d39231589d9707259bad10a57db1e9b3b74dd5153224f57e7ec8",
+  "sourceImageBytes": 70572,
+  "chosen": {
+    "name": "카나리",
+    "effect": "자신의 덱에서 {L}타입의 기본 포켓몬을 랜덤으로 2장 패로 가져온다."
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "카나리",
+        "illustrator": "Sano Nozomi",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "자신의 덱에서 4타입의 기본 포켓몬을 랜덤으로 2장 패로 가져온다.",
+        "flavor": "서포트는 자신의 차례에 1장만 사용할 수 있다.",
+        "uncertain": [
+          "trainerEffect",
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

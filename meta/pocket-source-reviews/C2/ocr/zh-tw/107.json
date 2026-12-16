@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-107",
+  "locale": "zh-tw",
+  "sourceImageSha256": "14846cce65827fd9b3109a12996fa9099c475cd6b765041bcf41785b91c5cac3",
+  "sourceImageBytes": 66548,
+  "chosen": {
+    "name": "越橘",
+    "effect": "擲1次硬幣若為正面，則在這個回合，自己的「酷豹」「劈斬司令」使用的招式，對對手的戰鬥寶可夢造成的傷害+100點。"
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "越橘",
+        "illustrator": "khnf",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "擲1次硬幣若為正面，則在這個回合，自己的「基礎」 「寶可夢」使用的招式，對對手的戰鬥寶可夢造成的傷害+100點。",
+        "flavor": "在自己的回合時，支援者卡只可使用1張。",
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    }
+  ]
+}

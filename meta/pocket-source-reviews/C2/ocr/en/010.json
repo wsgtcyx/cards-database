@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-010",
+  "locale": "en",
+  "sourceImageSha256": "e70fb8fba21f7a13b596f14a1073b18a52339262936be94278ef6a5f96845fd2",
+  "sourceImageBytes": 66546,
+  "chosen": {
+    "name": "Larvesta",
+    "description": "This Pokémon was called the Larva That Stole the Sun. The fire Larvesta spouts from its horns can cut right through a sheet of iron.",
+    "attacks": [
+      {
+        "name": "Ram"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Larvesta",
+        "illustrator": "Kagemaru Himeno",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Ram",
+            "damage": "10",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "This Pokémon was called the Larva That Stole the Sun. The fire Larvesta spits from its horns can cut right through a sheet of iron.",
+        "uncertain": []
+      }
+    }
+  ]
+}

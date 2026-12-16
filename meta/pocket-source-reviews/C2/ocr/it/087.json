@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-087",
+  "locale": "it",
+  "sourceImageSha256": "8437fb7fe9c5cd48f9441cf50b264db5a3908ccfbf800d37f777d441036e05bb",
+  "sourceImageBytes": 49322,
+  "chosen": {
+    "name": "Giovane Esploratore",
+    "effect": "Durante il prossimo turno del tuo avversario, tutti i tuoi Pokémon Base subiscono -20 danni dagli attacchi dei Pokémon avversari."
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Giovane Esploratore",
+        "illustrator": "You Nishida",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "Durante il prossimo turno del tuo avversario, tutti i tuoi Pokémon Base subiscono -20 danni dagli attacchi dei Pokémon avversari.",
+        "flavor": null,
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "trainerEffect": "Durante il prossimo turno del tuo avversario, tutti i tuoi Pokémon Base subiscono -20 danni dagli attacchi dei Pokémon avversari."
+      }
+    }
+  ]
+}

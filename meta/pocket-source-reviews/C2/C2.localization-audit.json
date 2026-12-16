@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "setId": "C2",
+  "counts": {
+    "cards": 132,
+    "locales": 9,
+    "findings": 0
+  },
+  "tokenChecks": {
+    "exact": 846,
+    "reviewedExceptions": [],
+    "unresolved": 0
+  },
+  "findings": [],
+  "passed": true,
+  "reviewedCardsSha256": "50575a6a91d59a6f1de9fd54ed25ba56720a340253311e12b49342405b90610c"
+}

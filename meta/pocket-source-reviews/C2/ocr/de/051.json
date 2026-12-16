@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-051",
+  "locale": "de",
+  "sourceImageSha256": "4b49fe1860bdee972ef81bfa14de0b007520c8ac08f00205c4d3f159d01d23dd",
+  "sourceImageBytes": 66196,
+  "chosen": {
+    "name": "Maschock",
+    "evolveFrom": "Machollo",
+    "description": "Dieses Pokémon ist superstark. Es kann sich nur mit einem kraftregulierenden Gürtel bewegen.",
+    "attacks": [
+      {
+        "name": "Niederprügler"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Maschock",
+        "illustrator": "Shin Nagasawa",
+        "hp": 100,
+        "evolvesFrom": "Machollo",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Niederprügler",
+            "damage": "70",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Dieses Pokémon ist superstark. Es kann sich nur mit einem kraftregulierenden Gürtel bewegen.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Niederprügler",
+        "flavor": "Dieses Pokémon ist superstark. Es kann sich nur mit einem kraftregulierenden Gürtel bewegen."
+      }
+    }
+  ]
+}

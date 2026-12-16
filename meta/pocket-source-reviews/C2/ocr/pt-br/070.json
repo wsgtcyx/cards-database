@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-070",
+  "locale": "pt-br",
+  "sourceImageSha256": "ad2dc180d320e6c6c3804cbf4ee80973fcc04b4082f28d6b2f884c05a6c2da57",
+  "sourceImageBytes": 80160,
+  "chosen": {
+    "name": "Perrserker de Galar ex",
+    "evolveFrom": "Meowth de Galar",
+    "attacks": [
+      {
+        "name": "Unhada",
+        "effect": "Jogue 2 moedas. Para cada cara, descarte uma Energia aleatória do Pokémon Ativo do seu oponente."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Perrserker de Galar ex",
+        "illustrator": "Nisota Niso",
+        "hp": 150,
+        "evolvesFrom": "Meowth de Galar",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Unhada",
+            "damage": "70",
+            "effect": "Jogue 2 moedas. Para cada cara, descarte uma Energia aleatória do Pokémon Ativo do seu oponente."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Unhada",
+        "effect0": "Jogue 2 moedas. Para cada cara, descarte uma Energia aleatória do Pokémon Ativo do seu oponente."
+      }
+    }
+  ]
+}

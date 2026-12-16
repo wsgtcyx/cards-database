@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-101",
+  "locale": "en",
+  "sourceImageSha256": "3a18f5041dba652a62d5e7a5b48dd82fcf95ed38251307f67d929241c16f9dd9",
+  "sourceImageBytes": 110638,
+  "chosen": {
+    "name": "Mega Starmie ex",
+    "evolveFrom": "Staryu",
+    "attacks": [
+      {
+        "name": "Galaxy Knuckle",
+        "effect": "This Pokémon also does 20 damage to itself."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Mega Starmie ex",
+        "illustrator": "Shin Nagasawa",
+        "hp": 190,
+        "evolvesFrom": "Staryu",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Galaxy Knuckle",
+            "damage": "150",
+            "effect": "This Pokémon also does 20 damage to itself."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    }
+  ]
+}

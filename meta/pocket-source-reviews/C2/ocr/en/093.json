@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-093",
+  "locale": "en",
+  "sourceImageSha256": "6746aacab2a0e1561dd3ba064fe4c27f3e1c083b884da6982d2c8947093f63db",
+  "sourceImageBytes": 103821,
+  "chosen": {
+    "name": "Togekiss",
+    "evolveFrom": "Togetic",
+    "description": "These Pokémon are never seen anywhere near conflict or turmoil. In recent times, they've hardly been seen at all.",
+    "attacks": [
+      {
+        "name": "Speed Wing"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Cheering Tailwind",
+        "effect": "As long as this Pokémon is in play, attacks used by your Basic Pokémon do +30 damage to your opponent's Active Pokémon."
+      }
+    ]
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Togekiss",
+        "illustrator": "Misa Tsutsui",
+        "hp": 140,
+        "evolvesFrom": "Togetic",
+        "ability": {
+          "name": "Cheering Tailwind",
+          "effect": "As long as this Pokémon is in play, attacks used by your Basic Pokémon do +30 damage to your opponent's Active Pokémon."
+        },
+        "attacks": [
+          {
+            "name": "Speed Wing",
+            "damage": "60",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Togepi, Togetic, and Togekiss enjoy any move that minimizes conflict, or prevents. In its active, this Pokémon brings joy to all.",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

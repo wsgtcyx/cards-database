@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-127",
+  "locale": "en",
+  "sourceImageSha256": "18d94282fc7905b9c8dc7e9139c4589cc23d02d5b913842e814977c4e70e1a6a",
+  "sourceImageBytes": 96379,
+  "chosen": {
+    "name": "Alolan Exeggutor ex",
+    "evolveFrom": "Exeggcute",
+    "attacks": [
+      {
+        "name": "Long-Neck Hammering",
+        "effect": "1 of your opponent's Benched Pokémon is chosen at random. This attack also does 50 damage to it."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Alolan Exeggutor ex",
+        "illustrator": "PLANETA CG Works",
+        "hp": 180,
+        "evolvesFrom": "Exeggcute",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Long-Neck Hammering",
+            "damage": "100",
+            "effect": "1 of your opponent’s Benched Pokémon is chosen at random. This attack also does 50 damage to it."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": []
+      }
+    }
+  ]
+}

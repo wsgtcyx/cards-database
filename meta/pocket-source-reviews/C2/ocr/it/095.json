@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-095",
+  "locale": "it",
+  "sourceImageSha256": "e5f7686148e4a95433f7497a78dc125f62c6f95bcd82ea2575b2d343755cd325",
+  "sourceImageBytes": 89482,
+  "chosen": {
+    "name": "Machamp",
+    "evolveFrom": "Machoke",
+    "description": "Agita velocemente le quattro braccia tempestando gli avversari di pugni e colpi da ogni direzione.",
+    "attacks": [
+      {
+        "name": "Salvataggio in Extremis",
+        "effect": "Durante il suo prossimo turno, il tuo avversario non può ottenere punti."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Machamp",
+        "illustrator": "Kouki Saitou",
+        "hp": 150,
+        "evolvesFrom": "Machoke",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Salvataggio in Extremis",
+            "damage": "100",
+            "effect": "Durante il suo prossimo turno, il tuo avversario non può ottenere punti."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Agita velocemente le quattro braccia e sorprende gli avversari di pugni e calci da ogni direzione.",
+        "uncertain": []
+      }
+    }
+  ]
+}

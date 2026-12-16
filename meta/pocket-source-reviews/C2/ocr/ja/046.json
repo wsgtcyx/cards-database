@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-046",
+  "locale": "ja",
+  "sourceImageSha256": "355c2077f11b8c21ebca39de3223e508aed3dfc55d1a2d6cd711c9a181dc115a",
+  "sourceImageBytes": 50108,
+  "chosen": {
+    "name": "ブルンゲル",
+    "evolveFrom": "プルリル",
+    "description": "体の ほとんどが 海水と 同じ 成分で できている。 沈没船を 根城にする。",
+    "attacks": [
+      {
+        "name": "スプラッシュ"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "ブルンゲル",
+        "illustrator": "Takeshi Nakamura",
+        "hp": 120,
+        "evolvesFrom": "ブルリル",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "スプラッシュ",
+            "damage": "70",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "体の ほとんどが 海水と 同じ 成分で できている。 汚染物を 根絶にする。",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "スプラッシュ",
+        "flavor": "体の ほとんどが 海水と 同じ 成分で できている。 沈没船を 根城にする。"
+      }
+    }
+  ]
+}

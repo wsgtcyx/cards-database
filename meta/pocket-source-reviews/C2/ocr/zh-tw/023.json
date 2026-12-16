@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-023",
+  "locale": "zh-tw",
+  "sourceImageSha256": "4f62b195c2248b41e53d2f5ef318ba4cb19b723cee3eeb7ebe857ba76054e2d6",
+  "sourceImageBytes": 65826,
+  "chosen": {
+    "name": "吼吼鯨",
+    "description": "把喝入的海水從眼睛上方的鼻孔中噴出來吸引他人。每天要吃１噸弱丁魚。",
+    "attacks": [
+      {
+        "name": "紋絲不動",
+        "effect": "將這隻寶可夢恢復30HP。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "吼吼鯨",
+        "illustrator": "Akino Fukuki",
+        "hp": 100,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "紋絲不動",
+            "damage": null,
+            "effect": "將這隻寶可夢恢復30HP。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "把嘴入的海水從眼睛上方的鼻孔中噴出來吸引獵人。每天要吃1噸海洋。強",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "紋絲不動",
+        "effect0": "將這隻寶可夢恢復30HP。",
+        "flavor": "把吸入的海水從眼睛上方的鼻孔中噴出來吸引他人。每天要吃1頓5丁魚。"
+      }
+    }
+  ]
+}

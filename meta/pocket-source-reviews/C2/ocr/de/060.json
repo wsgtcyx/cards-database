@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-060",
+  "locale": "de",
+  "sourceImageSha256": "f565fac9acdd59b6df73959331e8faeb1a867f6ca6970123e30c4cefce64b702",
+  "sourceImageBytes": 69212,
+  "chosen": {
+    "name": "Kanivanha",
+    "description": "Kanivanha jagt Beute nicht im Alleingang, sondern wartet auf seine Artgenossen, um mit ihnen im Schwarm anzugreifen.",
+    "attacks": [
+      {
+        "name": "Fänge der Dunkelheit"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Knavanha",
+        "illustrator": "Kyoko Umemoto",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Fänge der Dunkelheit",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Knavanha jagt Beute nicht im Alleingang, sondern wartet auf seine Artgenossen, um mit ihnen im Schwarm anzugreifen.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Fänge der Dunkelheit",
+        "flavor": "Kanivanha jagt Beute nicht im Alleingang, sondern wartet auf seine Artgenossen, um mit ihnen im Schwarm anzugreifen."
+      }
+    }
+  ]
+}

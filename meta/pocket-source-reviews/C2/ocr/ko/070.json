@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-070",
+  "locale": "ko",
+  "sourceImageSha256": "bd6766592a2927a82494b4f94d5ceea4380c6ecdf43090797829a989c6dfe56b",
+  "sourceImageBytes": 78542,
+  "chosen": {
+    "name": "가라르 나이킹 ex",
+    "evolveFrom": "가라르 나옹",
+    "attacks": [
+      {
+        "name": "자박자박네일",
+        "effect": "동전을 2번 던져서 앞면이 나온 수만큼 상대의 배틀 포켓몬에서 에너지를 랜덤으로 트래쉬한다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "가라르 나이킹 ex",
+        "illustrator": "Nisota Niso",
+        "hp": 150,
+        "evolvesFrom": "가라르 나옹",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "자박자박네일",
+            "damage": "70",
+            "effect": "동전을 2번 던져서 앞면이 나온 수만큼 상대의 배틀 포켓몬에서 에너지를 랜덤으로 트래쉬한다."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "자박자박네일",
+        "effect0": "동전을 2번 던져서 앞면이 나온 수만큼 상대의 배틀 포켓몬에서 에너지를 랜덤으로 트래쉬한다."
+      }
+    }
+  ]
+}

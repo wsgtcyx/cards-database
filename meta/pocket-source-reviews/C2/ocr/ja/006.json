@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-006",
+  "locale": "ja",
+  "sourceImageSha256": "e6e044c24ac3e4490dc83ae0892b784ff6a44fe47eddecf1c11d411904cb07b4",
+  "sourceImageBytes": 47414,
+  "chosen": {
+    "name": "ツボツボ",
+    "description": "甲羅に 木の実を たくわえている。 襲われないように 岩の 下に こもって じっとしている。",
+    "attacks": [
+      {
+        "name": "ダブルウィップ",
+        "effect": "コインを2回投げ、オモテの数×30ダメージ。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "ツボツボ",
+        "illustrator": "Kuroto So",
+        "hp": 80,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "ダブルウィップ",
+            "damage": "30×",
+            "effect": "コインを2回投げ、オモテの数×30ダメージ。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "甲羅に 木の実を たくわえている。 戦われないように 岩の 下に こもって じっとしている。",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "ダブルウィップ",
+        "effect0": "コインを2回投げ、オモテの数×30ダメージ。",
+        "flavor": "甲羅に 木の実を たくわえている。襲われないように 岩の 下に こもって じっとしている。"
+      }
+    }
+  ]
+}

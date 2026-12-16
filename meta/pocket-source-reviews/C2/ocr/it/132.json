@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-132",
+  "locale": "it",
+  "sourceImageSha256": "a0b81a948205135754438df4ea6b664c14f5af9e9e9756940aa5c6592703458d",
+  "sourceImageBytes": 68590,
+  "chosen": {
+    "name": "Jirachi",
+    "description": "Una volta ogni mille anni, si sveglia per sette giorni al canto di una voce pura e cristallina.",
+    "attacks": [
+      {
+        "name": "Desiderio Fatale",
+        "effect": "Rimuovi tutte le Energie assegnate a questo Pokémon. Alla fine del prossimo turno del tuo avversario, metti KO il Pokémon difensore."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Jirachi",
+        "illustrator": "Dianas CG Works",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "debolezza",
+            "damage": "+20",
+            "effect": null
+          },
+          {
+            "name": "ritirata",
+            "damage": "0",
+            "effect": null
+          }
+        ],
+        "trainerEffect": "Rimuovi tutte le Energie assegnate a questo Pokémon. Alla fine del prossimo turno del tuo avversario, metti KO il Pokémon difensore.",
+        "flavor": "Una volta ogni mille anni, si sveglia per sette giorni al canto di una voce pura e cristallina.",
+        "uncertain": [
+          "attacks.damage"
+        ]
+      }
+    }
+  ]
+}

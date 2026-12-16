@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-067",
+  "locale": "en",
+  "sourceImageSha256": "da31d6151256276babe739c0d33b46682fb5db109f9a51c8fb78b8224f94b8db",
+  "sourceImageBytes": 87142,
+  "chosen": {
+    "name": "Skrelp",
+    "description": "Skrelp evades its enemies by hiding amid drifting seaweed. It eats rotten seaweed to create its poison.",
+    "attacks": [
+      {
+        "name": "Spit Poison",
+        "effect": "Your opponent's Active Pokémon is now Poisoned."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Skrelp",
+        "illustrator": "Tomokazu Komiya",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Spit Poison",
+            "damage": null,
+            "effect": "Your opponent's Active Pokémon is now Poisoned."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Skrelp sends its enemies by hiding among drifting seaweed. It eats rotten seaweed to create its poison.",
+        "uncertain": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-085",
+  "locale": "en",
+  "sourceImageSha256": "12165edc2ee0a8f7aab7e0d025d971da2e305d929acea4918dca5c89cefdfb15",
+  "sourceImageBytes": 56908,
+  "chosen": {
+    "name": "Canari",
+    "effect": "Put 2 random Basic {L} Pokémon from your deck into your hand."
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Canari",
+        "illustrator": "Cono Nivonda",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "Put 2 random Basic [Lightning] Pokémon from your deck into your hand.",
+        "flavor": null,
+        "uncertain": []
+      }
+    }
+  ]
+}

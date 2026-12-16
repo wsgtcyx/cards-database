@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-027",
+  "locale": "it",
+  "sourceImageSha256": "a221d163235ac5857b42eb5b568dc9e6c5566e1345cfbc0033b1c816a7fe685e",
+  "sourceImageBytes": 69746,
+  "chosen": {
+    "name": "Mareanie",
+    "description": "Vaga qua e là per le spiagge in cerca di prede. Di tanto in tanto cerca di mangiarsi un aculeo caduto da un Pincurchin e prende la scossa.",
+    "attacks": [
+      {
+        "name": "Beccata"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Mareanie",
+        "illustrator": "Sanosuke Sakuma",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Beccata",
+            "damage": "20",
+            "effect": null
+          },
+          {
+            "name": "debolezza +20",
+            "damage": null,
+            "effect": null
+          },
+          {
+            "name": "ritirata",
+            "damage": null,
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Vaga qua e là per le spiagge in cerca di prede. Di tanto in tanto cerca di mangiarsi un aculeo caduto da un Pinchurchin e prende la scossa.",
+        "uncertain": [
+          "attacks"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Beccata",
+        "flavor": "Vaga qua e là per le spiagge in cerca di prede. Di tanto in tanto cerca di mangiarsi un aculeo caduto da un Pincurchin e prende la scossa."
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-097",
+  "locale": "de",
+  "sourceImageSha256": "ac9687225842c13ddf420c8699c652a131ec7483ffd6d2c4325df0d5b7091e1e",
+  "sourceImageBytes": 74004,
+  "chosen": {
+    "name": "Katapuldra",
+    "evolveFrom": "Phandra",
+    "description": "Konzentriert es sich stark, kann es sich unsichtbar machen. Selbst die Grolldra in seinen Hörnern sind dann nicht mehr zu sehen.",
+    "attacks": [
+      {
+        "name": "Drachenpfeile",
+        "effect": "Diese Attacke fügt 2 Pokémon deines Gegners 60 Schadenspunkte zu."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Katapuldra",
+        "illustrator": "Naoki Saito",
+        "hp": 150,
+        "evolvesFrom": "Phandra",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Drachenpfeile",
+            "damage": null,
+            "effect": "Diese Attacke fügt 2 Pokémon deines Gegners 60 Schadenspunkte zu."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Benutzerforme so sind sehr, kann es nicht unters... Bei den Gründern können Hindernisse umschießen.",
+        "uncertain": [
+          "illustrator",
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

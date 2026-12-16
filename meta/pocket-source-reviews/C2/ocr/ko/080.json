@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-080",
+  "locale": "ko",
+  "sourceImageSha256": "b5f9d454a57451d4bbbb835a9e2f67ae4b20e4a430088518152c3a30dbfc874d",
+  "sourceImageBytes": 57662,
+  "chosen": {
+    "name": "하랑우탄",
+    "description": "숲의 포켓몬들에게 계속해서 지시를 내리는 모습 때문에 옛날에는 인간이었던 것으로 여겨지고 있다.",
+    "attacks": [
+      {
+        "name": "때려눕히기"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "하랑우탄",
+        "illustrator": "Toshino Aoki",
+        "hp": 100,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "때려눕히기",
+            "damage": "50",
+            "effect": "약점 [Fighting] +20 후퇴 [Colorless][Colorless]"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "숲의 포켓몬들에게 계속해서 지시를 내리는 모습 때문에 옛날에는 인간이었던 것으로 여겨지고 있다.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "때려눕히기",
+        "flavor": "숲의 포켓몬들에게 계속해서 지시를 내리는 모습 때문에 옛날에는 인간이었던 것으로 여겨지고 있다."
+      }
+    }
+  ]
+}

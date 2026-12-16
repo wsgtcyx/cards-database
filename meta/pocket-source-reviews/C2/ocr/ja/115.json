@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-115",
+  "locale": "ja",
+  "sourceImageSha256": "f4fc80306b15bf92015c44fe446e85cad1d386d00c2e4aa88539c21e0b43bdd4",
+  "sourceImageBytes": 61928,
+  "chosen": {
+    "name": "アローラライチュウ",
+    "evolveFrom": "ピカチュウ",
+    "description": "アローラ地方の 気候と 風土と エサが 原因で この 姿に 進化すると 考えられている。",
+    "attacks": [
+      {
+        "name": "ビリビリサーフ",
+        "effect": "この番、このポケモンがベンチからバトル場に出ていたなら、相手のバトルポケモンをマヒにする。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "アローラ ライチュウ",
+        "illustrator": "Yoshio Yoshida",
+        "hp": 110,
+        "evolvesFrom": "ピカチュウ",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "ビリビリサーフ",
+            "damage": "80",
+            "effect": "この番、このポケモンがベンチからバトル場に出ていたなら、相手のバトルポケモンをマヒにする。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "アローラ地方の　島々と　隣土に\nエサが　豊富で　この　島に\n進化するしか　考えられない。",
+        "uncertain": [
+          "illustrator",
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

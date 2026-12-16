@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-101",
+  "locale": "de",
+  "sourceImageSha256": "d7cdd2fea5f87ff096e1ed4218bb8ac94ec4c62f48abb03a2a29b3c50ca5219f",
+  "sourceImageBytes": 79578,
+  "chosen": {
+    "name": "Mega-Starmie-ex",
+    "evolveFrom": "Sterndu",
+    "attacks": [
+      {
+        "name": "Galaxienhieb",
+        "effect": "Dieses Pokémon fügt auch sich selbst 20 Schadenspunkte zu."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Mega-Starmie ex",
+        "illustrator": "Shin Nagasawa",
+        "hp": 190,
+        "evolvesFrom": "Sterndu",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Galaxienhieb",
+            "damage": "150",
+            "effect": "Dieses Pokémon fügt auch sich selbst 20 Schadenspunkte zu."
+          }
+        ],
+        "trainerEffect": "Schwäche [Lightning] +20; Rückzug [Colorless]; Mega-Entwicklungs-ex-Regel: Wenn dein Mega-Entwicklungs-Pokémon-ex kampfunfähig ist, erhält dein Gegner 3 Punkte.",
+        "flavor": null,
+        "uncertain": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-002",
+  "locale": "ko",
+  "sourceImageSha256": "1618c44ecfd01b38a6ae30e0ffe8d2899c5bb06fdf8f8bd81521f86a13a9aa24",
+  "sourceImageBytes": 60472,
+  "chosen": {
+    "name": "냄새꼬",
+    "evolveFrom": "뚜벅쵸",
+    "description": "조금씩 배어 나오는 것은 침이 아니다. 꿀 같은 즙으로 먹잇감을 유인하는 것이다.",
+    "attacks": [
+      {
+        "name": "뺨치기"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "냄새꼬",
+        "illustrator": "Haru Akasaka",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "뽐치기",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "조그맣게 배어 나오는 것은 침이 아니다. 꽁 같은 즙으로 먹잇감을 유인하는 것이다.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "빰치기",
+        "flavor": "조금씩 베어 나오는 것은 침이 아니다. 꿀 같은 즙으로 먹잇감을 유인하는 것이다."
+      }
+    }
+  ]
+}

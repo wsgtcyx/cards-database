@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-083",
+  "locale": "pt-br",
+  "sourceImageSha256": "75c663322dc34a8a12e9751724982c97c9b21220de1781d617ed88b0c946a9b6",
+  "sourceImageBytes": 38432,
+  "chosen": {
+    "name": "Asa Prateada",
+    "effect": "Ligue 2 Energias {W} da sua pilha de descarte ao seu Lugia ex Ativo."
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Asa Prateada",
+        "illustrator": "Toyste Beach",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "Ligue 2 Energias [Darkness] da sua pilha de descarte ao seu Lugia ex Ativo.",
+        "flavor": null,
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "trainerEffect": "Ligue 2 Energias {F} da sua pilha de descarte ao seu Lugia ex Ativo."
+      }
+    }
+  ]
+}

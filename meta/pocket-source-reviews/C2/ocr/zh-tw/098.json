@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-098",
+  "locale": "zh-tw",
+  "sourceImageSha256": "30e87ce96cfb849db06a0c46732501f4ceffe29032cf2b235ed0590b4e2c7679",
+  "sourceImageBytes": 103446,
+  "chosen": {
+    "name": "滋汁鼴",
+    "description": "雖然性情溫馴，但一旦被激怒，就會用滲入了毒素的尖銳門牙過來咬住你，讓你全身麻痺不已。",
+    "attacks": [
+      {
+        "name": "噴汁"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "滋汁鼬",
+        "illustrator": "Yuu Nishida",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "噴汁",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "有水的地方，牠會一邊散發香氣，一邊噴出黏液。",
+        "uncertain": [
+          "illustrator",
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

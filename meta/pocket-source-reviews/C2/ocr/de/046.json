@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-046",
+  "locale": "de",
+  "sourceImageSha256": "957759b1570e9355ac065c038e9bfbdd1d856409772ce0c2fb087c610fa04e02",
+  "sourceImageBytes": 50344,
+  "chosen": {
+    "name": "Apoquallyp",
+    "evolveFrom": "Quabbel",
+    "description": "Sein Körper besteht zum größten Teil aus den gleichen Elementen wie Meerwasser. Es nutzt versunkene Schiffe als Basis.",
+    "attacks": [
+      {
+        "name": "Wellenplatscher"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Apoquallyp",
+        "illustrator": "Takeshi Nakamura",
+        "hp": 120,
+        "evolvesFrom": "Quabbel",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Wellenplatscher",
+            "damage": "70",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Sein Körper bestehe zum größten Teil aus den gleichen Elementen wie Meerwasser. Es nutzt versunkene Schiffe als Basis.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Wellenplatscher",
+        "flavor": "Sein Körper besteht zum größten Teil aus den gleichen Elementen wie Meerwasser. Es nutzt versunkene Schiffe als Basis."
+      }
+    }
+  ]
+}

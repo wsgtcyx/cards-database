@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-038",
+  "locale": "en",
+  "sourceImageSha256": "63d3775dcf82cc7197bf3b06411d13788711eace8c52e42a5cf21c6e8b5ea188",
+  "sourceImageBytes": 70576,
+  "chosen": {
+    "name": "Morpeko",
+    "description": "Morpeko eats seeds constantly to keep its hunger at bay. If it's hungry for too long, it grows wild and brutish.",
+    "attacks": [
+      {
+        "name": "Electro Ball"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Morpeko",
+        "illustrator": "Sanosuke Sakuma",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Electro Ball",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Morpeko eats seeds constantly to keep its hunger at bay. If it's hungry for too long, it grows wild and brutish.",
+        "uncertain": []
+      }
+    }
+  ]
+}

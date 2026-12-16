@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-062",
+  "locale": "es",
+  "sourceImageSha256": "00e346ddb2ca7bffa7ff0cf6833c1058185c815cce233292bd4fb9efc68a5f24",
+  "sourceImageBytes": 65956,
+  "chosen": {
+    "name": "Purrloin",
+    "description": "Sustrae las pertenencias de las personas solo para verlas pasar apuros. Es un rival encarnizado de Nickit.",
+    "attacks": [
+      {
+        "name": "Patada Gato"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Purrloin",
+        "illustrator": "0313",
+        "hp": 50,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Patada Gato",
+            "damage": "30",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Sustrae las pertenencias de las personas solo para verlas pasar apuros. Es un rival encarnizado de Nickit.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Patada Gato",
+        "flavor": "Sustrae las pertenencias de las personas solo para verlas pasar apuros. Es un rival encarnizado de Nickit."
+      }
+    }
+  ]
+}

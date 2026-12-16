@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-108",
+  "locale": "en",
+  "sourceImageSha256": "12a97bd1402734f708d056dd6a961b88d0da200cd58152d51263fbfcd9f14841",
+  "sourceImageBytes": 90618,
+  "chosen": {
+    "name": "Young Expeditioner",
+    "effect": "During your opponent's next turn, all of your Basic Pokémon take -20 damage from attacks from your opponent's Pokémon."
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Young Expeditioner",
+        "illustrator": "Yuu Nishida",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "During your opponent's next turn, all of your Basic Pokémon take -20 damage from attacks from your opponent's Pokémon.",
+        "flavor": null,
+        "uncertain": []
+      }
+    }
+  ]
+}

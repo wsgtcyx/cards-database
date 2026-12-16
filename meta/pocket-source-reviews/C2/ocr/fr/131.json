@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-131",
+  "locale": "fr",
+  "sourceImageSha256": "4593d599f14a6ffd74eedefaec23838f11361d489a0dd36dad5dca0f85fbbaac",
+  "sourceImageBytes": 68966,
+  "chosen": {
+    "name": "Tiplouf-ex",
+    "attacks": [
+      {
+        "name": "Bulle Friponne",
+        "effect": "Prenez une Énergie {W} de votre zone Énergie et attachez-la à un de vos Pokémon de Banc."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Tiplouf ex",
+        "illustrator": "PLANETA Igarashi",
+        "hp": 120,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Bulle Friponne",
+            "damage": "40",
+            "effect": "Prenez une Énergie [Water] de votre zone Énergie et attachez-la à un de vos Pokémon de Banc."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [],
+        "rules": "Quand votre Pokémon-ex est mis K.O., votre adversaire gagne 2 points."
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-029",
+  "locale": "ko",
+  "sourceImageSha256": "0c295aa6b8b59feaf925bc1ae6a85fe7bdcfe03533bffdd7ff197c5a38d83597",
+  "sourceImageBytes": 49174,
+  "chosen": {
+    "name": "피카츄",
+    "description": "양 볼에는 전기를 저장하는 주머니가 있다. 화가 나면 저장한 전기를 단숨에 방출한다.",
+    "attacks": [
+      {
+        "name": "볼트체인지",
+        "effect": "이 포켓몬을 벤치의 {L}포켓몬과 교체한다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "피카츄",
+        "illustrator": "Sanosuke Sakuma",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "볼트체인지",
+            "damage": "20",
+            "effect": "이 포켓몬을 벤치의 [Lightning] 포켓몬과 교체한다."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "양 볼에는 전기를 저장하는 주머니가 있다. 화가 나면 저장한 전기를 단숨에 방출한다.",
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "볼트체인지",
+        "effect0": "이 포켓몬을 벤치의 {L}포켓몬과 교체한다.",
+        "flavor": "양 볼에는 전기를 저장하는 주머니가 있다. 화가 나면 저장한 전기를 단숨에 방출한다."
+      }
+    }
+  ]
+}

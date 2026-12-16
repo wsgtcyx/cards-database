@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-058",
+  "locale": "de",
+  "sourceImageSha256": "b32570626410e53d01c6474639160a9509066abe79aa36c64cfaacacedec5586",
+  "sourceImageBytes": 60434,
+  "chosen": {
+    "name": "Sankabuh",
+    "description": "Wenn es seine Schaufel verliert, steckt es etwas anderes in seinen Kopf, zum Beispiel einen Zweig. So lenkt es sich ab, bis es eine neue findet.",
+    "attacks": [
+      {
+        "name": "Haken"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Sankabuh",
+        "illustrator": "Masakazu Fukuda",
+        "hp": 80,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Haken",
+            "damage": "50",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Wenn es seine Schaufel verliert, steckt es etwas anderes in seinen Kopf, zum Beispiel einen Zweig. So lenkt es sich ab, bis es eine neue findet.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Haken",
+        "flavor": "Wenn es seine Schaufel verliert, steckt es etwas anderes in seinen Kopf, zum Beispiel einen Zweig. So lenkt es sich ab, bis es eine neue findet."
+      }
+    }
+  ]
+}

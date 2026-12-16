@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-012",
+  "locale": "fr",
+  "sourceImageSha256": "25ed09860fc4b0f430d2c92fbe03a8acdb6794d8a9d2220ac44c99c6ad8ca279",
+  "sourceImageBytes": 57070,
+  "chosen": {
+    "name": "Feunnec",
+    "description": "Il a tendance à s’exciter facilement. Comme son corps peut surchauffer, il évacue la chaleur par ses oreilles pour se calmer.",
+    "attacks": [
+      {
+        "name": "Griffe"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Feunnec",
+        "illustrator": "kirisAki",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Griffe",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Il a tendance à s’exciter facilement. Comme son corps peut surchauffer, il évacue la chaleur par ses oreilles pour se calmer.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Griffe",
+        "flavor": "Il a tendance à s'exciter facilement. Comme son corps peut surchauffer, il évacue la chaleur par ses oreilles pour se calmer."
+      }
+    }
+  ]
+}

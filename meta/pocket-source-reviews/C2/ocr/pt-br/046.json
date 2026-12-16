@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-046",
+  "locale": "pt-br",
+  "sourceImageSha256": "7dcafc9a366b2cef9417520bdc93727b0bdb7b17196cd173b71e1aac6321028a",
+  "sourceImageBytes": 49884,
+  "chosen": {
+    "name": "Jellicent",
+    "evolveFrom": "Frillish",
+    "description": "A composição do corpo deste Pokémon é quase toda idêntica à da água marinha. Constrói seu covil em navios naufragados.",
+    "attacks": [
+      {
+        "name": "Onda Borrifante"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Jellicent",
+        "illustrator": "Takeshi Nakamura",
+        "hp": 120,
+        "evolvesFrom": "Evolui de Frillish",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Onda Borrifante",
+            "damage": "70",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "A composição do corpo deste Pokémon é quase toda idêntica à da água marinha. Constrói seu covil em navios naufragados.",
+        "uncertain": [
+          "evolvesFrom"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Onda Borrifante",
+        "flavor": "A composição do corpo deste Pokémon é quase toda idêntica à da água marinha. Constrói seu covil em navios naufragados."
+      }
+    }
+  ]
+}

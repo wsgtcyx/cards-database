@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-013",
+  "locale": "ja",
+  "sourceImageSha256": "9107c75f784d11dbd30f5d49426f832e15526c55e3eaeaeac7f13396fb06bec0",
+  "sourceImageBytes": 63922,
+  "chosen": {
+    "name": "テールナー",
+    "evolveFrom": "フォッコ",
+    "description": "尻尾の 木の枝に つけた 火を振って 仲間に 合図を 送る。危険なときは クルクル 回す。",
+    "attacks": [
+      {
+        "name": "さそうひのたま",
+        "effect": "相手のベンチポケモンを1匹選び、バトルポケモンと入れ替える。その後、新しく出てきたポケモンに40ダメージ。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "テールナー",
+        "illustrator": "Ligon",
+        "hp": 90,
+        "evolvesFrom": "フォッコ",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "さそうひのたま",
+            "damage": null,
+            "effect": "相手のベンチポケモンを1匹選び、バトルポケモンと入れ替える。その後、新しく出てきたポケモンに40ダメージ。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "炎風の 木の枝に つけた 火を 集って 仲間に 合図を 送る。危険なときは クルクル 回る。",
+        "uncertain": [
+          "damage"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "さそうひのたま",
+        "effect0": "相手のベンチポケモンを1匹選び、バトルポケモンと入れ替える。その後、新しく出てきたポケモンに40ダメージ。",
+        "flavor": "尻尾の 木の枝に つけた 火を 振って 仲間に 合図を 送る。危険なときは クルクル 回す。"
+      }
+    }
+  ]
+}

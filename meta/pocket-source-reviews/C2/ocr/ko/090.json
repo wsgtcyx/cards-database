@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-090",
+  "locale": "ko",
+  "sourceImageSha256": "5e6c0e56ee32c46ffd454c3ef5ad5eca486f216a5d7da5ac4f5e688da389cb06",
+  "sourceImageBytes": 93446,
+  "chosen": {
+    "name": "푸호꼬",
+    "description": "흥분하기 쉬운 성격이다. 체온도 과하게 오르기 때문에 귀로 열을 내보내 냉정을 유지한다.",
+    "attacks": [
+      {
+        "name": "할퀴기"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "푸호꼬",
+        "illustrator": "Niko Motoyama",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "할퀴기",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "용맹한 푸호꼬는\n불꽃을 자유자재로 다루며\n귀로 몸의 체온을 낮추는 것을 좋아한다.",
+        "uncertain": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-037",
+  "locale": "en",
+  "sourceImageSha256": "1dfd59af6fc746ff87beecb49b2761dded0291a8e4936fd021f954695510e180",
+  "sourceImageBytes": 80097,
+  "chosen": {
+    "name": "Stunfisk",
+    "description": "Thanks to bacteria that lived in the mud flats with it, this Pokémon developed the organs it uses to generate electricity.",
+    "attacks": [
+      {
+        "name": "Flop"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Body Trap",
+        "effect": "If this Pokémon is in the Active Spot and is damaged by an attack from your opponent's Pokémon, do 20 damage to the Attacking Pokémon."
+      }
+    ]
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Stunfisk",
+        "illustrator": "Shin Nagasawa",
+        "hp": 90,
+        "evolvesFrom": null,
+        "ability": {
+          "name": "Body Trap",
+          "effect": "If this Pokémon is in the Active Spot and is damaged by an attack from your opponent's Pokémon, do 20 damage to the Attacking Pokémon."
+        },
+        "attacks": [
+          {
+            "name": "Flop",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Thanks to bacteria that lived in the mud flats with it, this Pokémon developed the organs it uses to generate electricity.",
+        "uncertain": []
+      }
+    }
+  ]
+}

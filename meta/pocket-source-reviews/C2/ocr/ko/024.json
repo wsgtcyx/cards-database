@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-024",
+  "locale": "ko",
+  "sourceImageSha256": "523c3363c2af4eb8ce58f2f29a14b9c0e36796b35d76cf91a50c93189ed9f653",
+  "sourceImageBytes": 71268,
+  "chosen": {
+    "name": "고래왕",
+    "evolveFrom": "고래왕자",
+    "description": "커다란 몸으로 파도 위에서 점프해서 그 충격으로 상대를 기절시킬 때가 있다.",
+    "attacks": [
+      {
+        "name": "헤비임팩트"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "고래왕",
+        "illustrator": "OOYAMA",
+        "hp": 200,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "헤비임팩트",
+            "damage": "100",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "커다란 몸으로 파도 위에서 점프해서 그 충격으로 상대를 기절시킬 때가 있다.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "헤비임팩트",
+        "flavor": "커다란 몸으로 파도 위에서 점프해서 그 충격으로 상대를 기절시킬 때가 있다."
+      }
+    }
+  ]
+}

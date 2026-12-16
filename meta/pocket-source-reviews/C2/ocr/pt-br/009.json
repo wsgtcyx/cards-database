@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-009",
+  "locale": "pt-br",
+  "sourceImageSha256": "18a0c317cd422414bf9fe2147af208886832f24b5fb67f7579c4580654096af9",
+  "sourceImageBytes": 58454,
+  "chosen": {
+    "name": "Dhelmise",
+    "description": "Depois que um pedaço de alga marinha se fundiu a destroços de um navio naufragado, renasceu como este Pokémon fantasma.",
+    "attacks": [
+      {
+        "name": "Rebaixar",
+        "effect": "Mande o Pokémon Ativo do seu oponente para o Banco. (O seu oponente escolhe o novo Pokémon Ativo.)"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Dhelmise",
+        "illustrator": "Midori Harada",
+        "hp": 100,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Rebaixar",
+            "damage": "50",
+            "effect": "Mande o Pokémon Ativo do seu oponente para o Banco. (O seu oponente escolhe o novo Pokémon Ativo.)"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Depois que um pedaço de alga marinha se fundiu a destroços de um navio naufragado, renasceu como esse Pokémon fantasma.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Rebaixar",
+        "effect0": "Mande o Pokémon Ativo do seu oponente para o Banco. (O seu oponente escolhe o novo Pokémon Ativo.)",
+        "flavor": "Depois que um pedaço de alga marinha se fundiu a destroços de um navio naufragado, renasceu como este Pokémon fantasma."
+      }
+    }
+  ]
+}

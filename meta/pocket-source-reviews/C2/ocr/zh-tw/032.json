@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-032",
+  "locale": "zh-tw",
+  "sourceImageSha256": "470876dd05912ee037aceba1b495feffec141a914db3f21ee11ebf676157160e",
+  "sourceImageBytes": 53322,
+  "chosen": {
+    "name": "電燈怪",
+    "evolveFrom": "燈籠魚",
+    "description": "為了引誘食物上門而發出耀眼亮光的部分，是由背鰭的一部分變化而成。",
+    "attacks": [
+      {
+        "name": "水流電光",
+        "effect": "若這隻寶可夢身上附有{W}能量，則增加60點傷害。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "電燈怪",
+        "illustrator": "Gemi",
+        "hp": 120,
+        "evolvesFrom": "珍珠貝",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "水流電光",
+            "damage": "60+",
+            "effect": "若這隻寶可夢身上附有[雷]能量，則增加60點傷害。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "為了引誘食物上門而發出耀眼亮光的部分，是由兩頰間的一部分變化而成。",
+        "uncertain": [
+          "evolvesFrom",
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "水流電光",
+        "effect0": "若這隻寶可夢身上附有{W}能量，則增加60點傷害。",
+        "flavor": "為了引誘食物上門而 發出耀眼亮光的部分， 是由背鰭的一部分變化而成。"
+      }
+    }
+  ]
+}

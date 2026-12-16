@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-071",
+  "locale": "fr",
+  "sourceImageSha256": "510cdb5bdcef4daf429ba27b3abc6407103a7744c11ad5cbd9a8abe8616d6abc",
+  "sourceImageBytes": 68152,
+  "chosen": {
+    "name": "Mysdibule",
+    "description": "Trompés par son visage innocent, ses ennemis se font happer par ses énormes mâchoires et ne peuvent plus s’échapper.",
+    "attacks": [
+      {
+        "name": "Attaque Surprise",
+        "effect": "Lancez une pièce. Si c'est pile, cette attaque ne fait rien."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Mysdibule",
+        "illustrator": "sowsow",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Attaque Surprise",
+            "damage": "60",
+            "effect": "Lancez une pièce. Si c'est pile, cette attaque ne fait rien."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Trompés par son visage innocent, ses ennemis se font happer par ses énormes mâchoires et ne peuvent plus s'échapper.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Attaque Surprise",
+        "effect0": "Lancez une pièce. Si c'est pile, cette attaque ne fait rien.",
+        "flavor": "Trompés par son visage innocent, ses ennemis se font happer par ses énormes mâchoires et ne peuvent plus s'échapper."
+      }
+    }
+  ]
+}

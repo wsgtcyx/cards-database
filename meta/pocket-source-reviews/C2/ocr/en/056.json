@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-056",
+  "locale": "en",
+  "sourceImageSha256": "0edea238adab856d635791c3f8d53bf6a54df136ab336a80c6aab5c2234d90a3",
+  "sourceImageBytes": 80783,
+  "chosen": {
+    "name": "Claydol",
+    "evolveFrom": "Baltoy",
+    "description": "This mysterious Pokémon started life as an ancient clay figurine made over 20,000 years ago.",
+    "attacks": [
+      {
+        "name": "Spinning Attack"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Seal in Clay",
+        "effect": "As long as this Pokémon is in play, each player can't attach any Pokémon Tools from their hand."
+      }
+    ]
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Claydol",
+        "illustrator": "Shibuzoh.",
+        "hp": 100,
+        "evolvesFrom": "Baltoy",
+        "ability": {
+          "name": "Seal in Clay",
+          "effect": "As long as this Pokémon is in play, each player can't attach any Pokémon Tools from their hand."
+        },
+        "attacks": [
+          {
+            "name": "Spinning Attack",
+            "damage": "40",
+            "effect": ""
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "This mysterious Pokémon started life as an ancient clay figure made over 20,000 years ago.",
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    }
+  ]
+}

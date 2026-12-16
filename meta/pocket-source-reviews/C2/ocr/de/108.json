@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-108",
+  "locale": "de",
+  "sourceImageSha256": "7fe3a1ee37dff93c59bc9293d3f6a3063bed755e1539721cad899c554772c5e7",
+  "sourceImageBytes": 73032,
+  "chosen": {
+    "name": "Abenteurer-Jungspund",
+    "effect": "Während des nächsten Zuges deines Gegners werden allen deinen Basis-Pokémon durch Attacken von Pokémon deines Gegners – 20 Schadenspunkte zugefügt."
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Abenteuer-Jungspund",
+        "illustrator": "Musa Hoshino",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "Während des nächsten Zuges deines Gegners werden allen deinen Basis-Pokémon durch Attacken von Pokémon deines Gegners -20 Schadenspunkte zugefügt.",
+        "flavor": null,
+        "uncertain": []
+      }
+    }
+  ]
+}

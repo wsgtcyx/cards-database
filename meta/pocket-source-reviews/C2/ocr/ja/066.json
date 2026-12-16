@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-066",
+  "locale": "ja",
+  "sourceImageSha256": "c50bbbbc91c9ada276558510117f124b3a548f2c628c2f965147a794e79a117e",
+  "sourceImageBytes": 77570,
+  "chosen": {
+    "name": "ドドゲザン",
+    "evolveFrom": "キリキザン",
+    "description": "ドドゲザンに 進化できるのは大軍勢の 頂点に 立った１匹の キリキザンだけなのだ。",
+    "attacks": [
+      {
+        "name": "スラッシュダウン",
+        "effect": "次の自分の番、このポケモンは「スラッシュダウン」が使えない。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "ドドゲザン",
+        "illustrator": "Ryota Murayama",
+        "hp": 150,
+        "evolvesFrom": "キリキザン",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "スラッシュダウン",
+            "damage": "130",
+            "effect": "次の自分の番、このポケモンは「スラッシュダウン」が使えない。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "ドドゲザンに 進化できるのは 大勢の 頂点に 立った 1匹の キリキザンだけなのだ。",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "スラッシュダウン",
+        "effect0": "次の自分の番、このポケモンは「スラッシュダウン」が使えない。",
+        "flavor": "トトゲザンに　進化できるのは 大軍勢の　頂点に　立った 1匹の　キリキザンだけなのだ。"
+      }
+    }
+  ]
+}

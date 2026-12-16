@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-023",
+  "locale": "es",
+  "sourceImageSha256": "7434cfa55024bbdd82bb5fd63de28ee97024a259dbbea4e477766915a84fe3e7",
+  "sourceImageBytes": 68260,
+  "chosen": {
+    "name": "Wailmer",
+    "description": "Wailmer se come una tonelada de Wishiwashi cada día. Le gusta llamar la atención expulsando chorros de agua marina por su espiráculo.",
+    "attacks": [
+      {
+        "name": "Permanecer Inmóvil",
+        "effect": "Cura 30 puntos de daño a este Pokémon."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Wailmer",
+        "illustrator": "Akino Fukaki",
+        "hp": 100,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Permanecer Inmóvil",
+            "damage": "",
+            "effect": "Cura 30 puntos de daño a este Pokémon."
+          },
+          {
+            "name": "Debilidad",
+            "damage": "+20",
+            "effect": "[Lightning]"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Wailmer se come una tonelada de Wishiwashi cada día. Le gusta llamar la atención expulsando chorros de agua marina por su espiráculo.",
+        "uncertain": [
+          "attack name",
+          "attack damage",
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Permanecer Inmóvil",
+        "effect0": "Cura 30 puntos de daño a este Pokémon.",
+        "flavor": "Wailmer se come una tonelada de Wishiwashi cada día. Le gusta llamar la atención expulsando chorros de agua marina por su espiráculo."
+      }
+    }
+  ]
+}

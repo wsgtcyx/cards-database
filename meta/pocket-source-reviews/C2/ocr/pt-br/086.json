@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-086",
+  "locale": "pt-br",
+  "sourceImageSha256": "12b95c108e60ec6e5cdb085fdc75f2615afb720afc80ba225de5ed1a53ac39ad",
+  "sourceImageBytes": 43672,
+  "chosen": {
+    "name": "Funesto",
+    "effect": "Jogue uma moeda. Se sair cara, durante este turno, os ataques usados pelos seus Liepard ou Bisharp causarão +100 pontos de dano ao Pokémon Ativo do seu oponente."
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Funesto",
+        "illustrator": "hncf",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "Jogue uma moeda. Se sair cara, durante este turno, os ataques usados pelos seus Liepard ou Bisharp causarão +100 pontos de dano ao Pokémon Ativo do seu oponente.",
+        "flavor": null,
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "trainerEffect": "Jogue uma moeda. Se sair cara, durante este turno, os ataques usados pelos seus Liepard ou Bisharp causarão +100 pontos de dano ao Pokémon Ativo do seu oponente."
+      }
+    }
+  ]
+}

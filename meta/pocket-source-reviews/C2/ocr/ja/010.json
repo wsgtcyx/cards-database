@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-010",
+  "locale": "ja",
+  "sourceImageSha256": "102145074b6cda72b97c1a4fc7a293b844dd32cbe629be8bc15977d5cfcc6fb7",
+  "sourceImageBytes": 55230,
+  "chosen": {
+    "name": "メラルバ",
+    "description": "太陽を 盗んだ 幼虫と呼ばれていた。 ツノから 噴き出す炎は 鉄板も 焼き切る。",
+    "attacks": [
+      {
+        "name": "ぶつかる"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "メラルバ",
+        "illustrator": "Kagemaru Himeno",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "ふつかる",
+            "damage": "10",
+            "effect": null
+          },
+          {
+            "name": "弱点",
+            "damage": "+20",
+            "effect": "[Water]"
+          },
+          {
+            "name": "にげる",
+            "damage": null,
+            "effect": "[Colorless][Colorless]"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "太陽を　浴びた　幼虫と　呼ばれていた。　ツノから　噴き出す　炎は　脳機も　焼き切る。",
+        "uncertain": [
+          "attack names/effects"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "ぶつかる",
+        "flavor": "太陽を 盗んだ 幼虫と 呼ばれていた。 ツノから 噴き出す 炎は 鉄板も 焼き切る。"
+      }
+    }
+  ]
+}

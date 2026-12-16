@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-071",
+  "locale": "it",
+  "sourceImageSha256": "901d7a380b9cba861fd5acb56430d4bcbebcd99d0646300280de5f627aedf773",
+  "sourceImageBytes": 68018,
+  "chosen": {
+    "name": "Mawile",
+    "description": "Distrae i nemici con la sua faccia innocente, per poi azzannarli con le sue possenti mascelle. Non molla la presa a nessun costo.",
+    "attacks": [
+      {
+        "name": "Attacco a Sorpresa",
+        "effect": "Lancia una moneta. Se esce croce, questo attacco non ha effetto."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Mawile",
+        "illustrator": "sowsow",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Attacco a Sorpresa",
+            "damage": "60",
+            "effect": "Lancia una moneta. Se esce croce, questo attacco non ha effetto."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Distrae i nemici con la sua faccia innocente, per poi azzannarli con le sue possenti mascelle. Non mollà la presa a nessun costo.",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Attacco a Sorpresa",
+        "effect0": "Lancia una moneta. Se esce croce, questo attacco non ha effetto.",
+        "flavor": "Distrae i nemici con la sua faccia innocente, per poi azzannarli con le sue possenti mascelle. Non molla la presa a nessun costo."
+      }
+    }
+  ]
+}

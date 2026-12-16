@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-043",
+  "locale": "fr",
+  "sourceImageSha256": "9cdd735a62ed06c1d2d9a6879790c7baed55e351eba237315d0fb813cd2ab00d",
+  "sourceImageBytes": 57202,
+  "chosen": {
+    "name": "Xatu",
+    "evolveFrom": "Natu",
+    "description": "On dit qu’il reste immobile et silencieux parce qu’il observe simultanément le passé et le futur.",
+    "attacks": [
+      {
+        "name": "Psyko",
+        "effect": "Cette attaque inflige 40 dégâts de plus pour chaque Énergie attachée au Pokémon Actif de votre adversaire."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Xatu",
+        "illustrator": "sui",
+        "hp": 80,
+        "evolvesFrom": "Natu",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Psyko",
+            "damage": "10+",
+            "effect": "Cette attaque inflige 40 dégâts de plus pour chaque Énergie attachée au Pokémon Actif de votre adversaire."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "On dit qu’il reste immobile et silencieux parce qu’il observe simultanément le passé et le futur.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Psyko",
+        "effect0": "Cette attaque inflige 40 dégâts de plus pour chaque Énergie attachée au Pokémon Actif de votre adversaire.",
+        "flavor": "On dit qu'il reste immobile et silencieux parce qu'il observe simultanément le passé et le futur."
+      }
+    }
+  ]
+}

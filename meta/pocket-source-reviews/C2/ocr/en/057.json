@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-057",
+  "locale": "en",
+  "sourceImageSha256": "86389d91774ebd894165d33ffb8b8b6a9d6083b86d5ecd7f7d4f5c167d26c329",
+  "sourceImageBytes": 73581,
+  "chosen": {
+    "name": "Relicanth",
+    "description": "Rock-hard scales and oil-filled swim bladders allow this Pokémon to survive the intense water pressure of the deep sea.",
+    "attacks": [
+      {
+        "name": "Dive",
+        "effect": "Flip a coin. If heads, during your opponent's next turn, prevent all damage from—and effects of—attacks done to this Pokémon."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Relicanth",
+        "illustrator": "Taigo Kosei",
+        "hp": 90,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Dive",
+            "damage": "50",
+            "effect": "Flip a coin. If heads, during your opponent's next turn, prevent all damage from—and effects of—attacks done to this Pokémon."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Rock-hard scales and oil-filled swim bladders allow this Pokémon to survive the intense water pressure of the deep sea.",
+        "uncertain": []
+      }
+    }
+  ]
+}

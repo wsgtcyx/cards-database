@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-048",
+  "locale": "fr",
+  "sourceImageSha256": "92ab0fc7dbbb736a1451277e57b1577ce0cee5c870ab9548fd25d1b5a0ea6a91",
+  "sourceImageBytes": 54852,
+  "chosen": {
+    "name": "Théffroi",
+    "description": "Ce Pokémon naît quand l’âme d’une personne esseulée prend possession des restes de thé noir. Il apparaît dans les hôtels et les maisons.",
+    "attacks": [
+      {
+        "name": "Pioche Mutuelle",
+        "effect": "Chaque joueur pioche une carte."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Théffroi",
+        "illustrator": "Kouki Saitou",
+        "hp": 30,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "Chaque joueur pioche une carte.",
+        "flavor": "Ce Pokémon naît quand l’âme d’une personne essoufflée prend possession des restes de thé noir. Il apparaît dans les hôtels et les maisons.",
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Pioche Mutuelle",
+        "effect0": "Chaque joueur pioche une carte.",
+        "flavor": "Ce Pokémon naît quand l'âme d'une personne esseulée prend possession des restes de thé noir. Il apparaît dans les hôtels et les maisons."
+      }
+    }
+  ]
+}

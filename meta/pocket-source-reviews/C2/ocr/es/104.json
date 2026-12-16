@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-104",
+  "locale": "es",
+  "sourceImageSha256": "5b70c251c5c50c063f8d4e3de3e9cb0da64ff512e640a2b33b67dbc5c620aa69",
+  "sourceImageBytes": 82824,
+  "chosen": {
+    "name": "Perrserker de Galar ex",
+    "evolveFrom": "Meowth de Galar",
+    "attacks": [
+      {
+        "name": "Rasguñas",
+        "effect": "Lanza 2 monedas. Por cada cara, descarta 1 Energía aleatoria del Pokémon Activo de tu rival."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Perrserker de Galar ex",
+        "illustrator": "M. Kikuta",
+        "hp": 150,
+        "evolvesFrom": "Meowth de Galar",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Rasguñas",
+            "damage": "70",
+            "effect": "Lanza 2 monedas. Por cada cara, descarta 1 Energía aleatoria del Pokémon Activo de tu rival."
+          }
+        ],
+        "trainerEffect": "Cuando tu Pokémon ex queda Fuera de Combate, tu rival consigue 2 puntos.",
+        "flavor": null,
+        "uncertain": [
+          "illustrator",
+          "trainerEffect"
+        ]
+      }
+    }
+  ]
+}

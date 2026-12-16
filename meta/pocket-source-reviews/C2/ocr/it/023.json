@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-023",
+  "locale": "it",
+  "sourceImageSha256": "c93627e0c943349af12502eeeb5e6e12fbe5ad7221719d3842726cbb4b5de78d",
+  "sourceImageBytes": 67684,
+  "chosen": {
+    "name": "Wailmer",
+    "description": "Gioca spruzzando l’acqua di mare dalle narici situate sopra gli occhi. Mangia una tonnellata di Wishiwashi al giorno.",
+    "attacks": [
+      {
+        "name": "Immobile",
+        "effect": "Cura questo Pokémon da 30 danni."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Wailmer",
+        "illustrator": "Akino Fukuyama",
+        "hp": 100,
+        "evolvesFrom": null,
+        "ability": {
+          "name": null,
+          "effect": null
+        },
+        "attacks": [
+          {
+            "name": "Immobile",
+            "damage": null,
+            "effect": "Cura questo Pokémon da 30 danni."
+          },
+          {
+            "name": "debolezza",
+            "damage": "+20",
+            "effect": null
+          },
+          {
+            "name": "ritirata",
+            "damage": null,
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Gioca spruzzando l’acqua di mare dalle narici situate sopra gli occhi. Mangia una tonnellata di Wishiwashi al giorno.",
+        "uncertain": [
+          "attack names",
+          "attack damage",
+          "flavor text"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Immobile",
+        "effect0": "Cura questo Pokémon da 30 danni.",
+        "flavor": "Gioca spruzzando l'acqua di mare dalle narici situate sopra gli occhi. Mangia una tonnellata di Wishiwashi al giorno."
+      }
+    }
+  ]
+}

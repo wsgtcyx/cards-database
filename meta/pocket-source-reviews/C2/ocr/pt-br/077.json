@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-077",
+  "locale": "pt-br",
+  "sourceImageSha256": "e9323eeb117190ffc8184207b554ae43d1d4824f9c72dd77d4239d9e2b955bc9",
+  "sourceImageBytes": 58300,
+  "chosen": {
+    "name": "Pidgeotto",
+    "evolveFrom": "Pidgey",
+    "description": "As garras nos seus pés são bem desenvolvidas. Ele pode levar presas como Exeggcute para seu ninho a mais de 100 km de distância.",
+    "attacks": [
+      {
+        "name": "Bicando Insetos",
+        "effect": "Se o Pokémon Ativo do seu oponente for um Pokémon {G}, este ataque causará 40 pontos de dano a mais."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Pidgeotto",
+        "illustrator": "Kariya",
+        "hp": 80,
+        "evolvesFrom": "Pidgey",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Bicando Insetos",
+            "damage": "30+",
+            "effect": "Se o Pokémon Ativo do seu oponente for um Pokémon [Grass], este ataque causará 40 pontos de dano a mais."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "As garras nos seus pés são bem desenvolvidas. Ele pode levar presas como Execute para seu ninho a mais de 100 km de distância.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Bicando Insetos",
+        "effect0": "Se o Pokémon Ativo do seu oponente for um Pokémon {G}, este ataque causará 40 pontos de dano a mais.",
+        "flavor": "As garras nos seus pés são bem desenvolvidas. Ele pode levar presas como Exeggcute para seu ninho a mais de 100 km de distância."
+      }
+    }
+  ]
+}

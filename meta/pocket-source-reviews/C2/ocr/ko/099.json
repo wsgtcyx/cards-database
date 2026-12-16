@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-099",
+  "locale": "ko",
+  "sourceImageSha256": "60b2f83fd65d5ce2caeb5e1e59084e7716564b4b4499a88ece1e4cd9c63c930e",
+  "sourceImageBytes": 67388,
+  "chosen": {
+    "name": "은빛깃털",
+    "effect": "자신의 트래쉬에서 {W}에너지를 2개 배틀필드의 「루기아 ex」에게 붙인다."
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "은빛깃털",
+        "illustrator": "Miki Tanaka",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "자신의 트래쉬에서 [Darkness] 에너지들 2개 배틀필드의 「루기아 ex」에게 붙인다.",
+        "flavor": "아이템은 자신의 차례에 몇 장이라도 사용할 수 있다.",
+        "uncertain": [
+          "illustrator",
+          "trainerEffect"
+        ]
+      }
+    }
+  ]
+}

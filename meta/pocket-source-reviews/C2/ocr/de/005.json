@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-005",
+  "locale": "de",
+  "sourceImageSha256": "7acffa8a64372c9b05fb144489303636140408ba7e51f4624675ace57f754aed",
+  "sourceImageBytes": 63498,
+  "chosen": {
+    "name": "Omot",
+    "evolveFrom": "Bluzuk",
+    "description": "Seine Flügel sind mit staubähnlichen Schuppen überzogen. Mit jedem Flügelschlag verstreut es hochgiftigen Puder.",
+    "attacks": [
+      {
+        "name": "Flattern"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Stechende Schuppen",
+        "effect": "Einmal während deines Zuges kannst du diese Fähigkeit einsetzen. Füge jedem Pokémon deines Gegners, dem bereits Schaden zugefügt wurde, 10 Schadenspunkte zu."
+      }
+    ]
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Omot",
+        "illustrator": "Kagemaru Himeno",
+        "hp": 80,
+        "evolvesFrom": "Blunik",
+        "ability": {
+          "name": "Stechende Schuppen",
+          "effect": "Einmal während deines Zuges kannst du diese Fähigkeit einsetzen. Füge jedem Pokémon deines Gegners, dem bereits Schaden zugefügt wurde, 10 Schadenspunkte zu."
+        },
+        "attacks": [
+          {
+            "name": "Flattern",
+            "damage": "50",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Seine Flügel sind mit staubähnlichen Schuppen überzogen. Mit jedem Flügelschlag verstreut es hochgiftigen Puder.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "ability0": "Stechende Schuppen",
+        "abilityText0": "Einmal während deines Zuges kannst du diese Fähigkeit einsetzen. Füge jedem Pokémon deines Gegners, dem bereits Schaden zugefügt wurde, 10 Schadenspunkte zu.",
+        "attack0": "Flattern",
+        "flavor": "Seine Flügel sind mit staubähnlichen Schuppen überzogen. Mit jedem Flügelschlag verstreut es hochgiftigen Puder."
+      }
+    }
+  ]
+}

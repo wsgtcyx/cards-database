@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-004",
+  "locale": "zh-tw",
+  "sourceImageSha256": "255b53fd5267f8e3a2cf751ae0989740ce7aa2c7b9ad9a4999351f663ea1711d",
+  "sourceImageBytes": 47830,
+  "chosen": {
+    "name": "毛球",
+    "description": "全身上下都會滲出毒素。天黑後就會去捕捉聚在燈光處的小型蟲寶可夢。",
+    "attacks": [
+      {
+        "name": "光束"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "毛球",
+        "illustrator": "Kagemaru Himeno",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "光束",
+            "damage": "30",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "全身覆蓋NO.0048 飛蟲寶可夢 身高：1.0m 體重：30.0kg\n天黑後就會去捕捉聚在樹光底的小型蟲寶可夢。",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "光束",
+        "flavor": "全身上下都會滲出毒素。 天黑後就會立刻捉緊聚在 燈光處的小型蟲寶可夢。"
+      }
+    }
+  ]
+}

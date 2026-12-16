@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-055",
+  "locale": "en",
+  "sourceImageSha256": "fd17c4b69bdd1ec45b7d1a73bd6a18be721d0ce70790683069c0bdd5579710a1",
+  "sourceImageBytes": 68848,
+  "chosen": {
+    "name": "Baltoy",
+    "description": "It moves while spinning around on its single foot. Some Baltoy have been seen spinning on their heads.",
+    "attacks": [
+      {
+        "name": "Sand Spray"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Baltoy",
+        "illustrator": "Kyoko Umemoto",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Sand Spray",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "It moves while spinning around on its single foot. Some Baltoy have been seen spinning on their heads.",
+        "uncertain": []
+      }
+    }
+  ]
+}

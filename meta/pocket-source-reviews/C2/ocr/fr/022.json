@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-022",
+  "locale": "fr",
+  "sourceImageSha256": "e8745ac7acc29e1517495ac6310d94bcff685ba41ac29d78298ea0c1d95ae195",
+  "sourceImageBytes": 70214,
+  "chosen": {
+    "name": "Lokhlass",
+    "description": "Il traverse les mers en transportant les gens sur son dos. Il semblerait qu’il chante un air agréable quand il est de bonne humeur.",
+    "attacks": [
+      {
+        "name": "Tir Tornade",
+        "effect": "Défaussez une Énergie {W} de ce Pokémon. Cette attaque inflige aussi 30 dégâts à un des Pokémon de Banc de votre adversaire."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Lokhlass",
+        "illustrator": "kodama",
+        "hp": 100,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Tir Tornade",
+            "damage": "40",
+            "effect": "Défaussez une Énergie [Water] de ce Pokémon. Cette attaque inflige aussi 30 dégâts à un des Pokémon de Banc de votre adversaire."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Il traverse les mers en transportant les gens sur son dos. Il semblerait qu'il chante un air agréable quand il est de bonne humeur.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Tir Tornade",
+        "effect0": "Défaussez une Énergie {W} de ce Pokémon. Cette attaque inflige aussi 30 dégâts à un des Pokémon de Banc de votre adversaire.",
+        "flavor": "Il traverse les mers en transportant les gens sur son dos. Il semblerait qu'il chante un air agréable quand il est de bonne humeur."
+      }
+    }
+  ]
+}

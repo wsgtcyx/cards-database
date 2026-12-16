@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-038",
+  "locale": "ja",
+  "sourceImageSha256": "2bbcc54265c0c890ed4d7b84c2bb12b28b107205c2d8474b175bfe23d1284d98",
+  "sourceImageBytes": 47564,
+  "chosen": {
+    "name": "モルペコ",
+    "description": "いつも タネを 食べて 空腹を抑えているが 空腹が 過ぎると心が 荒んで 粗暴になる。",
+    "attacks": [
+      {
+        "name": "エレキボール"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "モルペコ",
+        "illustrator": "Sanosuke Sakuma",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "エレキボール",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "いつも タネを 食べて 空腹を 抑えているが 空腹が 渡ると 心が 荒んで 凶暴になる。",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "エレキボール",
+        "flavor": "いつも タネを 食べて 空腹を 押さえているが 空腹が 過ぎると 心が 荒んで 粗暴になる。"
+      }
+    }
+  ]
+}

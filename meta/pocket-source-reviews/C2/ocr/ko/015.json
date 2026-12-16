@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-015",
+  "locale": "ko",
+  "sourceImageSha256": "34f14c2f9bcba0f3eb146876f35b728456c7c3c4e68c4ca389cadf0382d4f105",
+  "sourceImageBytes": 58396,
+  "chosen": {
+    "name": "태우지네",
+    "description": "몸속에 모아둔 가연성 가스로 열을 낸다. 특히 배 쪽의 노란 부분이 뜨겁다.",
+    "attacks": [
+      {
+        "name": "불꽃"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "태우지네",
+        "illustrator": "Yuka Morii",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "불꽃",
+            "damage": "40",
+            "effect": "약점 [Water] +20 후퇴 [Colorless][Colorless]"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "몸속에 모아둔 가연성 가스로 입을 낸다. 특히 배 쪽의 노란 부분이 뜨겁다.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "불꽃",
+        "flavor": "몸속에 모아둔 가연성 가스로 열을 낸다. 특히 배 쪽의 노란 부분이 뜨겁다."
+      }
+    }
+  ]
+}

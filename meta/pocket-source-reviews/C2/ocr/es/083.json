@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-083",
+  "locale": "es",
+  "sourceImageSha256": "ca0b4598b61743e7d4b36c3d3c9af4c7954f70879e41052537031b321a04885b",
+  "sourceImageBytes": 39214,
+  "chosen": {
+    "name": "Pluma Plateada",
+    "effect": "Une 2 Energías {W} de tu pila de descartes a tu Lugia ex Activo."
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Pluma Plateada",
+        "illustrator": "Toyskte Beach",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "Une 2 Energías [Darkness] de tu pila de descartes a tu Lugia ex Activo.",
+        "flavor": "Puedes jugar cualquier cantidad de cartas de Objeto durante tu turno.",
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "trainerEffect": "Une 2 Energías {W} de tu pila de descartes a tu Lugia ex Activo."
+      }
+    }
+  ]
+}

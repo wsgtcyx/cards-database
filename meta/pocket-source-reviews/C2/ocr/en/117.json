@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-117",
+  "locale": "en",
+  "sourceImageSha256": "8c69af5e1ee4c96cea8a36caa4ebf6fa9bfa6d392435274006af6b7c97210f2a",
+  "sourceImageBytes": 66199,
+  "chosen": {
+    "name": "Venonat",
+    "description": "Poison oozes from all over its body. It catches small bug Pokémon at night that are attracted by light.",
+    "attacks": [
+      {
+        "name": "Beam"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Venonat",
+        "illustrator": "Souichirou Gunjima",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Beam",
+            "damage": "30",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Poison oozes from all over its body. It catches small bug Pokémon at night that are attracted by light.",
+        "uncertain": []
+      }
+    }
+  ]
+}

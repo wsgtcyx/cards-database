@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-123",
+  "locale": "ko",
+  "sourceImageSha256": "8e4eba85c972ccf390a753b37d3819451912d68067aec64db1911bfc3ab170c1",
+  "sourceImageBytes": 46832,
+  "chosen": {
+    "name": "저리어",
+    "description": "한 마리의 전력은 적지만 많은 저리어가 연결되면 번개와 같은 위력이 된다.",
+    "attacks": [
+      {
+        "name": "전기자석파",
+        "effect": "동전을 1번 던져서 앞면이 나오면 상대의 배틀 포켓몬을 마비로 만든다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "저리어",
+        "illustrator": "Souichirou Gunjima",
+        "hp": 40,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "전기자석파",
+            "damage": "10",
+            "effect": "동전을 1번 던져서 앞면이 나오면 상대의 배틀 포켓몬을 마비로 만든다."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "한 마리의 전력은 적지만 많은 저리어가 연결되면 번개와 같은 위력이 된다.",
+        "uncertain": []
+      }
+    }
+  ]
+}

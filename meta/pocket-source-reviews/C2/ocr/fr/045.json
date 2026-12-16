@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-045",
+  "locale": "fr",
+  "sourceImageSha256": "b8553e74686b5851d00e4501a9791bef149f9effa0477e8e8cd41082656969a2",
+  "sourceImageBytes": 48308,
+  "chosen": {
+    "name": "Viskuse",
+    "description": "Il utilise ses membres en forme de voiles pour enlacer ses proies et les entraîner à 8 000 m de profondeur sous la surface de l’eau.",
+    "attacks": [
+      {
+        "name": "Pluie Éclaboussante"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Viskuse",
+        "illustrator": "miki kudo",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Pluie Éclaboussante",
+            "damage": "30",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Il utilise ses membres en forme de voiles pour enlacer ses proies et les entraîner à 8 000 m de profondeur sous la surface de l’eau.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Pluie Éclaboussante",
+        "flavor": "Il utilise ses membres en forme de voiles pour enlacer ses proies et les entraîner à 8 000 m de profondeur sous la surface de l'eau."
+      }
+    }
+  ]
+}

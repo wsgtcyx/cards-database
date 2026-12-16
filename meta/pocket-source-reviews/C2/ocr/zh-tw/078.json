@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-078",
+  "locale": "zh-tw",
+  "sourceImageSha256": "7cc498ffa7cc6e827b10832eb917ea41d16322feee64f79c5d9e301cf1a17418",
+  "sourceImageBytes": 64692,
+  "chosen": {
+    "name": "大比鳥",
+    "evolveFrom": "比比鳥",
+    "description": "覓食的時候，會貼著水面飛掠而過，抓起鯉魚王等獵物。",
+    "attacks": [
+      {
+        "name": "翅膀攻擊"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "音速抽出",
+        "effect": "在自己的回合時，可使用1次。從自己的牌庫抽出1張卡。"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "大比鳥",
+        "illustrator": "Tomokazu Komiya",
+        "hp": 130,
+        "evolvesFrom": "比比鳥",
+        "ability": {
+          "name": "音速抽出",
+          "effect": "在自己的回合時，可使用1次。從自己的牌堆抽出1張卡。"
+        },
+        "attacks": [
+          {
+            "name": "翅膀攻擊",
+            "damage": "70",
+            "effect": ""
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "覓食的時候，會貼著水面飛掠而過，抓起體魚王等獵物。",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "ability0": "音速抽出",
+        "abilityText0": "在自己的回合時，可使用1次。從自己的牌庫抽出1張卡。",
+        "attack0": "翅膀攻擊",
+        "flavor": "覓食的時候， 會貼著水面飛掠而過， 抓起鯉魚王等獵物。"
+      }
+    }
+  ]
+}

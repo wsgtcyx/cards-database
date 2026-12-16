@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-098",
+  "locale": "ja",
+  "sourceImageSha256": "31717c344ff2403fff7d957fd489e500cc94a49d8876dba31b8c2e484e1ec532",
+  "sourceImageBytes": 103652,
+  "chosen": {
+    "name": "シルシュルー",
+    "description": "温厚だが 怒らせると 毒が染みこんだ 鋭い 前歯で咬みつき 痺れさせてくるぞ。",
+    "attacks": [
+      {
+        "name": "しるをとばす"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "シルシュルー",
+        "illustrator": null,
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "しるをこぼす",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "弱点 [闘] +20 にげる [無色]",
+        "uncertain": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-004",
+  "locale": "ja",
+  "sourceImageSha256": "e6261fe26eeafed0d272ce810f1a4b174e71317592e562fd06b2dfb27ac7987a",
+  "sourceImageBytes": 49002,
+  "chosen": {
+    "name": "コンパン",
+    "description": "全身から 毒が にじみでる。暗くなると 灯りに 群がった小さな 虫ポケモンを 捕らえる。",
+    "attacks": [
+      {
+        "name": "ビーム"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "コンパン",
+        "illustrator": "Kagemaru Himeno",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "ビーム",
+            "damage": "30",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "全身から　毒が　にじみでる。　暗くなると　灯りに　群がった　小さな　虫ポケモンを　捕らえる。",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "ビーム",
+        "flavor": "全身から 毒が にじみでる。暗くなると 灯りに 群がった 小さな 虫ポケモンを 捕らえる。"
+      }
+    }
+  ]
+}

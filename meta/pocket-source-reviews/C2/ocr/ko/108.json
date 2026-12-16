@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-108",
+  "locale": "ko",
+  "sourceImageSha256": "0947cf2036c44a4207c10c1ba699ac7889871a643c0c803711fcb6aaf5cb6ae5",
+  "sourceImageBytes": 66772,
+  "chosen": {
+    "name": "젊은 조사원",
+    "effect": "상대의 다음 차례에 자신의 기본 포켓몬 전원이 상대의 포켓몬으로부터 받는 기술의 데미지를 -20한다."
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "젊은 조사원",
+        "illustrator": "Ryūichi Saitō",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "상대의 다음 차례에 자신의 기본 포켓몬 전원이 상대의 포켓몬에게서 받는 기술의 데미지를 -20한다.",
+        "flavor": null,
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    }
+  ]
+}

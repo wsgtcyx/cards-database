@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-070",
+  "locale": "fr",
+  "sourceImageSha256": "5ccd48ceac7158625994a7215f91ac10b85b912cb8478baf554022471a5591bd",
+  "sourceImageBytes": 82442,
+  "chosen": {
+    "name": "Berserkatt de Galar-ex",
+    "evolveFrom": "Miaouss de Galar",
+    "attacks": [
+      {
+        "name": "Ongles Griffants",
+        "effect": "Lancez 2 pièces. Pour chaque côté face, défaussez au hasard une Énergie du Pokémon Actif de votre adversaire."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Berserkatt de Galar ex",
+        "illustrator": "Nisoto Niso",
+        "hp": 150,
+        "evolvesFrom": "Miaouss de Galar",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Ongles Griffants",
+            "damage": "70",
+            "effect": "Lancez 2 pièces. Pour chaque côté face, défaussez au hasard une Énergie du Pokémon Actif de votre adversaire."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Ongles Griffants",
+        "effect0": "Lancez 2 pièces. Pour chaque côté face, défaussez au hasard une Énergie du Pokémon Actif de votre adversaire."
+      }
+    }
+  ]
+}

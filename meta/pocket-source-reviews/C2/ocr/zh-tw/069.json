@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-069",
+  "locale": "zh-tw",
+  "sourceImageSha256": "d18a7a5550aebd391d00779365d4cad18bbf61223f8db907632e1d4564382911",
+  "sourceImageBytes": 63180,
+  "chosen": {
+    "name": "伽勒爾喵喵",
+    "description": "和好戰的海洋民族一起生活，久而久之身體的各個地方就都變成了黑鐵。",
+    "attacks": [
+      {
+        "name": "金屬爪"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "喵喵",
+        "illustrator": "kirisAki",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "金屬爪",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "和好聚的海洋民族一起生活；久而久之身體的各個地方就都變成了黑鐵。",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "金屬爪",
+        "flavor": "和好戰的海洋民族一起生活。 久而久之身體的各個地方 便都變成了黑鐵。"
+      }
+    }
+  ]
+}

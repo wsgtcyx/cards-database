@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-099",
+  "locale": "en",
+  "sourceImageSha256": "f6316d99fe6895caa7900ff20519316e663be3096ab777438fe9247e598c9f4e",
+  "sourceImageBytes": 83017,
+  "chosen": {
+    "name": "Silver Feather",
+    "effect": "Attach 2 {W} Energy from your discard pile to your Active Lugia ex."
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Silver Feather",
+        "illustrator": "Misa Tsutsui",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "Attach 2 [Water] Energy from your discard pile to your Active Lugia ex.",
+        "flavor": null,
+        "uncertain": []
+      }
+    }
+  ]
+}

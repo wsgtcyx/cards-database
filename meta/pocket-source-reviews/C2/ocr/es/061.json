@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-061",
+  "locale": "es",
+  "sourceImageSha256": "e413ac67bf6b4d12369c42afdacd192cd85bc9acc4203d2758dbca16f81e2921",
+  "sourceImageBytes": 71934,
+  "chosen": {
+    "name": "Sharpedo",
+    "evolveFrom": "Carvanha",
+    "description": "En cuanto detecta el olor de una presa, expele agua marina para propulsarse hacia delante y atacar a una velocidad de 120 km/h.",
+    "attacks": [
+      {
+        "name": "Triturar",
+        "effect": "Descarta 1 Energía aleatoria del Pokémon Activo de tu rival."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Sharpedo",
+        "illustrator": "Tomokazu Matsuno",
+        "hp": 100,
+        "evolvesFrom": "Crawdaunt",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Triturar",
+            "damage": "70",
+            "effect": "Descarta 1 Energía aleatoria del Pokémon Activo de tu rival."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "En carrera directa el dar de una presa, expela agua marina para propulsarse hacia adelante y atacar a una velocidad de 120 km/h.",
+        "uncertain": [
+          "evolvesFrom",
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Triturar",
+        "effect0": "Descarta 1 Energía aleatoria del Pokémon Activo de tu rival.",
+        "flavor": "En cuanto detecta el olor de una presa, expulsa agua marina para propulsarse hacia delante y atacar a una velocidad de 120 km/h."
+      }
+    }
+  ]
+}

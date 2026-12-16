@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-050",
+  "locale": "ja",
+  "sourceImageSha256": "7bc4be62ab8569540bb6bec4e6bc3558d0de37388ce5b1f9a4af846fba721393",
+  "sourceImageBytes": 58344,
+  "chosen": {
+    "name": "ワンリキー",
+    "description": "全身が 筋肉になっており子供ほどの 大きさしかないのに大人 １００人を 投げ飛ばせる。",
+    "attacks": [
+      {
+        "name": "たんれん",
+        "effect": "自分のエネルギーゾーンから{F}エネルギーを1個出し、このポケモンにつける。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "ワンリキー",
+        "illustrator": "HYOGONOSUKE",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "たんれん",
+            "damage": null,
+            "effect": "自分のエネルギーゾーンから闘エネルギーを1個出し、このポケモンにつける。"
+          },
+          {
+            "name": "にげる",
+            "damage": null,
+            "effect": "[Colorless][Colorless]"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "全身が　筋肉に　なっており　子どもほどの　大きさしかないのに　大人　100人を　投げ飛ばせる。",
+        "uncertain": [
+          "attacks.damage",
+          "attacks.effect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "たんれん",
+        "effect0": "自分のエネルギーゾーンから{F}エネルギーを1個出し、このポケモンにつける。",
+        "flavor": "全身が 筋肉になっており 子どもほどの 大きさしかないのに 大人 100人を 投げ飛ばせる。"
+      }
+    }
+  ]
+}

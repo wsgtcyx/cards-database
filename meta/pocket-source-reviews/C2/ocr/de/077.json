@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-077",
+  "locale": "de",
+  "sourceImageSha256": "0b8d036f65504749762f9b393d63625c9136e93210be053741aed99762f21e5d",
+  "sourceImageBytes": 58688,
+  "chosen": {
+    "name": "Tauboga",
+    "evolveFrom": "Taubsi",
+    "description": "Die Krallen an seinen Füßen sind sehr ausgeprägt. Es kann sogar ein Owei zu seinem Nest in 100 km Entfernung tragen.",
+    "attacks": [
+      {
+        "name": "Insektenleser",
+        "effect": "Wenn das Aktive Pokémon deines Gegners ein {G}-Pokémon ist, fügt diese Attacke 40 Schadenspunkte mehr zu."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Tauboga",
+        "illustrator": "Kariya",
+        "hp": 80,
+        "evolvesFrom": "Taubsi",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Insektenleser",
+            "damage": "30+",
+            "effect": "Wenn das Aktive Pokémon deines Gegners ein [Fighting]-Pokémon ist, fügt diese Attacke 40 Schadenspunkte mehr zu."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Die Krallen an seinen Füßen sind sehr ausgeprägt. Es kann sogar ein Ei zu seinem Nest in 100 km Entfernung tragen.",
+        "uncertain": [
+          "evolvesFrom",
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Insektenleser",
+        "effect0": "Wenn das Aktive Pokémon deines Gegners ein {G}-Pokémon ist, fügt diese Attacke 40 Schadenspunkte mehr zu.",
+        "flavor": "Die Krallen an seinen Füßen sind sehr ausgeprägt. Es kann sogar ein Owei zu seinem Nest in 100 km Entfernung tragen."
+      }
+    }
+  ]
+}

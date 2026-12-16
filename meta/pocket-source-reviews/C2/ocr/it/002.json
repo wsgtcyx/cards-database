@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-002",
+  "locale": "it",
+  "sourceImageSha256": "52c9f40d672c1d1beb52ab49dfc21daceac61fe4f35a81ca7804557e848cc408",
+  "sourceImageBytes": 60096,
+  "chosen": {
+    "name": "Gloom",
+    "evolveFrom": "Oddish",
+    "description": "Il fluido che gli esce dalla bocca non è bava. È un nettare usato per attirare le prede.",
+    "attacks": [
+      {
+        "name": "Sberla"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Gloom",
+        "illustrator": "Haru Akasaka",
+        "hp": 70,
+        "evolvesFrom": "Oddish",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Sberla",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Il fluido che gli esce dalla bocca non è bava. È un nettare usato per attirare le prede.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Sberla",
+        "flavor": "Il fluido che gli esce dalla bocca non è bava. È un nettare usato per attirare le prede."
+      }
+    }
+  ]
+}

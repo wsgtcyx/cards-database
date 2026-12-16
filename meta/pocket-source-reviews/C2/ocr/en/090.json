@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-090",
+  "locale": "en",
+  "sourceImageSha256": "c76a05ca80805e8eaf0fa4175a2fa17a55aee694f95434ec4192c8ac6b83024a",
+  "sourceImageBytes": 117382,
+  "chosen": {
+    "name": "Fennekin",
+    "description": "This Pokémon gets worked up easily. Its body can also overheat, so it uses its ears to dissipate the heat and calm down.",
+    "attacks": [
+      {
+        "name": "Scratch"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Fennekin",
+        "illustrator": "Yuu Nishida",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Scratch",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "This Pokémon gets excited up easily. Its body can also overheat, so it resets its ears to dissipate the heat and balance.",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

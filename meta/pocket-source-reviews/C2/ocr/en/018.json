@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-018",
+  "locale": "en",
+  "sourceImageSha256": "35282032eddee67fa0472b4b12a662d9aa6874d6307a6816af8def60abc68f27",
+  "sourceImageBytes": 74083,
+  "chosen": {
+    "name": "Seadra",
+    "evolveFrom": "Horsea",
+    "description": "The male raises the young. If it is approached while caring for young, it will use its toxic spines to fend off the intruder.",
+    "attacks": [
+      {
+        "name": "Sharp Fin"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Seadra",
+        "illustrator": "AYUMI ODASHIMA",
+        "hp": 80,
+        "evolvesFrom": "Horsea",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Sharp Fin",
+            "damage": "30",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "The male raises the young. If it is approached while caring for young, it will use its toxic spines to fend off the intruder.",
+        "uncertain": []
+      }
+    }
+  ]
+}

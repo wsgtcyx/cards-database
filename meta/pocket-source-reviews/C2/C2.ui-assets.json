@@ -1,0 +1,59 @@
+[
+  {
+    "path": "public/images/home/legend-of-the-silver-ocean.webp",
+    "source": {
+      "url": "https://mcdn.pokemon.com/pokemon-prod/image/upload/c_limit,w_1920/f_auto/v1/live/pcom-cms/static-assets/cms3/us/img/video-games/tiles/tcg-pocket/2026/12/02/pokemon-tcg-pocket-169-en.png",
+      "retrievedAt": "2026-12-16T01:33:57.490Z",
+      "status": 200,
+      "bytes": 1014140,
+      "sha256": "eadfb090e50dff19768323c57c1a1f4006448aceb24363b948c86094e32f8df0",
+      "headers": {
+        "content-type": "image/jpeg",
+        "last-modified": "Wed, 02 Dec 2026 13:33:36 GMT",
+        "etag": "\"d39535882d18dd90145a5b6615ec5d24\"",
+        "date": "Wed, 16 Dec 2026 01:33:57 GMT",
+        "content-length": "1014140"
+      }
+    },
+    "width": 1920,
+    "height": 1080,
+    "format": "webp",
+    "sha256": "01409836b236ecb9cd3be9cf189ef4f22971f1b555c0ee2709a333d298037a43"
+  },
+  {
+    "path": "public/images/icons/legend-of-the-silver-ocean.webp",
+    "source": {
+      "url": "https://pokemon.gamespress.com/New-Pokemon-TCG-Pocket-Themed-Booster-Pack-Legend-of-the-Silver-Ocean-",
+      "asset": "Pokemon_TCG_Pocket_Legend_of_the_Silver_Ocean_Logo.png",
+      "retrievedAt": "2026-12-16T01:21:02.580Z",
+      "status": 200,
+      "bytes": 9600229,
+      "sha256": "14a676d4516238c1016450ac041b065e50ea069071033aa0aac4aed06b180101",
+      "headers": {
+        "content-type": "application/octet-strem"
+      }
+    },
+    "width": 1000,
+    "height": 440,
+    "format": "webp",
+    "sha256": "4fdc76dca97ba3133c60242416ff98e5b083270a101cadfaae8b66ed0a5ebcf5"
+  },
+  {
+    "path": "public/images/pack/legend-of-the-silver-ocean-pack.webp",
+    "source": {
+      "url": "https://pokemon.gamespress.com/New-Pokemon-TCG-Pocket-Themed-Booster-Pack-Legend-of-the-Silver-Ocean-",
+      "asset": "Pokemon_TCG_Pocket_Legend_of_the_Silver_Ocean_Booster_Pack.png",
+      "retrievedAt": "2026-12-16T01:21:03.622Z",
+      "status": 200,
+      "bytes": 1370290,
+      "sha256": "3a89d1bb9724199b82a3a446c7aa2544413fe5f8125baadd4c7ec3d782c65f31",
+      "headers": {
+        "content-type": "application/octet-strem"
+      }
+    },
+    "width": 681,
+    "height": 1307,
+    "format": "webp",
+    "sha256": "088f71d96a699e2ee537c54f043e1b96bcba223d5d2f21b1eece077ca6beda5d"
+  }
+]

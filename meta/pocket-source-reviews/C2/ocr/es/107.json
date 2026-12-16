@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-107",
+  "locale": "es",
+  "sourceImageSha256": "2979829dddb6369ac8b7d35edeebf2fe3d2e5a4b60f0ec0077722678f8c51272",
+  "sourceImageBytes": 69138,
+  "chosen": {
+    "name": "Aza",
+    "effect": "Lanza 1 moneda. Si sale cara, durante este turno los ataques de tu Liepard o tu Bisharp hacen +100 puntos de daño al Pokémon Activo de tu rival."
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Aza",
+        "illustrator": "hyogonosuke",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "Lanza 1 moneda. Si sale cara, durante este turno los ataques de tu Liepard o tu Bisharp hacen +100 puntos de daño al Pokémon Activo de tu rival. Puedes jugar solo 1 carta de Partidario durante tu turno.",
+        "flavor": null,
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    }
+  ]
+}

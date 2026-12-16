@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-033",
+  "locale": "ko",
+  "sourceImageSha256": "4b2bec6a9c661d54045a10f2ec59d8b0f88016dded445505cea25c74225fccf0",
+  "sourceImageBytes": 48842,
+  "chosen": {
+    "name": "로토무",
+    "description": "전기 같은 몸은 일부 기계에 들어갈 수 있다. 그리고 그 몸으로 장난을 친다.",
+    "attacks": [
+      {
+        "name": "정크스파크",
+        "effect": "자신의 트래쉬에 있는 아이템의 장수 × 10데미지를 추가한다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "로토무",
+        "illustrator": "Fujimoto Gold",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "정크스파크",
+            "damage": "10+",
+            "effect": "자신의 트래쉬에 있는 아이템의 장수 × 10데미지를 추가한다."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "전기 같은 몸은 일부 기계에 들어갈 수 있다. 그리고 그 몸으로 장난을 친다.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "정크스파크",
+        "effect0": "자신의 트래쉬에 있는 아이템의 장수 × 10데미지를 추가한다.",
+        "flavor": "전기 같은 콩은 일부 기계에 들어갈 수 있다. 그리고 그 콩으로 장난을 친다."
+      }
+    }
+  ]
+}

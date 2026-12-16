@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-022",
+  "locale": "ko",
+  "sourceImageSha256": "0fbd205e0d7b6722dda48fc27b0541ff36cdf80adbb43cc2d2bf829e7c05239b",
+  "sourceImageBytes": 69106,
+  "chosen": {
+    "name": "라프라스",
+    "description": "사람을 등에 태우고 바다를 건넌다. 기분이 좋으면 아름다운 목소리로 노래를 하기도 하는 듯하다.",
+    "attacks": [
+      {
+        "name": "토네이도숏",
+        "effect": "이 포켓몬에서 {W}에너지를 1개 트래쉬하고 상대의 벤치 포켓몬 1마리에게도 30데미지를 준다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "라프라스",
+        "illustrator": "kodomо",
+        "hp": 100,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "토네이도숏",
+            "damage": "40",
+            "effect": "이 포켓몬에서 [Water]에너지를 1개 트래쉬하고 상대의 벤치 포켓몬 1마리에게도 30데미지를 준다."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "사람을 등에 태우고 바다를 건넌다. 기분이 좋으면 아름다운 목소리로 노래를 하기도 하는 듯하다.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "토네이도숏",
+        "effect0": "이 포켓몬에서 {W}에너지를 1개 트래쉬하고 상대의 벤치 포켓몬 1마리에게도 30데미지를 준다.",
+        "flavor": "사람을 등에 태우고 바다를 건넌다. 기분이 좋으면 아름다운 목소리로 노래를 하기도 하는 듯하다."
+      }
+    }
+  ]
+}

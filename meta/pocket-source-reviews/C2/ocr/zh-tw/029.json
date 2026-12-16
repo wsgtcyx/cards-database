@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-029",
+  "locale": "zh-tw",
+  "sourceImageSha256": "935509169f9239d42577858d1842928f3d2b6ccbfd28a237751341a1d1c2f6d5",
+  "sourceImageBytes": 48620,
+  "chosen": {
+    "name": "皮卡丘",
+    "description": "雙頰上有儲存電力的囊袋。一旦生氣就會把儲存的電力一口氣釋放出來。",
+    "attacks": [
+      {
+        "name": "伏特替換",
+        "effect": "將這隻寶可夢與備戰區的{L}寶可夢互換。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "皮卡丘",
+        "illustrator": "Sanosuke Sakuma",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "伏特替換",
+            "damage": "20",
+            "effect": "將這些寶可夢與備戰區的[Lightning]寶可夢互換。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "雙頰上有儲存電力的囊袋。一旦生氣就會把儲存的電力一口氣釋放出來。",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "伏特替換",
+        "effect0": "將這隻寶可夢與備戰區的{L}寶可夢互換。",
+        "flavor": "雙頰上有儲存電力的囊袋。 一旦生氣就會把儲存的電力 一口氣釋放出來。"
+      }
+    }
+  ]
+}

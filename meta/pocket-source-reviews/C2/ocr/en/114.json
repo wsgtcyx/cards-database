@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-114",
+  "locale": "en",
+  "sourceImageSha256": "96dbfc780ec7d05d64c9e089c22f503c6d2521d7b14cd92c28b907caf7a3abeb",
+  "sourceImageBytes": 107018,
+  "chosen": {
+    "name": "Lugia ex",
+    "attacks": [
+      {
+        "name": "Cutting Wind"
+      },
+      {
+        "name": "Sea Guardian's Storm",
+        "effect": "Discard all Energy from this Pokémon."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Lugia ex",
+        "illustrator": "Misa Tsuge",
+        "hp": 150,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Cutting Wind",
+            "damage": "50",
+            "effect": null
+          },
+          {
+            "name": "Sea Guardian's Storm",
+            "damage": "200",
+            "effect": "Discard all Energy from this Pokémon."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    }
+  ]
+}

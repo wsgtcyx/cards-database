@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-090",
+  "locale": "es",
+  "sourceImageSha256": "c010758341929f28e9819293589a0fdde0e61741a9b2f628c6d8786eef8c6b7e",
+  "sourceImageBytes": 94008,
+  "chosen": {
+    "name": "Fennekin",
+    "description": "Tiende a exaltarse con facilidad. Su temperatura corporal también aumenta en exceso, por lo que expulsa el calor por las orejas para calmarse.",
+    "attacks": [
+      {
+        "name": "Arañazo"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Fennekin",
+        "illustrator": "Ako Matsuo",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Arañazo",
+            "damage": "20",
+            "effect": null
+          },
+          {
+            "name": "Debilidad",
+            "damage": "+20",
+            "effect": null
+          },
+          {
+            "name": "Retirada",
+            "damage": "[Colorless]",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Tiende a escupir con facilidad. Se recuperará corporalmente y mentalmente en cuanto se le pasen los ataques.",
+        "uncertain": [
+          "attacks"
+        ]
+      }
+    }
+  ]
+}

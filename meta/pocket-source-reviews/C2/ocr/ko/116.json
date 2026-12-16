@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-116",
+  "locale": "ko",
+  "sourceImageSha256": "d5126ebf074749515495f19ed1a4b96cce4debb5c65ce3f42ac11682c6f9e1db",
+  "sourceImageBytes": 58246,
+  "chosen": {
+    "name": "루기아 ex",
+    "attacks": [
+      {
+        "name": "커터윈드"
+      },
+      {
+        "name": "바다의폭풍",
+        "effect": "이 포켓몬에서 에너지를 모두 트래쉬한다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "루기아 ex",
+        "illustrator": "PLANETA Mochizuki",
+        "hp": 150,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "커터원드",
+            "damage": "50",
+            "effect": null
+          },
+          {
+            "name": "바다의폭풍",
+            "damage": "200",
+            "effect": "이 포켓몬에서 에너지를 모두 트래쉬한다."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-039",
+  "locale": "pt-br",
+  "sourceImageSha256": "fa01dda2107fa821f31391dfb2ad21aef03091ee409a80c95dd7f32a91d7eea8",
+  "sourceImageBytes": 60386,
+  "chosen": {
+    "name": "Togepi",
+    "description": "Sua casca parece ser cheia de alegria e dizem que compartilha a boa sorte quando é tratado com carinho.",
+    "attacks": [
+      {
+        "name": "Vento de Fada"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Togepi",
+        "illustrator": "Natsumi Yoshida",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Vento de Fada",
+            "damage": "10",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Sua casca parece ser cheia de alegria e dizem que compartilha a boa sorte quando é tratado com carinho.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Vento de Fada",
+        "flavor": "Sua casca parece ser cheia de alegria e dizem que compartilha a boa sorte quando é tratado com carinho."
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-054",
+  "locale": "en",
+  "sourceImageSha256": "3d6f85dbea920d5c8f8c0df0b0dc1bf350a69faad01bd4e01a68031a10a156b0",
+  "sourceImageBytes": 73811,
+  "chosen": {
+    "name": "Whiscash",
+    "evolveFrom": "Barboach",
+    "description": "It is extremely protective of its territory. If any foe approaches, it attacks using vicious tremors.",
+    "attacks": [
+      {
+        "name": "Fight Back",
+        "effect": "If this Pokémon has damage on it, this attack does 60 more damage."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Whiscash",
+        "illustrator": "Kawayoo",
+        "hp": 120,
+        "evolvesFrom": "Barboach",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Fight Back",
+            "damage": "40+",
+            "effect": "If this Pokémon has damage on it, this attack does 60 more damage."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "It is extremely protective of its territory. If any foe approaches, it attacks using vicious tremors.",
+        "uncertain": []
+      }
+    }
+  ]
+}

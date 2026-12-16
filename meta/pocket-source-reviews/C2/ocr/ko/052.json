@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-052",
+  "locale": "ko",
+  "sourceImageSha256": "8e6c171598ce5df4033010feff4b0a4ac911eb8f09885c02c7b491209b8edfeb",
+  "sourceImageBytes": 70524,
+  "chosen": {
+    "name": "괴력몬",
+    "evolveFrom": "근육몬",
+    "description": "4개의 팔을 재빠르게 움직여서 모든 각도에서 쉬지 않고 펀치와 당수를 날린다.",
+    "attacks": [
+      {
+        "name": "슈퍼세이브촙",
+        "effect": "상대의 다음 차례에 상대는 포인트를 가져갈 수 없다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "괴력몬",
+        "illustrator": "Nisoto Niso",
+        "hp": 150,
+        "evolvesFrom": "근육몬",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "슈퍼세이브춤",
+            "damage": "100",
+            "effect": "상대의 다음 차례에 상대는 포인트를 가져갈 수 없다."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "4개의 팔을 자유자재로 움직여서 모든 각도에서 허지 않고 킥치와 당수를 날린다.",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "슈퍼세이브춤",
+        "effect0": "상대의 다음 차례에 상대는 포인트를 가져갈 수 없다.",
+        "flavor": "4개의 팔을 재빠르게 움직여서 모든 각도에서 쉬지 않고 펀치와 당수를 날린다."
+      }
+    }
+  ]
+}

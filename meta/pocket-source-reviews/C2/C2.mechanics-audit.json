@@ -1,0 +1,2009 @@
+{
+  "schemaVersion": 1,
+  "setId": "C2",
+  "range": "001-132",
+  "generatedAt": "2026-12-16T02:31:10.959Z",
+  "inputHashes": {
+    "index": "00a9264de98692030cbf3d450c187726d0efec5ec54c15adee4212bf599e62a6",
+    "deckGym": "a8a8787ca144eebc8f37c528c753e026a8c48db95e9c25daf35552fc2abef9f8",
+    "pokemonMeta": "3b80d0b54486b57cd129d228ccca2cb90260ef2873af2117c0841da47d3bf2ba",
+    "review": "247ed7da2372f8ea86f4127bc92ccac2339ca1bdc08b1600df9ff54182b095f5",
+    "sources": "7254b5e878fe866a66ab6f5b1a90049294531ce3d0753bd1841c6d29a65db889",
+    "images": {
+      "count": 132,
+      "sha256": "ba57988e03a73d143b89813e721ec56ac1d4617b2c5294b561ad128365141a9e"
+    }
+  },
+  "counts": {
+    "cards": 132,
+    "detailsRecords": 132,
+    "provenanceRecords": 132,
+    "indexRecords": 132,
+    "deckGymRecords": 132,
+    "pokemonMetaRecords": 132,
+    "imageFiles": 132
+  },
+  "idsContinuous": true,
+  "missingFields": [],
+  "resolvedConflicts": [
+    {
+      "id": "C2-006",
+      "field": "attacks",
+      "chosen": [
+        {
+          "name": "Double Whip",
+          "cost": [
+            "Grass"
+          ],
+          "damage": "30x",
+          "effect": "Flip 2 coins. This attack does 30 damage for each heads."
+        }
+      ],
+      "candidates": [
+        {
+          "source": "deckGym",
+          "value": [
+            {
+              "name": "Double Whip",
+              "cost": [
+                "Grass"
+              ],
+              "damage": 30,
+              "effect": "Flip 2 coins. This attack does 30 damage for each heads."
+            }
+          ]
+        },
+        {
+          "source": "pokemonMeta",
+          "value": [
+            {
+              "name": "Double Whip[",
+              "cost": [
+                "Grass"
+              ],
+              "damage": "30×",
+              "effect": "Flip 2 coins. This attack does 30 damage for eachs heads."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023130_00/en.004b5760a37f1e8c.webp",
+        "sha256:004b5760a37f1e8c52dbab58367ad874ecaaf1dcfe3639091ca6c98181178fa9",
+        "ocr/en/006.json"
+      ],
+      "note": "Preserve printed damage modifiers and in-text energy symbols. Costs and damage agree with the game card index."
+    },
+    {
+      "id": "C2-014",
+      "field": "types",
+      "chosen": [
+        "Fire",
+        "Psychic"
+      ],
+      "candidates": [
+        {
+          "source": "deckGym",
+          "value": [
+            "Fire"
+          ]
+        },
+        {
+          "source": "pokemonMeta",
+          "value": [
+            "Fire",
+            "Psychic"
+          ]
+        }
+      ],
+      "evidence": [
+        "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023200_00/en.b6fdb82ae9e04e84.webp",
+        "sha256:b6fdb82ae9e04e840ec5fec5c817d70e2ee5c81f7c48a957655a56fa20e912fa",
+        "ocr/en/014.json"
+      ],
+      "note": "Match the printed type icons including both energy types on dual-type prints."
+    },
+    {
+      "id": "C2-019",
+      "field": "attacks",
+      "chosen": [
+        {
+          "name": "Aqua Burst",
+          "cost": [
+            "Water"
+          ],
+          "damage": "30x",
+          "effect": "This attack does 30 damage for each {W} Energy attached to this Pokémon."
+        }
+      ],
+      "candidates": [
+        {
+          "source": "deckGym",
+          "value": [
+            {
+              "name": "Aqua Burst",
+              "cost": [
+                "Water"
+              ],
+              "damage": 30,
+              "effect": "This attack does 30 damage for each [W] Energy attached to this Pokémon."
+            }
+          ]
+        },
+        {
+          "source": "pokemonMeta",
+          "value": [
+            {
+              "name": "Aqua Burst",
+              "cost": [
+                "Water"
+              ],
+              "damage": "30×",
+              "effect": "This attack does 30 damage for each WATER Energy attached to this Pokémon."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023250_00/en.a1f35bb61d6af189.webp",
+        "sha256:a1f35bb61d6af18979cec7ed01f42a5803d7ca6dc4f408d03ebb24ca5417849c",
+        "ocr/en/019.json"
+      ],
+      "note": "Preserve printed damage modifiers and in-text energy symbols. Costs and damage agree with the game card index."
+    },
+    {
+      "id": "C2-028",
+      "field": "attacks",
+      "chosen": [
+        {
+          "name": "Pin Missile",
+          "cost": [
+            "Water",
+            "Water"
+          ],
+          "damage": "40x",
+          "effect": "Flip 4 coins. This attack does 40 damage for each heads."
+        }
+      ],
+      "candidates": [
+        {
+          "source": "deckGym",
+          "value": [
+            {
+              "name": "Pin Missile",
+              "cost": [
+                "Water",
+                "Water"
+              ],
+              "damage": 40,
+              "effect": "Flip 4 coins. This attack does 40 damage for each heads."
+            }
+          ]
+        },
+        {
+          "source": "pokemonMeta",
+          "value": [
+            {
+              "name": "Pin Missile",
+              "cost": [
+                "Water",
+                "Water"
+              ],
+              "damage": "40×",
+              "effect": "Flip 4 coins. This attack does 40 damage for each heads."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023340_00/en.650ba0daa49db6ac.webp",
+        "sha256:650ba0daa49db6ac34060b89a0f6953ff791bf16d1873e2a82f23ed62147720d",
+        "ocr/en/028.json"
+      ],
+      "note": "Preserve printed damage modifiers and in-text energy symbols. Costs and damage agree with the game card index."
+    },
+    {
+      "id": "C2-029",
+      "field": "attacks",
+      "chosen": [
+        {
+          "name": "Volt Switch",
+          "cost": [
+            "Lightning"
+          ],
+          "damage": 20,
+          "effect": "Switch this Pokémon with 1 of your Benched {L} Pokémon."
+        }
+      ],
+      "candidates": [
+        {
+          "source": "deckGym",
+          "value": [
+            {
+              "name": "Volt Switch",
+              "cost": [
+                "Lightning"
+              ],
+              "damage": 20,
+              "effect": "Switch this Pokémon with 1 of your Benched [L] Pokémon."
+            }
+          ]
+        },
+        {
+          "source": "pokemonMeta",
+          "value": [
+            {
+              "name": "Volt Switch",
+              "cost": [
+                "Lightning"
+              ],
+              "damage": 20,
+              "effect": "Switch this Pokémon with 1 of your Benched ⚡ Pokémon."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023350_00/en.8d993c04049dce27.webp",
+        "sha256:8d993c04049dce2722058fae9210878e5a13551fa33c206c00adc173b0d2afda",
+        "ocr/en/029.json"
+      ],
+      "note": "Preserve printed damage modifiers and in-text energy symbols. Costs and damage agree with the game card index."
+    },
+    {
+      "id": "C2-032",
+      "field": "attacks",
+      "chosen": [
+        {
+          "name": "Aqua Spark",
+          "cost": [
+            "Lightning",
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": "60+",
+          "effect": "If this Pokémon has any {W} Energy attached, this attack does 60 more damage."
+        }
+      ],
+      "candidates": [
+        {
+          "source": "deckGym",
+          "value": [
+            {
+              "name": "Aqua Spark",
+              "cost": [
+                "Lightning",
+                "Colorless",
+                "Colorless"
+              ],
+              "damage": 60,
+              "effect": "If this Pokémon has any [W] Energy attached, this attack does 60 more damage."
+            }
+          ]
+        },
+        {
+          "source": "pokemonMeta",
+          "value": [
+            {
+              "name": "Aqua Spark",
+              "cost": [
+                "Lightning",
+                "Colorless",
+                "Colorless"
+              ],
+              "damage": "60+",
+              "effect": "If this Pokémon has any 💧 Energy attached, this attack does 60 more damage."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023380_00/en.e344b204ae3dcc72.webp",
+        "sha256:e344b204ae3dcc72da3c16dd55739a32fd7738a8b132f90d8bb42d2276b45c3c",
+        "ocr/en/032.json"
+      ],
+      "note": "Preserve printed damage modifiers and in-text energy symbols. Costs and damage agree with the game card index."
+    },
+    {
+      "id": "C2-033",
+      "field": "attacks",
+      "chosen": [
+        {
+          "name": "Junk Spark",
+          "cost": [
+            "Lightning",
+            "Lightning"
+          ],
+          "damage": "10+",
+          "effect": "This attack does 10 more damage for each Item card in your discard pile."
+        }
+      ],
+      "candidates": [
+        {
+          "source": "deckGym",
+          "value": [
+            {
+              "name": "Junk Spark",
+              "cost": [
+                "Lightning",
+                "Lightning"
+              ],
+              "damage": 10,
+              "effect": "This attack does 10 more damage for each Item card in your discard pile."
+            }
+          ]
+        },
+        {
+          "source": "pokemonMeta",
+          "value": [
+            {
+              "name": "Junk Spark",
+              "cost": [
+                "Lightning",
+                "Lightning"
+              ],
+              "damage": "10+",
+              "effect": "This attack does 10 more damage for each Item card in your discard pile."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023390_00/en.1e4675763e911ef0.webp",
+        "sha256:1e4675763e911ef0bd833c7973a21ad8dd4c4b1957d4f899c2a01f3c844c5f94",
+        "ocr/en/033.json"
+      ],
+      "note": "Preserve printed damage modifiers and in-text energy symbols. Costs and damage agree with the game card index."
+    },
+    {
+      "id": "C2-036",
+      "field": "attacks",
+      "chosen": [
+        {
+          "name": "Thunderstrike Cannon",
+          "cost": [
+            "Lightning",
+            "Lightning",
+            "Lightning"
+          ],
+          "damage": "120+",
+          "effect": "If this Pokémon has at least 2 extra {L} Energy attached, this attack does 80 more damage."
+        }
+      ],
+      "candidates": [
+        {
+          "source": "deckGym",
+          "value": [
+            {
+              "name": "Thunderstrike Cannon",
+              "cost": [
+                "Lightning",
+                "Lightning",
+                "Lightning"
+              ],
+              "damage": 120,
+              "effect": "If this Pokémon has at least 2 extra [L] Energy attached, this attack does 80 more damage."
+            }
+          ]
+        },
+        {
+          "source": "pokemonMeta",
+          "value": [
+            {
+              "name": "Thunderstrike Cannon",
+              "cost": [
+                "Lightning",
+                "Lightning",
+                "Lightning"
+              ],
+              "damage": "120+",
+              "effect": "If this Pokémon has at least 2 extra ⚡ Energy attached, this attack does 80 more damage."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023420_00/en.deff4678a2506cbb.webp",
+        "sha256:deff4678a2506cbbecca1ae453eb5686a146264d03475a1accf881b918805852",
+        "ocr/en/036.json"
+      ],
+      "note": "Preserve printed damage modifiers and in-text energy symbols. Costs and damage agree with the game card index."
+    },
+    {
+      "id": "C2-042",
+      "field": "attacks",
+      "chosen": [
+        {
+          "name": "Triple Strike",
+          "cost": [
+            "Psychic"
+          ],
+          "damage": "10x",
+          "effect": "Flip 3 coins. This attack does 10 damage for each heads."
+        }
+      ],
+      "candidates": [
+        {
+          "source": "deckGym",
+          "value": [
+            {
+              "name": "Triple Strike",
+              "cost": [
+                "Psychic"
+              ],
+              "damage": 10,
+              "effect": "Flip 3 coins. This attack does 10 damage for each heads."
+            }
+          ]
+        },
+        {
+          "source": "pokemonMeta",
+          "value": [
+            {
+              "name": "Triple Strike",
+              "cost": [
+                "Psychic"
+              ],
+              "damage": "10×",
+              "effect": "Flip 3 coins. This attack does 10 damage for each heads."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023470_00/en.4947655c1e104bb6.webp",
+        "sha256:4947655c1e104bb64cabe262184c451fbd527d6e7303637e8b2fbfd1681f8f88",
+        "ocr/en/042.json"
+      ],
+      "note": "Preserve printed damage modifiers and in-text energy symbols. Costs and damage agree with the game card index."
+    },
+    {
+      "id": "C2-043",
+      "field": "attacks",
+      "chosen": [
+        {
+          "name": "Psychic",
+          "cost": [
+            "Psychic",
+            "Psychic"
+          ],
+          "damage": "10+",
+          "effect": "This attack does 40 more damage for each Energy attached to your opponent's Active Pokémon."
+        }
+      ],
+      "candidates": [
+        {
+          "source": "deckGym",
+          "value": [
+            {
+              "name": "Psychic",
+              "cost": [
+                "Psychic",
+                "Psychic"
+              ],
+              "damage": 10,
+              "effect": "This attack does 40 more damage for each Energy attached to your opponent's Active Pokémon."
+            }
+          ]
+        },
+        {
+          "source": "pokemonMeta",
+          "value": [
+            {
+              "name": "Psychic",
+              "cost": [
+                "Psychic",
+                "Psychic"
+              ],
+              "damage": "10+",
+              "effect": "This attack does 40 more damage for each Energy attached to your opponent's Active Pokémon."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023480_00/en.61938bdebed652d9.webp",
+        "sha256:61938bdebed652d99b912cbc9d139261600176da9cae7f70df041d1323fb1c48",
+        "ocr/en/043.json"
+      ],
+      "note": "Preserve printed damage modifiers and in-text energy symbols. Costs and damage agree with the game card index."
+    },
+    {
+      "id": "C2-044",
+      "field": "attacks",
+      "chosen": [
+        {
+          "name": "Powerjack",
+          "cost": [
+            "Colorless"
+          ],
+          "damage": "10+",
+          "effect": "If your opponent's Active Pokémon has an Ability, this attack does 40 more damage."
+        }
+      ],
+      "candidates": [
+        {
+          "source": "deckGym",
+          "value": [
+            {
+              "name": "Powerjack",
+              "cost": [
+                "Colorless"
+              ],
+              "damage": 10,
+              "effect": "If your opponent's Active Pokémon has an Ability, this attack does 40 more damage."
+            }
+          ]
+        },
+        {
+          "source": "pokemonMeta",
+          "value": [
+            {
+              "name": "Powerjack",
+              "cost": [
+                "Colorless"
+              ],
+              "damage": "10+",
+              "effect": "If your opponent's Active Pokémon has an Ability, this attack does 50 more damage."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023490_00/en.e3afbe6fc8059399.webp",
+        "sha256:e3afbe6fc8059399a7da304b6e41258bc8a2a9c0f723b5be7fe5a35c48b48a15",
+        "ocr/en/044.json"
+      ],
+      "note": "Preserve printed damage modifiers and in-text energy symbols. Costs and damage agree with the game card index."
+    },
+    {
+      "id": "C2-049",
+      "field": "attacks",
+      "chosen": [
+        {
+          "name": "Poltergeist",
+          "cost": [
+            "Psychic"
+          ],
+          "damage": "40x",
+          "effect": "Look at your opponent's hand, and this attack does 40 damage for each Trainer card you find there."
+        }
+      ],
+      "candidates": [
+        {
+          "source": "deckGym",
+          "value": [
+            {
+              "name": "Poltergeist",
+              "cost": [
+                "Psychic"
+              ],
+              "damage": 40,
+              "effect": "Look at your opponent's hand, and this attack does 40 damage for each Trainer card you find there."
+            }
+          ]
+        },
+        {
+          "source": "pokemonMeta",
+          "value": [
+            {
+              "name": "Poltergeist",
+              "cost": [
+                "Psychic"
+              ],
+              "damage": "40×",
+              "effect": "Look at your opponent's hand, and this attack does 40 damage for each Trainer card you find there."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023540_00/en.71a0486cb89e1c65.webp",
+        "sha256:71a0486cb89e1c65b5b3034e0945f263e323de771ee6e847cd52b24e88a3c3de",
+        "ocr/en/049.json"
+      ],
+      "note": "Preserve printed damage modifiers and in-text energy symbols. Costs and damage agree with the game card index."
+    },
+    {
+      "id": "C2-054",
+      "field": "attacks",
+      "chosen": [
+        {
+          "name": "Fight Back",
+          "cost": [
+            "Fighting",
+            "Fighting"
+          ],
+          "damage": "40+",
+          "effect": "If this Pokémon has damage on it, this attack does 60 more damage."
+        }
+      ],
+      "candidates": [
+        {
+          "source": "deckGym",
+          "value": [
+            {
+              "name": "Fight Back",
+              "cost": [
+                "Fighting",
+                "Fighting"
+              ],
+              "damage": 40,
+              "effect": "If this Pokémon has damage on it, this attack does 60 more damage."
+            }
+          ]
+        },
+        {
+          "source": "pokemonMeta",
+          "value": [
+            {
+              "name": "Fight Back",
+              "cost": [
+                "Fighting",
+                "Fighting"
+              ],
+              "damage": "40+",
+              "effect": "If this Pokémon has damage on it, this attack does 60 more damage."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023590_00/en.28386c817ca1336d.webp",
+        "sha256:28386c817ca1336dd0d32cd56dd12786f6c5427f869f16258cdec04b7c49fa7a",
+        "ocr/en/054.json"
+      ],
+      "note": "Preserve printed damage modifiers and in-text energy symbols. Costs and damage agree with the game card index."
+    },
+    {
+      "id": "C2-056",
+      "field": "attacks",
+      "chosen": [
+        {
+          "name": "Spinning Attack",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 40
+        }
+      ],
+      "candidates": [
+        {
+          "source": "deckGym",
+          "value": [
+            {
+              "name": "Spinning Attack",
+              "cost": [
+                "Colorless",
+                "Colorless"
+              ],
+              "damage": 40
+            }
+          ]
+        },
+        {
+          "source": "pokemonMeta",
+          "value": [
+            {
+              "name": "Spinning Attack",
+              "cost": [
+                "Colorless",
+                "Colorless"
+              ],
+              "damage": 40,
+              "effect": "If this Pokémon has damage on it, this attack does 60 more damage."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023610_00/en.02e32ce6078a3b4a.webp",
+        "sha256:02e32ce6078a3b4aaeb024e33268ddf66a6ea0d59ba4eb85436aa2cf23529782",
+        "ocr/en/056.json"
+      ],
+      "note": "Preserve printed damage modifiers and in-text energy symbols. Costs and damage agree with the game card index."
+    },
+    {
+      "id": "C2-057",
+      "field": "rarity",
+      "chosen": "Two Diamond",
+      "candidates": [
+        {
+          "source": "index",
+          "value": "Two Diamond"
+        },
+        {
+          "source": "deckGym",
+          "value": "Two Diamond"
+        },
+        {
+          "source": "pokemonMeta",
+          "value": "One Diamond"
+        }
+      ],
+      "evidence": [
+        "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023620_00/en.b2a1e33fa5c15e73.webp",
+        "sha256:b2a1e33fa5c15e739ce51acea499fceea4e0bb8d4318aad8c0670d7ccffe27c3",
+        "ocr/en/057.json"
+      ],
+      "note": "Match the numbered card face and the game card index."
+    },
+    {
+      "id": "C2-059",
+      "field": "attacks",
+      "chosen": [
+        {
+          "name": "Spooky Sand",
+          "cost": [
+            "Fighting",
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 100
+        }
+      ],
+      "candidates": [
+        {
+          "source": "deckGym",
+          "value": [
+            {
+              "name": "Spooky Sand",
+              "cost": [
+                "Fighting",
+                "Colorless",
+                "Colorless",
+                "Colorless"
+              ],
+              "damage": 100
+            }
+          ]
+        },
+        {
+          "source": "pokemonMeta",
+          "value": [
+            {
+              "name": "Spooky Sand",
+              "cost": [
+                "Fighting",
+                "Colorless",
+                "Colorless",
+                "Colorless",
+                "Colorless"
+              ],
+              "damage": 100
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023640_00/en.e40459decf695956.webp",
+        "sha256:e40459decf6959569090155bf43d0df2b394f36017937c557d8db6e08b49e5b5",
+        "ocr/en/059.json"
+      ],
+      "note": "Preserve printed damage modifiers and in-text energy symbols. Costs and damage agree with the game card index."
+    },
+    {
+      "id": "C2-066",
+      "field": "attacks",
+      "chosen": [
+        {
+          "name": "Slashing Strike",
+          "cost": [
+            "Darkness",
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 130,
+          "effect": "During your next turn, this Pokémon can't use Slashing Strike."
+        }
+      ],
+      "candidates": [
+        {
+          "source": "deckGym",
+          "value": [
+            {
+              "name": "Slashing Strike",
+              "cost": [
+                "Darkness",
+                "Colorless",
+                "Colorless"
+              ],
+              "damage": 130,
+              "effect": "During your next turn, this Pokémon can't use Slashing Strike."
+            }
+          ]
+        },
+        {
+          "source": "pokemonMeta",
+          "value": [
+            {
+              "name": "Slashing Strike",
+              "cost": [
+                "Darkness",
+                "Colorless"
+              ],
+              "damage": 130,
+              "effect": "During your next turn, this Pokémon can't use Slashing Strike."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023710_00/en.440ff96a94fc74f5.webp",
+        "sha256:440ff96a94fc74f550e471e91f8c6acbc5e4a18a119321b3d4893a2a2d87772f",
+        "ocr/en/066.json"
+      ],
+      "note": "Preserve printed damage modifiers and in-text energy symbols. Costs and damage agree with the game card index."
+    },
+    {
+      "id": "C2-076",
+      "field": "attacks",
+      "chosen": [
+        {
+          "name": "Quick Attack",
+          "cost": [
+            "Colorless"
+          ],
+          "damage": "10+",
+          "effect": "Flip a coin. If heads, this attack does 20 more damage."
+        }
+      ],
+      "candidates": [
+        {
+          "source": "deckGym",
+          "value": [
+            {
+              "name": "Quick Attack",
+              "cost": [
+                "Colorless"
+              ],
+              "damage": 10,
+              "effect": "Flip a coin. If heads, this attack does 20 more damage."
+            }
+          ]
+        },
+        {
+          "source": "pokemonMeta",
+          "value": [
+            {
+              "name": "Quick Attack",
+              "cost": [
+                "Colorless"
+              ],
+              "effect": "Flip a coin. If heads, this attack does 20 more damage."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023810_00/en.1ddc538ae885e836.webp",
+        "sha256:1ddc538ae885e836aca3c68b311f382e688bf7c7807730672730585f802d27ef",
+        "ocr/en/076.json"
+      ],
+      "note": "Preserve printed damage modifiers and in-text energy symbols. Costs and damage agree with the game card index."
+    },
+    {
+      "id": "C2-077",
+      "field": "attacks",
+      "chosen": [
+        {
+          "name": "Peck Bugs",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": "30+",
+          "effect": "If your opponent's Active Pokémon is a {G} Pokémon, this attack does 40 more damage."
+        }
+      ],
+      "candidates": [
+        {
+          "source": "deckGym",
+          "value": [
+            {
+              "name": "Peck Bugs",
+              "cost": [
+                "Colorless",
+                "Colorless"
+              ],
+              "damage": 30,
+              "effect": "If your opponent's Active Pokémon is a [G] Pokémon, this attack does 40 more damage."
+            }
+          ]
+        },
+        {
+          "source": "pokemonMeta",
+          "value": [
+            {
+              "name": "Peck Bugs",
+              "cost": [
+                "Colorless",
+                "Colorless"
+              ],
+              "effect": "If your opponent's Active Pokémon is a Grass Pokémon, this attack does 40 more damage."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023820_00/en.2c18dad22d7b404e.webp",
+        "sha256:2c18dad22d7b404e242ade38e55b67babfa5152f860b921cee248adde348d95c",
+        "ocr/en/077.json"
+      ],
+      "note": "Preserve printed damage modifiers and in-text energy symbols. Costs and damage agree with the game card index."
+    },
+    {
+      "id": "C2-078",
+      "field": "attacks",
+      "chosen": [
+        {
+          "name": "Wing Attack",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 70
+        }
+      ],
+      "candidates": [
+        {
+          "source": "deckGym",
+          "value": [
+            {
+              "name": "Wing Attack",
+              "cost": [
+                "Colorless",
+                "Colorless"
+              ],
+              "damage": 70
+            }
+          ]
+        },
+        {
+          "source": "pokemonMeta",
+          "value": [
+            {
+              "name": "Wing Attack",
+              "cost": [
+                "Colorless",
+                "Colorless"
+              ]
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023830_00/en.92875dc5e62fac06.webp",
+        "sha256:92875dc5e62fac060010d7b635f10aaba0b65adad60ad037f143da714691e9d3",
+        "ocr/en/078.json"
+      ],
+      "note": "Preserve printed damage modifiers and in-text energy symbols. Costs and damage agree with the game card index."
+    },
+    {
+      "id": "C2-094",
+      "field": "attacks",
+      "chosen": [
+        {
+          "name": "Poltergeist",
+          "cost": [
+            "Psychic"
+          ],
+          "damage": "40x",
+          "effect": "Look at your opponent's hand, and this attack does 40 damage for each Trainer card you find there."
+        }
+      ],
+      "candidates": [
+        {
+          "source": "deckGym",
+          "value": [
+            {
+              "name": "Poltergeist",
+              "cost": [
+                "Psychic"
+              ],
+              "damage": 40,
+              "effect": "Look at your opponent's hand, and this attack does 40 damage for each Trainer card you find there."
+            }
+          ]
+        },
+        {
+          "source": "pokemonMeta",
+          "value": [
+            {
+              "name": "Poltergeist",
+              "cost": [
+                "Psychic"
+              ],
+              "damage": "40×",
+              "effect": "Look at your opponent's hand, and this attack does 40 damage for each Trainer card you find there."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_023540_00/en.d161b446c8e5d0ac.webp",
+        "sha256:d161b446c8e5d0aca47ea8033b275f406004a7d717a9bcaf3543dcb5d623739d",
+        "ocr/en/094.json"
+      ],
+      "note": "Preserve printed damage modifiers and in-text energy symbols. Costs and damage agree with the game card index."
+    },
+    {
+      "id": "C2-100",
+      "field": "types",
+      "chosen": [
+        "Fire",
+        "Psychic"
+      ],
+      "candidates": [
+        {
+          "source": "deckGym",
+          "value": [
+            "Fire"
+          ]
+        },
+        {
+          "source": "pokemonMeta",
+          "value": [
+            "Fire",
+            "Psychic"
+          ]
+        }
+      ],
+      "evidence": [
+        "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_023200_00/en.41c08219d4598dee.webp",
+        "sha256:41c08219d4598dee4813e9576f9cd0006c17d37d39f18a555a106d9f1ff9ba2e",
+        "ocr/en/100.json"
+      ],
+      "note": "Match the printed type icons including both energy types on dual-type prints."
+    },
+    {
+      "id": "C2-103",
+      "field": "attacks",
+      "chosen": [
+        {
+          "name": "Thunderstrike Cannon",
+          "cost": [
+            "Lightning",
+            "Lightning",
+            "Lightning"
+          ],
+          "damage": "120+",
+          "effect": "If this Pokémon has at least 2 extra {L} Energy attached, this attack does 80 more damage."
+        }
+      ],
+      "candidates": [
+        {
+          "source": "deckGym",
+          "value": [
+            {
+              "name": "Thunderstrike Cannon",
+              "cost": [
+                "Lightning",
+                "Lightning",
+                "Lightning"
+              ],
+              "damage": 120,
+              "effect": "If this Pokémon has at least 2 extra [L] Energy attached, this attack does 80 more damage."
+            }
+          ]
+        },
+        {
+          "source": "pokemonMeta",
+          "value": [
+            {
+              "name": "Thunderstrike Cannon",
+              "cost": [
+                "Lightning",
+                "Lightning",
+                "Lightning"
+              ],
+              "damage": "120+",
+              "effect": "If this Pokémon has at least 2 extra ⚡ Energy attached, this attack does 80 more damage."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_023420_00/en.c7a332c1be054f55.webp",
+        "sha256:c7a332c1be054f55046cfcfbbe125e1ccfd660135ce9101d5cde7041d7f9d0b4",
+        "ocr/en/103.json"
+      ],
+      "note": "Preserve printed damage modifiers and in-text energy symbols. Costs and damage agree with the game card index."
+    },
+    {
+      "id": "C2-109",
+      "field": "types",
+      "chosen": [
+        "Fire",
+        "Psychic"
+      ],
+      "candidates": [
+        {
+          "source": "deckGym",
+          "value": [
+            "Fire"
+          ]
+        },
+        {
+          "source": "pokemonMeta",
+          "value": [
+            "Fire",
+            "Psychic"
+          ]
+        }
+      ],
+      "evidence": [
+        "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_023200_01/en.c1aa782b06fd0216.webp",
+        "sha256:c1aa782b06fd02161d806af360ee9b0d8f22e2490fe6a5328ecb0d8353336fda",
+        "ocr/en/109.json"
+      ],
+      "note": "Match the printed type icons including both energy types on dual-type prints."
+    },
+    {
+      "id": "C2-112",
+      "field": "attacks",
+      "chosen": [
+        {
+          "name": "Thunderstrike Cannon",
+          "cost": [
+            "Lightning",
+            "Lightning",
+            "Lightning"
+          ],
+          "damage": "120+",
+          "effect": "If this Pokémon has at least 2 extra {L} Energy attached, this attack does 80 more damage."
+        }
+      ],
+      "candidates": [
+        {
+          "source": "deckGym",
+          "value": [
+            {
+              "name": "Thunderstrike Cannon",
+              "cost": [
+                "Lightning",
+                "Lightning",
+                "Lightning"
+              ],
+              "damage": 120,
+              "effect": "If this Pokémon has at least 2 extra [L] Energy attached, this attack does 80 more damage."
+            }
+          ]
+        },
+        {
+          "source": "pokemonMeta",
+          "value": [
+            {
+              "name": "Thunderstrike Cannon",
+              "cost": [
+                "Lightning",
+                "Lightning",
+                "Lightning"
+              ],
+              "damage": "120+",
+              "effect": "If this Pokémon has at least 2 extra ⚡ Energy attached, this attack does 80 more damage."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_023420_01/en.75062a8d6d14573f.webp",
+        "sha256:75062a8d6d14573f7684b069625a44df35e6973eda30dee1b2ea4a507eb76332",
+        "ocr/en/112.json"
+      ],
+      "note": "Preserve printed damage modifiers and in-text energy symbols. Costs and damage agree with the game card index."
+    },
+    {
+      "id": "C2-121",
+      "field": "attacks",
+      "chosen": [
+        {
+          "name": "Aqua Burst",
+          "cost": [
+            "Water"
+          ],
+          "damage": "30x",
+          "effect": "This attack does 30 damage for each {W} Energy attached to this Pokémon."
+        }
+      ],
+      "candidates": [
+        {
+          "source": "deckGym",
+          "value": [
+            {
+              "name": "Aqua Burst",
+              "cost": [
+                "Water"
+              ],
+              "damage": 30,
+              "effect": "This attack does 30 damage for each [W] Energy attached to this Pokémon."
+            }
+          ]
+        },
+        {
+          "source": "pokemonMeta",
+          "value": [
+            {
+              "name": "Aqua Burst",
+              "cost": [
+                "Water"
+              ],
+              "damage": "30×",
+              "effect": "This attack does 30 damage for each WATER Energy attached to this Pokémon."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_023250_00/en.bd4d092c4414333b.webp",
+        "sha256:bd4d092c4414333b7e2d4e82ce2d534d42f62f0b07a7c774658d0e2d24a8cfa4",
+        "ocr/en/121.json"
+      ],
+      "note": "Preserve printed damage modifiers and in-text energy symbols. Costs and damage agree with the game card index."
+    },
+    {
+      "id": "C2-126",
+      "field": "attacks",
+      "chosen": [
+        {
+          "name": "Powerjack",
+          "cost": [
+            "Colorless"
+          ],
+          "damage": "10+",
+          "effect": "If your opponent's Active Pokémon has an Ability, this attack does 40 more damage."
+        }
+      ],
+      "candidates": [
+        {
+          "source": "deckGym",
+          "value": [
+            {
+              "name": "Powerjack",
+              "cost": [
+                "Colorless"
+              ],
+              "damage": 10,
+              "effect": "If your opponent's Active Pokémon has an Ability, this attack does 40 more damage."
+            }
+          ]
+        },
+        {
+          "source": "pokemonMeta",
+          "value": [
+            {
+              "name": "Powerjack",
+              "cost": [
+                "Colorless"
+              ],
+              "damage": "10+",
+              "effect": "If your opponent's Active Pokémon has an Ability, this attack does 50 more damage."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_023490_00/en.d233f0b53bea961c.webp",
+        "sha256:d233f0b53bea961cdbfdfc39bf8a9ef07975e3235673a71a363e91377eeee330",
+        "ocr/en/126.json"
+      ],
+      "note": "Preserve printed damage modifiers and in-text energy symbols. Costs and damage agree with the game card index."
+    },
+    {
+      "id": "C2-129",
+      "field": "attacks",
+      "chosen": [
+        {
+          "name": "Junk Spark",
+          "cost": [
+            "Lightning",
+            "Lightning"
+          ],
+          "damage": "30+",
+          "effect": "This attack does 10 more damage for each Item card in your discard pile."
+        }
+      ],
+      "candidates": [
+        {
+          "source": "deckGym",
+          "value": [
+            {
+              "name": "Junk Spark",
+              "cost": [
+                "Lightning",
+                "Lightning"
+              ],
+              "damage": 30,
+              "effect": "This attack does 10 more damage for each Item card in your discard pile."
+            }
+          ]
+        },
+        {
+          "source": "pokemonMeta",
+          "value": [
+            {
+              "name": "Junk Spark",
+              "cost": [
+                "Lightning",
+                "Lightning"
+              ],
+              "damage": "30+",
+              "effect": "This attack does 10 more damage for each Item card in your discard pile."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_020160_02/en.1e23a4c46eb93bf7.webp",
+        "sha256:1e23a4c46eb93bf7a2d63b7e8cbf7d4cbeb4fc264bf2dc4833cc459de1dd72ff",
+        "ocr/en/129.json"
+      ],
+      "note": "Preserve printed damage modifiers and in-text energy symbols. Costs and damage agree with the game card index."
+    },
+    {
+      "id": "C2-130",
+      "field": "attacks",
+      "chosen": [
+        {
+          "name": "Thunderstrike Cannon",
+          "cost": [
+            "Lightning",
+            "Lightning",
+            "Lightning"
+          ],
+          "damage": "120+",
+          "effect": "If this Pokémon has at least 2 extra {L} Energy attached, this attack does 80 more damage."
+        }
+      ],
+      "candidates": [
+        {
+          "source": "deckGym",
+          "value": [
+            {
+              "name": "Thunderstrike Cannon",
+              "cost": [
+                "Lightning",
+                "Lightning",
+                "Lightning"
+              ],
+              "damage": 120,
+              "effect": "If this Pokémon has at least 2 extra [L] Energy attached, this attack does 80 more damage."
+            }
+          ]
+        },
+        {
+          "source": "pokemonMeta",
+          "value": [
+            {
+              "name": "Thunderstrike Cannon",
+              "cost": [
+                "Lightning",
+                "Lightning",
+                "Lightning"
+              ],
+              "damage": "120+",
+              "effect": "If this Pokémon has at least 2 extra ⚡ Energy attached, this attack does 80 more damage."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_023420_02/en.de200750bd67f894.webp",
+        "sha256:de200750bd67f894bf9a6598f35daf4c89acd5945770aa3c1b3897251ab903f8",
+        "ocr/en/130.json"
+      ],
+      "note": "Preserve printed damage modifiers and in-text energy symbols. Costs and damage agree with the game card index."
+    }
+  ],
+  "unresolvedConflicts": [],
+  "diagnostics": [
+    {
+      "id": "C2-004",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-006",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-009",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-010",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-011",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-012",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-013",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-015",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-017",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-018",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-019",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-020",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-022",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-023",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-025",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-026",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-027",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-028",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-029",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-030",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-031",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-032",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-033",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-034",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-035",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-036",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-037",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-038",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-039",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-040",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-041",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-042",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-043",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-044",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-045",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-046",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-047",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-048",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-049",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-050",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-051",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-053",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-054",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-055",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-056",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-057",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-058",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-060",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-061",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-062",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-063",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-064",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-065",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-066",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-067",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-068",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-069",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-070",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-071",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-072",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-073",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-074",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-075",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-076",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-077",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-078",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-079",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-080",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-081",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-082",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-089",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-090",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-091",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-092",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-093",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-094",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-096",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-098",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-102",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-103",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-104",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-105",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-111",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-112",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-113",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-114",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-115",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-116",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-117",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-121",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-122",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-123",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-124",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-125",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-126",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-127",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-129",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-130",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-131",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    },
+    {
+      "id": "C2-132",
+      "field": "attacks.cost",
+      "source": "pokemonMeta",
+      "issue": "Null energy entries removed before comparison."
+    }
+  ],
+  "confidence": {
+    "high": 35,
+    "medium": 97,
+    "low": 0
+  },
+  "passed": true
+}

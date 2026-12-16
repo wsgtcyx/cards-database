@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-084",
+  "locale": "it",
+  "sourceImageSha256": "ecdfdd9a28122b317a8ab2d5f0f2bd95ac401c606ba5e817a12fa2d0690a860a",
+  "sourceImageBytes": 49590,
+  "chosen": {
+    "name": "Bomba Gigante",
+    "effect": "Se questa carta è assegnata a un Pokémon, scartala alla fine del turno del tuo avversario. Se il Pokémon a cui è assegnata questa carta è in posizione attiva e subisce almeno 120 danni da un attacco di un Pokémon del tuo avversario, il Pokémon attaccante subisce 80 danni."
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Bomba Gigante",
+        "illustrator": "Studio Bora Inc.",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "Se questa carta è assegnata a un Pokémon, scartala alla fine del turno del tuo avversario.\nSe il Pokémon a cui è assegnata questa carta è in posizione attiva e subisce almeno 120 danni da un attacco di un Pokémon del tuo avversario, il Pokémon attaccante subisce 80 danni.",
+        "flavor": null,
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "trainerEffect": "Se questa carta è assegnata a un Pokémon, scartala alla fine del turno del tuo avversario. Se il Pokémon a cui è assegnata questa carta è in posizione attiva e subisce almeno 120 danni da un attacco di un Pokémon del tuo avversario, il Pokémon attaccante subisce 80 danni."
+      }
+    }
+  ]
+}

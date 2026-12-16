@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-036",
+  "locale": "pt-br",
+  "sourceImageSha256": "ea01ddcb50766f7973d8a57fd991fc952f15342ab19b08934f8f78b14ccece62",
+  "sourceImageBytes": 69116,
+  "chosen": {
+    "name": "Mega Eelektross ex",
+    "evolveFrom": "Eelektrik",
+    "attacks": [
+      {
+        "name": "Canhão Trovejante",
+        "effect": "Se este Pokémon tiver pelo menos 2 Energias {L} extras ligadas a ele, este ataque causará 80 pontos de dano a mais."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Mega Eelektross ex",
+        "illustrator": "PLANETA Mamiyo",
+        "hp": 220,
+        "evolvesFrom": "Eelektrik",
+        "ability": {
+          "name": "A forma Megaevoluída de Eelektross",
+          "effect": null
+        },
+        "attacks": [
+          {
+            "name": "Canhão Trovejante",
+            "damage": "120+",
+            "effect": "Se este Pokémon tiver pelo menos 2 Energias [Lightning] extras ligadas a ele, este ataque causará 80 pontos de dano a mais."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Canhão Trovejante",
+        "effect0": "Se este Pokémon tiver pelo menos 2 Energias {L} extras ligadas a ele, este ataque causará 80 pontos de dano a mais."
+      }
+    }
+  ]
+}

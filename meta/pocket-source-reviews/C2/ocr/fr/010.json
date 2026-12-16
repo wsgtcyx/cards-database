@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-010",
+  "locale": "fr",
+  "sourceImageSha256": "b82fcd5939bc8f8446e60fbfd103ffd5a24b5e8d2a2ade4e1b706f5ae8196da0",
+  "sourceImageBytes": 55118,
+  "chosen": {
+    "name": "Pyronille",
+    "description": "On l’appelait autrefois « la larve qui a dérobé le soleil ». Les flammes qui jaillissent de ses cornes peuvent découper une plaque de fer.",
+    "attacks": [
+      {
+        "name": "Collision"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Pyronille",
+        "illustrator": "Kagemaru Himeno",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Collision",
+            "damage": "10",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "On l’appelait autrefois « la larve qui a dérobé le soleil ». Les flammes qui jaillissent de ses cornes peuvent découper une plaque de fer.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Collision",
+        "flavor": "On l'appelait autrefois « la larve qui a dérobé le soleil ». Les flammes qui jaillissent de ses cornes peuvent découper une plaque de fer."
+      }
+    }
+  ]
+}

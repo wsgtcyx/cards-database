@@ -1,0 +1,4451 @@
+{
+  "setId": "C2",
+  "cards": [
+    {
+      "name": "Oddish",
+      "illustrator": "Midori Harada",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 60,
+      "types": [
+        "Grass"
+      ],
+      "stage": "Basic",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Stampede",
+          "cost": [
+            "Grass"
+          ],
+          "damage": 20
+        }
+      ],
+      "abilities": [],
+      "description": "Its scientific name is Oddium wanderus. It is said to cover distances as far as 1,000 feet when night falls, walking on its two roots.",
+      "id": "C2-001"
+    },
+    {
+      "name": "Gloom",
+      "illustrator": "Haru Akasaka",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 70,
+      "types": [
+        "Grass"
+      ],
+      "stage": "Stage1",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Oddish",
+      "attacks": [
+        {
+          "name": "Slap",
+          "cost": [
+            "Grass"
+          ],
+          "damage": 40
+        }
+      ],
+      "abilities": [],
+      "description": "The fluid that oozes from its mouth isn't drool. It is a nectar that is used to attract prey.",
+      "id": "C2-002"
+    },
+    {
+      "name": "Bellossom",
+      "illustrator": "Kouki Saitou",
+      "rarity": "Three Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 130,
+      "types": [
+        "Grass"
+      ],
+      "stage": "Stage2",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Gloom",
+      "attacks": [
+        {
+          "name": "Petal Blizzard",
+          "cost": [
+            "Grass",
+            "Grass"
+          ],
+          "effect": "This attack does 40 damage to each of your opponent's Pokémon."
+        }
+      ],
+      "abilities": [],
+      "description": "Due to the effects of the Sun Stone, it is now active during the daytime. It likes to dance in pools of sunlight.",
+      "id": "C2-003"
+    },
+    {
+      "name": "Venonat",
+      "illustrator": "Kagemaru Himeno",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 60,
+      "types": [
+        "Grass"
+      ],
+      "stage": "Basic",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Beam",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 30
+        }
+      ],
+      "abilities": [],
+      "description": "Poison oozes from all over its body. It catches small bug Pokémon at night that are attracted by light.",
+      "id": "C2-004"
+    },
+    {
+      "name": "Venomoth",
+      "illustrator": "Kagemaru Himeno",
+      "rarity": "Three Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 80,
+      "types": [
+        "Grass"
+      ],
+      "stage": "Stage1",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Venonat",
+      "attacks": [
+        {
+          "name": "Flap",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 50
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Stinging Scales",
+          "effect": "Once during your turn, you may use this Ability. Do 10 damage to each of your opponent's Pokémon that has damage on it.",
+          "type": "Ability"
+        }
+      ],
+      "description": "The wings are covered with dustlike scales. Every time it flaps its wings, it looses highly toxic dust.",
+      "id": "C2-005"
+    },
+    {
+      "name": "Shuckle",
+      "illustrator": "Kurata So",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 80,
+      "types": [
+        "Grass"
+      ],
+      "stage": "Basic",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Double Whip",
+          "cost": [
+            "Grass"
+          ],
+          "damage": "30x",
+          "effect": "Flip 2 coins. This attack does 30 damage for each heads."
+        }
+      ],
+      "abilities": [],
+      "description": "It stores berries inside its shell. To avoid attacks, it hides beneath rocks and remains completely still.",
+      "id": "C2-006"
+    },
+    {
+      "name": "Wimpod",
+      "illustrator": "sowsow",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 70,
+      "types": [
+        "Grass"
+      ],
+      "stage": "Basic",
+      "retreat": 2,
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Ram",
+          "cost": [
+            "Grass",
+            "Colorless"
+          ],
+          "damage": 40
+        }
+      ],
+      "abilities": [],
+      "description": "It's nature's cleaner—it eats anything and everything, including garbage and rotten things. The ground near its nest is always clean.",
+      "id": "C2-007"
+    },
+    {
+      "name": "Golisopod",
+      "illustrator": "Masakazu Fukuda",
+      "rarity": "Two Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 120,
+      "types": [
+        "Grass"
+      ],
+      "stage": "Stage1",
+      "retreat": 2,
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Wimpod",
+      "attacks": [
+        {
+          "name": "Armor Press",
+          "cost": [
+            "Grass",
+            "Grass",
+            "Colorless"
+          ],
+          "damage": 60,
+          "effect": "During your opponent's next turn, this Pokémon takes -30 damage from attacks."
+        }
+      ],
+      "abilities": [],
+      "description": "It will do anything to win, taking advantage of every opening and finishing opponents off with the small claws on its front legs.",
+      "id": "C2-008"
+    },
+    {
+      "name": "Dhelmise",
+      "illustrator": "Midori Harada",
+      "rarity": "Two Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 100,
+      "types": [
+        "Grass"
+      ],
+      "stage": "Basic",
+      "retreat": 2,
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Push Down",
+          "cost": [
+            "Grass",
+            "Grass"
+          ],
+          "damage": 50,
+          "effect": "Switch out your opponent's Active Pokémon to the Bench. (Your opponent chooses the new Active Pokémon.)"
+        }
+      ],
+      "abilities": [],
+      "description": "After a piece of seaweed merged with debris from a sunken ship, it was reborn as this ghost Pokémon.",
+      "id": "C2-009"
+    },
+    {
+      "name": "Larvesta",
+      "illustrator": "Kagemaru Himeno",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 70,
+      "types": [
+        "Fire"
+      ],
+      "stage": "Basic",
+      "retreat": 2,
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Ram",
+          "cost": [
+            "Colorless"
+          ],
+          "damage": 10
+        }
+      ],
+      "abilities": [],
+      "description": "This Pokémon was called the Larva That Stole the Sun. The fire Larvesta spouts from its horns can cut right through a sheet of iron.",
+      "id": "C2-010"
+    },
+    {
+      "name": "Volcarona",
+      "illustrator": "nagimiso",
+      "rarity": "Two Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 120,
+      "types": [
+        "Fire"
+      ],
+      "stage": "Stage1",
+      "retreat": 2,
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Larvesta",
+      "attacks": [
+        {
+          "name": "Heat Wave",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 30,
+          "effect": "Your opponent's Active Pokémon is now Burned."
+        }
+      ],
+      "abilities": [],
+      "description": "Its burning body causes it to be unpopular in hot parts of the world, but in cold ones, Volcarona is revered as an embodiment of the sun.",
+      "id": "C2-011"
+    },
+    {
+      "name": "Fennekin",
+      "illustrator": "kirisAki",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 60,
+      "types": [
+        "Fire"
+      ],
+      "stage": "Basic",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Scratch",
+          "cost": [
+            "Fire"
+          ],
+          "damage": 20
+        }
+      ],
+      "abilities": [],
+      "description": "This Pokémon gets worked up easily. Its body can also overheat, so it uses its ears to dissipate the heat and calm down.",
+      "id": "C2-012"
+    },
+    {
+      "name": "Braixen",
+      "illustrator": "Ligton",
+      "rarity": "Two Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 90,
+      "types": [
+        "Fire"
+      ],
+      "stage": "Stage1",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Fennekin",
+      "attacks": [
+        {
+          "name": "Alluring Fireball",
+          "cost": [
+            "Fire",
+            "Fire"
+          ],
+          "effect": "Switch in 1 of your opponent's Benched Pokémon to the Active Spot. If you do, this attack does 40 damage to the new Active Pokémon."
+        }
+      ],
+      "abilities": [],
+      "description": "It ignites the twig from its tail and waves the twig around to signal its allies. To indicate danger, it draws circles in the air with the twig's flame.",
+      "id": "C2-013"
+    },
+    {
+      "name": "Mega Delphox ex",
+      "illustrator": "Keisuke Azuma",
+      "rarity": "Four Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 210,
+      "types": [
+        "Fire",
+        "Psychic"
+      ],
+      "stage": "Stage2",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Braixen",
+      "suffix": "EX",
+      "attacks": [
+        {
+          "name": "Mystic Flare",
+          "cost": [
+            "Fire",
+            "Fire",
+            "Colorless"
+          ],
+          "damage": 110,
+          "effect": "Your opponent's Active Pokémon is now Burned and Confused."
+        }
+      ],
+      "abilities": [],
+      "id": "C2-014"
+    },
+    {
+      "name": "Sizzlipede",
+      "illustrator": "Yuka Morii",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 70,
+      "types": [
+        "Fire"
+      ],
+      "stage": "Basic",
+      "retreat": 2,
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Flare",
+          "cost": [
+            "Fire",
+            "Colorless"
+          ],
+          "damage": 40
+        }
+      ],
+      "abilities": [],
+      "description": "It stores flammable gas in its body and uses it to generate heat. The yellow sections on its belly get particularly hot.",
+      "id": "C2-015"
+    },
+    {
+      "name": "Centiskorch",
+      "illustrator": "Shin Nagasawa",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 120,
+      "types": [
+        "Fire"
+      ],
+      "stage": "Stage1",
+      "retreat": 3,
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Sizzlipede",
+      "attacks": [
+        {
+          "name": "Heat Crawler",
+          "cost": [
+            "Fire",
+            "Fire",
+            "Fire",
+            "Colorless"
+          ],
+          "damage": 120
+        }
+      ],
+      "abilities": [],
+      "description": "When it heats up, its body temperature reaches about 1,500 degrees Fahrenheit. It lashes its body like a whip and launches itself at enemies.",
+      "id": "C2-016"
+    },
+    {
+      "name": "Horsea",
+      "illustrator": "Yuriko Akase",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 60,
+      "types": [
+        "Water"
+      ],
+      "stage": "Basic",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Razor Fin",
+          "cost": [
+            "Water"
+          ],
+          "damage": 20
+        }
+      ],
+      "abilities": [],
+      "description": "If attacked—even by a large enemy—Horsea effortlessly swims to safety by utilizing its well-developed dorsal fin.",
+      "id": "C2-017"
+    },
+    {
+      "name": "Seadra",
+      "illustrator": "AYUMI ODASHIMA",
+      "rarity": "Two Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 80,
+      "types": [
+        "Water"
+      ],
+      "stage": "Stage1",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Horsea",
+      "attacks": [
+        {
+          "name": "Sharp Fin",
+          "cost": [
+            "Water"
+          ],
+          "damage": 30
+        }
+      ],
+      "abilities": [],
+      "description": "The male raises the young. If it is approached while caring for young, it will use its toxic spines to fend off the intruder.",
+      "id": "C2-018"
+    },
+    {
+      "name": "Kingdra",
+      "illustrator": "Kazumasa Yasukuni",
+      "rarity": "Three Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 150,
+      "types": [
+        "Water"
+      ],
+      "stage": "Stage2",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Seadra",
+      "attacks": [
+        {
+          "name": "Aqua Burst",
+          "cost": [
+            "Water"
+          ],
+          "damage": "30x",
+          "effect": "This attack does 30 damage for each {W} Energy attached to this Pokémon."
+        }
+      ],
+      "abilities": [],
+      "description": "It sleeps deep on the ocean floor to build its energy. It is said to cause tornadoes as it wakes.",
+      "id": "C2-019"
+    },
+    {
+      "name": "Staryu",
+      "illustrator": "Sumiyoshi Kizuki",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 60,
+      "types": [
+        "Water"
+      ],
+      "stage": "Basic",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Spinning Attack",
+          "cost": [
+            "Water",
+            "Water"
+          ],
+          "damage": 40
+        }
+      ],
+      "abilities": [],
+      "description": "If you visit a beach at the end of summer, you'll be able to see groups of Staryu lighting up in a steady rhythm.",
+      "id": "C2-020"
+    },
+    {
+      "name": "Mega Starmie ex",
+      "illustrator": "5ban Graphics",
+      "rarity": "Four Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 190,
+      "types": [
+        "Water"
+      ],
+      "stage": "Stage1",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Staryu",
+      "suffix": "EX",
+      "attacks": [
+        {
+          "name": "Galaxy Knuckle",
+          "cost": [
+            "Water",
+            "Water",
+            "Water"
+          ],
+          "damage": 150,
+          "effect": "This Pokémon also does 20 damage to itself."
+        }
+      ],
+      "abilities": [],
+      "id": "C2-021"
+    },
+    {
+      "name": "Lapras",
+      "illustrator": "kodama",
+      "rarity": "Two Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 100,
+      "types": [
+        "Water"
+      ],
+      "stage": "Basic",
+      "retreat": 2,
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Tornado Shot",
+          "cost": [
+            "Water",
+            "Water"
+          ],
+          "damage": 40,
+          "effect": "Discard a {W} Energy from this Pokémon, and this attack also does 30 damage to 1 of your opponent's Benched Pokémon."
+        }
+      ],
+      "abilities": [],
+      "description": "It ferries people across the sea on its back. It may sing an enchanting cry if it is in a good mood.",
+      "id": "C2-022"
+    },
+    {
+      "name": "Wailmer",
+      "illustrator": "Akino Fukuji",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 100,
+      "types": [
+        "Water"
+      ],
+      "stage": "Basic",
+      "retreat": 3,
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Hold Still",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "effect": "Heal 30 damage from this Pokémon."
+        }
+      ],
+      "abilities": [],
+      "description": "It shows off by spraying jets of seawater from the nostrils above its eyes. It eats a solid ton of Wishiwashi every day.",
+      "id": "C2-023"
+    },
+    {
+      "name": "Wailord",
+      "illustrator": "OOYAMA",
+      "rarity": "Two Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 200,
+      "types": [
+        "Water"
+      ],
+      "stage": "Stage1",
+      "retreat": 4,
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Wailmer",
+      "attacks": [
+        {
+          "name": "Heavy Impact",
+          "cost": [
+            "Water",
+            "Water",
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 100
+        }
+      ],
+      "abilities": [],
+      "description": "It can sometimes knock out opponents with the shock created by breaching and crashing its big body onto the water.",
+      "id": "C2-024"
+    },
+    {
+      "name": "Piplup ex",
+      "illustrator": "PLANETA CG Works",
+      "rarity": "Four Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 120,
+      "types": [
+        "Water"
+      ],
+      "stage": "Basic",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "suffix": "EX",
+      "attacks": [
+        {
+          "name": "Bratty Bubble",
+          "cost": [
+            "Water"
+          ],
+          "damage": 40,
+          "effect": "Take a {W} Energy from your Energy Zone and attach it to 1 of your Benched Pokémon."
+        }
+      ],
+      "abilities": [],
+      "id": "C2-025"
+    },
+    {
+      "name": "Wishiwashi",
+      "illustrator": "sui",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 30,
+      "types": [
+        "Water"
+      ],
+      "stage": "Basic",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Dive",
+          "cost": [
+            "Water"
+          ],
+          "damage": 40,
+          "effect": "Flip a coin. If heads, during your opponent's next turn, prevent all damage from—and effects of—attacks done to this Pokémon."
+        }
+      ],
+      "abilities": [],
+      "description": "Individually, they're incredibly weak. It's by gathering up into schools that they're able to confront opponents.",
+      "id": "C2-026"
+    },
+    {
+      "name": "Mareanie",
+      "illustrator": "Sanosuke Sakuma",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 60,
+      "types": [
+        "Water"
+      ],
+      "stage": "Basic",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Peck",
+          "cost": [
+            "Water"
+          ],
+          "damage": 20
+        }
+      ],
+      "abilities": [],
+      "description": "This Pokémon wanders the seaside looking for food. It often gets electric shocks from broken Pincurchin spines that it tries to eat.",
+      "id": "C2-027"
+    },
+    {
+      "name": "Toxapex",
+      "illustrator": "Masakazu Fukuda",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 110,
+      "types": [
+        "Water"
+      ],
+      "stage": "Stage1",
+      "retreat": 3,
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Mareanie",
+      "attacks": [
+        {
+          "name": "Pin Missile",
+          "cost": [
+            "Water",
+            "Water"
+          ],
+          "damage": "40x",
+          "effect": "Flip 4 coins. This attack does 40 damage for each heads."
+        }
+      ],
+      "abilities": [],
+      "description": "This Pokémon lives within a dome made by its own legs. Toxapex monitors its surroundings by sensing the flow of the tide through its spikes.",
+      "id": "C2-028"
+    },
+    {
+      "name": "Pikachu",
+      "illustrator": "Sanosuke Sakuma",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 60,
+      "types": [
+        "Lightning"
+      ],
+      "stage": "Basic",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Volt Switch",
+          "cost": [
+            "Lightning"
+          ],
+          "damage": 20,
+          "effect": "Switch this Pokémon with 1 of your Benched {L} Pokémon."
+        }
+      ],
+      "abilities": [],
+      "description": "When it is angered, it immediately discharges the energy stored in the pouches in its cheeks.",
+      "id": "C2-029"
+    },
+    {
+      "name": "Alolan Raichu",
+      "illustrator": "Kouki Saitou",
+      "rarity": "Three Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 110,
+      "types": [
+        "Lightning"
+      ],
+      "stage": "Stage1",
+      "retreat": 2,
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Pikachu",
+      "attacks": [
+        {
+          "name": "Zip-Zap Surfing",
+          "cost": [
+            "Lightning",
+            "Lightning",
+            "Lightning"
+          ],
+          "damage": 80,
+          "effect": "During this turn, if this Pokémon moved from your Bench to the Active Spot, your opponent's Active Pokémon is now Paralyzed."
+        }
+      ],
+      "abilities": [],
+      "description": "It's believed that the weather, climate, and food of the Alola region all play a part in causing Pikachu to evolve into this form of Raichu.",
+      "id": "C2-030"
+    },
+    {
+      "name": "Chinchou",
+      "illustrator": "Yuka Morii",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 70,
+      "types": [
+        "Lightning"
+      ],
+      "stage": "Basic",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Gentle Slap",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 30
+        }
+      ],
+      "abilities": [],
+      "description": "It lives in ocean depths beyond the reach of sunlight. It flashes lights on its antennae to communicate with others of its kind.",
+      "id": "C2-031"
+    },
+    {
+      "name": "Lanturn",
+      "illustrator": "Gemi",
+      "rarity": "Two Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 120,
+      "types": [
+        "Lightning"
+      ],
+      "stage": "Stage1",
+      "retreat": 3,
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Chinchou",
+      "attacks": [
+        {
+          "name": "Aqua Spark",
+          "cost": [
+            "Lightning",
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": "60+",
+          "effect": "If this Pokémon has any {W} Energy attached, this attack does 60 more damage."
+        }
+      ],
+      "abilities": [],
+      "description": "Portions of its dorsal fin mutated, becoming the parts that glow brightly to lure prey.",
+      "id": "C2-032"
+    },
+    {
+      "name": "Rotom",
+      "illustrator": "Fujimoto Gold",
+      "rarity": "Two Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 70,
+      "types": [
+        "Lightning"
+      ],
+      "stage": "Basic",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Junk Spark",
+          "cost": [
+            "Lightning",
+            "Lightning"
+          ],
+          "damage": "10+",
+          "effect": "This attack does 10 more damage for each Item card in your discard pile."
+        }
+      ],
+      "abilities": [],
+      "description": "Its electricity-like body can enter some kinds of machines and take control in order to make mischief.",
+      "id": "C2-033"
+    },
+    {
+      "name": "Tynamo",
+      "illustrator": "sui",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 40,
+      "types": [
+        "Lightning"
+      ],
+      "stage": "Basic",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Thunder Wave",
+          "cost": [
+            "Lightning"
+          ],
+          "damage": 10,
+          "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+        }
+      ],
+      "abilities": [],
+      "description": "While one alone doesn't have much power, a chain of many Tynamo can be as powerful as lightning.",
+      "id": "C2-034"
+    },
+    {
+      "name": "Eelektrik",
+      "illustrator": "Uta",
+      "rarity": "Two Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 80,
+      "types": [
+        "Lightning"
+      ],
+      "stage": "Stage1",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Tynamo",
+      "attacks": [
+        {
+          "name": "Static Shock",
+          "cost": [
+            "Lightning"
+          ],
+          "damage": 30
+        }
+      ],
+      "abilities": [],
+      "description": "They coil around foes and shock them with electricity-generating organs that seem simply to be circular patterns.",
+      "id": "C2-035"
+    },
+    {
+      "name": "Mega Eelektross ex",
+      "illustrator": "PLANETA Mamiya",
+      "rarity": "Four Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 220,
+      "types": [
+        "Lightning"
+      ],
+      "stage": "Stage2",
+      "retreat": 3,
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Eelektrik",
+      "suffix": "EX",
+      "attacks": [
+        {
+          "name": "Thunderstrike Cannon",
+          "cost": [
+            "Lightning",
+            "Lightning",
+            "Lightning"
+          ],
+          "damage": "120+",
+          "effect": "If this Pokémon has at least 2 extra {L} Energy attached, this attack does 80 more damage."
+        }
+      ],
+      "abilities": [],
+      "id": "C2-036"
+    },
+    {
+      "name": "Stunfisk",
+      "illustrator": "Shin Nagasawa",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 90,
+      "types": [
+        "Lightning"
+      ],
+      "stage": "Basic",
+      "retreat": 2,
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Flop",
+          "cost": [
+            "Lightning"
+          ],
+          "damage": 20
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Body Trap",
+          "effect": "If this Pokémon is in the Active Spot and is damaged by an attack from your opponent's Pokémon, do 20 damage to the Attacking Pokémon.",
+          "type": "Ability"
+        }
+      ],
+      "description": "Thanks to bacteria that lived in the mud flats with it, this Pokémon developed the organs it uses to generate electricity.",
+      "id": "C2-037"
+    },
+    {
+      "name": "Morpeko",
+      "illustrator": "Sanosuke Sakuma",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 60,
+      "types": [
+        "Lightning"
+      ],
+      "stage": "Basic",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Electro Ball",
+          "cost": [
+            "Lightning"
+          ],
+          "damage": 40
+        }
+      ],
+      "abilities": [],
+      "description": "Morpeko eats seeds constantly to keep its hunger at bay. If it's hungry for too long, it grows wild and brutish.",
+      "id": "C2-038"
+    },
+    {
+      "name": "Togepi",
+      "illustrator": "Natsumi Yoshida",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 60,
+      "types": [
+        "Psychic"
+      ],
+      "stage": "Basic",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Metal",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Fairy Wind",
+          "cost": [
+            "Colorless"
+          ],
+          "damage": 10
+        }
+      ],
+      "abilities": [],
+      "description": "The shell seems to be filled with joy. It is said that it will share good luck when treated kindly.",
+      "id": "C2-039"
+    },
+    {
+      "name": "Togetic",
+      "illustrator": "Narumi Sato",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 90,
+      "types": [
+        "Psychic"
+      ],
+      "stage": "Stage1",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Metal",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Togepi",
+      "attacks": [
+        {
+          "name": "Flap",
+          "cost": [
+            "Colorless"
+          ],
+          "damage": 20
+        }
+      ],
+      "abilities": [],
+      "description": "They say that it will appear before kindhearted, caring people and shower them with happiness.",
+      "id": "C2-040"
+    },
+    {
+      "name": "Togekiss",
+      "illustrator": "telu",
+      "rarity": "Three Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 140,
+      "types": [
+        "Psychic"
+      ],
+      "stage": "Stage2",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Metal",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Togetic",
+      "attacks": [
+        {
+          "name": "Speed Wing",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 60
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Cheering Tailwind",
+          "effect": "As long as this Pokémon is in play, attacks used by your Basic Pokémon do +30 damage to your opponent's Active Pokémon.",
+          "type": "Ability"
+        }
+      ],
+      "description": "These Pokémon are never seen anywhere near conflict or turmoil. In recent times, they've hardly been seen at all.",
+      "id": "C2-041"
+    },
+    {
+      "name": "Natu",
+      "illustrator": "ryoma uratsuka",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 60,
+      "types": [
+        "Psychic"
+      ],
+      "stage": "Basic",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Darkness",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Triple Strike",
+          "cost": [
+            "Psychic"
+          ],
+          "damage": "10x",
+          "effect": "Flip 3 coins. This attack does 10 damage for each heads."
+        }
+      ],
+      "abilities": [],
+      "description": "It is extremely good at climbing tree trunks and likes to eat the new sprouts on the trees.",
+      "id": "C2-042"
+    },
+    {
+      "name": "Xatu",
+      "illustrator": "sui",
+      "rarity": "Two Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 80,
+      "types": [
+        "Psychic"
+      ],
+      "stage": "Stage1",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Darkness",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Natu",
+      "attacks": [
+        {
+          "name": "Psychic",
+          "cost": [
+            "Psychic",
+            "Psychic"
+          ],
+          "damage": "10+",
+          "effect": "This attack does 40 more damage for each Energy attached to your opponent's Active Pokémon."
+        }
+      ],
+      "abilities": [],
+      "description": "They say that it stays still and quiet because it is seeing both the past and future at the same time.",
+      "id": "C2-043"
+    },
+    {
+      "name": "Sigilyph",
+      "illustrator": "Yuya Oka",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 80,
+      "types": [
+        "Psychic"
+      ],
+      "stage": "Basic",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Darkness",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Powerjack",
+          "cost": [
+            "Colorless"
+          ],
+          "damage": "10+",
+          "effect": "If your opponent's Active Pokémon has an Ability, this attack does 40 more damage."
+        }
+      ],
+      "abilities": [],
+      "description": "Psychic power allows these Pokémon to fly. Some say they were the guardians of an ancient city. Others say they were the guardians' emissaries.",
+      "id": "C2-044"
+    },
+    {
+      "name": "Frillish",
+      "illustrator": "miki kudo",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 60,
+      "types": [
+        "Psychic"
+      ],
+      "stage": "Basic",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Darkness",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Rain Splash",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 30
+        }
+      ],
+      "abilities": [],
+      "description": "It envelops its prey in its veillike arms and draws it down to the deeps, five miles below the ocean's surface.",
+      "id": "C2-045"
+    },
+    {
+      "name": "Jellicent",
+      "illustrator": "Takeshi Nakamura",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 120,
+      "types": [
+        "Psychic"
+      ],
+      "stage": "Stage1",
+      "retreat": 2,
+      "weaknesses": [
+        {
+          "type": "Darkness",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Frillish",
+      "attacks": [
+        {
+          "name": "Wave Splash",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 70
+        }
+      ],
+      "abilities": [],
+      "description": "Most of this Pokémon's body composition is identical to sea water. It makes sunken ships its lair.",
+      "id": "C2-046"
+    },
+    {
+      "name": "Hoopa",
+      "illustrator": "Souichirou Gunjima",
+      "rarity": "Three Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 120,
+      "types": [
+        "Psychic"
+      ],
+      "stage": "Basic",
+      "retreat": 2,
+      "weaknesses": [
+        {
+          "type": "Darkness",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Devilish Hands",
+          "cost": [
+            "Psychic",
+            "Psychic",
+            "Psychic"
+          ],
+          "effect": "1 of your opponent's Pokémon is chosen at random 6 times. For each time a Pokémon was chosen, do 20 damage to it."
+        }
+      ],
+      "abilities": [],
+      "description": "This troublemaker sends anything and everything to faraway places using its loop, which can warp space.",
+      "id": "C2-047"
+    },
+    {
+      "name": "Sinistea",
+      "illustrator": "Kouki Saitou",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 30,
+      "types": [
+        "Psychic"
+      ],
+      "stage": "Basic",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Darkness",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Dual Draw",
+          "cost": [
+            "Colorless"
+          ],
+          "effect": "Each player draws a card."
+        }
+      ],
+      "abilities": [],
+      "description": "The soul of someone who died alone possessed some leftover tea. This Pokémon appears in hotels and houses.",
+      "id": "C2-048"
+    },
+    {
+      "name": "Polteageist",
+      "illustrator": "Apios",
+      "rarity": "Two Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 80,
+      "types": [
+        "Psychic"
+      ],
+      "stage": "Stage1",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Darkness",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Sinistea",
+      "attacks": [
+        {
+          "name": "Poltergeist",
+          "cost": [
+            "Psychic"
+          ],
+          "damage": "40x",
+          "effect": "Look at your opponent's hand, and this attack does 40 damage for each Trainer card you find there."
+        }
+      ],
+      "abilities": [],
+      "description": "The tea that composes Polteageist's body has a distinct and enjoyable flavor. Drinking too much, however, can be fatal.",
+      "id": "C2-049"
+    },
+    {
+      "name": "Machop",
+      "illustrator": "HYOGONOSUKE",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 70,
+      "types": [
+        "Fighting"
+      ],
+      "stage": "Basic",
+      "retreat": 2,
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Training",
+          "cost": [
+            "Fighting"
+          ],
+          "effect": "Take a {F} Energy from your Energy Zone and attach it to this Pokémon."
+        }
+      ],
+      "abilities": [],
+      "description": "Its whole body is composed of muscles. Even though it's the size of a human child, it can hurl 100 grown-ups.",
+      "id": "C2-050"
+    },
+    {
+      "name": "Machoke",
+      "illustrator": "Shin Nagasawa",
+      "rarity": "Two Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 100,
+      "types": [
+        "Fighting"
+      ],
+      "stage": "Stage1",
+      "retreat": 2,
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Machop",
+      "attacks": [
+        {
+          "name": "Beatdown",
+          "cost": [
+            "Fighting",
+            "Fighting",
+            "Fighting"
+          ],
+          "damage": 70
+        }
+      ],
+      "abilities": [],
+      "description": "Its muscular body is so powerful, it must wear a power-save belt to be able to regulate its motions.",
+      "id": "C2-051"
+    },
+    {
+      "name": "Machamp",
+      "illustrator": "Nisota Niso",
+      "rarity": "Three Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 150,
+      "types": [
+        "Fighting"
+      ],
+      "stage": "Stage2",
+      "retreat": 3,
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Machoke",
+      "attacks": [
+        {
+          "name": "Goal-Saving Chop",
+          "cost": [
+            "Fighting",
+            "Fighting",
+            "Fighting",
+            "Colorless"
+          ],
+          "damage": 100,
+          "effect": "During your opponent's next turn, they can't get any points."
+        }
+      ],
+      "abilities": [],
+      "description": "It quickly swings its four arms to rock its opponents with ceaseless punches and chops from all angles.",
+      "id": "C2-052"
+    },
+    {
+      "name": "Barboach",
+      "illustrator": "Scav",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 70,
+      "types": [
+        "Fighting"
+      ],
+      "stage": "Basic",
+      "retreat": 2,
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Slight Intrusion",
+          "cost": [
+            "Fighting"
+          ],
+          "damage": 30,
+          "effect": "This Pokémon also does 10 damage to itself."
+        }
+      ],
+      "abilities": [],
+      "description": "Its two whiskers provide a sensitive radar. Even in muddy waters, it can detect its prey's location.",
+      "id": "C2-053"
+    },
+    {
+      "name": "Whiscash",
+      "illustrator": "kawayoo",
+      "rarity": "Two Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 120,
+      "types": [
+        "Fighting"
+      ],
+      "stage": "Stage1",
+      "retreat": 3,
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Barboach",
+      "attacks": [
+        {
+          "name": "Fight Back",
+          "cost": [
+            "Fighting",
+            "Fighting"
+          ],
+          "damage": "40+",
+          "effect": "If this Pokémon has damage on it, this attack does 60 more damage."
+        }
+      ],
+      "abilities": [],
+      "description": "It is extremely protective of its territory. If any foe approaches, it attacks using vicious tremors.",
+      "id": "C2-054"
+    },
+    {
+      "name": "Baltoy",
+      "illustrator": "Kyoko Umemoto",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 60,
+      "types": [
+        "Fighting"
+      ],
+      "stage": "Basic",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Sand Spray",
+          "cost": [
+            "Colorless"
+          ],
+          "damage": 20
+        }
+      ],
+      "abilities": [],
+      "description": "It moves while spinning around on its single foot. Some Baltoy have been seen spinning on their heads.",
+      "id": "C2-055"
+    },
+    {
+      "name": "Claydol",
+      "illustrator": "Shibuzoh.",
+      "rarity": "Two Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 100,
+      "types": [
+        "Fighting"
+      ],
+      "stage": "Stage1",
+      "retreat": 2,
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Baltoy",
+      "attacks": [
+        {
+          "name": "Spinning Attack",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 40
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Seal in Clay",
+          "effect": "As long as this Pokémon is in play, each player can't attach any Pokémon Tools from their hand.",
+          "type": "Ability"
+        }
+      ],
+      "description": "This mysterious Pokémon started life as an ancient clay figurine made over 20,000 years ago.",
+      "id": "C2-056"
+    },
+    {
+      "name": "Relicanth",
+      "illustrator": "Taiga Kasai",
+      "rarity": "Two Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 90,
+      "types": [
+        "Fighting"
+      ],
+      "stage": "Basic",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Dive",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 50,
+          "effect": "Flip a coin. If heads, during your opponent's next turn, prevent all damage from—and effects of—attacks done to this Pokémon."
+        }
+      ],
+      "abilities": [],
+      "description": "Rock-hard scales and oil-filled swim bladders allow this Pokémon to survive the intense water pressure of the deep sea.",
+      "id": "C2-057"
+    },
+    {
+      "name": "Sandygast",
+      "illustrator": "Masakazu Fukuda",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 80,
+      "types": [
+        "Fighting"
+      ],
+      "stage": "Basic",
+      "retreat": 2,
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Hook",
+          "cost": [
+            "Fighting",
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 50
+        }
+      ],
+      "abilities": [],
+      "description": "If it loses its shovel, it will stick something else— like a branch—in its head to make do until it finds another shovel.",
+      "id": "C2-058"
+    },
+    {
+      "name": "Palossand",
+      "illustrator": "Kouki Saitou",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 140,
+      "types": [
+        "Fighting"
+      ],
+      "stage": "Stage1",
+      "retreat": 4,
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Sandygast",
+      "attacks": [
+        {
+          "name": "Spooky Sand",
+          "cost": [
+            "Fighting",
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 100
+        }
+      ],
+      "abilities": [],
+      "description": "The terrifying Palossand drags smaller Pokémon into its sandy body. Once its victims are trapped, it drains them of their vitality whenever it pleases.",
+      "id": "C2-059"
+    },
+    {
+      "name": "Carvanha",
+      "illustrator": "Kyoko Umemoto",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 60,
+      "types": [
+        "Darkness"
+      ],
+      "stage": "Basic",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Darkness Fang",
+          "cost": [
+            "Darkness",
+            "Darkness"
+          ],
+          "damage": 40
+        }
+      ],
+      "abilities": [],
+      "description": "It won't attack while it's alone—not even if it spots prey. Instead, it waits for other Carvanha to join it, and then the Pokémon attack as a group.",
+      "id": "C2-060"
+    },
+    {
+      "name": "Sharpedo",
+      "illustrator": "Tonji Matsuno",
+      "rarity": "Two Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 100,
+      "types": [
+        "Darkness"
+      ],
+      "stage": "Stage1",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Carvanha",
+      "attacks": [
+        {
+          "name": "Crunch",
+          "cost": [
+            "Darkness",
+            "Darkness",
+            "Darkness"
+          ],
+          "damage": 70,
+          "effect": "Discard a random Energy from your opponent's Active Pokémon."
+        }
+      ],
+      "abilities": [],
+      "description": "As soon as it catches the scent of prey, Sharpedo will jet seawater from its backside, hurtling toward the target to attack at 75 mph.",
+      "id": "C2-061"
+    },
+    {
+      "name": "Purrloin",
+      "illustrator": "0313",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 50,
+      "types": [
+        "Darkness"
+      ],
+      "stage": "Basic",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Cat Kick",
+          "cost": [
+            "Darkness"
+          ],
+          "damage": 30
+        }
+      ],
+      "abilities": [],
+      "description": "It steals things from people just to amuse itself with their frustration. A rivalry exists between this Pokémon and Nickit.",
+      "id": "C2-062"
+    },
+    {
+      "name": "Liepard",
+      "illustrator": "Yoshioka",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 90,
+      "types": [
+        "Darkness"
+      ],
+      "stage": "Stage1",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Purrloin",
+      "attacks": [
+        {
+          "name": "Spike Draw",
+          "cost": [
+            "Darkness"
+          ],
+          "damage": 30,
+          "effect": "Draw a card."
+        }
+      ],
+      "abilities": [],
+      "description": "Don't be fooled by its gorgeous fur and elegant figure. This is a moody and vicious Pokémon.",
+      "id": "C2-063"
+    },
+    {
+      "name": "Pawniard",
+      "illustrator": "HYOGONOSUKE",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 60,
+      "types": [
+        "Darkness"
+      ],
+      "stage": "Basic",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Cut",
+          "cost": [
+            "Darkness"
+          ],
+          "damage": 20
+        }
+      ],
+      "abilities": [],
+      "description": "Pawniard will fearlessly challenge even powerful foes. In a pinch, it will cling to opponents and pierce them with the blades all over its body.",
+      "id": "C2-064"
+    },
+    {
+      "name": "Bisharp",
+      "illustrator": "kawayoo",
+      "rarity": "Two Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 90,
+      "types": [
+        "Darkness"
+      ],
+      "stage": "Stage1",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Pawniard",
+      "attacks": [
+        {
+          "name": "Slashing Strike",
+          "cost": [
+            "Darkness",
+            "Colorless"
+          ],
+          "damage": 90,
+          "effect": "During your next turn, this Pokémon can't use Slashing Strike."
+        }
+      ],
+      "abilities": [],
+      "description": "This Pokémon commands a group of several Pawniard. Groups that are defeated in territorial disputes are absorbed by the winning side.",
+      "id": "C2-065"
+    },
+    {
+      "name": "Kingambit",
+      "illustrator": "Ryota Murayama",
+      "rarity": "Three Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 150,
+      "types": [
+        "Darkness"
+      ],
+      "stage": "Stage2",
+      "retreat": 3,
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Bisharp",
+      "attacks": [
+        {
+          "name": "Slashing Strike",
+          "cost": [
+            "Darkness",
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 130,
+          "effect": "During your next turn, this Pokémon can't use Slashing Strike."
+        }
+      ],
+      "abilities": [],
+      "description": "Only a Bisharp that stands above all others in its vast army can evolve into Kingambit.",
+      "id": "C2-066"
+    },
+    {
+      "name": "Skrelp",
+      "illustrator": "Tomokazu Komiya",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 60,
+      "types": [
+        "Darkness"
+      ],
+      "stage": "Basic",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Spit Poison",
+          "cost": [
+            "Darkness"
+          ],
+          "effect": "Your opponent's Active Pokémon is now Poisoned."
+        }
+      ],
+      "abilities": [],
+      "description": "Skrelp evades its enemies by hiding amid drifting seaweed. It eats rotten seaweed to create its poison.",
+      "id": "C2-067"
+    },
+    {
+      "name": "Dragalge",
+      "illustrator": "NC Empire",
+      "rarity": "Two Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 90,
+      "types": [
+        "Darkness"
+      ],
+      "stage": "Stage1",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Skrelp",
+      "attacks": [
+        {
+          "name": "Smokescreen",
+          "cost": [
+            "Darkness"
+          ],
+          "damage": 40,
+          "effect": "During your opponent's next turn, if the Defending Pokémon tries to use an attack, your opponent flips a coin. If tails, that attack doesn't happen."
+        }
+      ],
+      "abilities": [],
+      "description": "Using a liquid poison, Dragalge indiscriminately attacks anything that wanders into its territory. This poison can corrode the undersides of boats.",
+      "id": "C2-068"
+    },
+    {
+      "name": "Galarian Meowth",
+      "illustrator": "kirisAki",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 70,
+      "types": [
+        "Metal"
+      ],
+      "stage": "Basic",
+      "retreat": 2,
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Metal Claw",
+          "cost": [
+            "Metal"
+          ],
+          "damage": 20
+        }
+      ],
+      "abilities": [],
+      "description": "Living with a savage, seafaring people has toughened this Pokémon's body so much that parts of it have turned to iron.",
+      "id": "C2-069"
+    },
+    {
+      "name": "Galarian Perrserker ex",
+      "illustrator": "Nisota Niso",
+      "rarity": "Four Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 150,
+      "types": [
+        "Metal"
+      ],
+      "stage": "Stage1",
+      "retreat": 2,
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Galarian Meowth",
+      "suffix": "EX",
+      "attacks": [
+        {
+          "name": "Scritch-Scratch Nails",
+          "cost": [
+            "Metal",
+            "Colorless"
+          ],
+          "damage": 70,
+          "effect": "Flip 2 coins. For each heads, discard a random Energy from your opponent's Active Pokémon."
+        }
+      ],
+      "abilities": [],
+      "id": "C2-070"
+    },
+    {
+      "name": "Mawile",
+      "illustrator": "sowsow",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 70,
+      "types": [
+        "Metal"
+      ],
+      "stage": "Basic",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Surprise Attack",
+          "cost": [
+            "Metal"
+          ],
+          "damage": 60,
+          "effect": "Flip a coin. If tails, this attack does nothing."
+        }
+      ],
+      "abilities": [],
+      "description": "It uses its docile-looking face to lull foes into complacency, then bites with its huge, relentless jaws.",
+      "id": "C2-071"
+    },
+    {
+      "name": "Jirachi",
+      "illustrator": "mashu",
+      "rarity": "Three Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 60,
+      "types": [
+        "Metal"
+      ],
+      "stage": "Basic",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Doom Desire",
+          "cost": [
+            "Metal",
+            "Colorless"
+          ],
+          "effect": "Discard all Energy from this Pokémon. At the end of your opponent's next turn, Knock Out the Defending Pokémon."
+        }
+      ],
+      "abilities": [],
+      "description": "Once every 1,000 years, the singing of a pure voice will rouse this Pokémon from its near-perpetual slumber. It wakes for only seven days.",
+      "id": "C2-072"
+    },
+    {
+      "name": "Dreepy",
+      "illustrator": "Akira Komayama",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 60,
+      "types": [
+        "Dragon"
+      ],
+      "stage": "Basic",
+      "retreat": 1,
+      "weaknesses": [],
+      "attacks": [
+        {
+          "name": "Bite",
+          "cost": [
+            "Colorless"
+          ],
+          "damage": 20
+        }
+      ],
+      "abilities": [],
+      "description": "In the evening, groups of Dreepy will fly at high speeds over the ocean and poke at Pokémon in the water for fun.",
+      "id": "C2-073"
+    },
+    {
+      "name": "Drakloak",
+      "illustrator": "kurumitsu",
+      "rarity": "Two Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 90,
+      "types": [
+        "Dragon"
+      ],
+      "stage": "Stage1",
+      "retreat": 1,
+      "weaknesses": [],
+      "evolveFrom": "Dreepy",
+      "attacks": [
+        {
+          "name": "Dragon Headbutt",
+          "cost": [
+            "Fire",
+            "Psychic"
+          ],
+          "damage": 60
+        }
+      ],
+      "abilities": [],
+      "description": "This Pokémon flies around at over 120 miles per hour. If a Drakloak is defeated in a battle, its Dreepy will wander off without a second thought.",
+      "id": "C2-074"
+    },
+    {
+      "name": "Dragapult",
+      "illustrator": "Teeziro",
+      "rarity": "Three Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 150,
+      "types": [
+        "Dragon"
+      ],
+      "stage": "Stage2",
+      "retreat": 1,
+      "weaknesses": [],
+      "evolveFrom": "Drakloak",
+      "attacks": [
+        {
+          "name": "Dragon Darts",
+          "cost": [
+            "Fire",
+            "Psychic",
+            "Colorless"
+          ],
+          "effect": "This attack does 60 damage to 2 of your opponent's Pokémon."
+        }
+      ],
+      "abilities": [],
+      "description": "Dragapult can make its whole body transparent by clearing its mind and focusing. Even the Dreepy in Dragapult's horns become invisible.",
+      "id": "C2-075"
+    },
+    {
+      "name": "Pidgey",
+      "illustrator": "Sumiyoshi Kizuki",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 50,
+      "types": [
+        "Colorless"
+      ],
+      "stage": "Basic",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Quick Attack",
+          "cost": [
+            "Colorless"
+          ],
+          "damage": "10+",
+          "effect": "Flip a coin. If heads, this attack does 20 more damage."
+        }
+      ],
+      "abilities": [],
+      "description": "A common sight in forests and woods. It flaps its wings at ground level to kick up blinding sand.",
+      "id": "C2-076"
+    },
+    {
+      "name": "Pidgeotto",
+      "illustrator": "Kariya",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 80,
+      "types": [
+        "Colorless"
+      ],
+      "stage": "Stage1",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Pidgey",
+      "attacks": [
+        {
+          "name": "Peck Bugs",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": "30+",
+          "effect": "If your opponent's Active Pokémon is a {G} Pokémon, this attack does 40 more damage."
+        }
+      ],
+      "abilities": [],
+      "description": "The claws on its feet are well developed. It can carry prey such as an Exeggcute to its nest over 60 miles away.",
+      "id": "C2-077"
+    },
+    {
+      "name": "Pidgeot",
+      "illustrator": "Tomokazu Komiya",
+      "rarity": "Two Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 130,
+      "types": [
+        "Colorless"
+      ],
+      "stage": "Stage2",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Pidgeotto",
+      "attacks": [
+        {
+          "name": "Wing Attack",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 70
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Mach Draw",
+          "effect": "Once during your turn, you may use this Ability. Draw a card.",
+          "type": "Ability"
+        }
+      ],
+      "description": "When hunting, it skims the surface of water at high speed to pick off unwary prey such as Magikarp.",
+      "id": "C2-078"
+    },
+    {
+      "name": "Lugia ex",
+      "illustrator": "toriyufu",
+      "rarity": "Four Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 150,
+      "types": [
+        "Colorless"
+      ],
+      "stage": "Basic",
+      "retreat": 2,
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "suffix": "EX",
+      "attacks": [
+        {
+          "name": "Cutting Wind",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 50
+        },
+        {
+          "name": "Sea Guardian's Storm",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 200,
+          "effect": "Discard all Energy from this Pokémon."
+        }
+      ],
+      "abilities": [],
+      "id": "C2-079"
+    },
+    {
+      "name": "Oranguru",
+      "illustrator": "Toshinao Aoki",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 100,
+      "types": [
+        "Colorless"
+      ],
+      "stage": "Basic",
+      "retreat": 2,
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Whap Down",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 50
+        }
+      ],
+      "abilities": [],
+      "description": "People used to mistake Oranguru for a human when they saw it issue command after command to the other Pokémon of the forest.",
+      "id": "C2-080"
+    },
+    {
+      "name": "Shroodle",
+      "illustrator": "Anesaki Dynamic",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 60,
+      "types": [
+        "Colorless"
+      ],
+      "stage": "Basic",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Spray Fluid",
+          "cost": [
+            "Colorless"
+          ],
+          "damage": 20
+        }
+      ],
+      "abilities": [],
+      "description": "Though usually a mellow Pokémon, it will sink its sharp, poison-soaked front teeth into any that anger it, causing paralysis in the object of its ire.",
+      "id": "C2-081"
+    },
+    {
+      "name": "Grafaiai",
+      "illustrator": "Natsumi Miyanose",
+      "rarity": "Two Diamond",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 90,
+      "types": [
+        "Colorless"
+      ],
+      "stage": "Stage1",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Shroodle",
+      "attacks": [
+        {
+          "name": "Venomous Hit",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 50,
+          "effect": "Your opponent's Active Pokémon is now Poisoned."
+        }
+      ],
+      "abilities": [],
+      "description": "The color of the poisonous saliva depends on what the Pokémon eats. Grafaiai covers its fingers in its saliva and draws patterns on trees in forests.",
+      "id": "C2-082"
+    },
+    {
+      "name": "Silver Feather",
+      "illustrator": "Toyste Beach",
+      "rarity": "Two Diamond",
+      "category": "Trainer",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "trainerType": "Item",
+      "effect": "Attach 2 {W} Energy from your discard pile to your Active Lugia ex.",
+      "id": "C2-083"
+    },
+    {
+      "name": "Giant Bomb",
+      "illustrator": "Studio Bora Inc.",
+      "rarity": "Two Diamond",
+      "category": "Trainer",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "trainerType": "Tool",
+      "effect": "If this card is attached to a Pokémon, discard it at the end of your opponent's turn. If the Pokémon this card is attached to is in the Active Spot and takes 120 or more damage from an attack from your opponent's Pokémon, do 80 damage to the Attacking Pokémon.",
+      "id": "C2-084"
+    },
+    {
+      "name": "Canari",
+      "illustrator": "Cona Nitanda",
+      "rarity": "Two Diamond",
+      "category": "Trainer",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "trainerType": "Supporter",
+      "effect": "Put 2 random Basic {L} Pokémon from your deck into your hand.",
+      "id": "C2-085"
+    },
+    {
+      "name": "Grimsley",
+      "illustrator": "hncl",
+      "rarity": "Two Diamond",
+      "category": "Trainer",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "trainerType": "Supporter",
+      "effect": "Flip a coin. If heads, during this turn, attacks used by your Liepard or Bisharp do +100 damage to your opponent's Active Pokémon.",
+      "id": "C2-086"
+    },
+    {
+      "name": "Young Expeditioner",
+      "illustrator": "Yuu Nishida",
+      "rarity": "Two Diamond",
+      "category": "Trainer",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "trainerType": "Supporter",
+      "effect": "During your opponent's next turn, all of your Basic Pokémon take -20 damage from attacks from your opponent's Pokémon.",
+      "id": "C2-087"
+    },
+    {
+      "name": "Sunken Temple",
+      "illustrator": "AYUMI ODASHIMA",
+      "rarity": "Two Diamond",
+      "category": "Trainer",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "trainerType": "Stadium",
+      "effect": "Prevent all damage done to Benched Pokémon (both yours and your opponent's) by the opponent's attacks and Abilities.",
+      "id": "C2-088"
+    },
+    {
+      "name": "Bellossom",
+      "illustrator": "Akino Fukuji",
+      "rarity": "One Star",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 130,
+      "types": [
+        "Grass"
+      ],
+      "stage": "Stage2",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Gloom",
+      "attacks": [
+        {
+          "name": "Petal Blizzard",
+          "cost": [
+            "Grass",
+            "Grass"
+          ],
+          "effect": "This attack does 40 damage to each of your opponent's Pokémon."
+        }
+      ],
+      "abilities": [],
+      "description": "Due to the effects of the Sun Stone, it is now active during the daytime. It likes to dance in pools of sunlight.",
+      "id": "C2-089"
+    },
+    {
+      "name": "Fennekin",
+      "illustrator": "Tika Matsuno",
+      "rarity": "One Star",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 60,
+      "types": [
+        "Fire"
+      ],
+      "stage": "Basic",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Scratch",
+          "cost": [
+            "Fire"
+          ],
+          "damage": 20
+        }
+      ],
+      "abilities": [],
+      "description": "This Pokémon gets worked up easily. Its body can also overheat, so it uses its ears to dissipate the heat and calm down.",
+      "id": "C2-090"
+    },
+    {
+      "name": "Braixen",
+      "illustrator": "Tika Matsuno",
+      "rarity": "One Star",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 90,
+      "types": [
+        "Fire"
+      ],
+      "stage": "Stage1",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Fennekin",
+      "attacks": [
+        {
+          "name": "Alluring Fireball",
+          "cost": [
+            "Fire",
+            "Fire"
+          ],
+          "effect": "Switch in 1 of your opponent's Benched Pokémon to the Active Spot. If you do, this attack does 40 damage to the new Active Pokémon."
+        }
+      ],
+      "abilities": [],
+      "description": "It ignites the twig from its tail and waves the twig around to signal its allies. To indicate danger, it draws circles in the air with the twig's flame.",
+      "id": "C2-091"
+    },
+    {
+      "name": "Wishiwashi",
+      "illustrator": "Gemi",
+      "rarity": "One Star",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 30,
+      "types": [
+        "Water"
+      ],
+      "stage": "Basic",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Dive",
+          "cost": [
+            "Water"
+          ],
+          "damage": 40,
+          "effect": "Flip a coin. If heads, during your opponent's next turn, prevent all damage from—and effects of—attacks done to this Pokémon."
+        }
+      ],
+      "abilities": [],
+      "description": "Individually, they're incredibly weak. It's by gathering up into schools that they're able to confront opponents.",
+      "id": "C2-092"
+    },
+    {
+      "name": "Togekiss",
+      "illustrator": "Taiga Kayama",
+      "rarity": "One Star",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 140,
+      "types": [
+        "Psychic"
+      ],
+      "stage": "Stage2",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Metal",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Togetic",
+      "attacks": [
+        {
+          "name": "Speed Wing",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 60
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Cheering Tailwind",
+          "effect": "As long as this Pokémon is in play, attacks used by your Basic Pokémon do +30 damage to your opponent's Active Pokémon.",
+          "type": "Ability"
+        }
+      ],
+      "description": "These Pokémon are never seen anywhere near conflict or turmoil. In recent times, they've hardly been seen at all.",
+      "id": "C2-093"
+    },
+    {
+      "name": "Polteageist",
+      "illustrator": "CHORISO",
+      "rarity": "One Star",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 80,
+      "types": [
+        "Psychic"
+      ],
+      "stage": "Stage1",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Darkness",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Sinistea",
+      "attacks": [
+        {
+          "name": "Poltergeist",
+          "cost": [
+            "Psychic"
+          ],
+          "damage": "40x",
+          "effect": "Look at your opponent's hand, and this attack does 40 damage for each Trainer card you find there."
+        }
+      ],
+      "abilities": [],
+      "description": "The tea that composes Polteageist's body has a distinct and enjoyable flavor. Drinking too much, however, can be fatal.",
+      "id": "C2-094"
+    },
+    {
+      "name": "Machamp",
+      "illustrator": "Yoichi Takahashi",
+      "rarity": "One Star",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 150,
+      "types": [
+        "Fighting"
+      ],
+      "stage": "Stage2",
+      "retreat": 3,
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Machoke",
+      "attacks": [
+        {
+          "name": "Goal-Saving Chop",
+          "cost": [
+            "Fighting",
+            "Fighting",
+            "Fighting",
+            "Colorless"
+          ],
+          "damage": 100,
+          "effect": "During your opponent's next turn, they can't get any points."
+        }
+      ],
+      "abilities": [],
+      "description": "It quickly swings its four arms to rock its opponents with ceaseless punches and chops from all angles.",
+      "id": "C2-095"
+    },
+    {
+      "name": "Liepard",
+      "illustrator": "Yoriyuki Ikegami",
+      "rarity": "One Star",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 90,
+      "types": [
+        "Darkness"
+      ],
+      "stage": "Stage1",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Purrloin",
+      "attacks": [
+        {
+          "name": "Spike Draw",
+          "cost": [
+            "Darkness"
+          ],
+          "damage": 30,
+          "effect": "Draw a card."
+        }
+      ],
+      "abilities": [],
+      "description": "Don't be fooled by its gorgeous fur and elegant figure. This is a moody and vicious Pokémon.",
+      "id": "C2-096"
+    },
+    {
+      "name": "Dragapult",
+      "illustrator": "Apios",
+      "rarity": "One Star",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 150,
+      "types": [
+        "Dragon"
+      ],
+      "stage": "Stage2",
+      "retreat": 1,
+      "weaknesses": [],
+      "evolveFrom": "Drakloak",
+      "attacks": [
+        {
+          "name": "Dragon Darts",
+          "cost": [
+            "Fire",
+            "Psychic",
+            "Colorless"
+          ],
+          "effect": "This attack does 60 damage to 2 of your opponent's Pokémon."
+        }
+      ],
+      "abilities": [],
+      "description": "Dragapult can make its whole body transparent by clearing its mind and focusing. Even the Dreepy in Dragapult's horns become invisible.",
+      "id": "C2-097"
+    },
+    {
+      "name": "Shroodle",
+      "illustrator": "Hataya",
+      "rarity": "One Star",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 60,
+      "types": [
+        "Colorless"
+      ],
+      "stage": "Basic",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Spray Fluid",
+          "cost": [
+            "Colorless"
+          ],
+          "damage": 20
+        }
+      ],
+      "abilities": [],
+      "description": "Though usually a mellow Pokémon, it will sink its sharp, poison-soaked front teeth into any that anger it, causing paralysis in the object of its ire.",
+      "id": "C2-098"
+    },
+    {
+      "name": "Silver Feather",
+      "illustrator": "matazo",
+      "rarity": "One Star",
+      "category": "Trainer",
+      "boosters": [],
+      "trainerType": "Item",
+      "effect": "Attach 2 {W} Energy from your discard pile to your Active Lugia ex.",
+      "id": "C2-099"
+    },
+    {
+      "name": "Mega Delphox ex",
+      "illustrator": "Keisuke Azuma",
+      "rarity": "Two Star",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 210,
+      "types": [
+        "Fire",
+        "Psychic"
+      ],
+      "stage": "Stage2",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Braixen",
+      "suffix": "EX",
+      "attacks": [
+        {
+          "name": "Mystic Flare",
+          "cost": [
+            "Fire",
+            "Fire",
+            "Colorless"
+          ],
+          "damage": 110,
+          "effect": "Your opponent's Active Pokémon is now Burned and Confused."
+        }
+      ],
+      "abilities": [],
+      "id": "C2-100"
+    },
+    {
+      "name": "Mega Starmie ex",
+      "illustrator": "5ban Graphics",
+      "rarity": "Two Star",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 190,
+      "types": [
+        "Water"
+      ],
+      "stage": "Stage1",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Staryu",
+      "suffix": "EX",
+      "attacks": [
+        {
+          "name": "Galaxy Knuckle",
+          "cost": [
+            "Water",
+            "Water",
+            "Water"
+          ],
+          "damage": 150,
+          "effect": "This Pokémon also does 20 damage to itself."
+        }
+      ],
+      "abilities": [],
+      "id": "C2-101"
+    },
+    {
+      "name": "Piplup ex",
+      "illustrator": "PLANETA CG Works",
+      "rarity": "Two Star",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 120,
+      "types": [
+        "Water"
+      ],
+      "stage": "Basic",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "suffix": "EX",
+      "attacks": [
+        {
+          "name": "Bratty Bubble",
+          "cost": [
+            "Water"
+          ],
+          "damage": 40,
+          "effect": "Take a {W} Energy from your Energy Zone and attach it to 1 of your Benched Pokémon."
+        }
+      ],
+      "abilities": [],
+      "id": "C2-102"
+    },
+    {
+      "name": "Mega Eelektross ex",
+      "illustrator": "PLANETA Mamiya",
+      "rarity": "Two Star",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 220,
+      "types": [
+        "Lightning"
+      ],
+      "stage": "Stage2",
+      "retreat": 3,
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Eelektrik",
+      "suffix": "EX",
+      "attacks": [
+        {
+          "name": "Thunderstrike Cannon",
+          "cost": [
+            "Lightning",
+            "Lightning",
+            "Lightning"
+          ],
+          "damage": "120+",
+          "effect": "If this Pokémon has at least 2 extra {L} Energy attached, this attack does 80 more damage."
+        }
+      ],
+      "abilities": [],
+      "id": "C2-103"
+    },
+    {
+      "name": "Galarian Perrserker ex",
+      "illustrator": "PLANETA CG Works",
+      "rarity": "Two Star",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 150,
+      "types": [
+        "Metal"
+      ],
+      "stage": "Stage1",
+      "retreat": 2,
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Galarian Meowth",
+      "suffix": "EX",
+      "attacks": [
+        {
+          "name": "Scritch-Scratch Nails",
+          "cost": [
+            "Metal",
+            "Colorless"
+          ],
+          "damage": 70,
+          "effect": "Flip 2 coins. For each heads, discard a random Energy from your opponent's Active Pokémon."
+        }
+      ],
+      "abilities": [],
+      "id": "C2-104"
+    },
+    {
+      "name": "Lugia ex",
+      "illustrator": "PLANETA CG Works",
+      "rarity": "Two Star",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 150,
+      "types": [
+        "Colorless"
+      ],
+      "stage": "Basic",
+      "retreat": 2,
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "suffix": "EX",
+      "attacks": [
+        {
+          "name": "Cutting Wind",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 50
+        },
+        {
+          "name": "Sea Guardian's Storm",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 200,
+          "effect": "Discard all Energy from this Pokémon."
+        }
+      ],
+      "abilities": [],
+      "id": "C2-105"
+    },
+    {
+      "name": "Canari",
+      "illustrator": "Cona Nitanda",
+      "rarity": "Two Star",
+      "category": "Trainer",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "trainerType": "Supporter",
+      "effect": "Put 2 random Basic {L} Pokémon from your deck into your hand.",
+      "id": "C2-106"
+    },
+    {
+      "name": "Grimsley",
+      "illustrator": "hncl",
+      "rarity": "Two Star",
+      "category": "Trainer",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "trainerType": "Supporter",
+      "effect": "Flip a coin. If heads, during this turn, attacks used by your Liepard or Bisharp do +100 damage to your opponent's Active Pokémon.",
+      "id": "C2-107"
+    },
+    {
+      "name": "Young Expeditioner",
+      "illustrator": "Yuu Nishida",
+      "rarity": "Two Star",
+      "category": "Trainer",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "trainerType": "Supporter",
+      "effect": "During your opponent's next turn, all of your Basic Pokémon take -20 damage from attacks from your opponent's Pokémon.",
+      "id": "C2-108"
+    },
+    {
+      "name": "Mega Delphox ex",
+      "illustrator": "Tika Matsuno",
+      "rarity": "Two Star",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 210,
+      "types": [
+        "Fire",
+        "Psychic"
+      ],
+      "stage": "Stage2",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Braixen",
+      "suffix": "EX",
+      "attacks": [
+        {
+          "name": "Mystic Flare",
+          "cost": [
+            "Fire",
+            "Fire",
+            "Colorless"
+          ],
+          "damage": 110,
+          "effect": "Your opponent's Active Pokémon is now Burned and Confused."
+        }
+      ],
+      "abilities": [],
+      "id": "C2-109"
+    },
+    {
+      "name": "Mega Starmie ex",
+      "illustrator": "Tomokazu Komiya",
+      "rarity": "Two Star",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 190,
+      "types": [
+        "Water"
+      ],
+      "stage": "Stage1",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Staryu",
+      "suffix": "EX",
+      "attacks": [
+        {
+          "name": "Galaxy Knuckle",
+          "cost": [
+            "Water",
+            "Water",
+            "Water"
+          ],
+          "damage": 150,
+          "effect": "This Pokémon also does 20 damage to itself."
+        }
+      ],
+      "abilities": [],
+      "id": "C2-110"
+    },
+    {
+      "name": "Piplup ex",
+      "illustrator": "Takeshi Nakamura",
+      "rarity": "Two Star",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 120,
+      "types": [
+        "Water"
+      ],
+      "stage": "Basic",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "suffix": "EX",
+      "attacks": [
+        {
+          "name": "Bratty Bubble",
+          "cost": [
+            "Water"
+          ],
+          "damage": 40,
+          "effect": "Take a {W} Energy from your Energy Zone and attach it to 1 of your Benched Pokémon."
+        }
+      ],
+      "abilities": [],
+      "id": "C2-111"
+    },
+    {
+      "name": "Mega Eelektross ex",
+      "illustrator": "Kazuki Minami",
+      "rarity": "Two Star",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 220,
+      "types": [
+        "Lightning"
+      ],
+      "stage": "Stage2",
+      "retreat": 3,
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Eelektrik",
+      "suffix": "EX",
+      "attacks": [
+        {
+          "name": "Thunderstrike Cannon",
+          "cost": [
+            "Lightning",
+            "Lightning",
+            "Lightning"
+          ],
+          "damage": "120+",
+          "effect": "If this Pokémon has at least 2 extra {L} Energy attached, this attack does 80 more damage."
+        }
+      ],
+      "abilities": [],
+      "id": "C2-112"
+    },
+    {
+      "name": "Galarian Perrserker ex",
+      "illustrator": "MINAMINAMI Take",
+      "rarity": "Two Star",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 150,
+      "types": [
+        "Metal"
+      ],
+      "stage": "Stage1",
+      "retreat": 2,
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Galarian Meowth",
+      "suffix": "EX",
+      "attacks": [
+        {
+          "name": "Scritch-Scratch Nails",
+          "cost": [
+            "Metal",
+            "Colorless"
+          ],
+          "damage": 70,
+          "effect": "Flip 2 coins. For each heads, discard a random Energy from your opponent's Active Pokémon."
+        }
+      ],
+      "abilities": [],
+      "id": "C2-113"
+    },
+    {
+      "name": "Lugia ex",
+      "illustrator": "danciao",
+      "rarity": "Two Star",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 150,
+      "types": [
+        "Colorless"
+      ],
+      "stage": "Basic",
+      "retreat": 2,
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "suffix": "EX",
+      "attacks": [
+        {
+          "name": "Cutting Wind",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 50
+        },
+        {
+          "name": "Sea Guardian's Storm",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 200,
+          "effect": "Discard all Energy from this Pokémon."
+        }
+      ],
+      "abilities": [],
+      "id": "C2-114"
+    },
+    {
+      "name": "Alolan Raichu",
+      "illustrator": "Natsumi Yoshida",
+      "rarity": "Three Star",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 110,
+      "types": [
+        "Lightning"
+      ],
+      "stage": "Stage1",
+      "retreat": 2,
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Pikachu",
+      "attacks": [
+        {
+          "name": "Zip-Zap Surfing",
+          "cost": [
+            "Lightning",
+            "Lightning",
+            "Lightning"
+          ],
+          "damage": 80,
+          "effect": "During this turn, if this Pokémon moved from your Bench to the Active Spot, your opponent's Active Pokémon is now Paralyzed."
+        }
+      ],
+      "abilities": [],
+      "description": "It's believed that the weather, climate, and food of the Alola region all play a part in causing Pikachu to evolve into this form of Raichu.",
+      "id": "C2-115"
+    },
+    {
+      "name": "Lugia ex",
+      "illustrator": "REND",
+      "rarity": "Three Star",
+      "category": "Pokemon",
+      "boosters": [],
+      "hp": 150,
+      "types": [
+        "Colorless"
+      ],
+      "stage": "Basic",
+      "retreat": 2,
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "suffix": "EX",
+      "attacks": [
+        {
+          "name": "Cutting Wind",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 50
+        },
+        {
+          "name": "Sea Guardian's Storm",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 200,
+          "effect": "Discard all Energy from this Pokémon."
+        }
+      ],
+      "abilities": [],
+      "id": "C2-116"
+    },
+    {
+      "name": "Venonat",
+      "illustrator": "Souichirou Gunjima",
+      "rarity": "One Shiny",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 60,
+      "types": [
+        "Grass"
+      ],
+      "stage": "Basic",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Beam",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 30
+        }
+      ],
+      "abilities": [],
+      "description": "Poison oozes from all over its body. It catches small bug Pokémon at night that are attracted by light.",
+      "id": "C2-117"
+    },
+    {
+      "name": "Venomoth",
+      "illustrator": "Souichirou Gunjima",
+      "rarity": "One Shiny",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 80,
+      "types": [
+        "Grass"
+      ],
+      "stage": "Stage1",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Venonat",
+      "attacks": [
+        {
+          "name": "Flap",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 50
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Stinging Scales",
+          "effect": "Once during your turn, you may use this Ability. Do 10 damage to each of your opponent's Pokémon that has damage on it.",
+          "type": "Ability"
+        }
+      ],
+      "description": "The wings are covered with dustlike scales. Every time it flaps its wings, it looses highly toxic dust.",
+      "id": "C2-118"
+    },
+    {
+      "name": "Wimpod",
+      "illustrator": "Souichirou Gunjima",
+      "rarity": "One Shiny",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 70,
+      "types": [
+        "Grass"
+      ],
+      "stage": "Basic",
+      "retreat": 2,
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Ram",
+          "cost": [
+            "Grass",
+            "Colorless"
+          ],
+          "damage": 40
+        }
+      ],
+      "abilities": [],
+      "description": "It's nature's cleaner—it eats anything and everything, including garbage and rotten things. The ground near its nest is always clean.",
+      "id": "C2-119"
+    },
+    {
+      "name": "Golisopod",
+      "illustrator": "Souichirou Gunjima",
+      "rarity": "One Shiny",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 120,
+      "types": [
+        "Grass"
+      ],
+      "stage": "Stage1",
+      "retreat": 2,
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Wimpod",
+      "attacks": [
+        {
+          "name": "Armor Press",
+          "cost": [
+            "Grass",
+            "Grass",
+            "Colorless"
+          ],
+          "damage": 60,
+          "effect": "During your opponent's next turn, this Pokémon takes -30 damage from attacks."
+        }
+      ],
+      "abilities": [],
+      "description": "It will do anything to win, taking advantage of every opening and finishing opponents off with the small claws on its front legs.",
+      "id": "C2-120"
+    },
+    {
+      "name": "Kingdra",
+      "illustrator": "Taiga Kasai",
+      "rarity": "One Shiny",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 150,
+      "types": [
+        "Water"
+      ],
+      "stage": "Stage2",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Seadra",
+      "attacks": [
+        {
+          "name": "Aqua Burst",
+          "cost": [
+            "Water"
+          ],
+          "damage": "30x",
+          "effect": "This attack does 30 damage for each {W} Energy attached to this Pokémon."
+        }
+      ],
+      "abilities": [],
+      "description": "It sleeps deep on the ocean floor to build its energy. It is said to cause tornadoes as it wakes.",
+      "id": "C2-121"
+    },
+    {
+      "name": "Wailmer",
+      "illustrator": "MAHOU",
+      "rarity": "One Shiny",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 100,
+      "types": [
+        "Water"
+      ],
+      "stage": "Basic",
+      "retreat": 3,
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Hold Still",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "effect": "Heal 30 damage from this Pokémon."
+        }
+      ],
+      "abilities": [],
+      "description": "It shows off by spraying jets of seawater from the nostrils above its eyes. It eats a solid ton of Wishiwashi every day.",
+      "id": "C2-122"
+    },
+    {
+      "name": "Tynamo",
+      "illustrator": "Souichirou Gunjima",
+      "rarity": "One Shiny",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 40,
+      "types": [
+        "Lightning"
+      ],
+      "stage": "Basic",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Thunder Wave",
+          "cost": [
+            "Lightning"
+          ],
+          "damage": 10,
+          "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+        }
+      ],
+      "abilities": [],
+      "description": "While one alone doesn't have much power, a chain of many Tynamo can be as powerful as lightning.",
+      "id": "C2-123"
+    },
+    {
+      "name": "Eelektrik",
+      "illustrator": "Souichirou Gunjima",
+      "rarity": "One Shiny",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 80,
+      "types": [
+        "Lightning"
+      ],
+      "stage": "Stage1",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Tynamo",
+      "attacks": [
+        {
+          "name": "Static Shock",
+          "cost": [
+            "Lightning"
+          ],
+          "damage": 30
+        }
+      ],
+      "abilities": [],
+      "description": "They coil around foes and shock them with electricity-generating organs that seem simply to be circular patterns.",
+      "id": "C2-124"
+    },
+    {
+      "name": "Morpeko",
+      "illustrator": "MAHOU",
+      "rarity": "One Shiny",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 60,
+      "types": [
+        "Lightning"
+      ],
+      "stage": "Basic",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Electro Ball",
+          "cost": [
+            "Lightning"
+          ],
+          "damage": 40
+        }
+      ],
+      "abilities": [],
+      "description": "Morpeko eats seeds constantly to keep its hunger at bay. If it's hungry for too long, it grows wild and brutish.",
+      "id": "C2-125"
+    },
+    {
+      "name": "Sigilyph",
+      "illustrator": "Taiga Kasai",
+      "rarity": "One Shiny",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 80,
+      "types": [
+        "Psychic"
+      ],
+      "stage": "Basic",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Darkness",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Powerjack",
+          "cost": [
+            "Colorless"
+          ],
+          "damage": "10+",
+          "effect": "If your opponent's Active Pokémon has an Ability, this attack does 40 more damage."
+        }
+      ],
+      "abilities": [],
+      "description": "Psychic power allows these Pokémon to fly. Some say they were the guardians of an ancient city. Others say they were the guardians' emissaries.",
+      "id": "C2-126"
+    },
+    {
+      "name": "Alolan Exeggutor ex",
+      "illustrator": "PLANETA CG Works",
+      "rarity": "Two Shiny",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 180,
+      "types": [
+        "Grass"
+      ],
+      "stage": "Stage1",
+      "retreat": 4,
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Exeggcute",
+      "suffix": "EX",
+      "attacks": [
+        {
+          "name": "Long-Neck Hammering",
+          "cost": [
+            "Grass",
+            "Grass",
+            "Grass"
+          ],
+          "damage": 100,
+          "effect": "1 of your opponent's Benched Pokémon is chosen at random. This attack also does 50 damage to it."
+        }
+      ],
+      "abilities": [],
+      "id": "C2-127"
+    },
+    {
+      "name": "Wailord ex",
+      "illustrator": "PLANETA CG Works",
+      "rarity": "Two Shiny",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 250,
+      "types": [
+        "Water"
+      ],
+      "stage": "Stage1",
+      "retreat": 4,
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Wailmer",
+      "suffix": "EX",
+      "attacks": [
+        {
+          "name": "Wondrous Waves",
+          "cost": [
+            "Water",
+            "Water",
+            "Water",
+            "Water"
+          ],
+          "damage": 100,
+          "effect": "This Pokémon recovers from all Special Conditions."
+        }
+      ],
+      "abilities": [],
+      "id": "C2-128"
+    },
+    {
+      "name": "Rotom ex",
+      "illustrator": "PLANETA CG Works",
+      "rarity": "Two Shiny",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 120,
+      "types": [
+        "Lightning"
+      ],
+      "stage": "Basic",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "suffix": "EX",
+      "attacks": [
+        {
+          "name": "Junk Spark",
+          "cost": [
+            "Lightning",
+            "Lightning"
+          ],
+          "damage": "30+",
+          "effect": "This attack does 10 more damage for each Item card in your discard pile."
+        }
+      ],
+      "abilities": [],
+      "id": "C2-129"
+    },
+    {
+      "name": "Mega Eelektross ex",
+      "illustrator": "PLANETA Mamiya",
+      "rarity": "Two Shiny",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 220,
+      "types": [
+        "Lightning"
+      ],
+      "stage": "Stage2",
+      "retreat": 3,
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "evolveFrom": "Eelektrik",
+      "suffix": "EX",
+      "attacks": [
+        {
+          "name": "Thunderstrike Cannon",
+          "cost": [
+            "Lightning",
+            "Lightning",
+            "Lightning"
+          ],
+          "damage": "120+",
+          "effect": "If this Pokémon has at least 2 extra {L} Energy attached, this attack does 80 more damage."
+        }
+      ],
+      "abilities": [],
+      "id": "C2-130"
+    },
+    {
+      "name": "Piplup ex",
+      "illustrator": "PLANETA CG Works",
+      "rarity": "Crown",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 120,
+      "types": [
+        "Water"
+      ],
+      "stage": "Basic",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "suffix": "EX",
+      "attacks": [
+        {
+          "name": "Bratty Bubble",
+          "cost": [
+            "Water"
+          ],
+          "damage": 40,
+          "effect": "Take a {W} Energy from your Energy Zone and attach it to 1 of your Benched Pokémon."
+        }
+      ],
+      "abilities": [],
+      "id": "C2-131"
+    },
+    {
+      "name": "Jirachi",
+      "illustrator": "PLANETA CG Works",
+      "rarity": "Crown",
+      "category": "Pokemon",
+      "boosters": [
+        "legend-of-the-silver-ocean"
+      ],
+      "hp": 60,
+      "types": [
+        "Metal"
+      ],
+      "stage": "Basic",
+      "retreat": 1,
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Doom Desire",
+          "cost": [
+            "Metal",
+            "Colorless"
+          ],
+          "effect": "Discard all Energy from this Pokémon. At the end of your opponent's next turn, Knock Out the Defending Pokémon."
+        }
+      ],
+      "abilities": [],
+      "description": "Once every 1,000 years, the singing of a pure voice will rouse this Pokémon from its near-perpetual slumber. It wakes for only seven days.",
+      "id": "C2-132"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-064",
+  "locale": "pt-br",
+  "sourceImageSha256": "5c416203f658564b8b9e3b5d735c7be1ae3af5fcf9e23625c6833b57a1f7af44",
+  "sourceImageBytes": 65932,
+  "chosen": {
+    "name": "Pawniard",
+    "description": "Pawniard desafia bravamente até oponentes mais poderosos. Num piscar de olhos, aproxima-se de sua vítima e a perfura com as lâminas que cobrem o seu corpo.",
+    "attacks": [
+      {
+        "name": "Cortar"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Pawniard",
+        "illustrator": "HYOGONOSUKE",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Cortar",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Pawniard desafia bravamente os oponentes mais poderosos. Num piscar de olhos, aproxima-se de sua vítima e a perfura com as lâminas que cobre em seu corpo.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Cortar",
+        "flavor": "Pawniard desafia bravamente até oponentes mais poderosos. Num piscar de olhos, aproxima-se de sua vítima e a perfura com as lâminas que cobrem o seu corpo."
+      }
+    }
+  ]
+}

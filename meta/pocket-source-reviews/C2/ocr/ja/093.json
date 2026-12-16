@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-093",
+  "locale": "ja",
+  "sourceImageSha256": "8dc7dcb5277049f6e0cebf57035843718996024abd249823862b82c91e7e46d3",
+  "sourceImageBytes": 77414,
+  "chosen": {
+    "name": "トゲキッス",
+    "evolveFrom": "トゲチック",
+    "description": "争い事や もめ事が 起こる 場所には 姿を 見せない。 近ごろは ほとんど 見かけない。",
+    "attacks": [
+      {
+        "name": "スピードウイング"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "おいかぜエール",
+        "effect": "このポケモンがいるかぎり、自分のたねポケモンが使うワザの、相手のバトルポケモンへのダメージを+30する。"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "トゲキッス",
+        "illustrator": "5ban Graphics",
+        "hp": 140,
+        "evolvesFrom": "トゲチック",
+        "ability": {
+          "name": "おいかぜエール",
+          "effect": "このポケモンがいるかぎり、自分のたねポケモンが使うワザの、相手のバトルポケモンへのダメージを＋30する。"
+        },
+        "attacks": [
+          {
+            "name": "スピードウイング",
+            "damage": "60",
+            "effect": "弱点　[Psychic]＋20\nにげる　[Colorless]"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [
+          "illustrator",
+          "trainerEffect",
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-052",
+  "locale": "fr",
+  "sourceImageSha256": "c6ac30deec73ed78dd3785c867bee4ffbde915208c778b4988b1d52d3aaea491",
+  "sourceImageBytes": 71560,
+  "chosen": {
+    "name": "Mackogneur",
+    "evolveFrom": "Machopeur",
+    "description": "Il peut bouger ses quatre bras à grande vitesse et frapper du poing ou du tranchant de la main dans toutes les directions sans se fatiguer.",
+    "attacks": [
+      {
+        "name": "Interception Musclée",
+        "effect": "Pendant son prochain tour, votre adversaire ne peut pas obtenir de point."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Mackogneur",
+        "illustrator": "Nisota Niso",
+        "hp": 150,
+        "evolvesFrom": "Machopeur",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Interception Musclée",
+            "damage": "100",
+            "effect": "Pendant son prochain tour, votre adversaire ne peut pas obtenir de point."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Il peut bouger ses quatre bras à grande vitesse et frapper du poing ou du tranchant de la main dans toutes les directions sans se fatiguer.",
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Interception Musclée",
+        "effect0": "Pendant son prochain tour, votre adversaire ne peut pas obtenir de point.",
+        "flavor": "Il peut bouger ses quatre bras à grande vitesse et frapper du poing ou du tranchant de la main dans toutes les directions sans se fatiguer."
+      }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-007",
+  "locale": "pt-br",
+  "sourceImageSha256": "398a8147929da13d86348981e4e19779d18df1c750b95f9d05b52d3a790c445a",
+  "sourceImageBytes": 46298,
+  "chosen": {
+    "name": "Wimpod",
+    "description": "Este Pokémon é o faxineiro da natureza e come de tudo, até lixo e coisas estragadas. A área ao redor do seu ninho está sempre limpa.",
+    "attacks": [
+      {
+        "name": "Aríete"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Wimpod",
+        "illustrator": "Mast sowsow",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Ariete",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Este Pokémon é o faxineiro da natureza e come de tudo, até lixo e coisas estragadas. A área ao redor do seu ninho está sempre limpa.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Ariete",
+        "flavor": "Esse Pokémon é o faxineiro da natureza e come de tudo, até lixo e coisas estragadas. A área ao redor do seu ninho está sempre limpa."
+      }
+    }
+  ]
+}

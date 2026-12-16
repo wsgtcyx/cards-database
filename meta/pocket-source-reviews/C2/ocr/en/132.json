@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-132",
+  "locale": "en",
+  "sourceImageSha256": "812a34c9cd8bc58e556110af0fb20ea276ded8979675df01d1b81b450bb93a6f",
+  "sourceImageBytes": 96741,
+  "chosen": {
+    "name": "Jirachi",
+    "description": "Once every 1,000 years, the singing of a pure voice will rouse this Pokémon from its near-perpetual slumber. It wakes for only seven days.",
+    "attacks": [
+      {
+        "name": "Doom Desire",
+        "effect": "Discard all Energy from this Pokémon. At the end of your opponent's next turn, Knock Out the Defending Pokémon."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Jirachi",
+        "illustrator": "PLANETA CG Works",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Doom Desire",
+            "damage": null,
+            "effect": "Discard all Energy from this Pokémon. At the end of your opponent's next turn, Knock Out the Defending Pokémon."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Once every 1,000 years, it wakes from its near-perpetual slumber. It is said to make wishes come true.",
+        "uncertain": []
+      }
+    }
+  ]
+}

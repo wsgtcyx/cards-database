@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-029",
+  "locale": "en",
+  "sourceImageSha256": "78e9a005b3dbdbd5c961fd6417933837d8b4836fa6c3e01b4327dffdbfd8cea6",
+  "sourceImageBytes": 76111,
+  "chosen": {
+    "name": "Pikachu",
+    "description": "When it is angered, it immediately discharges the energy stored in the pouches in its cheeks.",
+    "attacks": [
+      {
+        "name": "Volt Switch",
+        "effect": "Switch this Pokémon with 1 of your Benched {L} Pokémon."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Pikachu",
+        "illustrator": "Sanosuke Sakuma",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Volt Switch",
+            "damage": "20",
+            "effect": "Switch this Pokémon with 1 of your Benched [Lightning] Pokémon."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "When it is angered, it immediately discharges the energy stored in the pouches in its cheeks.",
+        "uncertain": []
+      }
+    }
+  ]
+}

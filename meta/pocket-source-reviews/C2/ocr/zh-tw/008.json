@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-008",
+  "locale": "zh-tw",
+  "sourceImageSha256": "de352d3f0f7fb63f5f6e7f0074d5a0d3c1a2a665a82d8543029d4f9529602c6e",
+  "sourceImageBytes": 60138,
+  "chosen": {
+    "name": "具甲武者",
+    "evolveFrom": "膽小蟲",
+    "description": "為了勝利不擇手段。會看準敵人疏忽的時機，用前腳上的小爪子解決對方。",
+    "attacks": [
+      {
+        "name": "盔甲壓制",
+        "effect": "在下個對手的回合，這隻寶可夢受到招式的傷害-30點。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "具甲武者",
+        "illustrator": "Masakazu Fukuda",
+        "hp": 120,
+        "evolvesFrom": "鐵殼蛹",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "盔甲壓制",
+            "damage": "60",
+            "effect": "在下個對手的回合，這隻寶可夢受到招式的傷害-30點。"
+          },
+          {
+            "name": "弱點",
+            "damage": "+20",
+            "effect": null
+          },
+          {
+            "name": "撤退",
+            "damage": "無",
+            "effect": "[Colorless][Colorless]"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "為了關閉不擅手段。會有準敵人砸空的時機，用前圖上的小爪子解決對方。",
+        "uncertain": [
+          "flavor",
+          "attacks"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "盔甲壓制",
+        "effect0": "在下個對手的回合，這隻寶可夢受到招式的傷害-30點。",
+        "flavor": "為了勝別不擇手段。會看準敵人疏忽的時機，用前腳上的小爪子解決對方。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-077",
+  "locale": "en",
+  "sourceImageSha256": "70fdcd36ac6cdc366a683935b595c9d94f5a45793ec092d6d15a98f0d88342e2",
+  "sourceImageBytes": 65224,
+  "chosen": {
+    "name": "Pidgeotto",
+    "evolveFrom": "Pidgey",
+    "description": "The claws on its feet are well developed. It can carry prey such as an Exeggcute to its nest over 60 miles away.",
+    "attacks": [
+      {
+        "name": "Peck Bugs",
+        "effect": "If your opponent's Active Pokémon is a {G} Pokémon, this attack does 40 more damage."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Pidgeotto",
+        "illustrator": "Koniya",
+        "hp": 80,
+        "evolvesFrom": "Pidgey",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Peck Bugs",
+            "damage": "30+",
+            "effect": "If your opponent's Active Pokémon is a [Grass] Pokémon, this attack does 40 more damage."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "The claws on its feet are well developed. It can carry prey such as an Exeggcute to its nest over 60 miles away.",
+        "uncertain": []
+      }
+    }
+  ]
+}

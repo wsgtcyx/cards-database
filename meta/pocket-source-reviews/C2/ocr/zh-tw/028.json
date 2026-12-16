@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-028",
+  "locale": "zh-tw",
+  "sourceImageSha256": "cb22c149fc026d8a4264528eb5351a2af36a6c96bfa20e099c8327dc49c40ada",
+  "sourceImageBytes": 73978,
+  "chosen": {
+    "name": "超壞星",
+    "evolveFrom": "好壞星",
+    "description": "會把自己的腳搭起的圓頂當成住處。能夠用角偵測海流來探查四周的狀況。",
+    "attacks": [
+      {
+        "name": "飛彈針",
+        "effect": "擲4次硬幣，造成正面出現的次數×40點傷害。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "超壞星",
+        "illustrator": "Masakazu Fukuda",
+        "hp": 110,
+        "evolvesFrom": "毒刺水母進化",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "飛彈針",
+            "damage": "40×",
+            "effect": "擲4次硬幣，造成正面出現的次數×40點傷害。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "當把自己的觸角捲起的圓頂\n當依住海，能夠用角伸耀到\n海流來突破四周的狀況",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "飛彈針",
+        "effect0": "擲4次硬幣，造成正面出現的次數×40點傷害。",
+        "flavor": "會把自己的翅膀上的鱗屑當成住地，能夠用身體碰到海流來探查四周的狀況。"
+      }
+    }
+  ]
+}

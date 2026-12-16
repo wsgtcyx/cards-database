@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-073",
+  "locale": "pt-br",
+  "sourceImageSha256": "9752afa7c69758ae20900355b73e2e8cb2db336cd7983893d71e466d37610f9b",
+  "sourceImageBytes": 62970,
+  "chosen": {
+    "name": "Dreepy",
+    "description": "Ao anoitecer, grupos de Dreepy sobrevoam o oceano em alta velocidade e cutucam Pokémon na água por diversão.",
+    "attacks": [
+      {
+        "name": "Mordida"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Dreepy",
+        "illustrator": "Akira Komayama",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Mordida",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Ao anoitecer, grupos de Dreepy sobrevoam o oceano em alta velocidade e cutucam Pokémon na água por diversão.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Mordida",
+        "flavor": "Ao anoitecer, grupos de Dreepy sobrevoam o oceano em alta velocidade e cutucam Pokémon na água por diversão."
+      }
+    }
+  ]
+}

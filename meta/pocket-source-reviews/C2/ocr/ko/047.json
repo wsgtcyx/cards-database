@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-047",
+  "locale": "ko",
+  "sourceImageSha256": "daed417bd7750f314ae384b0e39b1cde8b8e638f9c387feb027bfaec11f5055b",
+  "sourceImageBytes": 67936,
+  "chosen": {
+    "name": "후파",
+    "description": "공간을 뒤트는 링으로 모든 것을 멀리 떨어진 곳으로 날려버리고 마는 트러블메이커다.",
+    "attacks": [
+      {
+        "name": "데빌핸드",
+        "effect": "상대의 포켓몬이 랜덤으로 6번 선택되어 선택된 포켓몬 전원에게 선택된 횟수 × 20데미지를 준다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "후파",
+        "illustrator": "Souichirou Gunjima",
+        "hp": 120,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "데빌핸드",
+            "damage": null,
+            "effect": "상대의 포켓몬이 랜덤으로 6번 선택되어 선택된 포켓몬은 전원에게 선택된 횟수 × 20데미지를 준다."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "공간을 뒤트는 링으로 모든 것을 멀리 떨어진 곳으로 날려버리고 마는 트러블메이커이다.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "데빌핸드",
+        "effect0": "상대의 포켓몬이 랜덤으로 6번 선택되어 선택된 포켓몬 전원에게 선택된 횟수 × 20데미지를 준다.",
+        "flavor": "공간을 뒤트는 힘으로 모든 것을 멀리 떨어진 곳으로 날려버리고 마는 트러블메이커다."
+      }
+    }
+  ]
+}

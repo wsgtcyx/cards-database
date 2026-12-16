@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-006",
+  "locale": "ko",
+  "sourceImageSha256": "98fbd52420d605413f01ffe1ba2dc7fa20b60e7fa8110f4923c47cf5820053bd",
+  "sourceImageBytes": 46462,
+  "chosen": {
+    "name": "단단지",
+    "description": "껍질 속에 열매가 비축되어 있다. 공격받지 않도록 바위 밑에 틀어박혀 꼼짝하지 않는다.",
+    "attacks": [
+      {
+        "name": "더블휩",
+        "effect": "동전을 2번 던져서 앞면이 나온 수 × 30데미지를 준다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "단단지",
+        "illustrator": "Kuroto So",
+        "hp": 80,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "더블휠",
+            "damage": "30×",
+            "effect": "동전을 2번 던져서 앞면이 나온 수 × 30데미지를 준다."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "껍질 속에 연대가 비축되어 있다. 공격받지 않도록 바위 밑에 붙어다니며 조용히 산다.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "더블휩",
+        "effect0": "동전을 2번 던져서 앞면이 나온 수 × 30데미지를 준다.",
+        "flavor": "껍질 속에 열매가 비축되어 있다. 공격받지 않도록 바위 밑에 묻어버려 꿈쩍하지 않는다."
+      }
+    }
+  ]
+}

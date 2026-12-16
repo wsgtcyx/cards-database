@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-124",
+  "locale": "it",
+  "sourceImageSha256": "1ebced9851ffb500eaa16e5711fac91deff57d19d45ff365f61fb7ff957074b3",
+  "sourceImageBytes": 49130,
+  "chosen": {
+    "name": "Eelektrik",
+    "evolveFrom": "Tynamo",
+    "description": "I motivi circolari sono organi generatori di corrente. Si avvolge al nemico premendoglieli addosso per poi rilasciare una scarica elettrica.",
+    "attacks": [
+      {
+        "name": "Shock Statico"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Eelektrik",
+        "illustrator": "Souichirou Gunjima",
+        "hp": 80,
+        "evolvesFrom": "Tynamo",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Shock Statico",
+            "damage": "30",
+            "effect": "debolezza [Fighting] +20 ritirata [Colorless]"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "I motivi circolari sono organi generatori di corrente. Si avvolge al nemico premendoglieli addosso per poi rilasciare una scarica elettrica.",
+        "uncertain": []
+      }
+    }
+  ]
+}

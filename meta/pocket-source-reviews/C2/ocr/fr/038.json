@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-038",
+  "locale": "fr",
+  "sourceImageSha256": "043e4ddffe93b85d93e2b71ee7b454d30f4bc084adbdb7b2683b4c10c6232c32",
+  "sourceImageBytes": 47380,
+  "chosen": {
+    "name": "Morpeko",
+    "description": "Il mange constamment des graines pour satisfaire son appétit. Quand il est trop affamé, il s’énerve et devient violent.",
+    "attacks": [
+      {
+        "name": "Boule Élek"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Morpeko",
+        "illustrator": "Sanosuke Sakuma",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Boule Élek",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Il mange constamment des graines pour satisfaire son appétit. Quand il est trop affamé, il s’énerve et devient violent.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Boule Élek",
+        "flavor": "Il mange constamment des graines pour satisfaire son appétit. Quand il est trop affamé, il s'énerve et devient violent."
+      }
+    }
+  ]
+}

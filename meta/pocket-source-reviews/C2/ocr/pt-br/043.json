@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-043",
+  "locale": "pt-br",
+  "sourceImageSha256": "d269e2c9d7b625d040726d24d37144d1eb14d52cf8945005d1f5ad4ae79f804d",
+  "sourceImageBytes": 57574,
+  "chosen": {
+    "name": "Xatu",
+    "evolveFrom": "Natu",
+    "description": "Dizem que permanece imóvel e quieto porque está vendo o passado e o futuro ao mesmo tempo.",
+    "attacks": [
+      {
+        "name": "Psíquico",
+        "effect": "Este ataque causa 40 pontos de dano a mais para cada Energia ligada ao Pokémon Ativo do seu oponente."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Xatu",
+        "illustrator": "sui",
+        "hp": 80,
+        "evolvesFrom": "Natu",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Psíquico",
+            "damage": "10+",
+            "effect": "Este ataque causa 40 pontos de dano a mais para cada Energia ligada ao Pokémon Ativo do seu oponente."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Dizem que permanece imóvel e quieto porque está vendo o passado e o futuro ao mesmo tempo.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Psíquico",
+        "effect0": "Este ataque causa 40 pontos de dano a mais para cada Energia ligada ao Pokémon Ativo do seu oponente.",
+        "flavor": "Dizem que permanece imóvel e quieto porque está vendo o passado e o futuro ao mesmo tempo."
+      }
+    }
+  ]
+}

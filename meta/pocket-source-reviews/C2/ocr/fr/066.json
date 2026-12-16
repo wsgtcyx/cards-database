@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-066",
+  "locale": "fr",
+  "sourceImageSha256": "7f2a2fc3506779306e9f6c9d128ab25f1654801dcf2a0dc8b088452379f50ab3",
+  "sourceImageBytes": 77412,
+  "chosen": {
+    "name": "Scalpereur",
+    "evolveFrom": "Scalproie",
+    "description": "Seul un Scalproie qui s’est hissé au plus haut rang d’une grande armée peut évoluer en Scalpereur.",
+    "attacks": [
+      {
+        "name": "Coup Déchirant",
+        "effect": "Pendant votre prochain tour, ce Pokémon ne peut pas utiliser Coup Déchirant."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Scalpereur",
+        "illustrator": "Ryota Murayama",
+        "hp": 150,
+        "evolvesFrom": "Scalpion",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Coup Déchirant",
+            "damage": "130",
+            "effect": "Pendant votre prochain tour, ce Pokémon ne peut pas utiliser Coup Déchirant."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Seul un Scalperur qui s'est hissé au plus haut rang d'une grande armée peut évoluer en Scalpereur.",
+        "uncertain": [
+          "ability"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Coup Déchirant",
+        "effect0": "Pendant votre prochain tour, ce Pokémon ne peut pas utiliser Coup Déchirant.",
+        "flavor": "Seul un Scalproie qui s'est hissé au plus haut rang d'une grande armée peut évoluer en Scalpereur."
+      }
+    }
+  ]
+}

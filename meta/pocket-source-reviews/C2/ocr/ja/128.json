@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-128",
+  "locale": "ja",
+  "sourceImageSha256": "a14da7bf9131c7d3562b794cb534d03c03bac33a15e5dcb075d58bada3c92452",
+  "sourceImageBytes": 56838,
+  "chosen": {
+    "name": "ホエルオーex",
+    "evolveFrom": "ホエルコ",
+    "attacks": [
+      {
+        "name": "ミラクルザブーン",
+        "effect": "このポケモンの特殊状態を、すべて回復。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "ホエルオーex",
+        "illustrator": "PLANETA Igarashi",
+        "hp": 250,
+        "evolvesFrom": "ホエルコ",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "ミラクルザブーン",
+            "damage": "100",
+            "effect": "このポケモンの特殊状態を、すべて回復。"
+          }
+        ],
+        "trainerEffect": "ポケモンexがきぜつしたとき、相手は2ポイントとる。",
+        "flavor": null,
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "ミラクルザブーン",
+        "effect0": "このポケモンの特殊状態を、すべて回復。"
+      }
+    }
+  ]
+}

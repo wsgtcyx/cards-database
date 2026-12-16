@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-091",
+  "locale": "pt-br",
+  "sourceImageSha256": "793b782bfc06b6f9ecca0dab90cf167ede33307ab2735551ec295dfcc3eef286",
+  "sourceImageBytes": 88632,
+  "chosen": {
+    "name": "Braixen",
+    "evolveFrom": "Fennekin",
+    "description": "Acende e balança o graveto em sua cauda para alertar seus aliados. Para sinalizar perigo, usa a chama do graveto para desenhar círculos no ar.",
+    "attacks": [
+      {
+        "name": "Bola de Fogo Cativante",
+        "effect": "Mande 1 dos Pokémon no Banco do seu oponente para o Campo Ativo. Se fizer isso, este ataque causará 40 pontos de dano ao novo Pokémon Ativo."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Braixen",
+        "illustrator": "Mika Maruno",
+        "hp": 90,
+        "evolvesFrom": "Evolui de Fennekin",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Bola de Fogo Cativante",
+            "damage": "40",
+            "effect": "Mande 1 dos Pokémon no Banco do seu oponente para o Campo Ativo. Se fizer isso, este ataque causará 40 pontos de dano ao novo Pokémon Ativo."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Atenção: A balanço e o graveto em sua cauda pode acender seus aliados. Para terminar, use a chama do graveto para desenhar estudos no ar.",
+        "uncertain": [
+          "evolvesFrom",
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

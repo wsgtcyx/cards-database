@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-113",
+  "locale": "es",
+  "sourceImageSha256": "b8ed0e5934a7ebc11cebc3d7cb5357475bb898fa03de4d569bb1316fb697d89b",
+  "sourceImageBytes": 95428,
+  "chosen": {
+    "name": "Perrserker de Galar ex",
+    "evolveFrom": "Meowth de Galar",
+    "attacks": [
+      {
+        "name": "Rasguñas",
+        "effect": "Lanza 2 monedas. Por cada cara, descarta 1 Energía aleatoria del Pokémon Activo de tu rival."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Perrserker de Galar ex",
+        "illustrator": "Mina Nakai",
+        "hp": 150,
+        "evolvesFrom": "Meowth de Galar",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Rasguñas",
+            "damage": "70",
+            "effect": "Lanza 2 monedas. Por cada cara, descarta 1 Energía aleatoria del Pokémon Activo de tu rival."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-048",
+  "locale": "en",
+  "sourceImageSha256": "a0cd4c8fec09e17684cf43f7f0bf3648aa1a6ac53c9def4b68501299e1062c9e",
+  "sourceImageBytes": 61669,
+  "chosen": {
+    "name": "Sinistea",
+    "description": "The soul of someone who died alone possessed some leftover tea. This Pokémon appears in hotels and houses.",
+    "attacks": [
+      {
+        "name": "Dual Draw",
+        "effect": "Each player draws a card."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Sinistea",
+        "illustrator": "Kouki Saitou",
+        "hp": 30,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "Dual Draw\nEach player draws a card.",
+        "flavor": "The soul of someone who died alone possessed some leftover tea. This Pokémon appears in hotels and houses.",
+        "uncertain": []
+      }
+    }
+  ]
+}

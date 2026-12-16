@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-122",
+  "locale": "en",
+  "sourceImageSha256": "f1e01eed5f6da63c4feb32f869de3a3b4afd6060627ce2d576fc2c8a3956c821",
+  "sourceImageBytes": 79674,
+  "chosen": {
+    "name": "Wailmer",
+    "description": "It shows off by spraying jets of seawater from the nostrils above its eyes. It eats a solid ton of Wishiwashi every day.",
+    "attacks": [
+      {
+        "name": "Hold Still",
+        "effect": "Heal 30 damage from this Pokémon."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Wailmer",
+        "illustrator": "MAHOU",
+        "hp": 100,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Hold Still",
+            "damage": null,
+            "effect": "Heal 30 damage from this Pokémon."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "It shows off by spraying jets of seawater from the nostrils above its eyes. It eats a solid cone of Wishiwashi every day.",
+        "uncertain": []
+      }
+    }
+  ]
+}

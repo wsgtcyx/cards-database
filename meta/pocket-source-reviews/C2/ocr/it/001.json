@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-001",
+  "locale": "it",
+  "sourceImageSha256": "9ce6d0b1ca6cc2164b0f63d5991b788ab4ee62bc6e250bdfc52b8456f7640647",
+  "sourceImageBytes": 46768,
+  "chosen": {
+    "name": "Oddish",
+    "description": "Nome scientifico: \"Oddium Viandantis\". Percorre fino a 300 m in una notte sulle due radici.",
+    "attacks": [
+      {
+        "name": "Fuggi Fuggi"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Oddish",
+        "illustrator": "Midori Harada",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Fuggi Fuggi",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Nome scientifico: \"Oddium Viandantis\". Percorre fino a 300 m in una notte sulle due radici.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Fuggi Fuggi",
+        "flavor": "Nome scientifico: \"Oddium Viandantis\". Percorre fino a 300 m in una notte sulle due radici."
+      }
+    }
+  ]
+}

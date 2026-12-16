@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-095",
+  "locale": "en",
+  "sourceImageSha256": "64a4c9e991d8b84d75a95f117790b6cf2cebecd5791908fb82ede237d4bddde9",
+  "sourceImageBytes": 95314,
+  "chosen": {
+    "name": "Machamp",
+    "evolveFrom": "Machoke",
+    "description": "It quickly swings its four arms to rock its opponents with ceaseless punches and chops from all angles.",
+    "attacks": [
+      {
+        "name": "Goal-Saving Chop",
+        "effect": "During your opponent's next turn, they can't get any points."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Machamp",
+        "illustrator": "Yoshinobu Saito",
+        "hp": 150,
+        "evolvesFrom": "Machoke",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Goal-Saving Chop",
+            "damage": "100",
+            "effect": "During your opponent's next turn, they can't get any points."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "It quickly swings its four arms to pummel its opponents with ceaseless punches and chops from all angles.",
+        "uncertain": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-032",
+  "locale": "pt-br",
+  "sourceImageSha256": "9065b2187801008004a13031707a07ad70df1c6a250313b2e1c4c36b6b4b989f",
+  "sourceImageBytes": 56468,
+  "chosen": {
+    "name": "Lanturn",
+    "evolveFrom": "Chinchou",
+    "description": "Partes de sua barbatana dorsal sofreram uma mutação que as faz brilhar intensamente para atrair presas.",
+    "attacks": [
+      {
+        "name": "Faísca de Água",
+        "effect": "Se este Pokémon tiver alguma Energia {W} ligada a ele, este ataque causará 60 pontos de dano a mais."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Lanturn",
+        "illustrator": "Gemi",
+        "hp": 120,
+        "evolvesFrom": "Evolui de Chinchou",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Faísca de Água",
+            "damage": "60+",
+            "effect": "Se este Pokémon tiver alguma Energia [Water] ligada a ele, este ataque causará 60 pontos de dano a mais."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Partes de sua barbatanas dorsal sofreram uma mutação que as faz brilhar intensamente para atrair presas.",
+        "uncertain": [
+          "evolvesFrom"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Faísca de Água",
+        "effect0": "Se este Pokémon tiver alguma Energia {W} ligada a ele, este ataque causará 60 pontos de dano a mais.",
+        "flavor": "Partes de sua barbatana dorsal sofreram uma mutação que as faz brilhar intensamente para atrair presas."
+      }
+    }
+  ]
+}

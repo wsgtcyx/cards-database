@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-064",
+  "locale": "ja",
+  "sourceImageSha256": "ac694f9336afd39b535cbb6cc060510aa1445dbbd99548233d136a5338d6475d",
+  "sourceImageBytes": 65962,
+  "chosen": {
+    "name": "コマタナ",
+    "description": "強敵にも 恐れず 挑む。いざとなると 相手に しがみつき体中の 刃で 貫く。",
+    "attacks": [
+      {
+        "name": "いあいぎり"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "コマタナ",
+        "illustrator": "HYOGONOSUKE",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "いあいぎり",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "全国図鑑NO.624　はものポケモン　高さ：0.5m　重さ：10.2kg",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "いあいぎり",
+        "flavor": "強敵にも 恐れず 挑む。 いざとなると 相手に しがみつき 体中の 刃で 貫く。"
+      }
+    }
+  ]
+}

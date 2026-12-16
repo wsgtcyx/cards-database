@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-004",
+  "locale": "fr",
+  "sourceImageSha256": "6e67c6127944b4ffb53ab26ee6af5c828f8348b6f95af5ef8683135970bb98bb",
+  "sourceImageBytes": 48768,
+  "chosen": {
+    "name": "Mimitoss",
+    "description": "Son corps sécrète un poison redoutable. La nuit, il capture de petits Pokémon Insecte attirés par la lumière.",
+    "attacks": [
+      {
+        "name": "Rayon"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Mimitoss",
+        "illustrator": "Kagemaru Himeno",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Rayon",
+            "damage": "30",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Son corps sécrète un poison redoutable. La nuit, il capture de petits Pokémon Insecte attirés par la lumière.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Rayon",
+        "flavor": "Son corps sécrète un poison redoutable. La nuit, il capture de petits Pokémon Insecte attirés par la lumière."
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-030",
+  "locale": "fr",
+  "sourceImageSha256": "bd04ad1e9e402ea9c73dd5b872772995480b3b3e3a789670616bf4171ade1938",
+  "sourceImageBytes": 53274,
+  "chosen": {
+    "name": "Raichu d'Alola",
+    "evolveFrom": "Pikachu",
+    "description": "Les chercheurs supposent qu’il a évolué ainsi à cause de la nourriture et du climat d’Alola.",
+    "attacks": [
+      {
+        "name": "Surf Électrisant",
+        "effect": "Pendant ce tour, si ce Pokémon a été déplacé de votre Banc vers le Poste Actif, le Pokémon Actif de votre adversaire est maintenant Paralysé."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Raichu d'Alola",
+        "illustrator": "Kouki Saitou",
+        "hp": 110,
+        "evolvesFrom": "Pikachu",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Surf Électrisant",
+            "damage": "80",
+            "effect": "Pendant ce tour, si ce Pokémon a été déplacé de votre Banc vers le Poste Actif, le Pokémon Actif de votre adversaire est maintenant Paralysé."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Les chercheurs supposent qu’il a évolué ainsi à cause de la nourriture et du climat d’Alola.",
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Surf Électrisant",
+        "effect0": "Pendant ce tour, si ce Pokémon a été déplacé de votre Banc vers le Poste Actif, le Pokémon Actif de votre adversaire est maintenant Paralysé.",
+        "flavor": "Les chercheurs supposent qu’il a évolué ainsi à cause de la nourriture et du climat d’Alola."
+      }
+    }
+  ]
+}

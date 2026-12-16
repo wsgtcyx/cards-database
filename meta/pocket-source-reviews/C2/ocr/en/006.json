@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-006",
+  "locale": "en",
+  "sourceImageSha256": "c934a490224f6abdb3bc8cc563c2c7be004936bff8b906856e1f3995e17d9047",
+  "sourceImageBytes": 66657,
+  "chosen": {
+    "name": "Shuckle",
+    "description": "It stores berries inside its shell. To avoid attacks, it hides beneath rocks and remains completely still.",
+    "attacks": [
+      {
+        "name": "Double Whip",
+        "effect": "Flip 2 coins. This attack does 30 damage for each heads."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Shuckle",
+        "illustrator": "Kurato So",
+        "hp": 80,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Double Whip",
+            "damage": "30×",
+            "effect": "Flip 2 coins. This attack does 30 damage for each heads."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "It stores berries inside its shell. To avoid attacks, it hides beneath rocks and remains completely still.",
+        "uncertain": []
+      }
+    }
+  ]
+}

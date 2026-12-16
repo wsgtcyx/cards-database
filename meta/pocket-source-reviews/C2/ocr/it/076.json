@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-076",
+  "locale": "it",
+  "sourceImageSha256": "7f7e66066b50edda5475a0a265d25f186aef3899957a5d8b702e984f5eb476ee",
+  "sourceImageBytes": 53838,
+  "chosen": {
+    "name": "Pidgey",
+    "description": "Molto comune in boschi e foreste, sbatte le ali a livello del suolo per sollevare sabbia accecante.",
+    "attacks": [
+      {
+        "name": "Attacco Rapido",
+        "effect": "Lancia una moneta. Se esce testa, questo attacco infligge 20 danni in più."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Pidgey",
+        "illustrator": "Sumiyoshi Kizuki",
+        "hp": 50,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Attacco Rapido",
+            "damage": "10+",
+            "effect": "Lancia una moneta. Se esce testa, questo attacco infligge 20 danni in più."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Molto comune in boschi e foreste, sbatte le ali a livello del suolo per sollevare sabbia accecante.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Attacco Rapido",
+        "effect0": "Lancia una moneta. Se esce testa, questo attacco infligge 20 danni in più.",
+        "flavor": "Molto comune in boschi e foreste, sbatte le ali a livello del suolo per sollevare sabbia accecante."
+      }
+    }
+  ]
+}

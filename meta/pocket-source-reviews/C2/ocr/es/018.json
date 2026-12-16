@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-018",
+  "locale": "es",
+  "sourceImageSha256": "68b3e4edf4fdf59246184dea4a78edce2a648ff996b9d3d383c5c6be885d3c2d",
+  "sourceImageBytes": 63084,
+  "chosen": {
+    "name": "Seadra",
+    "evolveFrom": "Horsea",
+    "description": "En esta especie, es el macho quien se ocupa de cuidar a las crías, a las que defiende con sus púas venenosas de cualquiera que se les acerque.",
+    "attacks": [
+      {
+        "name": "Cortaleta"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Seadra",
+        "illustrator": "AYUMI ODASHIMA",
+        "hp": 80,
+        "evolvesFrom": "Horsea",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Cortaleta",
+            "damage": "30",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "En esta especie, es el macho quien se ocupa de cuidar a las crías, a las que defiende con sus púas venenosas de cualquiera que se les acerque.",
+        "uncertain": [
+          "attacks.effect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Cortaleta",
+        "flavor": "En esta especie, es el macho quien se ocupa de cuidar a las crías, a las que defiende con sus púas venenosas de cualquiera que se les acerque."
+      }
+    }
+  ]
+}

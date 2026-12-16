@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-054",
+  "locale": "fr",
+  "sourceImageSha256": "11802758d0d3a2c669a705cee47e50950e48ba82df70fbd2e9e284501002c286",
+  "sourceImageBytes": 63404,
+  "chosen": {
+    "name": "Barbicha",
+    "evolveFrom": "Barloche",
+    "description": "Il est très protecteur vis-à-vis de son territoire. Si des ennemis approchent, il le défend en déclenchant des secousses terribles.",
+    "attacks": [
+      {
+        "name": "Rendre les Coups",
+        "effect": "Si ce Pokémon a subi des dégâts, cette attaque inflige 60 dégâts de plus."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Barbicha",
+        "illustrator": "kawayoo",
+        "hp": 120,
+        "evolvesFrom": "Barloche",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Rendre les Coups",
+            "damage": "40+",
+            "effect": "Si ce Pokémon a subi des dégâts, cette attaque inflige 60 dégâts de plus."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Il est très protecteur vis-à-vis de son territoire. Si des ennemis approchent, il le défend en déclenchant des secousses terribles.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Rendre les Coups",
+        "effect0": "Si ce Pokémon a subi des dégâts, cette attaque inflige 60 dégâts de plus.",
+        "flavor": "Il est très protecteur vis-à-vis de son territoire. Si des ennemis approchent, il le défend en déclenchant des secousses terribles."
+      }
+    }
+  ]
+}

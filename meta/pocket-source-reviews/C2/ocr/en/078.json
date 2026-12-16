@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-078",
+  "locale": "en",
+  "sourceImageSha256": "061814b8188ec1c552ef4f84d5bbf0e8c086dc1150fbb94efdc674fc43f1723d",
+  "sourceImageBytes": 78789,
+  "chosen": {
+    "name": "Pidgeot",
+    "evolveFrom": "Pidgeotto",
+    "description": "When hunting, it skims the surface of water at high speed to pick off unwary prey such as Magikarp.",
+    "attacks": [
+      {
+        "name": "Wing Attack"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Mach Draw",
+        "effect": "Once during your turn, you may use this Ability. Draw a card."
+      }
+    ]
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Pidgeot",
+        "illustrator": "Tomokazu Komiya",
+        "hp": 130,
+        "evolvesFrom": "Pidgeotto",
+        "ability": {
+          "name": "Mach Draw",
+          "effect": "Once during your turn, you may use this Ability. Draw a card."
+        },
+        "attacks": [
+          {
+            "name": "Wing Attack",
+            "damage": "70",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "When hunting, it skims the surface of water at high speed to pick off unwary prey such as Magikarp.",
+        "uncertain": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-016",
+  "locale": "en",
+  "sourceImageSha256": "57d41dfeede02f224caedf4117245de0d88765cec063df311c831434fea43864",
+  "sourceImageBytes": 76086,
+  "chosen": {
+    "name": "Centiskorch",
+    "evolveFrom": "Sizzlipede",
+    "description": "When it heats up, its body temperature reaches about 1,500 degrees Fahrenheit. It lashes its body like a whip and launches itself at enemies.",
+    "attacks": [
+      {
+        "name": "Heat Crawler"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Centiskorch",
+        "illustrator": "Shin Nagasawa",
+        "hp": 120,
+        "evolvesFrom": "Sizzlipede",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Heat Crawler",
+            "damage": "120",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "When it heats up, its body temperature reaches about 1,500 degrees Fahrenheit. It lashes its body like a whip and launches itself at enemies.",
+        "uncertain": []
+      }
+    }
+  ]
+}

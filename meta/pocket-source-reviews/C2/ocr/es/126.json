@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-126",
+  "locale": "es",
+  "sourceImageSha256": "6440cdb24a36749bcf8c44b94d1fe02d4b7389bcac772b0dee75dede13d897ae",
+  "sourceImageBytes": 63514,
+  "chosen": {
+    "name": "Sigilyph",
+    "description": "Vuela gracias a sus poderes psíquicos. Dicen que había sido la deidad protectora de una antigua ciudad, si bien otros creen que era su mensajero.",
+    "attacks": [
+      {
+        "name": "Levantapoder",
+        "effect": "Si el Pokémon Activo de tu rival tiene una habilidad, este ataque hace 40 puntos de daño más."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Sigilyph",
+        "illustrator": "Taiga Kasai",
+        "hp": 80,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Levantapoder",
+            "damage": "10+",
+            "effect": "Si el Pokémon Activo de tu rival tiene una habilidad, este ataque hace 40 puntos de daño más."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Vuela gracias a sus poderes psíquicos. Dicen que había sido la deidad protectora de una antigua ciudad, si bien otros creen que era su mensajero.",
+        "uncertain": []
+      }
+    }
+  ]
+}

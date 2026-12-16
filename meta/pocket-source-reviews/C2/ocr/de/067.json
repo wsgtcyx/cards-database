@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-067",
+  "locale": "de",
+  "sourceImageSha256": "f6aeae775703fd806ff2a3bc2a9a2acacede05b004d766d2dcf53c1ec61d7fc6",
+  "sourceImageBytes": 82426,
+  "chosen": {
+    "name": "Algitt",
+    "description": "Algitt versteckt sich zwischen im Meer treibenden Algen vor Feinden. Es frisst verfaulten Seetang, um Gift herzustellen.",
+    "attacks": [
+      {
+        "name": "Giftspucke",
+        "effect": "Das Aktive Pokémon deines Gegners ist jetzt vergiftet."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Algitt",
+        "illustrator": "Tomokazu Komiya",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Giftspucke",
+            "damage": null,
+            "effect": "Das Aktive Pokémon deines Gegners ist jetzt vergiftet."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Algitt verstecke sich zwischen im Meer treibenden Algen vor Feinden. Es frisst verfaulte Seetang, um Gift herzustellen.",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Giftspucke",
+        "effect0": "Das Aktive Pokémon deines Gegners ist jetzt vergiftet.",
+        "flavor": "Algitt versteckt sich zwischen im Meer treibenden Algen vor Feinden. Es frisst verfaulte Seetang, um Gift herauszuspeien."
+      }
+    }
+  ]
+}

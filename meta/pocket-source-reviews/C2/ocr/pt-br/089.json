@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-089",
+  "locale": "pt-br",
+  "sourceImageSha256": "7d48a16ce598e97e32a925babe48bd9f00e5dc78c7fe132d12a4df328a21159b",
+  "sourceImageBytes": 89018,
+  "chosen": {
+    "name": "Bellossom",
+    "evolveFrom": "Gloom",
+    "description": "Devido aos efeitos da Pedra Solar, agora está ativo durante o dia. Gosta de dançar sob os raios do sol.",
+    "attacks": [
+      {
+        "name": "Nevasca de Pétalas",
+        "effect": "Este ataque causa 40 pontos de dano a cada um dos Pokémon do seu oponente."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Bellossom",
+        "illustrator": "Atsushi Furusawa",
+        "hp": 130,
+        "evolvesFrom": "Envolui de Gloom",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Nevasca de Pétalas",
+            "damage": null,
+            "effect": "Este ataque causa 40 pontos de dano a cada um dos Pokémon do seu oponente."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Protege seus estômatos na Pétala Solar, para que a energia solar seja a fonte de vida de suas flores.",
+        "uncertain": [
+          "evolvesFrom",
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

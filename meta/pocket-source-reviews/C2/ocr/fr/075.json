@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-075",
+  "locale": "fr",
+  "sourceImageSha256": "40aced2376a3148473766e4079f60f09fe33a317719063b35abaeae9325ca8a6",
+  "sourceImageBytes": 62700,
+  "chosen": {
+    "name": "Lanssorien",
+    "evolveFrom": "Dispareptil",
+    "description": "Il est capable de devenir transparent en se concentrant intensément. Même les Fantyrm nichés dans ses cornes deviennent alors invisibles.",
+    "attacks": [
+      {
+        "name": "Draco-Flèches",
+        "effect": "Cette attaque inflige 60 dégâts à 2 des Pokémon de votre adversaire."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Lanssorien",
+        "illustrator": "Teeziro",
+        "hp": 150,
+        "evolvesFrom": "Diamat",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Draco-Flèches",
+            "damage": null,
+            "effect": "Cette attaque inflige 60 dégâts à 2 des Pokémon de votre adversaire."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Il est capable de devenir transparent en se concentrant intensément. Même les Fantyrm nichés dans ses cornes deviennent alors invisibles.",
+        "uncertain": [
+          "damage"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Draco-Flèches",
+        "effect0": "Cette attaque inflige 60 dégâts à 2 des Pokémon de votre adversaire.",
+        "flavor": "Il est capable de devenir transparent en se concentrant intensément. Même les Fantyrm nichés dans ses cornes deviennent alors invisibles."
+      }
+    }
+  ]
+}

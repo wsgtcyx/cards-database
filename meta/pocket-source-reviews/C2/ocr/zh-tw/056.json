@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-056",
+  "locale": "zh-tw",
+  "sourceImageSha256": "8ed7e35a0c2430185e9f16f748f0d761a36ba846a254dc09de69bb6fc1a39535",
+  "sourceImageBytes": 65788,
+  "chosen": {
+    "name": "念力土偶",
+    "evolveFrom": "天秤偶",
+    "description": "似乎是由２萬年前的古代人製作的泥偶蛻變而來的謎之寶可夢。",
+    "attacks": [
+      {
+        "name": "迴轉攻擊"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "泥偶封印",
+        "effect": "只要這隻寶可夢在場上，雙方玩家無法從手牌附上「寶可夢道具」卡。"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "念力土偶",
+        "illustrator": "Shibuzoh.",
+        "hp": 100,
+        "evolvesFrom": null,
+        "ability": {
+          "name": "泥偶封印",
+          "effect": "只要這隻寶可夢在場上，雙方玩家無法從手牌附上「寶可夢道具」卡。"
+        },
+        "attacks": [
+          {
+            "name": "迴轉攻擊",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "似乎是由2萬年前的古代人製作的泥偶被賦予來的詛咒寶可夢。",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "ability0": "泥偶封印",
+        "abilityText0": "只要這隻寶可夢在場上，雙方玩家無法從手牌附上「寶可夢道具」卡。",
+        "attack0": "迴轉攻擊",
+        "flavor": "似乎是由2萬年前的 古代人製作的泥偶 甦醒而來的謎之寶可夢。"
+      }
+    }
+  ]
+}

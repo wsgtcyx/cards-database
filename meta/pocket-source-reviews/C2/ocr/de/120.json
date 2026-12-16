@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-120",
+  "locale": "de",
+  "sourceImageSha256": "4761b0136f23b3dbdca5a9f2c48d4c607de47846aa2148c2e5863ae2965c6500",
+  "sourceImageBytes": 61256,
+  "chosen": {
+    "name": "Tectass",
+    "evolveFrom": "Reißlaus",
+    "description": "Es schreckt vor nichts zurück, um zu gewinnen. Sieht es eine Chance, schlägt es zu und gibt dem Opfer mit seinen Klauen schließlich den Rest.",
+    "attacks": [
+      {
+        "name": "Panzerpresse",
+        "effect": "Während des nächsten Zuges deines Gegners werden diesem Pokémon durch Attacken – 30 Schadenspunkte zugefügt."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Tectass",
+        "illustrator": "Sowachiro Gunjima",
+        "hp": 120,
+        "evolvesFrom": "Entwickelt sich aus Reißlaus",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "PanzerPresse",
+            "damage": "60",
+            "effect": "Während des nächsten Zuges deines Gegners werden diesem Pokémon durch Attacken – 30 Schadenspunkte zugefügt."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Es schreckt vor nichts zurück, um zu gewinnen. Sieht es eine Chance, schlägt es zu und gibt dem Opfer mit seinen Klauen schließlich den Rest.",
+        "uncertain": []
+      }
+    }
+  ]
+}

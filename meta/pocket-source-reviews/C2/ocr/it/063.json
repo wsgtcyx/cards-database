@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-063",
+  "locale": "it",
+  "sourceImageSha256": "c5f111a13639a93ce08477d95916741f59a08cf8118562763fb68fdfd036a9a5",
+  "sourceImageBytes": 67174,
+  "chosen": {
+    "name": "Liepard",
+    "evolveFrom": "Purrloin",
+    "description": "Pokémon dalla magnifica pelliccia e dalle linee aggraziate, dietro cui si nasconde un carattere volubile e feroce.",
+    "attacks": [
+      {
+        "name": "Battipesca",
+        "effect": "Pesca una carta."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Liepard",
+        "illustrator": "Yoshinori",
+        "hp": 90,
+        "evolvesFrom": "Purrloin",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Battipesca",
+            "damage": "30",
+            "effect": "Pesca una carta."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Pokémon dalla magnifica pelliccia e dalle linee aggraziate, dietro cui si nasconde un carattere volubile e feroce.",
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Battipesca",
+        "effect0": "Pesca una carta.",
+        "flavor": "Pokémon dalla magnifica pelliccia e dalle linee aggraziate, dietro cui si nasconde un carattere volubile e feroce."
+      }
+    }
+  ]
+}

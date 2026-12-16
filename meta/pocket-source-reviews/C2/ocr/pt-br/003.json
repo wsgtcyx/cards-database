@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-003",
+  "locale": "pt-br",
+  "sourceImageSha256": "5d20c785e3b6b8ed4e56c6e15befd64a21a40e79885a8210375d281d4fb56e1c",
+  "sourceImageBytes": 55128,
+  "chosen": {
+    "name": "Bellossom",
+    "evolveFrom": "Gloom",
+    "description": "Devido aos efeitos da Pedra Solar, agora está ativo durante o dia. Gosta de dançar sob os raios do sol.",
+    "attacks": [
+      {
+        "name": "Nevasca de Pétalas",
+        "effect": "Este ataque causa 40 pontos de dano a cada um dos Pokémon do seu oponente."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Bellossom",
+        "illustrator": "Kouki Saitou",
+        "hp": 130,
+        "evolvesFrom": "Gloom",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Nevasca de Pétalas",
+            "damage": null,
+            "effect": "Este ataque causa 40 pontos de dano a cada um dos Pokémon do seu oponente."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Devido aos efeitos da Pedra Solar, agora está ativo durante o dia. Gosta de dançar sob os raios do sol.",
+        "uncertain": [
+          "damage"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Nevasca de Pétalas",
+        "effect0": "Este ataque causa 40 pontos de dano a cada um dos Pokémon do seu oponente.",
+        "flavor": "Devido aos efeitos da Pedra Solar, agora está ativo durante o dia. Gosta de dançar sob os raios do sol."
+      }
+    }
+  ]
+}

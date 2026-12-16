@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-074",
+  "locale": "ko",
+  "sourceImageSha256": "aa54db419a22f95d205d8b069aa9c3360952517dc42f46efa45109b7335c6b07",
+  "sourceImageBytes": 57414,
+  "chosen": {
+    "name": "드래런치",
+    "evolveFrom": "드라꼰",
+    "description": "시속 200km로 날아다닌다. 싸움에서 지면 드라꼰은 금세 어딘가로 가 버린다.",
+    "attacks": [
+      {
+        "name": "드래곤헤드"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "드래런치",
+        "illustrator": "kowrumitsu",
+        "hp": 90,
+        "evolvesFrom": "드라꼬",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "드래곤헤드",
+            "damage": "60",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "시속 200km로 날아다닙니다. 싸움에서 지면 드래꼬는 금세 어딘가로 가 버린다.",
+        "uncertain": [
+          "evolvesFrom"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "드래곤헤드",
+        "flavor": "시속 200km로 날아다닌다. 싸움에서 지면 드라곤은 급서 어딘가로 가 버린다."
+      }
+    }
+  ]
+}

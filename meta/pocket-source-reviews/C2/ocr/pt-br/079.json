@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-079",
+  "locale": "pt-br",
+  "sourceImageSha256": "017905d39aa20d819d5acef84db7df69178349c1bf24490f64cfd19d4ff7c979",
+  "sourceImageBytes": 72548,
+  "chosen": {
+    "name": "Lugia ex",
+    "attacks": [
+      {
+        "name": "Vento Dilacerante"
+      },
+      {
+        "name": "Tempestade Oceânica",
+        "effect": "Descarte todas as Energias deste Pokémon."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Lugia ex",
+        "illustrator": "toriyufu",
+        "hp": 150,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Vento Dilacerante",
+            "damage": "50",
+            "effect": null
+          },
+          {
+            "name": "Tempestade Oceânica",
+            "damage": "200",
+            "effect": "Descarte todas as Energias deste Pokémon."
+          }
+        ],
+        "trainerEffect": "Quando seu Pokémon ex é Nocauteado, seu oponente recebe 2 pontos.",
+        "flavor": null,
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Vento Dilacerante",
+        "attack1": "Tempestade Oceânica",
+        "effect1": "Descarte todas as Energias deste Pokémon."
+      }
+    }
+  ]
+}

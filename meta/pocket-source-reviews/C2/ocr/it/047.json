@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-047",
+  "locale": "it",
+  "sourceImageSha256": "8969a3e9428d740b507279432389321f8ae4dfb97a0d2dd01fb3940a16576f2f",
+  "sourceImageBytes": 69470,
+  "chosen": {
+    "name": "Hoopa",
+    "description": "È un gran combinaguai e spedisce lontano tutto ciò che gli capita a tiro grazie ai suoi anelli in grado di piegare lo spazio.",
+    "attacks": [
+      {
+        "name": "Braccia Malefiche",
+        "effect": "Per 6 volte, un Pokémon avversario viene scelto a caso. Ogni volta che un Pokémon viene scelto in questo modo, subisce 20 danni."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Hoopa",
+        "illustrator": "Souchirou Gunjima",
+        "hp": 120,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Braccia Malefiche",
+            "damage": null,
+            "effect": "Per 6 volte, un Pokémon avversario viene scelto a caso. Ogni volta che un Pokémon viene scelto in questo modo, subisce 20 danni."
+          },
+          {
+            "name": "debolezza",
+            "damage": "+20",
+            "effect": null
+          },
+          {
+            "name": "ritirata",
+            "damage": null,
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "È un gran combinaguai e spedisce lontano tutto ciò che gli capita a tiro grazie ai suoi anelli in grado di piegare lo spazio.",
+        "uncertain": [
+          "attack name",
+          "attack damage",
+          "attack effect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Braccia Malefiche",
+        "effect0": "Per 6 volte, un Pokémon avversario viene scelto a caso. Ogni volta che un Pokémon viene scelto in questo modo, subisce 20 danni.",
+        "flavor": "È un gran combina guai e spedisce lontano tutto ciò che gli capita a tiro grazie ai suoi anelli in grado di piegare lo spazio."
+      }
+    }
+  ]
+}

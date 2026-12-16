@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-063",
+  "locale": "zh-tw",
+  "sourceImageSha256": "d3f7bf69d3e21bfd6585bb40ef085c8f277b0970d06e1759a9bcd7ba36771d24",
+  "sourceImageBytes": 68084,
+  "chosen": {
+    "name": "酷豹",
+    "evolveFrom": "扒手貓",
+    "description": "雖然人們容易被牠美麗的毛皮和姿態所迷惑，但牠其實是一種善變而凶暴的寶可夢。",
+    "attacks": [
+      {
+        "name": "扣殺抽出",
+        "effect": "從自己的牌庫抽出1張卡。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "酷豹",
+        "illustrator": "Yoshioka",
+        "hp": 90,
+        "evolvesFrom": "扒手貓",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "扣殺抽出",
+            "damage": "30",
+            "effect": "從自己的牌庫抽出1張卡"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "對於人們喜愛抱在手中的東西，還有喜歡在高高的地方和花壇中一邊磨蹭一邊走動的貓科寶可夢",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "扣殺抽出",
+        "effect0": "從自己的牌庫抽出1張卡。",
+        "flavor": "許多人們愛用牠花紋上的黃的毛髮時尚服飾。牠是算看見一種智慧而凶猛的寶可夢"
+      }
+    }
+  ]
+}

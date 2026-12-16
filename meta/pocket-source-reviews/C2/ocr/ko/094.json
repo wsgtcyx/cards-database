@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-094",
+  "locale": "ko",
+  "sourceImageSha256": "2d270c7647464318a4f07f3a3dc6843056db2d4b9443b381d957029cee29cafe",
+  "sourceImageBytes": 93512,
+  "chosen": {
+    "name": "포트데스",
+    "evolveFrom": "데인차",
+    "description": "홍차로 된 몸은 독특하면서도 맛있지만 너무 마시면 죽을 수도 있다.",
+    "attacks": [
+      {
+        "name": "폴터가이스트",
+        "effect": "상대의 패의 앞면을 모두 보고 그 중에 있는 트레이너스의 장수 × 40데미지를 준다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "포트데스",
+        "illustrator": "GIDORA",
+        "hp": 80,
+        "evolvesFrom": "대인프에서 진화",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "폴터가이스트",
+            "damage": "40×",
+            "effect": "상대의 패의 앞면을 모두 보고 있는 트레이너스의 장수 × 40데미지를 준다."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "물속에선 희고 투명한 몸이 되어 아주 미묘한 형태로 존재한다.",
+        "uncertain": [
+          "illustrator",
+          "evolvesFrom",
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

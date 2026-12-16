@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-029",
+  "locale": "de",
+  "sourceImageSha256": "2c7e9aa9fc7b051cfac33bb731811d90926400b703b50f1ee2c9fb3aaa3c9a65",
+  "sourceImageBytes": 50160,
+  "chosen": {
+    "name": "Pikachu",
+    "description": "Ist es wütend, entlädt sich augenblicklich die Elektrizität, die es in seinen Backentaschen gespeichert hat.",
+    "attacks": [
+      {
+        "name": "Voltwechsel",
+        "effect": "Tausche dieses Pokémon gegen 1 {L}-Pokémon auf deiner Bank aus."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Pikachu",
+        "illustrator": "Sanosuke Sakuma",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Voltwechsel",
+            "damage": "20",
+            "effect": "Tausche dieses Pokémon gegen 1 [Lightning]-Pokémon auf deiner Bank aus."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Ist es wütend, entlädt sich augenblicklich die Elektrizität, die es in seinen Backentaschen gespeichert hat.",
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Voltwechsel",
+        "effect0": "Tausche dieses Pokémon gegen 1 {L}-Pokémon auf deiner Bank aus.",
+        "flavor": "Ist es wütend, entlädt sich augenblicklich die Elektrizität, die es in seinen Backentaschen gespeichert hat."
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-088",
+  "locale": "ko",
+  "sourceImageSha256": "cd2036d0837cef11a61002e804e531262b05ee4dd709bc71e2a4a82f6251bcf2",
+  "sourceImageBytes": 46724,
+  "chosen": {
+    "name": "가라앉은 신전",
+    "effect": "서로의 벤치 포켓몬 전원은 상대의 기술이나 특성의 데미지를 받지 않는다."
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "가라앉은 신전",
+        "illustrator": "AYUMI ODASHIMA",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "서로의 벤치 포켓몬 전원은 상대의 기술이나 특성의 데미지를 받지 않는다.",
+        "flavor": null,
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "trainerEffect": "서로의 벤치 포켓몬 전원은 상대의 기술이나 특성의 데미지를 받지 않는다."
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-018",
+  "locale": "pt-br",
+  "sourceImageSha256": "0fd95b2a3f3adabeab7c7c77945f6f603eee5135433741542c56dbb542243b84",
+  "sourceImageBytes": 63940,
+  "chosen": {
+    "name": "Seadra",
+    "evolveFrom": "Horsea",
+    "description": "O macho cria os filhotes. Se for abordado enquanto está cuidando das crias, usa seus espinhos tóxicos para afastar o intruso.",
+    "attacks": [
+      {
+        "name": "Barbatana Afiada"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Seadra",
+        "illustrator": "AYUMU ODASHIMA",
+        "hp": 80,
+        "evolvesFrom": "Evolui de Horsea",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Barbatana Afiada",
+            "damage": "30",
+            "effect": null
+          },
+          {
+            "name": "Fraqueza",
+            "damage": "+20",
+            "effect": null
+          },
+          {
+            "name": "Recuo",
+            "damage": null,
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "O macho cria os filhotes. Se for abordado enquanto está cuidando das crias, usa seus espinhos tóxicos para afasta o intruso.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Barbatana Afiada",
+        "flavor": "O macho cria os filhotes. Se for abordado enquanto está cuidando das crias, usa seus espinhos tóxicos para afastar o intruso."
+      }
+    }
+  ]
+}

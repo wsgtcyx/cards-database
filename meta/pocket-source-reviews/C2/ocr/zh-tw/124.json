@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-124",
+  "locale": "zh-tw",
+  "sourceImageSha256": "e4e9c07c425158cb036cf137fe792c399e612adb35142164b35f66e47fb6eb1b",
+  "sourceImageBytes": 47964,
+  "chosen": {
+    "name": "麻麻鰻",
+    "evolveFrom": "麻麻小魚",
+    "description": "圓圓的花紋是發電器官。會先纏住對手，然後把花紋壓在對手身上後放出電流。",
+    "attacks": [
+      {
+        "name": "劈哩啪啦"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "麻麻鰻",
+        "illustrator": "Souichirou Gunjima",
+        "hp": 80,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "劈哩啪啦",
+            "damage": "30",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "圍圍的花紋是發電器官。會先伸出手臂，然後把花紋區在對手身上放出電流。",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

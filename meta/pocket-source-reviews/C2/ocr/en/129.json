@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-129",
+  "locale": "en",
+  "sourceImageSha256": "f0e90d38edf542497de39d35d8c52ccf9aadfd6828fc500f243654b0592717d3",
+  "sourceImageBytes": 84552,
+  "chosen": {
+    "name": "Rotom ex",
+    "attacks": [
+      {
+        "name": "Junk Spark",
+        "effect": "This attack does 10 more damage for each Item card in your discard pile."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Rotom ex",
+        "illustrator": "PLANETA CG Works",
+        "hp": 120,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Junk Spark",
+            "damage": "30+",
+            "effect": "This attack does 10 more damage for each Item card in your discard pile."
+          }
+        ],
+        "trainerEffect": "When your Pokémon ex is Knocked Out, your opponent gets 2 points.",
+        "flavor": null,
+        "uncertain": []
+      }
+    }
+  ]
+}

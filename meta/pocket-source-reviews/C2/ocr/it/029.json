@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-029",
+  "locale": "it",
+  "sourceImageSha256": "6cb924ad69a6e8cf102893b23f02965cdd012bbddfb3a6a8df5107ad1388f133",
+  "sourceImageBytes": 49406,
+  "chosen": {
+    "name": "Pikachu",
+    "description": "Quando s’arrabbia, libera subito l’energia accumulata nelle sacche sulle guance.",
+    "attacks": [
+      {
+        "name": "Invertivolt",
+        "effect": "Scambia questo Pokémon con un Pokémon {L} della tua panchina."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Pikachu",
+        "illustrator": "Sanosuke Sakuma",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Invertivolt",
+            "damage": "20",
+            "effect": "Scambia questo Pokémon con un Pokémon [Lightning] della tua panchina."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Quando s'arrabbia, libera subito l'energia accumulata nelle sacche sulle guance.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Invertivolt",
+        "effect0": "Scambia questo Pokémon con un Pokémon {L} della tua panchina.",
+        "flavor": "Quando s'arrabbia, libera subito l'energia accumulata nelle sacche sulle guance."
+      }
+    }
+  ]
+}

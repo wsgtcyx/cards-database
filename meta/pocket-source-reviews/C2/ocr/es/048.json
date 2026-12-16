@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-048",
+  "locale": "es",
+  "sourceImageSha256": "e09e3e9f1da9d1aeaf6b4e429942f9192e53e41d0d42942393e7289a758fe9f2",
+  "sourceImageBytes": 54522,
+  "chosen": {
+    "name": "Sinistea",
+    "description": "Surgen cuando el alma de alguien que haya muerto en soledad posee un té a medio beber. Aparecen en hoteles y residencias.",
+    "attacks": [
+      {
+        "name": "Doble Robo",
+        "effect": "Cada jugador roba 1 carta."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Sinistea",
+        "illustrator": "Kouki Saitou",
+        "hp": 30,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": {
+          "name": "Doble Robo",
+          "effect": "Cada jugador roba 1 carta."
+        },
+        "flavor": "Surgen cuando el alma de alguien que haya muerto en soledad posee un té a medio beber. Aparecen en hoteles y residencias.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Doble Robo",
+        "effect0": "Cada jugador roba 1 carta.",
+        "flavor": "Surgen cuando el alma de alguien que haya muerto en soledad posee un té a medio beber. Aparecen en hoteles y residencias."
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-068",
+  "locale": "it",
+  "sourceImageSha256": "04022e041ace7bd555c7db989cc368a9e77ed4d7075789b4fc2a952f6aa471d2",
+  "sourceImageBytes": 72092,
+  "chosen": {
+    "name": "Dragalge",
+    "evolveFrom": "Skrelp",
+    "description": "Attacca chiunque osi entrare nel suo territorio con un veleno talmente potente da corrodere persino il fondo delle barche.",
+    "attacks": [
+      {
+        "name": "Muro di Fumo",
+        "effect": "Durante il prossimo turno del tuo avversario, se il Pokémon difensore prova a usare un attacco, il tuo avversario lancia una moneta. Se esce croce, quell'attacco non avviene."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Dragalge",
+        "illustrator": "NC Empire",
+        "hp": 90,
+        "evolvesFrom": "Si evolve da Skrelp",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Muro di Fumo",
+            "damage": "40",
+            "effect": "Durante il prossimo turno del tuo avversario, se il Pokémon difensore prova a usare un attacco, il tuo avversario lancia una moneta. Se esce croce, quell'attacco non avviene."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Attacca chiunque osi entrare nel suo territorio con un veleno talmente potente da corrodere persino il fondo delle barche.",
+        "uncertain": [
+          "illustrator",
+          "evolvesFrom"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Muro di Fumo",
+        "effect0": "Durante il prossimo turno del tuo avversario, se il Pokémon difensore prova a usare un attacco, il tuo avversario lancia una moneta. Se esce croce, quell'attacco non avviene.",
+        "flavor": "Attacca chiunque osi entrare nel suo territorio con un veleno talmente potente da corrodere persino i ferri delle barche."
+      }
+    }
+  ]
+}

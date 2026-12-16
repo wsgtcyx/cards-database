@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-050",
+  "locale": "en",
+  "sourceImageSha256": "1e0b740a0f36fcf7964b32c10193b33eef9628cc7c6c48702a7795484ea28dbd",
+  "sourceImageBytes": 72110,
+  "chosen": {
+    "name": "Machop",
+    "description": "Its whole body is composed of muscles. Even though it's the size of a human child, it can hurl 100 grown-ups.",
+    "attacks": [
+      {
+        "name": "Training",
+        "effect": "Take a {F} Energy from your Energy Zone and attach it to this Pokémon."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Machop",
+        "illustrator": "HYOGONOSUKE",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "Training\nTake a [Fighting] Energy from your Energy Zone and attach it to this Pokémon.",
+        "flavor": "Its whole body is composed of muscles. Even though it's the size of a human child, it can hurl 100 grown-ups.",
+        "uncertain": [
+          "trainerEffect",
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

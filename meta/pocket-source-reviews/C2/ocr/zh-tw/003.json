@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-003",
+  "locale": "zh-tw",
+  "sourceImageSha256": "e2e4399e3965a841b4b31d4affde2b38ad34c81cbb30b6fdf35b22f374309dc8",
+  "sourceImageBytes": 51818,
+  "chosen": {
+    "name": "美麗花",
+    "evolveFrom": "臭臭花",
+    "description": "在日之石的影響下，變成了會在白天活動。喜歡在暖暖的陽光下跳舞。",
+    "attacks": [
+      {
+        "name": "落英繽紛",
+        "effect": "對手的所有寶可夢受到40點傷害。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "美麗花",
+        "illustrator": "Koiki Saitou",
+        "hp": 130,
+        "evolvesFrom": "臭臭花",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "落英繽紛",
+            "damage": null,
+            "effect": "對手的所有寶可夢可受到40點傷害。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "在日之石的影響下， 變成了會在白天活動。 喜歡在暖暖的陽光下跳舞。",
+        "uncertain": [
+          "trainerEffect",
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "落英繽紛",
+        "effect0": "對手的所有寶可夢受到40點傷害。",
+        "flavor": "在日之石的影響下， 變成了會在白天活動， 喜歡在暖暖的陽光下睡覺。"
+      }
+    }
+  ]
+}

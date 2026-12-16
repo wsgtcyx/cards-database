@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-106",
+  "locale": "pt-br",
+  "sourceImageSha256": "8680b868e7e37a5f1092a873342795becb9d16ead87894d23e4eb4e1e8465f45",
+  "sourceImageBytes": 72368,
+  "chosen": {
+    "name": "Canari",
+    "effect": "Coloque 2 Pokémon {L} Básicos aleatórios do seu baralho na sua mão."
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Canari",
+        "illustrator": "S-Corona Monda",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "Coloque 2 Pokémon [Lightning] Básicos aleatórios do seu baralho na sua mão. Você só pode jogar 1 carta de Apoiador durante o seu turno.",
+        "flavor": null,
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    }
+  ]
+}

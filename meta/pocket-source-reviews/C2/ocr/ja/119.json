@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-119",
+  "locale": "ja",
+  "sourceImageSha256": "9478860cb1a2140ea586ff89f0bb8a8a284a78153fe272cedf67889a923a564a",
+  "sourceImageBytes": 50986,
+  "chosen": {
+    "name": "コソクムシ",
+    "description": "腐ったものや ゴミでも なんでも 食べまわる 自然の 掃除屋。 巣の まわりは いつも きれい。",
+    "attacks": [
+      {
+        "name": "ぶつかる"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "コソクムシ",
+        "illustrator": "Souichirou Gunjima",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "ぶつかる",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "隠ったものや　ゴミでも　なんでも\n食べまわる　自然の　掃除屋。\n巣の　まわりは　いつも　きれい。",
+        "uncertain": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-063",
+  "locale": "ko",
+  "sourceImageSha256": "29a48560adc8bbbef2f80c09eb64246f4372611a761023863a4eed44c60eeca5",
+  "sourceImageBytes": 68436,
+  "chosen": {
+    "name": "레파르다스",
+    "evolveFrom": "쌔비냥",
+    "description": "아름다운 털과 스타일에 쉽게 매료되지만 변덕스럽고 흉포한 포켓몬이다.",
+    "attacks": [
+      {
+        "name": "스파이크드로",
+        "effect": "자신의 덱을 1장 뽑는다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "리파르다스",
+        "illustrator": "Yoshioka",
+        "hp": 90,
+        "evolvesFrom": "쪼잔나",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "스파이크드로",
+            "damage": "30",
+            "effect": "자신의 덱을 1장 뽑는다."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "아프리카의 도시에 스타이라인. 숨기 먹을지만 먹는 습성은 있다.",
+        "uncertain": [
+          "evolvesFrom",
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "스파이크드로",
+        "effect0": "자신의 덱을 1장 뽑는다.",
+        "flavor": "아무리 약 도리 스타일에 숨기 매도둑지만 맥드스라고 종유산 포켓몬이다."
+      }
+    }
+  ]
+}

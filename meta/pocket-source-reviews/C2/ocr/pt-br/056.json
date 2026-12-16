@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-056",
+  "locale": "pt-br",
+  "sourceImageSha256": "8a6569c6604d5744cee99df1772dbbade6708a6c67efbd3129f1df29eb61977a",
+  "sourceImageBytes": 68614,
+  "chosen": {
+    "name": "Claydol",
+    "evolveFrom": "Baltoy",
+    "description": "Este Pokémon misterioso começou a sua vida como uma antiga estátua de argila, criada há mais de 20.000 anos.",
+    "attacks": [
+      {
+        "name": "Ataque Giratório"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Selar em Argila",
+        "effect": "Enquanto este Pokémon estiver em jogo, nenhum jogador poderá ligar Ferramentas Pokémon da própria mão."
+      }
+    ]
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Claydol",
+        "illustrator": "Shibuzoh.",
+        "hp": 100,
+        "evolvesFrom": "Baltoy",
+        "ability": {
+          "name": "Selar em Argila",
+          "effect": "Enquanto este Pokémon estiver em jogo, nenhum jogador poderá ligar Ferramentas Pokémon da própria mão."
+        },
+        "attacks": [
+          {
+            "name": "Ataque Giratório",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Este Pokémon misterioso começou a sua vida como uma antiga estátua de argila, criada há mais de 20.000 anos.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "ability0": "Selar em Argila",
+        "abilityText0": "Enquanto este Pokémon estiver em jogo, nenhum jogador poderá ligar Ferramentas Pokémon da própria mão.",
+        "attack0": "Ataque Giratório",
+        "flavor": "Este Pokémon misterioso começou a sua vida como uma antiga estátua de argila, criada há mais de 20.000 anos."
+      }
+    }
+  ]
+}

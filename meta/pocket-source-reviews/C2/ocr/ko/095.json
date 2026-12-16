@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-095",
+  "locale": "ko",
+  "sourceImageSha256": "5e6c30bf0e3887c5a3b984fe77c1c8949de8bacf58c86c3970c43160fa074864",
+  "sourceImageBytes": 88362,
+  "chosen": {
+    "name": "괴력몬",
+    "evolveFrom": "근육몬",
+    "description": "4개의 팔을 재빠르게 움직여서 모든 각도에서 쉬지 않고 펀치와 당수를 날린다.",
+    "attacks": [
+      {
+        "name": "슈퍼세이브촙",
+        "effect": "상대의 다음 차례에 상대는 포인트를 가져갈 수 없다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "괴력몬",
+        "illustrator": "Yoshi Takahashi",
+        "hp": 150,
+        "evolvesFrom": "근육몬에서 진화",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "슈퍼세이브롭",
+            "damage": "100",
+            "effect": "상대의 다음 차례에 상대는 포켓몬을 거절할 수 없다."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "4개의 팔로 장난꾸러기 흉내를 내며 포스를 주고받으며 싸움을 즐긴다.",
+        "uncertain": [
+          "trainerEffect",
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-115",
+  "locale": "it",
+  "sourceImageSha256": "30d5e070cb51bb94478c209bf45c1880950f9a86b881996cd9b619c876022d1f",
+  "sourceImageBytes": 64152,
+  "chosen": {
+    "name": "Raichu di Alola",
+    "evolveFrom": "Pikachu",
+    "description": "Si pensa che la sua evoluzione in questa forma particolare sia dovuta al cibo, all'ambiente e al clima della regione di Alola.",
+    "attacks": [
+      {
+        "name": "Elettrosurf",
+        "effect": "Durante questo turno, se questo Pokémon si è spostato dalla tua panchina in posizione attiva, il Pokémon attivo del tuo avversario viene paralizzato."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Raichu di Alola",
+        "illustrator": "MISA",
+        "hp": 110,
+        "evolvesFrom": "Pikachu",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Elettrosurf",
+            "damage": "80",
+            "effect": "Durante questo turno, se questo Pokémon si è spostato dalla tua panchina in posizione attiva, il Pokémon attivo del tuo avversario viene paralizzato."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Il Pokémon roditore. È pensato che la sua coda funzioni in questo modo per proteggere sé, dormire al sole, stazionare e di qui della regione di Alola.",
+        "uncertain": [
+          "illustrator",
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

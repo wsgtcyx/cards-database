@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-048",
+  "locale": "de",
+  "sourceImageSha256": "bc5fe917aa1f5ffd5fb331719e1638a324ef7898c105a02f23d01cb0a72f25d4",
+  "sourceImageBytes": 55178,
+  "chosen": {
+    "name": "Fatalitee",
+    "description": "Die Seele eines einsam Verstorbenen hat von halb ausgetrunkenem Schwarztee Besitz ergriffen. Fatalitee zeigt sich in Hotels und Wohnhäusern.",
+    "attacks": [
+      {
+        "name": "Doppelzug",
+        "effect": "Jeder Spieler zieht 1 Karte."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Fatalitee",
+        "illustrator": "Kouki Saitou",
+        "hp": 30,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Doppelzug",
+            "damage": null,
+            "effect": "Jeder Spieler zieht 1 Karte."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Die Seele eines einsam Verstorbenen hat von halb ausgetrunkenem Schwarztee Besitz ergriffen. Fatalitee zeigt sich in Hotels und Wohnhäusern.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Doppelzug",
+        "effect0": "Jeder Spieler zieht 1 Karte.",
+        "flavor": "Die Seele eines einsam Verstorbenen hat von halb ausgetrunkenem Schwarztee Besitz ergriffen. Fatalitee zeigt sich in Hotels und Wohnhäusern."
+      }
+    }
+  ]
+}

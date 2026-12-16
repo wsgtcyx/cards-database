@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-074",
+  "locale": "en",
+  "sourceImageSha256": "a681579cfa44060a01b5f653d39d70a72f1247f32e789c630f740c94c827347b",
+  "sourceImageBytes": 72917,
+  "chosen": {
+    "name": "Drakloak",
+    "evolveFrom": "Dreepy",
+    "description": "This Pokémon flies around at over 120 miles per hour. If a Drakloak is defeated in a battle, its Dreepy will wander off without a second thought.",
+    "attacks": [
+      {
+        "name": "Dragon Headbutt"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Drakloak",
+        "illustrator": "Kawamitsu",
+        "hp": 90,
+        "evolvesFrom": "Dreepy",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Dragon Headbutt",
+            "damage": "60",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "This Pokémon flies around at over 120 miles per hour. If a Drakloak is defeated in a battle, its Dreepy will wander off without a second thought.",
+        "uncertain": []
+      }
+    }
+  ]
+}

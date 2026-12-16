@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-114",
+  "locale": "zh-tw",
+  "sourceImageSha256": "efe4b09423330f5468e5f8f89b1be6474fd3d695b934f51f38b1204f9fd5da1d",
+  "sourceImageBytes": 93610,
+  "chosen": {
+    "name": "洛奇亞ex",
+    "attacks": [
+      {
+        "name": "利刃之風"
+      },
+      {
+        "name": "海神風暴",
+        "effect": "將這隻寶可夢身上的能量全部丟棄。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "洛奇亞ex",
+        "illustrator": "Mitsuhiro Arita",
+        "hp": 150,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "利刃之風",
+            "damage": "50",
+            "effect": null
+          },
+          {
+            "name": "海神風暴",
+            "damage": "200",
+            "effect": "將這隻寶可夢身上的能量全部丟棄。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    }
+  ]
+}

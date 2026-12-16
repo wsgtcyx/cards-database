@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-080",
+  "locale": "pt-br",
+  "sourceImageSha256": "0778e949284eaba264552429ca37f094cabe4ac18bed0b2e2337dd37f3f5e18b",
+  "sourceImageBytes": 57504,
+  "chosen": {
+    "name": "Oranguru",
+    "description": "As pessoas costumavam confundir Oranguru com um humano quando o viam comandar outros Pokémon da floresta.",
+    "attacks": [
+      {
+        "name": "Golpe Ligeiro"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Oranguru",
+        "illustrator": "Toshinao Aoki",
+        "hp": 100,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Golpe Ligeiro",
+            "damage": "50",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "As pessoas costumavam confundir Oranguru com um humano quando o viam comandar outros Pokémon da floresta.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Golpe Ligeiro",
+        "flavor": "As pessoas costumavam confundir Oranguru com um humano quando o viam comandar outros Pokémon da floresta."
+      }
+    }
+  ]
+}

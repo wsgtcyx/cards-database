@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-019",
+  "locale": "es",
+  "sourceImageSha256": "4bb8c8012a6f557360b1480f6a1539a75743200cd8accd0713f3c8d10753e532",
+  "sourceImageBytes": 77292,
+  "chosen": {
+    "name": "Kingdra",
+    "evolveFrom": "Seadra",
+    "description": "Se dice que duerme en el fondo del océano para recargar energía y que crea remolinos cuando despierta.",
+    "attacks": [
+      {
+        "name": "Estallido Acuático",
+        "effect": "Este ataque hace 30 puntos de daño por cada Energía {W} unida a este Pokémon."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Kingdra",
+        "illustrator": "Kozumasa Yasukuni",
+        "hp": 150,
+        "evolvesFrom": "Seadra",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Estallido Acuático",
+            "damage": "30×",
+            "effect": "Este ataque hace 30 puntos de daño por cada Energía [Water] unida a este Pokémon."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Se dice que duerme en el fondo del océano para recargar energía y que crea remolinos cuando despierta.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Estallido Acuático",
+        "effect0": "Este ataque hace 30 puntos de daño por cada Energía {W} unida a este Pokémon.",
+        "flavor": "Se dice que duerme en el fondo del océano para recargar energía y que crea remolinos cuando despierta."
+      }
+    }
+  ]
+}

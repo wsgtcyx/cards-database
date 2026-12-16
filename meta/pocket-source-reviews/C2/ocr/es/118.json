@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-118",
+  "locale": "es",
+  "sourceImageSha256": "3cda99b26c9fb5fe1c93f3a5404cb4a460a772a7b79e6eba926ce1f0569b6bec",
+  "sourceImageBytes": 59474,
+  "chosen": {
+    "name": "Venomoth",
+    "evolveFrom": "Venonat",
+    "description": "Tiene las alas cubiertas de escamas. Cada vez que las bate, esparce un polvillo sumamente venenoso.",
+    "attacks": [
+      {
+        "name": "Aleteo"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Escamas Irritantes",
+        "effect": "Una vez durante tu turno, puedes usar esta habilidad. Haz 10 puntos de daño a cada uno de los Pokémon de tu rival que ya tenga daño."
+      }
+    ]
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Venomoth",
+        "illustrator": "Souichirou Gunjima",
+        "hp": 80,
+        "evolvesFrom": "Venonat",
+        "ability": {
+          "name": "Escamas Irritantes",
+          "effect": "Una vez durante tu turno, puedes usar esta habilidad. Haz 10 puntos de daño a cada uno de los Pokémon de tu rival que ya tenga daño."
+        },
+        "attacks": [
+          {
+            "name": "Aleteo",
+            "damage": "50",
+            "effect": ""
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Tiene las alas cubiertas de escamas. Cada vez que las bate, esparce un polvillo sumamente venenoso.",
+        "uncertain": []
+      }
+    }
+  ]
+}

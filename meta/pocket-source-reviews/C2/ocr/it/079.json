@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-079",
+  "locale": "it",
+  "sourceImageSha256": "5d242634d87af3811192c9a10eaf9621f01d0f16dc9d01497d44c055bf0f4a4f",
+  "sourceImageBytes": 73152,
+  "chosen": {
+    "name": "Lugia-ex",
+    "attacks": [
+      {
+        "name": "Vento Tagliente"
+      },
+      {
+        "name": "Furia del Guardiano dei Mari",
+        "effect": "Rimuovi tutte le Energie assegnate a questo Pokémon."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Lugia ex",
+        "illustrator": "toriyufu",
+        "hp": 150,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Vento Tagliente",
+            "damage": "50",
+            "effect": null
+          },
+          {
+            "name": "Furia del Guardiano dei Mari",
+            "damage": "200",
+            "effect": "Rimuovi tutte le Energie assegnate a questo Pokémon."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Vento Tagliente",
+        "attack1": "Furia del Guardiano dei Mari",
+        "effect1": "Rimuovi tutte le Energie assegnate a questo Pokémon."
+      }
+    }
+  ]
+}

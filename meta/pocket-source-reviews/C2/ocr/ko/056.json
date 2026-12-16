@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-056",
+  "locale": "ko",
+  "sourceImageSha256": "5c8a309ffb75739054d7a122b6a662d6366a2235c5d4e9e5604988025b9b2871",
+  "sourceImageBytes": 66614,
+  "chosen": {
+    "name": "점토도리",
+    "evolveFrom": "오뚝군",
+    "description": "2만 년 전 고대인이 만든 진흙인형에서 태어난 듯한 의문의 포켓몬.",
+    "attacks": [
+      {
+        "name": "회전어택"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "토우의 봉인",
+        "effect": "이 포켓몬이 있는 한, 서로의 플레이어는 패에서 「포켓몬의 도구」를 꺼내서 붙일 수 없다."
+      }
+    ]
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "점토도리",
+        "illustrator": "Shibuzoh.",
+        "hp": 100,
+        "evolvesFrom": "오뚜기돌",
+        "ability": {
+          "name": "토우의 봉인",
+          "effect": "이 포켓몬이 있는 한, 서로의 플레이어는 패에서 「포켓몬의 도구」を 꺼내서 붙일 수 없다."
+        },
+        "attacks": [
+          {
+            "name": "회전어택",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "2만 년 전 고대인의 만든 진흙인형에서 태어난 듯한 포켓몬.",
+        "uncertain": [
+          "evolvesFrom",
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "ability0": "토우의 봉인",
+        "abilityText0": "이 포켓몬이 있는 한, 서로의 플레이어는 패에서 「포켓몬의 도구」를 꺼내서 붙일 수 없다.",
+        "attack0": "회전어택",
+        "flavor": "2만 년 전 고대인에 만든 진흙인형에서 태어난 듯한 의문의 포켓몬."
+      }
+    }
+  ]
+}

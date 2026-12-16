@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-043",
+  "locale": "ko",
+  "sourceImageSha256": "ea4466085f44704e3e7c644d099eb9f97505d8184b12dd81f494ee9d23ca0afd",
+  "sourceImageBytes": 56750,
+  "chosen": {
+    "name": "네이티오",
+    "evolveFrom": "네이티",
+    "description": "움직이거나 울음소리를 내지 않고 가만히 있는 것은 과거와 미래를 보고 있기 때문이라고 여겨진다.",
+    "attacks": [
+      {
+        "name": "사이코키네시스",
+        "effect": "상대 배틀 포켓몬의 에너지의 개수 × 40데미지를 추가한다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "네이티오",
+        "illustrator": "sui",
+        "hp": 80,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "사이코키네시스",
+            "damage": "10+",
+            "effect": "상대 배틀 포켓몬의 에너지의 개수 × 40데미지를 추가한다."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "움직이거나 몸을 스리듯 내지 않고 가만히 있는 것은 과거와 미래를 보고 있기 때문이라고 여겨진다.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "사이코키네시스",
+        "effect0": "상대 배틀 포켓몬의 에너지의 개수 × 40데미지를 추가한다.",
+        "flavor": "움직이거나 울음소리를 내지 않고 가만히 있는 것은 과거와 미래를 보고 있기 때문이라고 여겨진다."
+      }
+    }
+  ]
+}

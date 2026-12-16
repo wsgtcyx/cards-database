@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-044",
+  "locale": "it",
+  "sourceImageSha256": "270d43b87b147e9dcd6b7b9a0e68614cbb5070d4952bb69f62491bd5e2a7c2d6",
+  "sourceImageBytes": 56832,
+  "chosen": {
+    "name": "Sigilyph",
+    "description": "Vola grazie ai suoi poteri psichici. Si dice che fosse lo spirito custode di un’antica città o il suo messaggero.",
+    "attacks": [
+      {
+        "name": "Aumento di Potenza",
+        "effect": "Se il Pokémon attivo del tuo avversario ha un'abilità, questo attacco infligge 40 danni in più."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Sigilyph",
+        "illustrator": "Yuuya Oka",
+        "hp": 80,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Aumento di Potenza",
+            "damage": "10+",
+            "effect": "Se il Pokémon attivo del tuo avversario ha un'abilità, questo attacco infligge 40 danni in più."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Vola grazie ai suoi poteri psichici. Si dice che fosse lo spirito custode di un'antica città o il suo messaggero.",
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Aumento di Potenza",
+        "effect0": "Se il Pokémon attivo del tuo avversario ha un'abilità, questo attacco infligge 40 danni in più.",
+        "flavor": "Vola grazie ai suoi poteri psichici. Si dice che fosse lo spirito custode di un'antica città o il suo messaggero."
+      }
+    }
+  ]
+}

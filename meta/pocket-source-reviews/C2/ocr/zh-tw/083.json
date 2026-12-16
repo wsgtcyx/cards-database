@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-083",
+  "locale": "zh-tw",
+  "sourceImageSha256": "1aaf0fa6982f6750980dbd547cca200395cdb353d835f63cf3ac5d7280f8d757",
+  "sourceImageBytes": 36808,
+  "chosen": {
+    "name": "銀色之羽",
+    "effect": "從自己的棄牌區將2個{W}能量附於戰鬥場的「洛奇亞ex」身上。"
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "銀色之羽",
+        "illustrator": "Toyste Beach",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "從自己的棄牌區將2個[Water]能量附於戰鬥場的「洛奇亞ex」身上。",
+        "flavor": null,
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "trainerEffect": "從自己的棄牌區將2個{D}能量附於戰鬥場的「洛奇亞ex」身上。"
+      }
+    }
+  ]
+}

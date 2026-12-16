@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-112",
+  "locale": "fr",
+  "sourceImageSha256": "92163ab390dd075743393117bec53b2e4cd4aa01501bc278c8421c8515765395",
+  "sourceImageBytes": 101000,
+  "chosen": {
+    "name": "Méga-Ohmassacre-ex",
+    "evolveFrom": "Lampéroie",
+    "attacks": [
+      {
+        "name": "Canon Foudroyant",
+        "effect": "Si ce Pokémon a au moins 2 Énergies {L} de plus, cette attaque inflige 80 dégâts supplémentaires."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Méga-Ohmassacre ex",
+        "illustrator": "Kozaki Minohiko",
+        "hp": 220,
+        "evolvesFrom": "Lampéroie",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Canon Foudroyant",
+            "damage": "120+",
+            "effect": "Si ce Pokémon a au moins 2 Énergies [Lightning] de plus, cette attaque inflige 80 dégâts supplémentaires."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,592 @@
+[
+  {
+    "locale": "en",
+    "slug": "legend-of-the-silver-ocean",
+    "kind": "logo",
+    "source": {
+      "sha256": "4fdc76dca97ba3133c60242416ff98e5b083270a101cadfaae8b66ed0a5ebcf5",
+      "original": {
+        "url": "https://pokemon.gamespress.com/New-Pokemon-TCG-Pocket-Themed-Booster-Pack-Legend-of-the-Silver-Ocean-",
+        "asset": "Pokemon_TCG_Pocket_Legend_of_the_Silver_Ocean_Logo.png",
+        "retrievedAt": "2026-12-16T01:21:02.580Z",
+        "status": 200,
+        "bytes": 9600229,
+        "sha256": "14a676d4516238c1016450ac041b065e50ea069071033aa0aac4aed06b180101",
+        "headers": {
+          "content-type": "application/octet-strem"
+        },
+        "width": 1000,
+        "height": 440
+      },
+      "transform": "WebP conversion from official press asset",
+      "license": "Image rights retained by original rights holders"
+    },
+    "output": {
+      "key": "en/tcgp/C2/boosters/legend-of-the-silver-ocean/logo.webp",
+      "width": 1000,
+      "height": 440,
+      "bytes": 69592,
+      "sha256": "4fdc76dca97ba3133c60242416ff98e5b083270a101cadfaae8b66ed0a5ebcf5"
+    }
+  },
+  {
+    "locale": "en",
+    "slug": "legend-of-the-silver-ocean",
+    "kind": "artwork_front",
+    "source": {
+      "sha256": "088f71d96a699e2ee537c54f043e1b96bcba223d5d2f21b1eece077ca6beda5d",
+      "original": {
+        "url": "https://pokemon.gamespress.com/New-Pokemon-TCG-Pocket-Themed-Booster-Pack-Legend-of-the-Silver-Ocean-",
+        "asset": "Pokemon_TCG_Pocket_Legend_of_the_Silver_Ocean_Booster_Pack.png",
+        "retrievedAt": "2026-12-16T01:21:03.622Z",
+        "status": 200,
+        "bytes": 1370290,
+        "sha256": "3a89d1bb9724199b82a3a446c7aa2544413fe5f8125baadd4c7ec3d782c65f31",
+        "headers": {
+          "content-type": "application/octet-strem"
+        },
+        "width": 681,
+        "height": 1307
+      },
+      "transform": "WebP conversion from official press asset",
+      "license": "Image rights retained by original rights holders"
+    },
+    "output": {
+      "key": "en/tcgp/C2/boosters/legend-of-the-silver-ocean/artwork_front.webp",
+      "width": 681,
+      "height": 1307,
+      "bytes": 196420,
+      "sha256": "088f71d96a699e2ee537c54f043e1b96bcba223d5d2f21b1eece077ca6beda5d"
+    }
+  },
+  {
+    "locale": "fr",
+    "slug": "legend-of-the-silver-ocean",
+    "kind": "logo",
+    "source": {
+      "sha256": "4798b428c5a079243550afa87dc180c9a53e2c97fadb43b0802729a4434b9886",
+      "original": {
+        "url": "https://pokemon.gamespress.com/fr/Nouveau-Booster-a-theme-du-JCC-Pokemon-Pocket-Legende-des-Oceans-dArge",
+        "asset": "Pokemon_TCG_Pocket_Legend_of_the_Silver_Ocean_Logo_FR.png",
+        "retrievedAt": "2026-12-16T01:25:31.778Z",
+        "status": 200,
+        "bytes": 9603642,
+        "sha256": "ea7b63cdcc69afe33878ae1a61753b4afbbddccd0c195cee8323d9706297a573",
+        "headers": {
+          "content-type": "application/octet-strem"
+        },
+        "width": 1000,
+        "height": 440
+      },
+      "transform": "WebP conversion from official press asset",
+      "license": "Image rights retained by original rights holders"
+    },
+    "output": {
+      "key": "fr/tcgp/C2/boosters/legend-of-the-silver-ocean/logo.webp",
+      "width": 1000,
+      "height": 440,
+      "bytes": 69868,
+      "sha256": "4798b428c5a079243550afa87dc180c9a53e2c97fadb43b0802729a4434b9886"
+    }
+  },
+  {
+    "locale": "fr",
+    "slug": "legend-of-the-silver-ocean",
+    "kind": "artwork_front",
+    "source": {
+      "sha256": "3ed76faf1564f6f93134b9fc39fb2be30a06b1d349e7a70c6dbfb7b566fd39e1",
+      "original": {
+        "url": "https://pokemon.gamespress.com/fr/Nouveau-Booster-a-theme-du-JCC-Pokemon-Pocket-Legende-des-Oceans-dArge",
+        "asset": "Pokemon_TCG_Pocket_Legend_of_the_Silver_Ocean_Booster_Pack_FR.png",
+        "retrievedAt": "2026-12-16T01:25:17.790Z",
+        "status": 200,
+        "bytes": 1381085,
+        "sha256": "e1962b2229db702909c29ec66b7ec85876e003c4ed24d4d529d66e0da5b1d3a7",
+        "headers": {
+          "content-type": "application/octet-strem"
+        },
+        "width": 681,
+        "height": 1307
+      },
+      "transform": "WebP conversion from official press asset",
+      "license": "Image rights retained by original rights holders"
+    },
+    "output": {
+      "key": "fr/tcgp/C2/boosters/legend-of-the-silver-ocean/artwork_front.webp",
+      "width": 681,
+      "height": 1307,
+      "bytes": 198420,
+      "sha256": "3ed76faf1564f6f93134b9fc39fb2be30a06b1d349e7a70c6dbfb7b566fd39e1"
+    }
+  },
+  {
+    "locale": "es",
+    "slug": "legend-of-the-silver-ocean",
+    "kind": "logo",
+    "source": {
+      "sha256": "2674cc6e35315ea3a818e01264b25368c579aace48412782750a25e693040802",
+      "original": {
+        "url": "https://pokemon.gamespress.com/es/Los-nuevos-sobres-de-mejora-tematicos-de-JCC-Pokemon-Pocket-La-Leyenda",
+        "asset": "Pokemon_TCG_Pocket_Legend_of_the_Silver_Ocean_Logo_ES.png",
+        "retrievedAt": "2026-12-16T01:25:50.616Z",
+        "status": 200,
+        "bytes": 9609040,
+        "sha256": "aa36e6eaa26598fde2ff9ed9d174acb44ee83f19cefb96b8a9d2e97686c6767d",
+        "headers": {
+          "content-type": "application/octet-strem"
+        },
+        "width": 1000,
+        "height": 440
+      },
+      "transform": "WebP conversion from official press asset",
+      "license": "Image rights retained by original rights holders"
+    },
+    "output": {
+      "key": "es/tcgp/C2/boosters/legend-of-the-silver-ocean/logo.webp",
+      "width": 1000,
+      "height": 440,
+      "bytes": 71292,
+      "sha256": "2674cc6e35315ea3a818e01264b25368c579aace48412782750a25e693040802"
+    }
+  },
+  {
+    "locale": "es",
+    "slug": "legend-of-the-silver-ocean",
+    "kind": "artwork_front",
+    "source": {
+      "sha256": "c5a6f1b75cabb89d2e03a5693ff728940e2e8516bfec9db31b3d8e7051d1701b",
+      "original": {
+        "url": "https://pokemon.gamespress.com/es/Los-nuevos-sobres-de-mejora-tematicos-de-JCC-Pokemon-Pocket-La-Leyenda",
+        "asset": "Pokemon_TCG_Pocket_Legend_of_the_Silver_Ocean_Booster_Pack_ES.png",
+        "retrievedAt": "2026-12-16T01:25:36.488Z",
+        "status": 200,
+        "bytes": 1374290,
+        "sha256": "c135068da75393f30fb65004b59af91223305826c222e712d34f7d7073de41c6",
+        "headers": {
+          "content-type": "application/octet-strem"
+        },
+        "width": 681,
+        "height": 1307
+      },
+      "transform": "WebP conversion from official press asset",
+      "license": "Image rights retained by original rights holders"
+    },
+    "output": {
+      "key": "es/tcgp/C2/boosters/legend-of-the-silver-ocean/artwork_front.webp",
+      "width": 681,
+      "height": 1307,
+      "bytes": 197816,
+      "sha256": "c5a6f1b75cabb89d2e03a5693ff728940e2e8516bfec9db31b3d8e7051d1701b"
+    }
+  },
+  {
+    "locale": "it",
+    "slug": "legend-of-the-silver-ocean",
+    "kind": "logo",
+    "source": {
+      "sha256": "16a0a5ace9b5a5628d00245c0e5adf644f2edf7fa97d5eae1f751813f9c63d2f",
+      "original": {
+        "url": "https://pokemon.gamespress.com/it/La-nuova-busta-di-espansione-a-tema-del-GCC-Pokemon-Pocket-La-Leggenda",
+        "asset": "Pokemon_TCG_Pocket_Legend_of_the_Silver_Ocean_Logo_IT.png",
+        "retrievedAt": "2026-12-16T01:26:06.147Z",
+        "status": 200,
+        "bytes": 9584876,
+        "sha256": "0ad4318048c773376a5b0278d313ba4037bb6c5fd15d0b4b0b94d4a1e446163e",
+        "headers": {
+          "content-type": "application/octet-strem"
+        },
+        "width": 1000,
+        "height": 440
+      },
+      "transform": "WebP conversion from official press asset",
+      "license": "Image rights retained by original rights holders"
+    },
+    "output": {
+      "key": "it/tcgp/C2/boosters/legend-of-the-silver-ocean/logo.webp",
+      "width": 1000,
+      "height": 440,
+      "bytes": 67068,
+      "sha256": "16a0a5ace9b5a5628d00245c0e5adf644f2edf7fa97d5eae1f751813f9c63d2f"
+    }
+  },
+  {
+    "locale": "it",
+    "slug": "legend-of-the-silver-ocean",
+    "kind": "artwork_front",
+    "source": {
+      "sha256": "634e0d71acaf7d96b24dd99911c6c8f2a6379f3308a4eb329b7d235ba3eb72ee",
+      "original": {
+        "url": "https://pokemon.gamespress.com/it/La-nuova-busta-di-espansione-a-tema-del-GCC-Pokemon-Pocket-La-Leggenda",
+        "asset": "Pokemon_TCG_Pocket_Legend_of_the_Silver_Ocean_Booster_Pack_IT.png",
+        "retrievedAt": "2026-12-16T01:25:56.367Z",
+        "status": 200,
+        "bytes": 1378294,
+        "sha256": "b4724b5adce8428aaca5eb01cf0d7b045fd40315b61a234ab7a6164c702ddf02",
+        "headers": {
+          "content-type": "application/octet-strem"
+        },
+        "width": 681,
+        "height": 1307
+      },
+      "transform": "WebP conversion from official press asset",
+      "license": "Image rights retained by original rights holders"
+    },
+    "output": {
+      "key": "it/tcgp/C2/boosters/legend-of-the-silver-ocean/artwork_front.webp",
+      "width": 681,
+      "height": 1307,
+      "bytes": 198332,
+      "sha256": "634e0d71acaf7d96b24dd99911c6c8f2a6379f3308a4eb329b7d235ba3eb72ee"
+    }
+  },
+  {
+    "locale": "de",
+    "slug": "legend-of-the-silver-ocean",
+    "kind": "logo",
+    "source": {
+      "sha256": "ed83c2436a49034c7973d5d4649f6c4a831bbb2ec155d00a4142b45cdcf7ec17",
+      "original": {
+        "url": "https://pokemon.gamespress.com/de/Das-neue-Erlebnis-Boosterpack-Legende-des-Silbernen-Meeres-fur-Pokemon",
+        "asset": "Pokemon_TCG_Pocket_Legend_of_the_Silver_Ocean_Logo_DE.png",
+        "retrievedAt": "2026-12-16T01:25:13.565Z",
+        "status": 200,
+        "bytes": 9579090,
+        "sha256": "2020c8fc9e9705991241b1b81ad3923e157888d3afff68505748eed9cbfbaa4e",
+        "headers": {
+          "content-type": "application/octet-strem"
+        },
+        "width": 1000,
+        "height": 440
+      },
+      "transform": "WebP conversion from official press asset",
+      "license": "Image rights retained by original rights holders"
+    },
+    "output": {
+      "key": "de/tcgp/C2/boosters/legend-of-the-silver-ocean/logo.webp",
+      "width": 1000,
+      "height": 440,
+      "bytes": 65306,
+      "sha256": "ed83c2436a49034c7973d5d4649f6c4a831bbb2ec155d00a4142b45cdcf7ec17"
+    }
+  },
+  {
+    "locale": "de",
+    "slug": "legend-of-the-silver-ocean",
+    "kind": "artwork_front",
+    "source": {
+      "sha256": "ce8bdb29aced7187bedc5ce8918b451a996ac209bafc7eaf8a17916e31cffc00",
+      "original": {
+        "url": "https://pokemon.gamespress.com/de/Das-neue-Erlebnis-Boosterpack-Legende-des-Silbernen-Meeres-fur-Pokemon",
+        "asset": "Pokemon_TCG_Pocket_Legend_of_the_Silver_Ocean_Booster_Pack_DE.png",
+        "retrievedAt": "2026-12-16T01:25:09.543Z",
+        "status": 200,
+        "bytes": 1371226,
+        "sha256": "3173cc278179493a4bb252ba286b3bc17b64d80c0563083e77c98c68d34290f5",
+        "headers": {
+          "content-type": "application/octet-strem"
+        },
+        "width": 681,
+        "height": 1307
+      },
+      "transform": "WebP conversion from official press asset",
+      "license": "Image rights retained by original rights holders"
+    },
+    "output": {
+      "key": "de/tcgp/C2/boosters/legend-of-the-silver-ocean/artwork_front.webp",
+      "width": 681,
+      "height": 1307,
+      "bytes": 197268,
+      "sha256": "ce8bdb29aced7187bedc5ce8918b451a996ac209bafc7eaf8a17916e31cffc00"
+    }
+  },
+  {
+    "locale": "pt-br",
+    "slug": "legend-of-the-silver-ocean",
+    "kind": "logo",
+    "source": {
+      "sha256": "d6040d1aaac7f30bd39c723b77bdc3253b3723f77e6b71ed3b369b3e2e388314",
+      "original": {
+        "url": "https://press.pokemon.com/pt-BR/Items/Details/Pokemon-Trading-Card-Game-Pocket",
+        "asset": "Pokemon_TCG_Pocket_Legend_of_the_Silver_Ocean_Logo_PT.png",
+        "retrievedAt": "2026-12-16T01:53:44.229Z",
+        "status": 200,
+        "bytes": 9594438,
+        "sha256": "1172d5c4686cd30731abf8d43ea8f88fd063cb247ac15aaef364943b14e07476",
+        "headers": {
+          "content-type": "application/octet-strem"
+        },
+        "width": 1000,
+        "height": 440
+      },
+      "transform": "WebP conversion from official press asset",
+      "license": "Image rights retained by original rights holders"
+    },
+    "output": {
+      "key": "pt-br/tcgp/C2/boosters/legend-of-the-silver-ocean/logo.webp",
+      "width": 1000,
+      "height": 440,
+      "bytes": 75236,
+      "sha256": "d6040d1aaac7f30bd39c723b77bdc3253b3723f77e6b71ed3b369b3e2e388314"
+    }
+  },
+  {
+    "locale": "pt-br",
+    "slug": "legend-of-the-silver-ocean",
+    "kind": "artwork_front",
+    "source": {
+      "sha256": "b1ea73849fe8ead7f71d70024dc49f89c604c7f5fd5329af9e15c4d1846871ae",
+      "original": {
+        "url": "https://press.pokemon.com/pt-BR/Items/Details/Pokemon-Trading-Card-Game-Pocket",
+        "asset": "Pokemon_TCG_Pocket_Legend_of_the_Silver_Ocean_Booster_Pack_PT.png",
+        "retrievedAt": "2026-12-16T01:53:44.958Z",
+        "status": 200,
+        "bytes": 1388392,
+        "sha256": "5b3c9ba392dec5fb25e84d8cc1f4fdb157721c7c46b449ecdf41ccfef53728de",
+        "headers": {
+          "content-type": "application/octet-strem"
+        },
+        "width": 681,
+        "height": 1307
+      },
+      "transform": "WebP conversion from official press asset",
+      "license": "Image rights retained by original rights holders"
+    },
+    "output": {
+      "key": "pt-br/tcgp/C2/boosters/legend-of-the-silver-ocean/artwork_front.webp",
+      "width": 681,
+      "height": 1307,
+      "bytes": 227820,
+      "sha256": "b1ea73849fe8ead7f71d70024dc49f89c604c7f5fd5329af9e15c4d1846871ae"
+    }
+  },
+  {
+    "locale": "zh-tw",
+    "slug": "legend-of-the-silver-ocean",
+    "kind": "logo",
+    "source": {
+      "sha256": "cd5f285f444ada9b96e137386f34b90867a1b507032b64162d7c940a4fabc15a",
+      "original": {
+        "url": "https://www.pokemontcgpocket.com/api/up/images/index/dc1a229c741b05e66a353d78bac97e0d07d4ba9e.png",
+        "retrievedAt": "2026-12-16T01:54:49.131Z",
+        "status": 200,
+        "bytes": 3853649,
+        "sha256": "b74627f883e354a2f537158f17af35074d98ea6080e5ddd994631f1bcd23478e",
+        "headers": {
+          "content-type": "image/png",
+          "date": "Wed, 16 Dec 2026 01:54:47 GMT"
+        },
+        "width": 1920,
+        "height": 1080
+      },
+      "transform": {
+        "operation": "Extract original title from official key art, lossless WebP",
+        "rect": [
+          365,
+          745,
+          1190,
+          334
+        ],
+        "alphaOutline": "M175 269 L190 198 Q193 190 184 176 L194 118 Q196 108 206 105 Q236 94 245 42 Q247 30 257 29 H324 Q333 29 337 34 H463 Q468 29 476 29 H555 Q564 29 567 41 H612 Q614 29 624 29 H775 Q782 29 786 39 L790 39 Q792 30 801 29 H986 Q995 29 1005 44 L1027 71 Q1031 77 1028 86 L1017 148 Q1016 156 1009 161 Q1025 172 1020 195 L1009 243 Q993 300 937 300 Q911 300 900 291 L886 299 H795 Q785 299 781 294 L776 299 H585 Q579 299 571 288 Q559 298 548 299 H494 Q488 299 476 285 L457 298 H200 Q192 297 176 279 Z"
+      },
+      "license": "Image rights retained by original rights holders"
+    },
+    "output": {
+      "key": "zh-tw/tcgp/C2/boosters/legend-of-the-silver-ocean/logo.webp",
+      "width": 855,
+      "height": 271,
+      "bytes": 174364,
+      "sha256": "cd5f285f444ada9b96e137386f34b90867a1b507032b64162d7c940a4fabc15a"
+    }
+  },
+  {
+    "locale": "zh-tw",
+    "slug": "legend-of-the-silver-ocean",
+    "kind": "artwork_front",
+    "source": {
+      "sha256": "6e22769e126c15e787ff43560c61bf365b8df0bd3e5cb489d1f8099944334e80",
+      "original": {
+        "url": "https://news-cdn.para-daily.com/wp-content/uploads/2026/12/1796262454-acnr9ijqpt5nk00ecvae.webp",
+        "retrievedAt": "2026-12-16T02:26:42.469Z",
+        "status": 200,
+        "bytes": 97598,
+        "sha256": "6e22769e126c15e787ff43560c61bf365b8df0bd3e5cb489d1f8099944334e80",
+        "headers": {
+          "content-type": "image/webp; charset=utf-8",
+          "last-modified": "Thu, 03 Dec 2026 01:47:35 GMT",
+          "etag": "\"58d386ae3241b53cd47aa62fa91861e7\"",
+          "date": "Wed, 16 Dec 2026 02:26:42 GMT",
+          "content-length": "97598"
+        },
+        "width": 681,
+        "height": 1307
+      },
+      "transform": "Published press pack, original WebP",
+      "license": "Image rights retained by original rights holders"
+    },
+    "output": {
+      "key": "zh-tw/tcgp/C2/boosters/legend-of-the-silver-ocean/artwork_front.webp",
+      "width": 681,
+      "height": 1307,
+      "bytes": 97598,
+      "sha256": "6e22769e126c15e787ff43560c61bf365b8df0bd3e5cb489d1f8099944334e80"
+    }
+  },
+  {
+    "locale": "ja",
+    "slug": "legend-of-the-silver-ocean",
+    "kind": "logo",
+    "source": {
+      "sha256": "c984b18c1ace807c3b01b89a27d6e1ae855d0951b39c53699ea9b53fc6cac005",
+      "original": {
+        "url": "https://www.pokemontcgpocket.com/api/up/images/index/d26da1c80284cd13ac0016d7bc57fd7d33bd3e94.png",
+        "retrievedAt": "2026-12-16T01:54:46.963Z",
+        "status": 200,
+        "bytes": 3846033,
+        "sha256": "4827c5f593789ccc9b289144ab417be920c04f39ac203b45d91e7c1fe8623819",
+        "headers": {
+          "content-type": "image/png",
+          "date": "Mon, 14 Dec 2026 11:47:20 GMT"
+        },
+        "width": 1920,
+        "height": 1080
+      },
+      "transform": {
+        "operation": "Extract original title from official key art, lossless WebP",
+        "rect": [
+          365,
+          745,
+          1190,
+          334
+        ],
+        "alphaOutline": "M125 268 L139 196 Q140 190 135 178 L144 121 Q145 113 153 110 Q182 100 192 48 Q194 37 204 36 H265 Q275 36 278 41 H405 Q408 36 418 36 H492 Q501 36 504 48 H564 Q574 50 589 71 L583 104 Q633 94 666 117 Q681 101 687 48 Q689 36 701 36 H1042 Q1051 36 1064 58 Q1067 62 1065 71 L1047 171 Q1061 184 1059 196 L1051 235 Q1036 298 981 298 H951 L947 295 Q939 298 932 298 H665 Q660 298 648 287 Q633 298 620 298 H562 Q535 298 521 277 Q506 291 486 298 H440 Q431 298 414 280 L397 296 Q393 298 384 298 H152 Q143 298 126 277 Z"
+      },
+      "license": "Image rights retained by original rights holders"
+    },
+    "output": {
+      "key": "ja/tcgp/C2/boosters/legend-of-the-silver-ocean/logo.webp",
+      "width": 941,
+      "height": 262,
+      "bytes": 190362,
+      "sha256": "c984b18c1ace807c3b01b89a27d6e1ae855d0951b39c53699ea9b53fc6cac005"
+    }
+  },
+  {
+    "locale": "ja",
+    "slug": "legend-of-the-silver-ocean",
+    "kind": "artwork_front",
+    "source": {
+      "sha256": "2e94e9986284950399066ed43dd08f817f15a2ecf046e8eafbdc6bc01a1a92a6",
+      "original": {
+        "url": "https://www.appbank.net/wp-content/uploads/2026/12/press-1a236a3c57f0-img001-image-01-fc609c93a0.webp",
+        "retrievedAt": "2026-12-16T02:13:43.406Z",
+        "status": 200,
+        "bytes": 141780,
+        "sha256": "2e94e9986284950399066ed43dd08f817f15a2ecf046e8eafbdc6bc01a1a92a6",
+        "headers": {
+          "content-type": "image/webp",
+          "last-modified": "Wed, 02 Dec 2026 12:53:35 GMT",
+          "etag": "\"229d4-661a621857c52\"",
+          "date": "Wed, 16 Dec 2026 02:13:41 GMT",
+          "content-length": "141780"
+        },
+        "width": 681,
+        "height": 1307
+      },
+      "transform": "Published press pack, original WebP",
+      "license": "Image rights retained by original rights holders"
+    },
+    "output": {
+      "key": "ja/tcgp/C2/boosters/legend-of-the-silver-ocean/artwork_front.webp",
+      "width": 681,
+      "height": 1307,
+      "bytes": 141780,
+      "sha256": "2e94e9986284950399066ed43dd08f817f15a2ecf046e8eafbdc6bc01a1a92a6"
+    }
+  },
+  {
+    "locale": "ko",
+    "slug": "legend-of-the-silver-ocean",
+    "kind": "logo",
+    "source": {
+      "sha256": "6550470b5395233287bf9b5fc5f963ba4d1f10f3406369ebb2e4ac8b56cd36f5",
+      "original": {
+        "url": "https://pokemonkorea.co.kr/pokemon_tcg_pocket",
+        "asset": "2026-12-02_17-58-29-d30cf48c6c975b4d.png",
+        "retrievedAt": "2026-12-16T02:43:16.050Z",
+        "sha256": "13fb1ee66ac5fda7a098c6529c8cbc78beddb9f52d9225ccdc726fe971f42200",
+        "bytes": 1940280,
+        "status": 200,
+        "headers": {
+          "content-type": "image/png"
+        },
+        "width": 1280,
+        "height": 720
+      },
+      "transform": {
+        "operation": "Extract original title from official key art, lossless WebP",
+        "rect": [
+          243,
+          497,
+          794,
+          223
+        ],
+        "alphaOutline": "M51 180 L57 145 L54 141 L62 88 L69 83 Q74 33 124 29 H142 Q153 29 163 33 L171 29 H225 Q226 23 232 23 H280 Q286 23 288 29 H320 L326 23 H378 Q384 23 386 29 H400 L407 23 H457 Q464 23 473 37 L468 72 L487 73 Q490 69 497 69 H526 L532 34 Q534 29 539 29 H597 Q599 23 605 23 H653 Q660 23 663 29 H680 Q682 23 688 23 H735 Q742 23 751 37 L725 191 Q724 198 717 198 H394 Q389 198 380 186 L368 186 L365 194 Q364 198 357 198 H311 Q306 198 296 185 L298 166 H274 L269 193 Q267 198 261 198 Q221 198 210 189 Q192 198 173 198 H69 Q63 198 51 184 Z"
+      },
+      "license": "Image rights retained by original rights holders"
+    },
+    "output": {
+      "key": "ko/tcgp/C2/boosters/legend-of-the-silver-ocean/logo.webp",
+      "width": 700,
+      "height": 175,
+      "bytes": 110860,
+      "sha256": "6550470b5395233287bf9b5fc5f963ba4d1f10f3406369ebb2e4ac8b56cd36f5"
+    }
+  },
+  {
+    "locale": "ko",
+    "slug": "legend-of-the-silver-ocean",
+    "kind": "artwork_front",
+    "source": {
+      "sha256": "9690c0bb834aefb86fabf421dbe32f6d4a7e9e76565b26f8eb402e18ed4eac39",
+      "original": {
+        "kind": "browser-decoded video frame",
+        "url": "https://www.youtube.com/watch?v=LRtxQ68Rtbk",
+        "announcement": {
+          "url": "https://pokemonkorea.co.kr/pokemon_tcg_pocket/menu492?number=4406&mode=view",
+          "retrievedAt": "2026-12-16T01:20:19.370Z",
+          "status": 200,
+          "bytes": 19971,
+          "sha256": "0fe066a1439f213ada42c2c96638c361b6f189cdc27e5fe6981b74751addbd57",
+          "headers": {
+            "content-type": "text/html; charset=UTF-8",
+            "date": "Wed, 16 Dec 2026 01:20:19 GMT"
+          }
+        },
+        "seconds": 78.5,
+        "retrievedAt": "2026-12-16T02:55:28.191Z",
+        "sha256": "555a116e0a5d46c37d56ce6a3133f4c81cb2372161a1f0a5680b896a206be614",
+        "bytes": 1623634,
+        "width": 1920,
+        "height": 1080
+      },
+      "transform": {
+        "operation": "Extract native Korean pack from official trailer, lossless WebP without enlargement",
+        "rect": {
+          "left": 320,
+          "top": 250,
+          "width": 302,
+          "height": 568
+        },
+        "alphaOutline": "M1 10 Q1 1 11 1 H291 Q301 1 301 10 L300 98 Q291 151 293 236 L292 462 Q292 499 296 541 L296 558 Q296 567 286 567 H15 Q5 567 5 558 L6 541 Q10 498 9 464 L9 229 Q10 159 2 100 Z"
+      },
+      "license": "Image rights retained by original rights holders"
+    },
+    "output": {
+      "key": "ko/tcgp/C2/boosters/legend-of-the-silver-ocean/artwork_front.webp",
+      "width": 302,
+      "height": 568,
+      "bytes": 200428,
+      "sha256": "9690c0bb834aefb86fabf421dbe32f6d4a7e9e76565b26f8eb402e18ed4eac39"
+    }
+  }
+]

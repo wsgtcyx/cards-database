@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-096",
+  "locale": "en",
+  "sourceImageSha256": "a2008903ae5a9a6d50abac5430cd4ecd45157f738a2e62f0b8dd132591a4107c",
+  "sourceImageBytes": 101326,
+  "chosen": {
+    "name": "Liepard",
+    "evolveFrom": "Purrloin",
+    "description": "Don't be fooled by its gorgeous fur and elegant figure. This is a moody and vicious Pokémon.",
+    "attacks": [
+      {
+        "name": "Spike Draw",
+        "effect": "Draw a card."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Liepard",
+        "illustrator": "Yukiko Baba",
+        "hp": 90,
+        "evolvesFrom": "Purrloin",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Spike Draw",
+            "damage": "30",
+            "effect": "Draw a card."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Born to look like a tiger, but with fur and elegant figure. The p is animal and vicious Pokémon.",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-049",
+  "locale": "fr",
+  "sourceImageSha256": "1e5bfcaf519d7ad750dacd29c31874f279892b15ac8f9ee359e7cb30eb2893eb",
+  "sourceImageBytes": 64790,
+  "chosen": {
+    "name": "Polthégeist",
+    "evolveFrom": "Théffroi",
+    "description": "Son corps constitué de thé noir a un goût assez particulier, mais délicieux. Néanmoins, en boire trop peut être fatal.",
+    "attacks": [
+      {
+        "name": "Esprit Frappeur",
+        "effect": "Regardez la main de votre adversaire. Cette attaque inflige 40 dégâts pour chaque carte Dresseur que vous y trouvez."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Polthégeist",
+        "illustrator": "Apios",
+        "hp": 80,
+        "evolvesFrom": "Théffroi",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Esprit Frappeur",
+            "damage": "40×",
+            "effect": "Regardez la main de votre adversaire. Cette attaque inflige 40 dégâts pour chaque carte Dresseur que vous y trouvez."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Son corps constitué de thé noir a un goût assez particulier, mais délicieux. Néanmoins, en boire trop peut être fatal.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Esprit Frappeur",
+        "effect0": "Regardez la main de votre adversaire. Cette attaque inflige 40 dégâts pour chaque carte Dresseur que vous y trouvez.",
+        "flavor": "Son corps constitué de thé noir a un goût assez particulier, mais délicieux. Néanmoins, en boire trop peut être fatal."
+      }
+    }
+  ]
+}

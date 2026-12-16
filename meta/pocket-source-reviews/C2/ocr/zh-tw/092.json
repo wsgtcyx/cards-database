@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-092",
+  "locale": "zh-tw",
+  "sourceImageSha256": "d3479cebcc2620e50523d88aa76ebbb8c3c205eafdf4a858ed19c81b69496148",
+  "sourceImageBytes": 80194,
+  "chosen": {
+    "name": "弱丁魚",
+    "description": "單獨１隻十分弱小，所以學會了透過群體行動，來對抗敵人的能力。",
+    "attacks": [
+      {
+        "name": "潛水",
+        "effect": "擲1次硬幣若為正面，則在下個對手的回合，這隻寶可夢不會受到招式的傷害與效果的影響。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "弱丁魚",
+        "illustrator": "Gemi",
+        "hp": 30,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "潛水",
+            "damage": "40",
+            "effect": "掷1次硬幣若為正面，則在下個對手的回合，這隻寶可夢不會受到招式的攻擊所效果的影響。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "弱丁魚是一種非常小巧的寶可夢。",
+        "uncertain": []
+      }
+    }
+  ]
+}

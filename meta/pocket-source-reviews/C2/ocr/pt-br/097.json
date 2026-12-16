@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-097",
+  "locale": "pt-br",
+  "sourceImageSha256": "77bdfd0a3ba2d7fe167f2ccc85f4d32d4779a0322a25e61c8abff49b1e1626d5",
+  "sourceImageBytes": 74016,
+  "chosen": {
+    "name": "Dragapult",
+    "evolveFrom": "Drakloak",
+    "description": "Dragapult pode fazer seu corpo inteiro ficar transparente ao relaxar a mente e focar. Até os Dreepy nos chifres de Dragapult ficarão invisíveis.",
+    "attacks": [
+      {
+        "name": "Dardos Dracônicos",
+        "effect": "Este ataque causa 60 pontos de dano a 2 dos Pokémon do seu oponente."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Dragapult",
+        "illustrator": "Mitsuhiro Arita",
+        "hp": 150,
+        "evolvesFrom": "Envolve de Drakloak",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Dardos Dracônicos",
+            "damage": null,
+            "effect": "Este ataque causa 60 pontos de dano a 2 dos Pokémon do seu oponente."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "“Envolto pela água do mar, essa espécie se desloca flutuando como se fosse um barco fantasma.”",
+        "uncertain": [
+          "illustrator",
+          "evolvesFrom",
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

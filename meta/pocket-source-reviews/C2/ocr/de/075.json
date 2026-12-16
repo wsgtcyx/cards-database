@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-075",
+  "locale": "de",
+  "sourceImageSha256": "41b412010c125a40382c3c9fd825f0ba8c395a2f09ba06c475de9c52044b6f43",
+  "sourceImageBytes": 62748,
+  "chosen": {
+    "name": "Katapuldra",
+    "evolveFrom": "Phandra",
+    "description": "Konzentriert es sich stark, kann es sich unsichtbar machen. Selbst die Grolldra in seinen Hörnern sind dann nicht mehr zu sehen.",
+    "attacks": [
+      {
+        "name": "Drachenpfeile",
+        "effect": "Diese Attacke fügt 2 Pokémon deines Gegners 60 Schadenspunkte zu."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Katapuldra",
+        "illustrator": "Teeziro",
+        "hp": 150,
+        "evolvesFrom": "Phandra",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Drachenpfeile",
+            "damage": "",
+            "effect": "Diese Attacke fügt 2 Pokémon deines Gegners 60 Schadenspunkte zu."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Konzentriert es sich stark, kann es sich unsichtbar machen. Selbst die Grolldra in seinen Hörnern sind dann nicht mehr zu sehen.",
+        "uncertain": [
+          "damage"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Drachenpfeile",
+        "effect0": "Diese Attacke fügt 2 Pokémon deines Gegners 60 Schadenspunkte zu.",
+        "flavor": "Konzentriert es sich stark, kann es sich unsichtbar machen. Selbst die Grolldra in seinen Hörnern sind dann nicht mehr zu sehen."
+      }
+    }
+  ]
+}

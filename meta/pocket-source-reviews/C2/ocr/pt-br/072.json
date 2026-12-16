@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-072",
+  "locale": "pt-br",
+  "sourceImageSha256": "cc9dcba66071831feab5508e1534b5882abca4c5dcad47256d0b636f0f6ee4ed",
+  "sourceImageBytes": 67972,
+  "chosen": {
+    "name": "Jirachi",
+    "description": "Uma vez a cada 1.000 anos, este Pokémon acorda de seu sono quase eterno com a cantoria de uma voz pura. Permanece acordado por apenas sete dias.",
+    "attacks": [
+      {
+        "name": "Desejo Cruel",
+        "effect": "Descarte todas as Energias deste Pokémon. No final do próximo turno do seu oponente, Nocauteie o Pokémon Defensor."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Jirachi",
+        "illustrator": "mashu",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Desejo Cruel",
+            "damage": null,
+            "effect": "Descarte todas as Energias deste Pokémon. No final do próximo turno do seu oponente, Nocauteie o Pokémon Defensor."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Uma vez a cada 1.000 anos, esse Pokémon acorda de seu sono quase eterno com a cantoria de uma voz pura. Permanece acordado por apenas sete dias.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Desejo Cruel",
+        "effect0": "Descarte todas as Energias deste Pokémon. No final do próximo turno do seu oponente, Nocauteie o Pokémon Defensor.",
+        "flavor": "Uma vez a cada 1.000 anos, este Pokémon acorda de seu sono quase eterno com a cantoria de uma voz pura. Permanece acordado por apenas sete dias."
+      }
+    }
+  ]
+}

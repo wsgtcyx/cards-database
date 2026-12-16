@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-041",
+  "locale": "es",
+  "sourceImageSha256": "cda402f4f2783e774a6c2aa76eb4da68ae3c225abff9eacd538cb85165b0f50f",
+  "sourceImageBytes": 59476,
+  "chosen": {
+    "name": "Togekiss",
+    "evolveFrom": "Togetic",
+    "description": "Este Pokémon jamás se muestra en lugares donde reine la discordia y la disensión. Últimamente apenas se avistan ejemplares.",
+    "attacks": [
+      {
+        "name": "Ala Veloz"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Viento Afín Alentador",
+        "effect": "Mientras este Pokémon esté en juego, los ataques de tus Pokémon Básicos hacen +30 puntos de daño al Pokémon Activo de tu rival."
+      }
+    ]
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Togekiss",
+        "illustrator": "felo",
+        "hp": 140,
+        "evolvesFrom": "Togetic",
+        "ability": {
+          "name": "Viento Afín Alentador",
+          "effect": "Mientras este Pokémon esté en juego, los ataques de tus Pokémon Básicos hacen +30 puntos de daño al Pokémon Activo de tu rival."
+        },
+        "attacks": [
+          {
+            "name": "Ala Veloz",
+            "damage": "60",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Este Pokémon jamás se muestra en lugares donde reine la discordia y la desilusión. Últimamente apenas se avisan ejemplares.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "ability0": "Viento Afín Alentador",
+        "abilityText0": "Mientras este Pokémon esté en juego, los ataques de tus Pokémon Básicos hacen +30 puntos de daño al Pokémon Activo de tu rival.",
+        "attack0": "Ala Veloz",
+        "flavor": "Este Pokémon jamás se muestra en lugares donde reine la discordia y la disensión. Últimamente apenas se avistan ejemplares."
+      }
+    }
+  ]
+}

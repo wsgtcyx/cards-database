@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-067",
+  "locale": "pt-br",
+  "sourceImageSha256": "a01f6fbdfcc217246e82c0b358125964bed4852bfd708a9ada5330d898716ac3",
+  "sourceImageBytes": 82048,
+  "chosen": {
+    "name": "Skrelp",
+    "description": "Skrelp se esconde em algas flutuantes para escapar dos inimigos. Alimenta-se de alga pútrida para criar o seu veneno.",
+    "attacks": [
+      {
+        "name": "Cuspe Venenoso",
+        "effect": "O Pokémon Ativo do seu oponente agora está Envenenado."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Skrelp",
+        "illustrator": "Tomokazu Komiya",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Cuspe Venenoso",
+            "damage": "",
+            "effect": "O Pokémon Ativo do seu oponente agora está Envenenado."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Skrelp se esconde em algas flutuantes para escapar dos inimigos. Às vezes se deita de algas putrefações para criar seu veneno.",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Cuspe Venenoso",
+        "effect0": "O Pokémon Ativo do seu oponente agora está Envenenado.",
+        "flavor": "Skrelp se esconde em algas flutuantes para escapar dos inimigos. Alimenta-se de alga pútrida para criar o seu veneno."
+      }
+    }
+  ]
+}

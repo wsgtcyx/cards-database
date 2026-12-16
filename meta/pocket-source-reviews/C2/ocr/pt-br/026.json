@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-026",
+  "locale": "pt-br",
+  "sourceImageSha256": "0a02b5ae8ecf63c71b9b9af70c9c5d237239b1aa7343cfa6674994adbdd2cb39",
+  "sourceImageBytes": 64382,
+  "chosen": {
+    "name": "Wishiwashi",
+    "description": "Quando estão sozinhos, são extremamente fracos. Formam cardumes para confrontar os seus oponentes.",
+    "attacks": [
+      {
+        "name": "Mergulho",
+        "effect": "Jogue uma moeda. Se sair cara, durante o próximo turno do seu oponente, previna todo o dano e os efeitos de ataques causados a este Pokémon."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Wishiwashi",
+        "illustrator": "sui",
+        "hp": 30,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Mergulho",
+            "damage": "40",
+            "effect": "Jogue uma moeda. Se sair cara, durante o próximo turno do seu oponente, previna todo o dano e os efeitos de ataques causados a este Pokémon."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Quando estão sozinhos, são extremamente fracos. Formam cardumes para confrontar os seus oponentes.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Mergulho",
+        "effect0": "Jogue uma moeda. Se sair cara, durante o próximo turno do seu oponente, previna todo o dano e os efeitos de ataques causados a este Pokémon.",
+        "flavor": "Quando estão sozinhos, são extremamente fracos. Formam cardumes para confrontar os seus oponentes."
+      }
+    }
+  ]
+}

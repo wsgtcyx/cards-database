@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-041",
+  "locale": "de",
+  "sourceImageSha256": "4721b919944073b5a597b34d2cfda2a05a0437b767979720dba6dfdcdc165600",
+  "sourceImageBytes": 60608,
+  "chosen": {
+    "name": "Togekiss",
+    "evolveFrom": "Togetic",
+    "description": "Es zeigt sich nie an Orten, wo Streit und Zwietracht herrschen. In letzter Zeit wird es kaum noch gesehen.",
+    "attacks": [
+      {
+        "name": "Turboschwinge"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Motivierender Rückenwind",
+        "effect": "Solange dieses Pokémon im Spiel ist, fügen die Attacken deiner Basis-Pokémon dem Aktiven Pokémon deines Gegners + 30 Schadenspunkte zu."
+      }
+    ]
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Togekiss",
+        "illustrator": "Melu",
+        "hp": 140,
+        "evolvesFrom": "Togetic",
+        "ability": {
+          "name": "Motivierender Rückenwind",
+          "effect": "Solange dieses Pokémon im Spiel ist, fügen die Attacken deiner Basis-Pokémon dem Aktiven Pokémon deines Gegners + 30 Schadenspunkte zu."
+        },
+        "attacks": [
+          {
+            "name": "Turboschwinge",
+            "damage": "60",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Es zeigt sich nie an Orten, wo Streit und Zwietracht herrschen. In letzter Zeit wird es kaum noch gesehen.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "ability0": "Motivierender Rückenwind",
+        "abilityText0": "Solange dieses Pokémon im Spiel ist, fügen die Attacken deiner Basis-Pokémon dem Aktiven Pokémon deines Gegners + 30 Schadenspunkte zu.",
+        "attack0": "Turboschwinge",
+        "flavor": "Es zeigt sich nie an Orten, wo Streit und Zwietracht herrschen. In letzter Zeit wird es kaum noch gesehen."
+      }
+    }
+  ]
+}

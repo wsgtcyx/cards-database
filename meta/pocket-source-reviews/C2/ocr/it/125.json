@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-125",
+  "locale": "it",
+  "sourceImageSha256": "2146c91c40704424126e63f614b53853437b9ab67452a5ee414af33b94aa7c13",
+  "sourceImageBytes": 46776,
+  "chosen": {
+    "name": "Morpeko",
+    "description": "Mangia semi in continuazione per cercare di placare la fame, ma quando ne ha troppa s’innervosisce e diventa una furia.",
+    "attacks": [
+      {
+        "name": "Energisfera"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Morpeko",
+        "illustrator": "MAHOU",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Energisfera",
+            "damage": "40",
+            "effect": "debolezza [Fighting] +20 ritirata [Colorless]"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Mangia semi in continuazione per cercare di placare la fame, ma quando ne ha troppa s'innervosisce e diventa una furia.",
+        "uncertain": []
+      }
+    }
+  ]
+}

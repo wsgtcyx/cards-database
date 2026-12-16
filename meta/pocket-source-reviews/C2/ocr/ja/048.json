@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-048",
+  "locale": "ja",
+  "sourceImageSha256": "6a0b330c299199596e6c8657dd38ff6f95a0ad2fe60cc59607a63d4be74f2f98",
+  "sourceImageBytes": 54098,
+  "chosen": {
+    "name": "ヤバチャ",
+    "description": "寂しく 死んだ者の 魂が飲み残しの 紅茶に 取り憑いた。ホテルや 民家に 現れる。",
+    "attacks": [
+      {
+        "name": "どっちもドロー",
+        "effect": "おたがいのプレイヤーは、それぞれ山札を1枚引く。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "ヤバチャ",
+        "illustrator": "Kōki Saitou",
+        "hp": 30,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "どっちもドロー",
+            "damage": null,
+            "effect": "おたがいのプレイヤーは、それぞれ山札を1枚引く。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "寂しく 死んだ者の　魂が 飲み残しの　紅茶に 取り憑いた。ホテルや　民家に　現れる。",
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "どっちもドロー",
+        "effect0": "おたがいのプレイヤーは、それぞれ山札を1枚引く。",
+        "flavor": "寂しく 死んだ者の 魂が 飲み残しの 紅茶に 取り憑いた。 ホテルや 民家に 現れる。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-059",
+  "locale": "es",
+  "sourceImageSha256": "1b326c99d304b2c099d744e2c7def900452f3f997fb9f0072d7256dfbe6cccf8",
+  "sourceImageBytes": 56076,
+  "chosen": {
+    "name": "Palossand",
+    "evolveFrom": "Sandygast",
+    "description": "Un Pokémon terrorífico que atrapa a Pokémon pequeños dentro de su cuerpo arenoso y les absorbe la vitalidad cuando se le antoja.",
+    "attacks": [
+      {
+        "name": "Arena Embrujada"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Palossand",
+        "illustrator": "Kouki Saitou",
+        "hp": 140,
+        "evolvesFrom": "Sandygast",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Arena Embrujada",
+            "damage": "100",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Un Pokémon terrorífico que atrapa a Pokémon pequeños dentro de su cuerpo arenoso y les absorbe la vitalidad cuando se le antoja.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Arena Embrujada",
+        "flavor": "Un Pokémon terrorífico que atrapa a Pokémon pequeños dentro de su cuerpo arenoso y les absorbe la vitalidad cuando se le antoja."
+      }
+    }
+  ]
+}

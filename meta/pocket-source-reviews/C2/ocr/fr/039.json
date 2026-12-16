@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-039",
+  "locale": "fr",
+  "sourceImageSha256": "121c853141718311163c51b676a261ed6c674d80d640631b0e104b60a55033c2",
+  "sourceImageBytes": 59676,
+  "chosen": {
+    "name": "Togepi",
+    "description": "Sa coquille est remplie de joie. On dit que s’il est bien traité, il porte chance.",
+    "attacks": [
+      {
+        "name": "Vent Féérique"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Togepi",
+        "illustrator": "Natsumi Yoshida",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Vent Féérique",
+            "damage": "10",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Sa coquille est remplie de joie. On dit que s'il est bien traité, il porte chance.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Vent Féérique",
+        "flavor": "Sa coquille est remplie de joie. On dit que s'il est bien traité, il porte chance."
+      }
+    }
+  ]
+}

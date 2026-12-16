@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-063",
+  "locale": "ja",
+  "sourceImageSha256": "78b36ecbb79c2b1d7e87e1786a3bcc77b57958127f7513ae69c246e4cb442273",
+  "sourceImageBytes": 67846,
+  "chosen": {
+    "name": "レパルダス",
+    "evolveFrom": "チョロネコ",
+    "description": "美しい 毛並みと スタイルに 惑わされがちだが 気まぐれで 狂暴な ポケモンなのだ。",
+    "attacks": [
+      {
+        "name": "スパイクドロー",
+        "effect": "自分の山札を1枚引く。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "レパルダス",
+        "illustrator": "Yoshioka",
+        "hp": 90,
+        "evolvesFrom": "チョロネコ",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "スパイクドロー",
+            "damage": "30",
+            "effect": "自分の山札を1枚引く。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "天しい　毛並みと　メタルに\n覆つかられながらも　気まぐれて\n狂暴な　ポケモンなのだ。",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "スパイクドロー",
+        "effect0": "自分の山札を1枚引く。",
+        "flavor": "美しい 毛並みと 姿から 人気とされたらしいが 気まぐれで 狂暴な ポケモンなのだ。"
+      }
+    }
+  ]
+}

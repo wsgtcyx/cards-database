@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-108",
+  "locale": "ja",
+  "sourceImageSha256": "b51720d3c7cd1070d9a226947075790a51421406f2611bb2ca41f7d7688f5f16",
+  "sourceImageBytes": 65740,
+  "chosen": {
+    "name": "若手調査員",
+    "effect": "次の相手の番、自分のたねポケモン全員が、相手のポケモンから受けるワザのダメージを-20する。"
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "若手調査員",
+        "illustrator": "Yuu Nishida",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "次の相手の番、自分のたねポケモン全員が、相手のポケモンから受けるワザのダメージを-20する。",
+        "flavor": null,
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-131",
+  "locale": "es",
+  "sourceImageSha256": "6612ea7a0aa315ce689b003e609ffa91f89392068f5ffc0c223fdae2e5dba168",
+  "sourceImageBytes": 68792,
+  "chosen": {
+    "name": "Piplup ex",
+    "attacks": [
+      {
+        "name": "Burbuja Revoltosa",
+        "effect": "Une 1 Energía {W} de tu área de Energía a 1 de tus Pokémon en Banca."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Piplup ex",
+        "illustrator": "PLANETA CG Works",
+        "hp": 120,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Burbuja Revoltosa",
+            "damage": "40",
+            "effect": "Une 1 Energía [Water] de tu área de Energía a 1 de tus Pokémon en Banca."
+          }
+        ],
+        "trainerEffect": "Regla EX: Cuando tu Pokémon ex queda Fuera de Combate, tu rival consigue 2 puntos.",
+        "flavor": null,
+        "uncertain": [],
+        "resistance": null,
+        "retreat": "[Colorless]"
+      }
+    }
+  ]
+}

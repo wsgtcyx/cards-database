@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-067",
+  "locale": "es",
+  "sourceImageSha256": "0e4e656ffff73a40cf0c767f2a008ae9472d722d839c611d2f8272a67402facd",
+  "sourceImageBytes": 82118,
+  "chosen": {
+    "name": "Skrelp",
+    "description": "Se oculta de sus enemigos mezclándose con las algas que flotan a la deriva. Elabora su veneno a partir de las algas podridas que ingiere.",
+    "attacks": [
+      {
+        "name": "Escupir Veneno",
+        "effect": "El Pokémon Activo de tu rival pasa a estar Envenenado."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Skrelp",
+        "illustrator": "Tomokazu Komiya",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": {
+          "name": null,
+          "effect": null
+        },
+        "attacks": [
+          {
+            "name": "Escupir Veneno",
+            "damage": null,
+            "effect": "El Pokémon Activo de tu rival pasa a estar Envenenado."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Se oculta de sus enemigos enredándose con las algas que flotan a la deriva. Elabora su veneno a partir de las algas podridas que ingiere.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Escupir Veneno",
+        "effect0": "El Pokémon Activo de tu rival pasa a estar Envenenado.",
+        "flavor": "Se oculta de sus enemigos mezclándose con las algas que flotan a la deriva. Elabora su veneno a partir de las algas podridas que ingiere."
+      }
+    }
+  ]
+}

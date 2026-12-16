@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-003",
+  "locale": "it",
+  "sourceImageSha256": "3bad91f3df5f6abcbbbc7168c836ae465f9ddc83b3520ecc49ef83866f799f9e",
+  "sourceImageBytes": 54346,
+  "chosen": {
+    "name": "Bellossom",
+    "evolveFrom": "Gloom",
+    "description": "È diventato diurno per effetto della Pietrasolare. Ama danzare sotto i raggi del sole.",
+    "attacks": [
+      {
+        "name": "Fiortempesta",
+        "effect": "Questo attacco infligge 40 danni a ciascuno dei Pokémon del tuo avversario."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Bellossom",
+        "illustrator": "Kouki Saitou",
+        "hp": 130,
+        "evolvesFrom": "Gloom",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Fiortempesta",
+            "damage": null,
+            "effect": "Questo attacco infligge 40 danni a ciascuno dei Pokémon del tuo avversario."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "È diventato giorno per effetto della Pietrasolare. Ama danzare sotto i raggi del sole.",
+        "uncertain": [
+          "damage",
+          "attacks"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Fiortempesta",
+        "effect0": "Questo attacco infligge 40 danni a ciascuno dei Pokémon del tuo avversario.",
+        "flavor": "È diventato diurno per effetto della Pietrasolare. Ama danzare sotto i raggi del sole."
+      }
+    }
+  ]
+}

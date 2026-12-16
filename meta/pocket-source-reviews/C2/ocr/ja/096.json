@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-096",
+  "locale": "ja",
+  "sourceImageSha256": "0c2cabe86680646ef635a605318bf8a9957f8f7ac937f24034667771ea17a923",
+  "sourceImageBytes": 84484,
+  "chosen": {
+    "name": "レパルダス",
+    "evolveFrom": "チョロネコ",
+    "description": "美しい 毛並みと スタイルに 惑わされがちだが 気まぐれで 狂暴な ポケモンなのだ。",
+    "attacks": [
+      {
+        "name": "スパイクドロー",
+        "effect": "自分の山札を1枚引く。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "レパルダス",
+        "illustrator": "Yuu Nishida",
+        "hp": 90,
+        "evolvesFrom": "チョロネコ",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "スパイクドロー",
+            "damage": "30",
+            "effect": "自分の山札を1枚引く。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "ちいさな こどもは、すでに おぼえた スタイルを なかなか かえられない。",
+        "uncertain": []
+      }
+    }
+  ]
+}

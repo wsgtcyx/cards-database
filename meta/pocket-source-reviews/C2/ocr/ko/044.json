@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-044",
+  "locale": "ko",
+  "sourceImageSha256": "532adeaa75f61cb814b6de1055f39cbf1c81ebfd959dc8c0de69f6caaa8ce461",
+  "sourceImageBytes": 56106,
+  "chosen": {
+    "name": "심보러",
+    "description": "사이코 파워로 하늘을 난다. 고대 도시의 수호신 또는 수호신의 사자로 일컬어진다.",
+    "attacks": [
+      {
+        "name": "파워잭",
+        "effect": "상대의 배틀 포켓몬이 특성을 가졌다면 40데미지를 추가한다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "심보러",
+        "illustrator": "Yuyka Oka",
+        "hp": 80,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "파워젝",
+            "damage": "10+",
+            "effect": "상대의 배틀 포켓몬이 특성을 가졌다면 40데미지를 추가한다."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "사이크 파워로 하늘을 난다. 고대 도시의 유적 또는 수호신의 사자로 일컬어진다.",
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "파워잭",
+        "effect0": "상대의 배틀 포켓몬이 특성을 가졌다면 40데미지를 추가한다.",
+        "flavor": "사이코 파워로 하늘을 난다. 고대 도시의 수호신 또는 수호신의 사자로 일컬어진다."
+      }
+    }
+  ]
+}

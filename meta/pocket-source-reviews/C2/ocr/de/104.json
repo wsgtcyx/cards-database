@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-104",
+  "locale": "de",
+  "sourceImageSha256": "f4858c60b31720e5bbcb6f580dca562ede35497b21f240b1118b361aadc711d3",
+  "sourceImageBytes": 82432,
+  "chosen": {
+    "name": "Galar-Mauzinger-ex",
+    "evolveFrom": "Galar-Mauzi",
+    "attacks": [
+      {
+        "name": "Kratzekrallen",
+        "effect": "Wirf 2 Münzen. Lege pro Kopf 1 zufällige Energie vom Aktiven Pokémon deines Gegners ab."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Galar-Mauzinger ex",
+        "illustrator": "PLANETA Igarashi",
+        "hp": 150,
+        "evolvesFrom": "Galar-Mauzi",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Kratzekrallen",
+            "damage": "70",
+            "effect": "Wirf 2 Münzen. Lege pro Kopf 1 zufällige Energie vom Aktiven Pokémon deines Gegners ab."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": []
+      }
+    }
+  ]
+}

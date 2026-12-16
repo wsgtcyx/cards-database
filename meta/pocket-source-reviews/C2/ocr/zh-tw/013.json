@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-013",
+  "locale": "zh-tw",
+  "sourceImageSha256": "05e649f8bfa325f2151f79717794658aefd098949dcdac169dfa21b7ba6a0c17",
+  "sourceImageBytes": 61782,
+  "chosen": {
+    "name": "長尾火狐",
+    "evolveFrom": "火狐狸",
+    "description": "會揮動尾巴的樹枝點燃的火焰，向夥伴發送信號。身陷危險時會轉動樹枝畫圈。",
+    "attacks": [
+      {
+        "name": "誘導火球",
+        "effect": "選擇對手的1隻備戰寶可夢，與戰鬥寶可夢互換。然後，新上場的寶可夢受到40點傷害。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "長尾火狐",
+        "illustrator": "Lijton",
+        "hp": 90,
+        "evolvesFrom": "火狐狸",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "誘導火球",
+            "damage": null,
+            "effect": "選擇對手的1隻備戰寶可夢。與戰鬥寶可夢互換。然後，新上場的寶可夢受到40點傷害。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "會挖地洞巴的樹枝點燃的火焰，向夥伴發出警告。身陷危險時會靈巧地往回。",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "誘導火球",
+        "effect0": "選擇對手的1隻備戰寶可夢，與戰鬥寶可夢互換。然後，新上場的寶可夢受到40點傷害。",
+        "flavor": "會揮動尾巴的樹枝點燃的火焰，向夥伴發送訊號。身陷危險時會揮動樹枝畫圈。"
+      }
+    }
+  ]
+}

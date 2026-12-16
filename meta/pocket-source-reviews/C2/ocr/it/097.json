@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-097",
+  "locale": "it",
+  "sourceImageSha256": "3df0714b9a706c94dec5aa1ea86baf3afd5832e4e67204590da2671f652b7404",
+  "sourceImageBytes": 73460,
+  "chosen": {
+    "name": "Dragapult",
+    "evolveFrom": "Drakloak",
+    "description": "Con la sola forza della concentrazione può rendere completamente invisibile se stesso e i Dreepy all’interno delle sue corna.",
+    "attacks": [
+      {
+        "name": "Dragofrecce",
+        "effect": "Questo attacco infligge 60 danni a 2 dei Pokémon del tuo avversario."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Dragapult",
+        "illustrator": null,
+        "hp": 150,
+        "evolvesFrom": "Drakloak",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Dragofreccia",
+            "damage": null,
+            "effect": "Questo attacco infligge 60 danni a 2 dei Pokémon del tuo avversario."
+          },
+          {
+            "name": "debolezza",
+            "damage": null,
+            "effect": null
+          },
+          {
+            "name": "ritirata",
+            "damage": null,
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Con la sua forza eleva il sottomarino e lo carica completamente di energia: si muove all’interno dello stomaco.",
+        "uncertain": [
+          "illustrator",
+          "attacks",
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

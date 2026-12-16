@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-054",
+  "locale": "de",
+  "sourceImageSha256": "076e3d2ead76ecd51e98c2bf8b18686fc50b9f2af0b8aebdac28b7c9c0093082",
+  "sourceImageBytes": 64654,
+  "chosen": {
+    "name": "Welsar",
+    "evolveFrom": "Schmerbe",
+    "description": "Es hat ein ausgeprägtes Revierverhalten. Nähert sich ein Feind, greift es diesen an, indem es die Erde heftig beben lässt.",
+    "attacks": [
+      {
+        "name": "Zur Wehr setzen",
+        "effect": "Wenn diesem Pokémon bereits Schaden zugefügt wurde, fügt diese Attacke 60 Schadenspunkte mehr zu."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Welsar",
+        "illustrator": "konowoo",
+        "hp": 120,
+        "evolvesFrom": "Schmerbe",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Zur Wehr setzen",
+            "damage": "40+",
+            "effect": "Wenn diesem Pokémon bereits Schaden zugefügt wurde, fügt diese Attacke 60 Schadenspunkte mehr zu."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Es hat ein ausgeprägtes Revierverhalten. Nähert sich ein Feind, greift es diesen an, indem es die Erde heftig beben lässt.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Zur Wehr setzen",
+        "effect0": "Wenn diesem Pokémon bereits Schaden zugefügt wurde, fügt diese Attacke 60 Schadenspunkte mehr zu.",
+        "flavor": "Es hat ein ausgeprägtes Revierverhalten. Nähert sich ein Feind, greift es diesen an, indem es die Erde heftig beben lässt."
+      }
+    }
+  ]
+}

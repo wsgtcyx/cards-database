@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-086",
+  "locale": "ko",
+  "sourceImageSha256": "0daf0f36ca46f3f6939ac421bd708f4cd510f8b4b58d14a7aa4a89899ee9422e",
+  "sourceImageBytes": 40624,
+  "chosen": {
+    "name": "블래리",
+    "effect": "동전을 1번 던져서 앞면이 나오면 이 차례에 자신의 「레파르다스」「절각참」이 사용하는 기술이 상대의 배틀 포켓몬에게 주는 데미지를 +100한다."
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "블래리",
+        "illustrator": null,
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": {
+          "name": "레파르다스 절각참",
+          "effect": "동전을 1번 던져서 앞면이 나오면 이 차례에 자신의 「레파르다스」가 사용하는 기술이 상대의 배틀 포켓몬에게 주는 데미지를 +100한다."
+        },
+        "attacks": [],
+        "trainerEffect": "서포트는 자신의 차례에 1장만 사용할 수 있다.",
+        "flavor": null,
+        "uncertain": [
+          "illustrator",
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "trainerEffect": "동전을 1번 던져서 앞면이 나오면 이 차례에 자신의 「레파르다스」 「절각참」이 사용하는 기술이 상대의 배틀 포켓몬에게 주는 데미지를 +100한다."
+      }
+    }
+  ]
+}

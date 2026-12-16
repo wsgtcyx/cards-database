@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-063",
+  "locale": "es",
+  "sourceImageSha256": "957413fcd571697ebb5cf5bcb63cf13dccbf95e38f0ab2f57b40c6eb5a272a38",
+  "sourceImageBytes": 66886,
+  "chosen": {
+    "name": "Liepard",
+    "evolveFrom": "Purrloin",
+    "description": "Bajo su hermoso pelaje y cautivador estilo, que puede llevar fácilmente a engaño, se oculta un carácter imprevisible y agresivo.",
+    "attacks": [
+      {
+        "name": "Robo Pico",
+        "effect": "Roba 1 carta."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Liepard",
+        "illustrator": "Yoshioka",
+        "hp": 90,
+        "evolvesFrom": "Purrloin",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Robo Pico",
+            "damage": "30",
+            "effect": "Roba 1 carta."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Bajo su hermoso pelaje y cautivador estilo, que puede llevar fácilmente a engaño, se oculta un carácter imprevisible y agresivo.",
+        "uncertain": [
+          "evolvesFrom"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Robo Pico",
+        "effect0": "Roba 1 carta.",
+        "flavor": "Bajo su hermoso pelaje y cautivador estilo, que puede llevar fácilmente a engaño, se oculta un carácter imprevisible y agresivo."
+      }
+    }
+  ]
+}

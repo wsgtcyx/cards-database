@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-088",
+  "locale": "zh-tw",
+  "sourceImageSha256": "6fc945cd0874e82fe85112439d4b28f48ee8ce9fa9f6fdb4e3cce80605d553fd",
+  "sourceImageBytes": 45038,
+  "chosen": {
+    "name": "沉沒的神殿",
+    "effect": "雙方的所有備戰寶可夢不會受到對手的招式與特性的傷害。"
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "沉没的神殿",
+        "illustrator": "AYUMI ODASHIMA",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "雙方的所有備戰寶可夢不需受到對手的招式與特性的傷害。",
+        "flavor": null,
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "trainerEffect": "雙方的所有備戰寶可夢不會受到對手的招式與特性的傷害。"
+      }
+    }
+  ]
+}

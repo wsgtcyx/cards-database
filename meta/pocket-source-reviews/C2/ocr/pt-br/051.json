@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-051",
+  "locale": "pt-br",
+  "sourceImageSha256": "868033dc4fbbb2f9db4bf1d7b8580d3576ad56d3308b81a91cbf6c323c4dd441",
+  "sourceImageBytes": 65454,
+  "chosen": {
+    "name": "Machoke",
+    "evolveFrom": "Machop",
+    "description": "Sua massa muscular é tão poderosa que ele precisa usar um cinto de economia de energia para controlar seus movimentos.",
+    "attacks": [
+      {
+        "name": "Abater"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Machoke",
+        "illustrator": "Shin Nogasawa",
+        "hp": 100,
+        "evolvesFrom": "Machop",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Fraqueza",
+            "damage": "+20",
+            "effect": null
+          },
+          {
+            "name": "Recuo",
+            "damage": null,
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Sua massa muscular é tão poderosa que ele precisa usar um cinto de economia de energia para controlar seus movimentos.",
+        "uncertain": [
+          "attack names",
+          "damage",
+          "effect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Abater",
+        "flavor": "Sua massa muscular é tão poderosa que ele precisa usar um cinto de economia de energia para controlar seus movimentos."
+      }
+    }
+  ]
+}

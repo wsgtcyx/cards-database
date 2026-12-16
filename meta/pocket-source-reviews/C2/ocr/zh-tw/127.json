@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-127",
+  "locale": "zh-tw",
+  "sourceImageSha256": "37d36c97128ef402a409dbe6f2e17c23301ab97fda6491d5bc085c2e23f86af1",
+  "sourceImageBytes": 67130,
+  "chosen": {
+    "name": "阿羅拉椰蛋樹ex",
+    "evolveFrom": "蛋蛋",
+    "attacks": [
+      {
+        "name": "長頸錘",
+        "effect": "對手的備戰寶可夢會隨機被選擇1次，被選擇的寶可夢也受到50點傷害。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "阿羅拉 椰蛋樹ex",
+        "illustrator": "PIANKA (G Works)",
+        "hp": 180,
+        "evolvesFrom": "椰蛋樹",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "長頸鏈",
+            "damage": "+20",
+            "effect": "對手的備戰寶可夢受到傷害時，從備戰區選擇1次，選擇的寶可夢也受到50點傷害。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "長頸錘",
+        "effect0": "對手的備戰寶可夢也隨機選擇1次。被選擇的寶可夢也受到50點傷害。"
+      }
+    }
+  ]
+}

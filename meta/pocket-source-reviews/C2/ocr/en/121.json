@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-121",
+  "locale": "en",
+  "sourceImageSha256": "19c172c29023362562e28feb828713a1265463832c13659cf1c660795a13a67f",
+  "sourceImageBytes": 84067,
+  "chosen": {
+    "name": "Kingdra",
+    "evolveFrom": "Seadra",
+    "description": "It sleeps deep on the ocean floor to build its energy. It is said to cause tornadoes as it wakes.",
+    "attacks": [
+      {
+        "name": "Aqua Burst",
+        "effect": "This attack does 30 damage for each {W} Energy attached to this Pokémon."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Kingdra",
+        "illustrator": "Toigo Kasai",
+        "hp": 150,
+        "evolvesFrom": "Seadra",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Aqua Burst",
+            "damage": "30×",
+            "effect": "This attack does 30 damage for each [Water] Energy attached to this Pokémon."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "It sleeps deep on the ocean floor to build its energy. It is said to cause tornadoes as it wakes.",
+        "uncertain": []
+      }
+    }
+  ]
+}

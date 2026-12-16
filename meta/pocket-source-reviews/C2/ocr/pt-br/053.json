@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-053",
+  "locale": "pt-br",
+  "sourceImageSha256": "3460416612c5f096193c4c8ba4190f44e6bbb85d6e7492d2fc26b6597598a319",
+  "sourceImageBytes": 64758,
+  "chosen": {
+    "name": "Barboach",
+    "description": "Seus dois bigodes fornecem um radar sensível. Pode localizar as suas presas até mesmo em águas lamacentas.",
+    "attacks": [
+      {
+        "name": "Leve Invasão",
+        "effect": "Este Pokémon também causa 10 pontos de dano a si mesmo."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Barboach",
+        "illustrator": "Matsusaka",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Leve Invasão",
+            "damage": "30",
+            "effect": "Este Pokémon também causa 10 pontos de dano a si mesmo."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Seus dois bigodes fornecem um radar sensível. Pode localizar as suas presas até mesmo em águas lamacentas.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Leve Invasão",
+        "effect0": "Este Pokémon também causa 10 pontos de dano a si mesmo.",
+        "flavor": "Seus dois bigodes fornecem um radar sensível. Pode localizar as suas presas até mesmo em águas lamacentas."
+      }
+    }
+  ]
+}

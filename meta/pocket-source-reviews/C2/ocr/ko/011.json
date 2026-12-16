@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-011",
+  "locale": "ko",
+  "sourceImageSha256": "5781d3af8ffc26749a0510b04c4042f69e78f92eeabe83609bfa016e1f0fcf19",
+  "sourceImageBytes": 60322,
+  "chosen": {
+    "name": "불카모스",
+    "evolveFrom": "활화르바",
+    "description": "더운 곳에서는 타오르는 몸 때문에 미움을 받지만, 추운 곳에서는 태양의 화신이라며 받들어진다.",
+    "attacks": [
+      {
+        "name": "열풍",
+        "effect": "상대의 배틀 포켓몬을 화상으로 만든다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "붐카모스",
+        "illustrator": "nogimiso",
+        "hp": 120,
+        "evolvesFrom": "목도리키노?",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "열풍",
+            "damage": "30",
+            "effect": "상대의 배틀 포켓몬을 화상으로 만든다."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "더운 곳에서는 타오르는 몸 때문에 마음을 받지만, 추운 곳에서는 태양의 화신이라서 반들어진다.",
+        "uncertain": [
+          "evolvesFrom",
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "열풍",
+        "effect0": "상대의 배틀 포켓몬을 화상으로 만든다.",
+        "flavor": "더운 곳에서는 타오르는 몸 때문에 미움을 받지만, 추운 곳에서는 태양의 화신이라며 받들어진다."
+      }
+    }
+  ]
+}

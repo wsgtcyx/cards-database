@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-105",
+  "locale": "ko",
+  "sourceImageSha256": "bc281e0da09daa5523c8e416d8498c6be2c6c83edc7d73a238b00a0c0b134fde",
+  "sourceImageBytes": 74174,
+  "chosen": {
+    "name": "루기아 ex",
+    "attacks": [
+      {
+        "name": "커터윈드"
+      },
+      {
+        "name": "바다의폭풍",
+        "effect": "이 포켓몬에서 에너지를 모두 트래쉬한다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "루기아ex",
+        "illustrator": "PLANETA Mochizuki",
+        "hp": 150,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "커터윈드",
+            "damage": "50",
+            "effect": null
+          },
+          {
+            "name": "바다의폭풍",
+            "damage": "200",
+            "effect": "이 포켓몬에서 에너지를 모두 트래시한다."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "포켓몬 ex가 기절한 경우 상대는 2포인트 가져간다.",
+        "uncertain": []
+      }
+    }
+  ]
+}

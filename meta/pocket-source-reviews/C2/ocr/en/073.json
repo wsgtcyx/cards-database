@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-073",
+  "locale": "en",
+  "sourceImageSha256": "222fededf084b85e7598f9f5ff19e7e82214e985315b3b8d6e0894f5e53361e3",
+  "sourceImageBytes": 76568,
+  "chosen": {
+    "name": "Dreepy",
+    "description": "In the evening, groups of Dreepy will fly at high speeds over the ocean and poke at Pokémon in the water for fun.",
+    "attacks": [
+      {
+        "name": "Bite"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Dreepy",
+        "illustrator": "Akira Komayama",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Bite",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "In the evening, groups of Dreepy will fly at high speeds over the ocean and poke at Pokémon in the water for fun.",
+        "uncertain": []
+      }
+    }
+  ]
+}

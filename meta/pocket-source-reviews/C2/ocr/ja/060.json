@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-060",
+  "locale": "ja",
+  "sourceImageSha256": "54435a4dd3cebf22955aaa3f67587ef4d69ac60cf0237777f125ac88de8bfc98",
+  "sourceImageBytes": 68054,
+  "chosen": {
+    "name": "キバニア",
+    "description": "獲物を 見つけても １匹のときは 襲わない。 仲間が 来るのを 待って 集団で 襲いかかる。",
+    "attacks": [
+      {
+        "name": "やみのキバ"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "キバニア",
+        "illustrator": "Kyoko Umemoto",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "やみのキバ",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "凶暴を　見つけても　１匹のときは　襲わない。仲間が　来るのを　待って　集団で　襲いかかる。",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "やみのキバ",
+        "flavor": "獲物を 見つけても 1匹のときは 襲わない。仲間が 来るのを 待って 集団で 襲いかかる。"
+      }
+    }
+  ]
+}

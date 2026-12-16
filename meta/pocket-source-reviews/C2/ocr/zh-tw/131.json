@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-131",
+  "locale": "zh-tw",
+  "sourceImageSha256": "26ba383528fff4f4ec18243a4dac1daba6b2b0d850751d5288a6b1aba5565cf0",
+  "sourceImageBytes": 65464,
+  "chosen": {
+    "name": "波加曼ex",
+    "attacks": [
+      {
+        "name": "淘氣泡沫",
+        "effect": "從自己的能量區抽出1個{W}能量，附於備戰寶可夢身上。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "波加曼ex",
+        "illustrator": "PIKAN☆CG Works",
+        "hp": 120,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "泡氣泡沫",
+            "damage": "40",
+            "effect": "從自己的能量區抽出1個[Water]能量，附於這隻寶可夢身上。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": []
+      }
+    }
+  ]
+}

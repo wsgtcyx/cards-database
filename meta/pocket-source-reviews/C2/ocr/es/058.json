@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-058",
+  "locale": "es",
+  "sourceImageSha256": "a118b42ff3a8c1cdaf07617828ef360de3db3261d708e9818eca3a6502db7d4e",
+  "sourceImageBytes": 59366,
+  "chosen": {
+    "name": "Sandygast",
+    "description": "Si pierde su pala, busca otra cosa para clavarse en la cabeza, como una rama, y así salir del paso hasta que encuentre otra pala.",
+    "attacks": [
+      {
+        "name": "Garfio"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Sandygast",
+        "illustrator": "Moshikazu Fukuda",
+        "hp": 80,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Garfio",
+            "damage": "50",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Si pierde su pala, busca otra cosa para clavarse en la cabeza, como una rama, y así salir del paso hasta que encuentre otra pala.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Garfio",
+        "flavor": "Si pierde su pala, busca otra cosa para clavarse en la cabeza, como una rama, y así salir del paso hasta que encuentre otra pala."
+      }
+    }
+  ]
+}

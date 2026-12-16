@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-084",
+  "locale": "es",
+  "sourceImageSha256": "3ba456e5ea110de805e73ac2666ad98337937d817b871bfde744029b7ec77a01",
+  "sourceImageBytes": 50634,
+  "chosen": {
+    "name": "Bomba Gigante",
+    "effect": "Si esta carta está unida a un Pokémon, descártala al final del turno de tu rival. Si el Pokémon al que está unida esta carta está en el Puesto Activo y recibe 120 puntos de daño o más de un ataque de los Pokémon de tu rival, el Pokémon Atacante sufre 80 puntos de daño."
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Bomba Gigante",
+        "illustrator": "Studio Bora Inc.",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "Si esta carta está unida a un Pokémon, descártala al final del turno de tu rival. Si el Pokémon al que está unida esta carta está en el Puesto Activo y recibe 120 puntos de daño o más de un ataque de los Pokémon de tu rival, el Pokémon Atacante sufre 80 puntos de daño.",
+        "flavor": null,
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "trainerEffect": "Si esta carta está unida a un Pokémon, descártala al final del turno de tu rival. Si el Pokémon al que está unida esta carta está en el Puesto Activo y recibe 120 puntos de daño o más de un ataque de los Pokémon de tu rival, el Pokémon Atacante sufre 80 puntos de daño."
+      }
+    }
+  ]
+}

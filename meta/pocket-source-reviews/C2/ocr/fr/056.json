@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-056",
+  "locale": "fr",
+  "sourceImageSha256": "31d5f583f1e1c27a808737cfb744c11246d761ffabbde60814cbdc0c5e91beaf",
+  "sourceImageBytes": 67870,
+  "chosen": {
+    "name": "Kaorine",
+    "evolveFrom": "Balbuto",
+    "description": "Ce Pokémon mystérieux serait né d’une figurine d’argile vieille de près de 20 000 ans.",
+    "attacks": [
+      {
+        "name": "Attaque Tournante"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Sceau d'Argile",
+        "effect": "Tant que ce Pokémon est en jeu, aucun joueur ne peut attacher de cartes Outil Pokémon depuis sa main."
+      }
+    ]
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Kaorine",
+        "illustrator": "Shibuzoh.",
+        "hp": 100,
+        "evolvesFrom": "Balbuto",
+        "ability": {
+          "name": "Sceau d'Argile",
+          "effect": "Tant que ce Pokémon est en jeu, aucun joueur ne peut attacher de cartes Outil Pokémon depuis sa main."
+        },
+        "attacks": [
+          {
+            "name": "Attaque Tournante",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Ce Pokémon mystérieux serait né d'une figurine d'argile vieille de près de 20 000 ans.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "ability0": "Sceau d'Argile",
+        "abilityText0": "Tant que ce Pokémon est en jeu, aucun joueur ne peut attacher de cartes Outil Pokémon depuis sa main.",
+        "attack0": "Attaque Tournante",
+        "flavor": "Ce Pokémon mystérieux serait né d'une figurine d'argile vieille de près de 20 000 ans."
+      }
+    }
+  ]
+}

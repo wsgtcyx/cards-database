@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-075",
+  "locale": "pt-br",
+  "sourceImageSha256": "bb6bd06f86cf6d498d2e4ecccbd2585e47a1f52fd9d2392839c2b8ac2bae048a",
+  "sourceImageBytes": 63558,
+  "chosen": {
+    "name": "Dragapult",
+    "evolveFrom": "Drakloak",
+    "description": "Dragapult pode fazer seu corpo inteiro ficar transparente ao relaxar a mente e focar. Até os Dreepy nos chifres de Dragapult ficarão invisíveis.",
+    "attacks": [
+      {
+        "name": "Dardos Dracônicos",
+        "effect": "Este ataque causa 60 pontos de dano a 2 dos Pokémon do seu oponente."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Dragapult",
+        "illustrator": "Yoshinobu Saito",
+        "hp": 150,
+        "evolvesFrom": "Evolui de Drakloak",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Dardos Dracônicos",
+            "damage": null,
+            "effect": "Este ataque causa 60 pontos de dano a 2 dos Pokémon do seu oponente."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Dragapult pode fazer seu corpo inteiro ficar transparente ao relaxar a mente e focar. Até os Dreepy nos chifres de Dragapult ficarão invisíveis.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Dardos Dracônicos",
+        "effect0": "Este ataque causa 60 pontos de dano a 2 dos Pokémon do seu oponente.",
+        "flavor": "Dragapult pode fazer seu corpo inteiro ficar transparente ao relaxar a mente e focar. Até os Dreepy nos chifres de Dragapult ficarão invisíveis."
+      }
+    }
+  ]
+}

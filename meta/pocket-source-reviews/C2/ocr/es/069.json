@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-069",
+  "locale": "es",
+  "sourceImageSha256": "cb002b59fc7fc1ac7851cae11df4b1746a6e4fc8beddd4666884946c1af76834",
+  "sourceImageBytes": 64866,
+  "chosen": {
+    "name": "Meowth de Galar",
+    "description": "Algunas partes de su cuerpo se volvieron metálicas tras una larga convivencia con aguerrida gente del mar.",
+    "attacks": [
+      {
+        "name": "Garra Metal"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Meowth de Galar",
+        "illustrator": "kirisAki",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Garra Metal",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Algunas partes de su cuerpo se volvieron metálicas tras una larga convivencia con aguerrida gente del mar.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Garra Metal",
+        "flavor": "Algunas partes de su cuerpo se volvieron metálicas tras una larga convivencia con aguerrida gente del mar."
+      }
+    }
+  ]
+}

@@ -1,0 +1,4185 @@
+{
+  "schemaVersion": 1,
+  "setId": "C2",
+  "cards": [
+    {
+      "id": "C2-001",
+      "name": "Oddish",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "hp": 60,
+      "types": [
+        "Grass"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Stampede",
+          "cost": [
+            "Grass"
+          ],
+          "damage": 20
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Midori Harada",
+      "description": "Its scientific name is Oddium wanderus. It is said to cover distances as far as 1,000 feet when night falls, walking on its two roots.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023090_00/en.5eda43253d863d85.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-002",
+      "name": "Gloom",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "hp": 70,
+      "types": [
+        "Grass"
+      ],
+      "stage": "Stage1",
+      "evolveFrom": "Oddish",
+      "attacks": [
+        {
+          "name": "Slap",
+          "cost": [
+            "Grass"
+          ],
+          "damage": 40
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Haru Akasaka",
+      "description": "The fluid that oozes from its mouth isn't drool. It is a nectar that is used to attract prey.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023100_00/en.51b565f571161369.webp",
+      "confidence": "high"
+    },
+    {
+      "id": "C2-003",
+      "name": "Bellossom",
+      "rarity": "Three Diamond",
+      "category": "Pokemon",
+      "hp": 130,
+      "types": [
+        "Grass"
+      ],
+      "stage": "Stage2",
+      "evolveFrom": "Gloom",
+      "attacks": [
+        {
+          "name": "Petal Blizzard",
+          "cost": [
+            "Grass",
+            "Grass"
+          ],
+          "effect": "This attack does 40 damage to each of your opponent's Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Kouki Saitou",
+      "description": "Due to the effects of the Sun Stone, it is now active during the daytime. It likes to dance in pools of sunlight.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023110_00/en.c1240f626eac7a30.webp",
+      "confidence": "high"
+    },
+    {
+      "id": "C2-004",
+      "name": "Venonat",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "hp": 60,
+      "types": [
+        "Grass"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Beam",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 30
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Kagemaru Himeno",
+      "description": "Poison oozes from all over its body. It catches small bug Pokémon at night that are attracted by light.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023120_00/en.1f450917ef9a9122.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-005",
+      "name": "Venomoth",
+      "rarity": "Three Diamond",
+      "category": "Pokemon",
+      "hp": 80,
+      "types": [
+        "Grass"
+      ],
+      "stage": "Stage1",
+      "evolveFrom": "Venonat",
+      "abilities": [
+        {
+          "name": "Stinging Scales",
+          "effect": "Once during your turn, you may use this Ability. Do 10 damage to each of your opponent's Pokémon that has damage on it.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Flap",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 50
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Kagemaru Himeno",
+      "description": "The wings are covered with dustlike scales. Every time it flaps its wings, it looses highly toxic dust.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023000_00/en.be8d6e068ee311b1.webp",
+      "confidence": "high"
+    },
+    {
+      "id": "C2-006",
+      "name": "Shuckle",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "hp": 80,
+      "types": [
+        "Grass"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Double Whip",
+          "cost": [
+            "Grass"
+          ],
+          "damage": "30x",
+          "effect": "Flip 2 coins. This attack does 30 damage for each heads."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Kurata So",
+      "description": "It stores berries inside its shell. To avoid attacks, it hides beneath rocks and remains completely still.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023130_00/en.004b5760a37f1e8c.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-007",
+      "name": "Wimpod",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "hp": 70,
+      "types": [
+        "Grass"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Ram",
+          "cost": [
+            "Grass",
+            "Colorless"
+          ],
+          "damage": 40
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "retreat": 2,
+      "illustrator": "sowsow",
+      "description": "It's nature's cleaner—it eats anything and everything, including garbage and rotten things. The ground near its nest is always clean.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023140_00/en.0828601292e78c3c.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-008",
+      "name": "Golisopod",
+      "rarity": "Two Diamond",
+      "category": "Pokemon",
+      "hp": 120,
+      "types": [
+        "Grass"
+      ],
+      "stage": "Stage1",
+      "evolveFrom": "Wimpod",
+      "attacks": [
+        {
+          "name": "Armor Press",
+          "cost": [
+            "Grass",
+            "Grass",
+            "Colorless"
+          ],
+          "damage": 60,
+          "effect": "During your opponent's next turn, this Pokémon takes -30 damage from attacks."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "retreat": 2,
+      "illustrator": "Masakazu Fukuda",
+      "description": "It will do anything to win, taking advantage of every opening and finishing opponents off with the small claws on its front legs.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023150_00/en.96b580c8f234b1f2.webp",
+      "confidence": "high"
+    },
+    {
+      "id": "C2-009",
+      "name": "Dhelmise",
+      "rarity": "Two Diamond",
+      "category": "Pokemon",
+      "hp": 100,
+      "types": [
+        "Grass"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Push Down",
+          "cost": [
+            "Grass",
+            "Grass"
+          ],
+          "damage": 50,
+          "effect": "Switch out your opponent's Active Pokémon to the Bench. (Your opponent chooses the new Active Pokémon.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "retreat": 2,
+      "illustrator": "Midori Harada",
+      "description": "After a piece of seaweed merged with debris from a sunken ship, it was reborn as this ghost Pokémon.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023160_00/en.1a90966fd6c80f37.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-010",
+      "name": "Larvesta",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "hp": 70,
+      "types": [
+        "Fire"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Ram",
+          "cost": [
+            "Colorless"
+          ],
+          "damage": 10
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "+20"
+        }
+      ],
+      "retreat": 2,
+      "illustrator": "Kagemaru Himeno",
+      "description": "This Pokémon was called the Larva That Stole the Sun. The fire Larvesta spouts from its horns can cut right through a sheet of iron.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023170_00/en.95e774c33a0da635.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-011",
+      "name": "Volcarona",
+      "rarity": "Two Diamond",
+      "category": "Pokemon",
+      "hp": 120,
+      "types": [
+        "Fire"
+      ],
+      "stage": "Stage1",
+      "evolveFrom": "Larvesta",
+      "attacks": [
+        {
+          "name": "Heat Wave",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 30,
+          "effect": "Your opponent's Active Pokémon is now Burned."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "+20"
+        }
+      ],
+      "retreat": 2,
+      "illustrator": "nagimiso",
+      "description": "Its burning body causes it to be unpopular in hot parts of the world, but in cold ones, Volcarona is revered as an embodiment of the sun.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023180_00/en.0871dd331300def0.webp",
+      "confidence": "high"
+    },
+    {
+      "id": "C2-012",
+      "name": "Fennekin",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "hp": 60,
+      "types": [
+        "Fire"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Scratch",
+          "cost": [
+            "Fire"
+          ],
+          "damage": 20
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "kirisAki",
+      "description": "This Pokémon gets worked up easily. Its body can also overheat, so it uses its ears to dissipate the heat and calm down.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023060_00/en.956b9914d83f484d.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-013",
+      "name": "Braixen",
+      "rarity": "Two Diamond",
+      "category": "Pokemon",
+      "hp": 90,
+      "types": [
+        "Fire"
+      ],
+      "stage": "Stage1",
+      "evolveFrom": "Fennekin",
+      "attacks": [
+        {
+          "name": "Alluring Fireball",
+          "cost": [
+            "Fire",
+            "Fire"
+          ],
+          "effect": "Switch in 1 of your opponent's Benched Pokémon to the Active Spot. If you do, this attack does 40 damage to the new Active Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Ligton",
+      "description": "It ignites the twig from its tail and waves the twig around to signal its allies. To indicate danger, it draws circles in the air with the twig's flame.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023190_00/en.fe98d163659c5a2a.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-014",
+      "name": "Mega Delphox ex",
+      "rarity": "Four Diamond",
+      "category": "Pokemon",
+      "hp": 210,
+      "types": [
+        "Fire",
+        "Psychic"
+      ],
+      "stage": "Stage2",
+      "evolveFrom": "Braixen",
+      "attacks": [
+        {
+          "name": "Mystic Flare",
+          "cost": [
+            "Fire",
+            "Fire",
+            "Colorless"
+          ],
+          "damage": 110,
+          "effect": "Your opponent's Active Pokémon is now Burned and Confused."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Keisuke Azuma",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023200_00/en.b6fdb82ae9e04e84.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-015",
+      "name": "Sizzlipede",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "hp": 70,
+      "types": [
+        "Fire"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Flare",
+          "cost": [
+            "Fire",
+            "Colorless"
+          ],
+          "damage": 40
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "+20"
+        }
+      ],
+      "retreat": 2,
+      "illustrator": "Yuka Morii",
+      "description": "It stores flammable gas in its body and uses it to generate heat. The yellow sections on its belly get particularly hot.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023210_00/en.0e7853d47fcc0782.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-016",
+      "name": "Centiskorch",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "hp": 120,
+      "types": [
+        "Fire"
+      ],
+      "stage": "Stage1",
+      "evolveFrom": "Sizzlipede",
+      "attacks": [
+        {
+          "name": "Heat Crawler",
+          "cost": [
+            "Fire",
+            "Fire",
+            "Fire",
+            "Colorless"
+          ],
+          "damage": 120
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "+20"
+        }
+      ],
+      "retreat": 3,
+      "illustrator": "Shin Nagasawa",
+      "description": "When it heats up, its body temperature reaches about 1,500 degrees Fahrenheit. It lashes its body like a whip and launches itself at enemies.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023220_00/en.53d2ec2e8f8f2757.webp",
+      "confidence": "high"
+    },
+    {
+      "id": "C2-017",
+      "name": "Horsea",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "hp": 60,
+      "types": [
+        "Water"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Razor Fin",
+          "cost": [
+            "Water"
+          ],
+          "damage": 20
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Yuriko Akase",
+      "description": "If attacked—even by a large enemy—Horsea effortlessly swims to safety by utilizing its well-developed dorsal fin.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023230_00/en.6e52eef1510d5fab.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-018",
+      "name": "Seadra",
+      "rarity": "Two Diamond",
+      "category": "Pokemon",
+      "hp": 80,
+      "types": [
+        "Water"
+      ],
+      "stage": "Stage1",
+      "evolveFrom": "Horsea",
+      "attacks": [
+        {
+          "name": "Sharp Fin",
+          "cost": [
+            "Water"
+          ],
+          "damage": 30
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "AYUMI ODASHIMA",
+      "description": "The male raises the young. If it is approached while caring for young, it will use its toxic spines to fend off the intruder.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023240_00/en.b65a391a02117656.webp",
+      "confidence": "high"
+    },
+    {
+      "id": "C2-019",
+      "name": "Kingdra",
+      "rarity": "Three Diamond",
+      "category": "Pokemon",
+      "hp": 150,
+      "types": [
+        "Water"
+      ],
+      "stage": "Stage2",
+      "evolveFrom": "Seadra",
+      "attacks": [
+        {
+          "name": "Aqua Burst",
+          "cost": [
+            "Water"
+          ],
+          "damage": "30x",
+          "effect": "This attack does 30 damage for each {W} Energy attached to this Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Kazumasa Yasukuni",
+      "description": "It sleeps deep on the ocean floor to build its energy. It is said to cause tornadoes as it wakes.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023250_00/en.a1f35bb61d6af189.webp",
+      "confidence": "high"
+    },
+    {
+      "id": "C2-020",
+      "name": "Staryu",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "hp": 60,
+      "types": [
+        "Water"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Spinning Attack",
+          "cost": [
+            "Water",
+            "Water"
+          ],
+          "damage": 40
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Sumiyoshi Kizuki",
+      "description": "If you visit a beach at the end of summer, you'll be able to see groups of Staryu lighting up in a steady rhythm.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023260_00/en.ef3862fe482666dd.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-021",
+      "name": "Mega Starmie ex",
+      "rarity": "Four Diamond",
+      "category": "Pokemon",
+      "hp": 190,
+      "types": [
+        "Water"
+      ],
+      "stage": "Stage1",
+      "evolveFrom": "Staryu",
+      "attacks": [
+        {
+          "name": "Galaxy Knuckle",
+          "cost": [
+            "Water",
+            "Water",
+            "Water"
+          ],
+          "damage": 150,
+          "effect": "This Pokémon also does 20 damage to itself."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "5ban Graphics",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023270_00/en.a3166dd33d4f127c.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-022",
+      "name": "Lapras",
+      "rarity": "Two Diamond",
+      "category": "Pokemon",
+      "hp": 100,
+      "types": [
+        "Water"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Tornado Shot",
+          "cost": [
+            "Water",
+            "Water"
+          ],
+          "damage": 40,
+          "effect": "Discard a {W} Energy from this Pokémon, and this attack also does 30 damage to 1 of your opponent's Benched Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "retreat": 2,
+      "illustrator": "kodama",
+      "description": "It ferries people across the sea on its back. It may sing an enchanting cry if it is in a good mood.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023280_00/en.88f9bd92518f58ba.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-023",
+      "name": "Wailmer",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "hp": 100,
+      "types": [
+        "Water"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Hold Still",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "effect": "Heal 30 damage from this Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "retreat": 3,
+      "illustrator": "Akino Fukuji",
+      "description": "It shows off by spraying jets of seawater from the nostrils above its eyes. It eats a solid ton of Wishiwashi every day.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023290_00/en.393ce145b8b58b09.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-024",
+      "name": "Wailord",
+      "rarity": "Two Diamond",
+      "category": "Pokemon",
+      "hp": 200,
+      "types": [
+        "Water"
+      ],
+      "stage": "Stage1",
+      "evolveFrom": "Wailmer",
+      "attacks": [
+        {
+          "name": "Heavy Impact",
+          "cost": [
+            "Water",
+            "Water",
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 100
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "retreat": 4,
+      "illustrator": "OOYAMA",
+      "description": "It can sometimes knock out opponents with the shock created by breaching and crashing its big body onto the water.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023300_00/en.2deaacfa26b5cb2d.webp",
+      "confidence": "high"
+    },
+    {
+      "id": "C2-025",
+      "name": "Piplup ex",
+      "rarity": "Four Diamond",
+      "category": "Pokemon",
+      "hp": 120,
+      "types": [
+        "Water"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Bratty Bubble",
+          "cost": [
+            "Water"
+          ],
+          "damage": 40,
+          "effect": "Take a {W} Energy from your Energy Zone and attach it to 1 of your Benched Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "PLANETA CG Works",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023310_00/en.16f99f051ce1a56e.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-026",
+      "name": "Wishiwashi",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "hp": 30,
+      "types": [
+        "Water"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Dive",
+          "cost": [
+            "Water"
+          ],
+          "damage": 40,
+          "effect": "Flip a coin. If heads, during your opponent's next turn, prevent all damage from—and effects of—attacks done to this Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "sui",
+      "description": "Individually, they're incredibly weak. It's by gathering up into schools that they're able to confront opponents.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023320_00/en.bfec14e833e0875e.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-027",
+      "name": "Mareanie",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "hp": 60,
+      "types": [
+        "Water"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Peck",
+          "cost": [
+            "Water"
+          ],
+          "damage": 20
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Sanosuke Sakuma",
+      "description": "This Pokémon wanders the seaside looking for food. It often gets electric shocks from broken Pincurchin spines that it tries to eat.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023330_00/en.3dcdd847cd148da4.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-028",
+      "name": "Toxapex",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "hp": 110,
+      "types": [
+        "Water"
+      ],
+      "stage": "Stage1",
+      "evolveFrom": "Mareanie",
+      "attacks": [
+        {
+          "name": "Pin Missile",
+          "cost": [
+            "Water",
+            "Water"
+          ],
+          "damage": "40x",
+          "effect": "Flip 4 coins. This attack does 40 damage for each heads."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "retreat": 3,
+      "illustrator": "Masakazu Fukuda",
+      "description": "This Pokémon lives within a dome made by its own legs. Toxapex monitors its surroundings by sensing the flow of the tide through its spikes.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023340_00/en.650ba0daa49db6ac.webp",
+      "confidence": "high"
+    },
+    {
+      "id": "C2-029",
+      "name": "Pikachu",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "hp": 60,
+      "types": [
+        "Lightning"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Volt Switch",
+          "cost": [
+            "Lightning"
+          ],
+          "damage": 20,
+          "effect": "Switch this Pokémon with 1 of your Benched {L} Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Sanosuke Sakuma",
+      "description": "When it is angered, it immediately discharges the energy stored in the pouches in its cheeks.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023350_00/en.8d993c04049dce27.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-030",
+      "name": "Alolan Raichu",
+      "rarity": "Three Diamond",
+      "category": "Pokemon",
+      "hp": 110,
+      "types": [
+        "Lightning"
+      ],
+      "stage": "Stage1",
+      "evolveFrom": "Pikachu",
+      "attacks": [
+        {
+          "name": "Zip-Zap Surfing",
+          "cost": [
+            "Lightning",
+            "Lightning",
+            "Lightning"
+          ],
+          "damage": 80,
+          "effect": "During this turn, if this Pokémon moved from your Bench to the Active Spot, your opponent's Active Pokémon is now Paralyzed."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "retreat": 2,
+      "illustrator": "Kouki Saitou",
+      "description": "It's believed that the weather, climate, and food of the Alola region all play a part in causing Pikachu to evolve into this form of Raichu.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023360_00/en.3e106de7fac792dd.webp",
+      "confidence": "high"
+    },
+    {
+      "id": "C2-031",
+      "name": "Chinchou",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "hp": 70,
+      "types": [
+        "Lightning"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Gentle Slap",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 30
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Yuka Morii",
+      "description": "It lives in ocean depths beyond the reach of sunlight. It flashes lights on its antennae to communicate with others of its kind.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023370_00/en.9defd4b28195c2a6.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-032",
+      "name": "Lanturn",
+      "rarity": "Two Diamond",
+      "category": "Pokemon",
+      "hp": 120,
+      "types": [
+        "Lightning"
+      ],
+      "stage": "Stage1",
+      "evolveFrom": "Chinchou",
+      "attacks": [
+        {
+          "name": "Aqua Spark",
+          "cost": [
+            "Lightning",
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": "60+",
+          "effect": "If this Pokémon has any {W} Energy attached, this attack does 60 more damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "retreat": 3,
+      "illustrator": "Gemi",
+      "description": "Portions of its dorsal fin mutated, becoming the parts that glow brightly to lure prey.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023380_00/en.e344b204ae3dcc72.webp",
+      "confidence": "high"
+    },
+    {
+      "id": "C2-033",
+      "name": "Rotom",
+      "rarity": "Two Diamond",
+      "category": "Pokemon",
+      "hp": 70,
+      "types": [
+        "Lightning"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Junk Spark",
+          "cost": [
+            "Lightning",
+            "Lightning"
+          ],
+          "damage": "10+",
+          "effect": "This attack does 10 more damage for each Item card in your discard pile."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Fujimoto Gold",
+      "description": "Its electricity-like body can enter some kinds of machines and take control in order to make mischief.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023390_00/en.1e4675763e911ef0.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-034",
+      "name": "Tynamo",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "hp": 40,
+      "types": [
+        "Lightning"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Thunder Wave",
+          "cost": [
+            "Lightning"
+          ],
+          "damage": 10,
+          "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "sui",
+      "description": "While one alone doesn't have much power, a chain of many Tynamo can be as powerful as lightning.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023400_00/en.fcd8edaf8d5be084.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-035",
+      "name": "Eelektrik",
+      "rarity": "Two Diamond",
+      "category": "Pokemon",
+      "hp": 80,
+      "types": [
+        "Lightning"
+      ],
+      "stage": "Stage1",
+      "evolveFrom": "Tynamo",
+      "attacks": [
+        {
+          "name": "Static Shock",
+          "cost": [
+            "Lightning"
+          ],
+          "damage": 30
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Uta",
+      "description": "They coil around foes and shock them with electricity-generating organs that seem simply to be circular patterns.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023410_00/en.25564097bfbd0253.webp",
+      "confidence": "high"
+    },
+    {
+      "id": "C2-036",
+      "name": "Mega Eelektross ex",
+      "rarity": "Four Diamond",
+      "category": "Pokemon",
+      "hp": 220,
+      "types": [
+        "Lightning"
+      ],
+      "stage": "Stage2",
+      "evolveFrom": "Eelektrik",
+      "attacks": [
+        {
+          "name": "Thunderstrike Cannon",
+          "cost": [
+            "Lightning",
+            "Lightning",
+            "Lightning"
+          ],
+          "damage": "120+",
+          "effect": "If this Pokémon has at least 2 extra {L} Energy attached, this attack does 80 more damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "retreat": 3,
+      "illustrator": "PLANETA Mamiya",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023420_00/en.deff4678a2506cbb.webp",
+      "confidence": "high"
+    },
+    {
+      "id": "C2-037",
+      "name": "Stunfisk",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "hp": 90,
+      "types": [
+        "Lightning"
+      ],
+      "stage": "Basic",
+      "abilities": [
+        {
+          "name": "Body Trap",
+          "effect": "If this Pokémon is in the Active Spot and is damaged by an attack from your opponent's Pokémon, do 20 damage to the Attacking Pokémon.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Flop",
+          "cost": [
+            "Lightning"
+          ],
+          "damage": 20
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "retreat": 2,
+      "illustrator": "Shin Nagasawa",
+      "description": "Thanks to bacteria that lived in the mud flats with it, this Pokémon developed the organs it uses to generate electricity.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023430_00/en.000d10683334491f.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-038",
+      "name": "Morpeko",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "hp": 60,
+      "types": [
+        "Lightning"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Electro Ball",
+          "cost": [
+            "Lightning"
+          ],
+          "damage": 40
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Sanosuke Sakuma",
+      "description": "Morpeko eats seeds constantly to keep its hunger at bay. If it's hungry for too long, it grows wild and brutish.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023440_00/en.6fecaf29a07bcdd0.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-039",
+      "name": "Togepi",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "hp": 60,
+      "types": [
+        "Psychic"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Fairy Wind",
+          "cost": [
+            "Colorless"
+          ],
+          "damage": 10
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Metal",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Natsumi Yoshida",
+      "description": "The shell seems to be filled with joy. It is said that it will share good luck when treated kindly.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_022960_00/en.e8b69ef86fb0ed91.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-040",
+      "name": "Togetic",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "hp": 90,
+      "types": [
+        "Psychic"
+      ],
+      "stage": "Stage1",
+      "evolveFrom": "Togepi",
+      "attacks": [
+        {
+          "name": "Flap",
+          "cost": [
+            "Colorless"
+          ],
+          "damage": 20
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Metal",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Narumi Sato",
+      "description": "They say that it will appear before kindhearted, caring people and shower them with happiness.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023450_00/en.8dc3bbf9a3817d45.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-041",
+      "name": "Togekiss",
+      "rarity": "Three Diamond",
+      "category": "Pokemon",
+      "hp": 140,
+      "types": [
+        "Psychic"
+      ],
+      "stage": "Stage2",
+      "evolveFrom": "Togetic",
+      "abilities": [
+        {
+          "name": "Cheering Tailwind",
+          "effect": "As long as this Pokémon is in play, attacks used by your Basic Pokémon do +30 damage to your opponent's Active Pokémon.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Speed Wing",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 60
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Metal",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "telu",
+      "description": "These Pokémon are never seen anywhere near conflict or turmoil. In recent times, they've hardly been seen at all.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023460_00/en.29a8c8187273e239.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-042",
+      "name": "Natu",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "hp": 60,
+      "types": [
+        "Psychic"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Triple Strike",
+          "cost": [
+            "Psychic"
+          ],
+          "damage": "10x",
+          "effect": "Flip 3 coins. This attack does 10 damage for each heads."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Darkness",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "ryoma uratsuka",
+      "description": "It is extremely good at climbing tree trunks and likes to eat the new sprouts on the trees.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023470_00/en.4947655c1e104bb6.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-043",
+      "name": "Xatu",
+      "rarity": "Two Diamond",
+      "category": "Pokemon",
+      "hp": 80,
+      "types": [
+        "Psychic"
+      ],
+      "stage": "Stage1",
+      "evolveFrom": "Natu",
+      "attacks": [
+        {
+          "name": "Psychic",
+          "cost": [
+            "Psychic",
+            "Psychic"
+          ],
+          "damage": "10+",
+          "effect": "This attack does 40 more damage for each Energy attached to your opponent's Active Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Darkness",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "sui",
+      "description": "They say that it stays still and quiet because it is seeing both the past and future at the same time.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023480_00/en.61938bdebed652d9.webp",
+      "confidence": "high"
+    },
+    {
+      "id": "C2-044",
+      "name": "Sigilyph",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "hp": 80,
+      "types": [
+        "Psychic"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Powerjack",
+          "cost": [
+            "Colorless"
+          ],
+          "damage": "10+",
+          "effect": "If your opponent's Active Pokémon has an Ability, this attack does 40 more damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Darkness",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Yuya Oka",
+      "description": "Psychic power allows these Pokémon to fly. Some say they were the guardians of an ancient city. Others say they were the guardians' emissaries.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023490_00/en.e3afbe6fc8059399.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-045",
+      "name": "Frillish",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "hp": 60,
+      "types": [
+        "Psychic"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Rain Splash",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 30
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Darkness",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "miki kudo",
+      "description": "It envelops its prey in its veillike arms and draws it down to the deeps, five miles below the ocean's surface.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023500_00/en.f39e8f5ad32c1269.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-046",
+      "name": "Jellicent",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "hp": 120,
+      "types": [
+        "Psychic"
+      ],
+      "stage": "Stage1",
+      "evolveFrom": "Frillish",
+      "attacks": [
+        {
+          "name": "Wave Splash",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 70
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Darkness",
+          "value": "+20"
+        }
+      ],
+      "retreat": 2,
+      "illustrator": "Takeshi Nakamura",
+      "description": "Most of this Pokémon's body composition is identical to sea water. It makes sunken ships its lair.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023510_00/en.1314289f76cea09a.webp",
+      "confidence": "high"
+    },
+    {
+      "id": "C2-047",
+      "name": "Hoopa",
+      "rarity": "Three Diamond",
+      "category": "Pokemon",
+      "hp": 120,
+      "types": [
+        "Psychic"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Devilish Hands",
+          "cost": [
+            "Psychic",
+            "Psychic",
+            "Psychic"
+          ],
+          "effect": "1 of your opponent's Pokémon is chosen at random 6 times. For each time a Pokémon was chosen, do 20 damage to it."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Darkness",
+          "value": "+20"
+        }
+      ],
+      "retreat": 2,
+      "illustrator": "Souichirou Gunjima",
+      "description": "This troublemaker sends anything and everything to faraway places using its loop, which can warp space.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023520_00/en.0931bfdf2f4057ce.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-048",
+      "name": "Sinistea",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "hp": 30,
+      "types": [
+        "Psychic"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Dual Draw",
+          "cost": [
+            "Colorless"
+          ],
+          "effect": "Each player draws a card."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Darkness",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Kouki Saitou",
+      "description": "The soul of someone who died alone possessed some leftover tea. This Pokémon appears in hotels and houses.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023530_00/en.c77a45ae8b3ef531.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-049",
+      "name": "Polteageist",
+      "rarity": "Two Diamond",
+      "category": "Pokemon",
+      "hp": 80,
+      "types": [
+        "Psychic"
+      ],
+      "stage": "Stage1",
+      "evolveFrom": "Sinistea",
+      "attacks": [
+        {
+          "name": "Poltergeist",
+          "cost": [
+            "Psychic"
+          ],
+          "damage": "40x",
+          "effect": "Look at your opponent's hand, and this attack does 40 damage for each Trainer card you find there."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Darkness",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Apios",
+      "description": "The tea that composes Polteageist's body has a distinct and enjoyable flavor. Drinking too much, however, can be fatal.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023540_00/en.71a0486cb89e1c65.webp",
+      "confidence": "high"
+    },
+    {
+      "id": "C2-050",
+      "name": "Machop",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "hp": 70,
+      "types": [
+        "Fighting"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Training",
+          "cost": [
+            "Fighting"
+          ],
+          "effect": "Take a {F} Energy from your Energy Zone and attach it to this Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "+20"
+        }
+      ],
+      "retreat": 2,
+      "illustrator": "HYOGONOSUKE",
+      "description": "Its whole body is composed of muscles. Even though it's the size of a human child, it can hurl 100 grown-ups.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023550_00/en.6964ec2b1853c00f.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-051",
+      "name": "Machoke",
+      "rarity": "Two Diamond",
+      "category": "Pokemon",
+      "hp": 100,
+      "types": [
+        "Fighting"
+      ],
+      "stage": "Stage1",
+      "evolveFrom": "Machop",
+      "attacks": [
+        {
+          "name": "Beatdown",
+          "cost": [
+            "Fighting",
+            "Fighting",
+            "Fighting"
+          ],
+          "damage": 70
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "+20"
+        }
+      ],
+      "retreat": 2,
+      "illustrator": "Shin Nagasawa",
+      "description": "Its muscular body is so powerful, it must wear a power-save belt to be able to regulate its motions.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023560_00/en.be607572bfd19a49.webp",
+      "confidence": "high"
+    },
+    {
+      "id": "C2-052",
+      "name": "Machamp",
+      "rarity": "Three Diamond",
+      "category": "Pokemon",
+      "hp": 150,
+      "types": [
+        "Fighting"
+      ],
+      "stage": "Stage2",
+      "evolveFrom": "Machoke",
+      "attacks": [
+        {
+          "name": "Goal-Saving Chop",
+          "cost": [
+            "Fighting",
+            "Fighting",
+            "Fighting",
+            "Colorless"
+          ],
+          "damage": 100,
+          "effect": "During your opponent's next turn, they can't get any points."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "+20"
+        }
+      ],
+      "retreat": 3,
+      "illustrator": "Nisota Niso",
+      "description": "It quickly swings its four arms to rock its opponents with ceaseless punches and chops from all angles.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023570_00/en.2afd460c5af9b87c.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-053",
+      "name": "Barboach",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "hp": 70,
+      "types": [
+        "Fighting"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Slight Intrusion",
+          "cost": [
+            "Fighting"
+          ],
+          "damage": 30,
+          "effect": "This Pokémon also does 10 damage to itself."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "+20"
+        }
+      ],
+      "retreat": 2,
+      "illustrator": "Scav",
+      "description": "Its two whiskers provide a sensitive radar. Even in muddy waters, it can detect its prey's location.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023580_00/en.7c687011563a02f8.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-054",
+      "name": "Whiscash",
+      "rarity": "Two Diamond",
+      "category": "Pokemon",
+      "hp": 120,
+      "types": [
+        "Fighting"
+      ],
+      "stage": "Stage1",
+      "evolveFrom": "Barboach",
+      "attacks": [
+        {
+          "name": "Fight Back",
+          "cost": [
+            "Fighting",
+            "Fighting"
+          ],
+          "damage": "40+",
+          "effect": "If this Pokémon has damage on it, this attack does 60 more damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "+20"
+        }
+      ],
+      "retreat": 3,
+      "illustrator": "kawayoo",
+      "description": "It is extremely protective of its territory. If any foe approaches, it attacks using vicious tremors.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023590_00/en.28386c817ca1336d.webp",
+      "confidence": "high"
+    },
+    {
+      "id": "C2-055",
+      "name": "Baltoy",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "hp": 60,
+      "types": [
+        "Fighting"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Sand Spray",
+          "cost": [
+            "Colorless"
+          ],
+          "damage": 20
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Kyoko Umemoto",
+      "description": "It moves while spinning around on its single foot. Some Baltoy have been seen spinning on their heads.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023600_00/en.37f5b62f2929af35.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-056",
+      "name": "Claydol",
+      "rarity": "Two Diamond",
+      "category": "Pokemon",
+      "hp": 100,
+      "types": [
+        "Fighting"
+      ],
+      "stage": "Stage1",
+      "evolveFrom": "Baltoy",
+      "abilities": [
+        {
+          "name": "Seal in Clay",
+          "effect": "As long as this Pokémon is in play, each player can't attach any Pokémon Tools from their hand.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Spinning Attack",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 40
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "+20"
+        }
+      ],
+      "retreat": 2,
+      "illustrator": "Shibuzoh.",
+      "description": "This mysterious Pokémon started life as an ancient clay figurine made over 20,000 years ago.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023610_00/en.02e32ce6078a3b4a.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-057",
+      "name": "Relicanth",
+      "rarity": "Two Diamond",
+      "category": "Pokemon",
+      "hp": 90,
+      "types": [
+        "Fighting"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Dive",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 50,
+          "effect": "Flip a coin. If heads, during your opponent's next turn, prevent all damage from—and effects of—attacks done to this Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Taiga Kasai",
+      "description": "Rock-hard scales and oil-filled swim bladders allow this Pokémon to survive the intense water pressure of the deep sea.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023620_00/en.b2a1e33fa5c15e73.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-058",
+      "name": "Sandygast",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "hp": 80,
+      "types": [
+        "Fighting"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Hook",
+          "cost": [
+            "Fighting",
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 50
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "+20"
+        }
+      ],
+      "retreat": 2,
+      "illustrator": "Masakazu Fukuda",
+      "description": "If it loses its shovel, it will stick something else— like a branch—in its head to make do until it finds another shovel.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023630_00/en.2f23d7535b2e9e93.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-059",
+      "name": "Palossand",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "hp": 140,
+      "types": [
+        "Fighting"
+      ],
+      "stage": "Stage1",
+      "evolveFrom": "Sandygast",
+      "attacks": [
+        {
+          "name": "Spooky Sand",
+          "cost": [
+            "Fighting",
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 100
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "+20"
+        }
+      ],
+      "retreat": 4,
+      "illustrator": "Kouki Saitou",
+      "description": "The terrifying Palossand drags smaller Pokémon into its sandy body. Once its victims are trapped, it drains them of their vitality whenever it pleases.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023640_00/en.e40459decf695956.webp",
+      "confidence": "high"
+    },
+    {
+      "id": "C2-060",
+      "name": "Carvanha",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "hp": 60,
+      "types": [
+        "Darkness"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Darkness Fang",
+          "cost": [
+            "Darkness",
+            "Darkness"
+          ],
+          "damage": 40
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Kyoko Umemoto",
+      "description": "It won't attack while it's alone—not even if it spots prey. Instead, it waits for other Carvanha to join it, and then the Pokémon attack as a group.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023650_00/en.ca2b96c6124b3cb0.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-061",
+      "name": "Sharpedo",
+      "rarity": "Two Diamond",
+      "category": "Pokemon",
+      "hp": 100,
+      "types": [
+        "Darkness"
+      ],
+      "stage": "Stage1",
+      "evolveFrom": "Carvanha",
+      "attacks": [
+        {
+          "name": "Crunch",
+          "cost": [
+            "Darkness",
+            "Darkness",
+            "Darkness"
+          ],
+          "damage": 70,
+          "effect": "Discard a random Energy from your opponent's Active Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Tonji Matsuno",
+      "description": "As soon as it catches the scent of prey, Sharpedo will jet seawater from its backside, hurtling toward the target to attack at 75 mph.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023660_00/en.8cb6bd342e5c421e.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-062",
+      "name": "Purrloin",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "hp": 50,
+      "types": [
+        "Darkness"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Cat Kick",
+          "cost": [
+            "Darkness"
+          ],
+          "damage": 30
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "0313",
+      "description": "It steals things from people just to amuse itself with their frustration. A rivalry exists between this Pokémon and Nickit.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023670_00/en.5ecae920d3699271.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-063",
+      "name": "Liepard",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "hp": 90,
+      "types": [
+        "Darkness"
+      ],
+      "stage": "Stage1",
+      "evolveFrom": "Purrloin",
+      "attacks": [
+        {
+          "name": "Spike Draw",
+          "cost": [
+            "Darkness"
+          ],
+          "damage": 30,
+          "effect": "Draw a card."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Yoshioka",
+      "description": "Don't be fooled by its gorgeous fur and elegant figure. This is a moody and vicious Pokémon.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023680_00/en.5d250f2b549cf754.webp",
+      "confidence": "high"
+    },
+    {
+      "id": "C2-064",
+      "name": "Pawniard",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "hp": 60,
+      "types": [
+        "Darkness"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Cut",
+          "cost": [
+            "Darkness"
+          ],
+          "damage": 20
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "HYOGONOSUKE",
+      "description": "Pawniard will fearlessly challenge even powerful foes. In a pinch, it will cling to opponents and pierce them with the blades all over its body.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023690_00/en.6a554777def97b75.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-065",
+      "name": "Bisharp",
+      "rarity": "Two Diamond",
+      "category": "Pokemon",
+      "hp": 90,
+      "types": [
+        "Darkness"
+      ],
+      "stage": "Stage1",
+      "evolveFrom": "Pawniard",
+      "attacks": [
+        {
+          "name": "Slashing Strike",
+          "cost": [
+            "Darkness",
+            "Colorless"
+          ],
+          "damage": 90,
+          "effect": "During your next turn, this Pokémon can't use Slashing Strike."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "kawayoo",
+      "description": "This Pokémon commands a group of several Pawniard. Groups that are defeated in territorial disputes are absorbed by the winning side.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023700_00/en.fe5d2add37fc21ee.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-066",
+      "name": "Kingambit",
+      "rarity": "Three Diamond",
+      "category": "Pokemon",
+      "hp": 150,
+      "types": [
+        "Darkness"
+      ],
+      "stage": "Stage2",
+      "evolveFrom": "Bisharp",
+      "attacks": [
+        {
+          "name": "Slashing Strike",
+          "cost": [
+            "Darkness",
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 130,
+          "effect": "During your next turn, this Pokémon can't use Slashing Strike."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "+20"
+        }
+      ],
+      "retreat": 3,
+      "illustrator": "Ryota Murayama",
+      "description": "Only a Bisharp that stands above all others in its vast army can evolve into Kingambit.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023710_00/en.440ff96a94fc74f5.webp",
+      "confidence": "high"
+    },
+    {
+      "id": "C2-067",
+      "name": "Skrelp",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "hp": 60,
+      "types": [
+        "Darkness"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Spit Poison",
+          "cost": [
+            "Darkness"
+          ],
+          "effect": "Your opponent's Active Pokémon is now Poisoned."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Tomokazu Komiya",
+      "description": "Skrelp evades its enemies by hiding amid drifting seaweed. It eats rotten seaweed to create its poison.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023720_00/en.3b74164a88436c2a.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-068",
+      "name": "Dragalge",
+      "rarity": "Two Diamond",
+      "category": "Pokemon",
+      "hp": 90,
+      "types": [
+        "Darkness"
+      ],
+      "stage": "Stage1",
+      "evolveFrom": "Skrelp",
+      "attacks": [
+        {
+          "name": "Smokescreen",
+          "cost": [
+            "Darkness"
+          ],
+          "damage": 40,
+          "effect": "During your opponent's next turn, if the Defending Pokémon tries to use an attack, your opponent flips a coin. If tails, that attack doesn't happen."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "NC Empire",
+      "description": "Using a liquid poison, Dragalge indiscriminately attacks anything that wanders into its territory. This poison can corrode the undersides of boats.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023730_00/en.8490ff51e24ca40f.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-069",
+      "name": "Galarian Meowth",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "hp": 70,
+      "types": [
+        "Metal"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Metal Claw",
+          "cost": [
+            "Metal"
+          ],
+          "damage": 20
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "retreat": 2,
+      "illustrator": "kirisAki",
+      "description": "Living with a savage, seafaring people has toughened this Pokémon's body so much that parts of it have turned to iron.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023740_00/en.af035a0bb8615762.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-070",
+      "name": "Galarian Perrserker ex",
+      "rarity": "Four Diamond",
+      "category": "Pokemon",
+      "hp": 150,
+      "types": [
+        "Metal"
+      ],
+      "stage": "Stage1",
+      "evolveFrom": "Galarian Meowth",
+      "attacks": [
+        {
+          "name": "Scritch-Scratch Nails",
+          "cost": [
+            "Metal",
+            "Colorless"
+          ],
+          "damage": 70,
+          "effect": "Flip 2 coins. For each heads, discard a random Energy from your opponent's Active Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "retreat": 2,
+      "illustrator": "Nisota Niso",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023750_00/en.6e6843d383747bf2.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-071",
+      "name": "Mawile",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "hp": 70,
+      "types": [
+        "Metal"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Surprise Attack",
+          "cost": [
+            "Metal"
+          ],
+          "damage": 60,
+          "effect": "Flip a coin. If tails, this attack does nothing."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "sowsow",
+      "description": "It uses its docile-looking face to lull foes into complacency, then bites with its huge, relentless jaws.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023760_00/en.a57e0f9f53cc6793.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-072",
+      "name": "Jirachi",
+      "rarity": "Three Diamond",
+      "category": "Pokemon",
+      "hp": 60,
+      "types": [
+        "Metal"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Doom Desire",
+          "cost": [
+            "Metal",
+            "Colorless"
+          ],
+          "effect": "Discard all Energy from this Pokémon. At the end of your opponent's next turn, Knock Out the Defending Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "mashu",
+      "description": "Once every 1,000 years, the singing of a pure voice will rouse this Pokémon from its near-perpetual slumber. It wakes for only seven days.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023770_00/en.a656bf59860a1582.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-073",
+      "name": "Dreepy",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "hp": 60,
+      "types": [
+        "Dragon"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Bite",
+          "cost": [
+            "Colorless"
+          ],
+          "damage": 20
+        }
+      ],
+      "weaknesses": [],
+      "retreat": 1,
+      "illustrator": "Akira Komayama",
+      "description": "In the evening, groups of Dreepy will fly at high speeds over the ocean and poke at Pokémon in the water for fun.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023780_00/en.ebb64a1f6a028f1b.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-074",
+      "name": "Drakloak",
+      "rarity": "Two Diamond",
+      "category": "Pokemon",
+      "hp": 90,
+      "types": [
+        "Dragon"
+      ],
+      "stage": "Stage1",
+      "evolveFrom": "Dreepy",
+      "attacks": [
+        {
+          "name": "Dragon Headbutt",
+          "cost": [
+            "Fire",
+            "Psychic"
+          ],
+          "damage": 60
+        }
+      ],
+      "weaknesses": [],
+      "retreat": 1,
+      "illustrator": "kurumitsu",
+      "description": "This Pokémon flies around at over 120 miles per hour. If a Drakloak is defeated in a battle, its Dreepy will wander off without a second thought.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023790_00/en.cd5185a74e35720e.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-075",
+      "name": "Dragapult",
+      "rarity": "Three Diamond",
+      "category": "Pokemon",
+      "hp": 150,
+      "types": [
+        "Dragon"
+      ],
+      "stage": "Stage2",
+      "evolveFrom": "Drakloak",
+      "attacks": [
+        {
+          "name": "Dragon Darts",
+          "cost": [
+            "Fire",
+            "Psychic",
+            "Colorless"
+          ],
+          "effect": "This attack does 60 damage to 2 of your opponent's Pokémon."
+        }
+      ],
+      "weaknesses": [],
+      "retreat": 1,
+      "illustrator": "Teeziro",
+      "description": "Dragapult can make its whole body transparent by clearing its mind and focusing. Even the Dreepy in Dragapult's horns become invisible.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023800_00/en.15ff3e3bcc312bc8.webp",
+      "confidence": "high"
+    },
+    {
+      "id": "C2-076",
+      "name": "Pidgey",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "hp": 50,
+      "types": [
+        "Colorless"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Quick Attack",
+          "cost": [
+            "Colorless"
+          ],
+          "damage": "10+",
+          "effect": "Flip a coin. If heads, this attack does 20 more damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Sumiyoshi Kizuki",
+      "description": "A common sight in forests and woods. It flaps its wings at ground level to kick up blinding sand.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023810_00/en.1ddc538ae885e836.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-077",
+      "name": "Pidgeotto",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "hp": 80,
+      "types": [
+        "Colorless"
+      ],
+      "stage": "Stage1",
+      "evolveFrom": "Pidgey",
+      "attacks": [
+        {
+          "name": "Peck Bugs",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": "30+",
+          "effect": "If your opponent's Active Pokémon is a {G} Pokémon, this attack does 40 more damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Kariya",
+      "description": "The claws on its feet are well developed. It can carry prey such as an Exeggcute to its nest over 60 miles away.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023820_00/en.2c18dad22d7b404e.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-078",
+      "name": "Pidgeot",
+      "rarity": "Two Diamond",
+      "category": "Pokemon",
+      "hp": 130,
+      "types": [
+        "Colorless"
+      ],
+      "stage": "Stage2",
+      "evolveFrom": "Pidgeotto",
+      "abilities": [
+        {
+          "name": "Mach Draw",
+          "effect": "Once during your turn, you may use this Ability. Draw a card.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Wing Attack",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 70
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Tomokazu Komiya",
+      "description": "When hunting, it skims the surface of water at high speed to pick off unwary prey such as Magikarp.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023830_00/en.92875dc5e62fac06.webp",
+      "confidence": "high"
+    },
+    {
+      "id": "C2-079",
+      "name": "Lugia ex",
+      "rarity": "Four Diamond",
+      "category": "Pokemon",
+      "hp": 150,
+      "types": [
+        "Colorless"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Cutting Wind",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 50
+        },
+        {
+          "name": "Sea Guardian's Storm",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 200,
+          "effect": "Discard all Energy from this Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "retreat": 2,
+      "illustrator": "toriyufu",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023840_00/en.aae1ffe0509c2a35.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-080",
+      "name": "Oranguru",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "hp": 100,
+      "types": [
+        "Colorless"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Whap Down",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 50
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "retreat": 2,
+      "illustrator": "Toshinao Aoki",
+      "description": "People used to mistake Oranguru for a human when they saw it issue command after command to the other Pokémon of the forest.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023850_00/en.7d05a5bca18988aa.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-081",
+      "name": "Shroodle",
+      "rarity": "One Diamond",
+      "category": "Pokemon",
+      "hp": 60,
+      "types": [
+        "Colorless"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Spray Fluid",
+          "cost": [
+            "Colorless"
+          ],
+          "damage": 20
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Anesaki Dynamic",
+      "description": "Though usually a mellow Pokémon, it will sink its sharp, poison-soaked front teeth into any that anger it, causing paralysis in the object of its ire.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023860_00/en.dea0a0ea779f3da5.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-082",
+      "name": "Grafaiai",
+      "rarity": "Two Diamond",
+      "category": "Pokemon",
+      "hp": 90,
+      "types": [
+        "Colorless"
+      ],
+      "stage": "Stage1",
+      "evolveFrom": "Shroodle",
+      "attacks": [
+        {
+          "name": "Venomous Hit",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 50,
+          "effect": "Your opponent's Active Pokémon is now Poisoned."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Natsumi Miyanose",
+      "description": "The color of the poisonous saliva depends on what the Pokémon eats. Grafaiai covers its fingers in its saliva and draws patterns on trees in forests.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023870_00/en.7b3e5decbe80522b.webp",
+      "confidence": "high"
+    },
+    {
+      "id": "C2-083",
+      "name": "Silver Feather",
+      "rarity": "Two Diamond",
+      "category": "Trainer",
+      "trainerType": "Item",
+      "effect": "Attach 2 {W} Energy from your discard pile to your Active Lugia ex.",
+      "illustrator": "Toyste Beach",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/TR_10_001810_00/en.2f86e73d98dc66e9.webp",
+      "confidence": "high"
+    },
+    {
+      "id": "C2-084",
+      "name": "Giant Bomb",
+      "rarity": "Two Diamond",
+      "category": "Trainer",
+      "trainerType": "Tool",
+      "effect": "If this card is attached to a Pokémon, discard it at the end of your opponent's turn. If the Pokémon this card is attached to is in the Active Spot and takes 120 or more damage from an attack from your opponent's Pokémon, do 80 damage to the Attacking Pokémon.",
+      "illustrator": "Studio Bora Inc.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/TR_10_001820_00/en.90e992433fe44007.webp",
+      "confidence": "high"
+    },
+    {
+      "id": "C2-085",
+      "name": "Canari",
+      "rarity": "Two Diamond",
+      "category": "Trainer",
+      "trainerType": "Supporter",
+      "effect": "Put 2 random Basic {L} Pokémon from your deck into your hand.",
+      "illustrator": "Cona Nitanda",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/TR_10_001830_00/en.affafa782abaa1aa.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-086",
+      "name": "Grimsley",
+      "rarity": "Two Diamond",
+      "category": "Trainer",
+      "trainerType": "Supporter",
+      "effect": "Flip a coin. If heads, during this turn, attacks used by your Liepard or Bisharp do +100 damage to your opponent's Active Pokémon.",
+      "illustrator": "hncl",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/TR_10_001840_00/en.755236728ba65995.webp",
+      "confidence": "high"
+    },
+    {
+      "id": "C2-087",
+      "name": "Young Expeditioner",
+      "rarity": "Two Diamond",
+      "category": "Trainer",
+      "trainerType": "Supporter",
+      "effect": "During your opponent's next turn, all of your Basic Pokémon take -20 damage from attacks from your opponent's Pokémon.",
+      "illustrator": "Yuu Nishida",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/TR_10_001850_00/en.64d39301bf6d54a4.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-088",
+      "name": "Sunken Temple",
+      "rarity": "Two Diamond",
+      "category": "Trainer",
+      "trainerType": "Stadium",
+      "effect": "Prevent all damage done to Benched Pokémon (both yours and your opponent's) by the opponent's attacks and Abilities.",
+      "illustrator": "AYUMI ODASHIMA",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/TR_10_001860_00/en.1d0426a87909f3ed.webp",
+      "confidence": "high"
+    },
+    {
+      "id": "C2-089",
+      "name": "Bellossom",
+      "rarity": "One Star",
+      "category": "Pokemon",
+      "hp": 130,
+      "types": [
+        "Grass"
+      ],
+      "stage": "Stage2",
+      "evolveFrom": "Gloom",
+      "attacks": [
+        {
+          "name": "Petal Blizzard",
+          "cost": [
+            "Grass",
+            "Grass"
+          ],
+          "effect": "This attack does 40 damage to each of your opponent's Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Akino Fukuji",
+      "description": "Due to the effects of the Sun Stone, it is now active during the daytime. It likes to dance in pools of sunlight.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_023110_00/en.80e2a3bb09793c59.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-090",
+      "name": "Fennekin",
+      "rarity": "One Star",
+      "category": "Pokemon",
+      "hp": 60,
+      "types": [
+        "Fire"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Scratch",
+          "cost": [
+            "Fire"
+          ],
+          "damage": 20
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Tika Matsuno",
+      "description": "This Pokémon gets worked up easily. Its body can also overheat, so it uses its ears to dissipate the heat and calm down.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_023060_00/en.a91c41b5306eecc8.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-091",
+      "name": "Braixen",
+      "rarity": "One Star",
+      "category": "Pokemon",
+      "hp": 90,
+      "types": [
+        "Fire"
+      ],
+      "stage": "Stage1",
+      "evolveFrom": "Fennekin",
+      "attacks": [
+        {
+          "name": "Alluring Fireball",
+          "cost": [
+            "Fire",
+            "Fire"
+          ],
+          "effect": "Switch in 1 of your opponent's Benched Pokémon to the Active Spot. If you do, this attack does 40 damage to the new Active Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Tika Matsuno",
+      "description": "It ignites the twig from its tail and waves the twig around to signal its allies. To indicate danger, it draws circles in the air with the twig's flame.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_023190_00/en.aea187fc022355e7.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-092",
+      "name": "Wishiwashi",
+      "rarity": "One Star",
+      "category": "Pokemon",
+      "hp": 30,
+      "types": [
+        "Water"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Dive",
+          "cost": [
+            "Water"
+          ],
+          "damage": 40,
+          "effect": "Flip a coin. If heads, during your opponent's next turn, prevent all damage from—and effects of—attacks done to this Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Gemi",
+      "description": "Individually, they're incredibly weak. It's by gathering up into schools that they're able to confront opponents.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_023320_00/en.2f727e969e3c6575.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-093",
+      "name": "Togekiss",
+      "rarity": "One Star",
+      "category": "Pokemon",
+      "hp": 140,
+      "types": [
+        "Psychic"
+      ],
+      "stage": "Stage2",
+      "evolveFrom": "Togetic",
+      "abilities": [
+        {
+          "name": "Cheering Tailwind",
+          "effect": "As long as this Pokémon is in play, attacks used by your Basic Pokémon do +30 damage to your opponent's Active Pokémon.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Speed Wing",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 60
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Metal",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Taiga Kayama",
+      "description": "These Pokémon are never seen anywhere near conflict or turmoil. In recent times, they've hardly been seen at all.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_023460_00/en.6f473d07ae660e9c.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-094",
+      "name": "Polteageist",
+      "rarity": "One Star",
+      "category": "Pokemon",
+      "hp": 80,
+      "types": [
+        "Psychic"
+      ],
+      "stage": "Stage1",
+      "evolveFrom": "Sinistea",
+      "attacks": [
+        {
+          "name": "Poltergeist",
+          "cost": [
+            "Psychic"
+          ],
+          "damage": "40x",
+          "effect": "Look at your opponent's hand, and this attack does 40 damage for each Trainer card you find there."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Darkness",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "CHORISO",
+      "description": "The tea that composes Polteageist's body has a distinct and enjoyable flavor. Drinking too much, however, can be fatal.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_023540_00/en.d161b446c8e5d0ac.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-095",
+      "name": "Machamp",
+      "rarity": "One Star",
+      "category": "Pokemon",
+      "hp": 150,
+      "types": [
+        "Fighting"
+      ],
+      "stage": "Stage2",
+      "evolveFrom": "Machoke",
+      "attacks": [
+        {
+          "name": "Goal-Saving Chop",
+          "cost": [
+            "Fighting",
+            "Fighting",
+            "Fighting",
+            "Colorless"
+          ],
+          "damage": 100,
+          "effect": "During your opponent's next turn, they can't get any points."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "+20"
+        }
+      ],
+      "retreat": 3,
+      "illustrator": "Yoichi Takahashi",
+      "description": "It quickly swings its four arms to rock its opponents with ceaseless punches and chops from all angles.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_023570_00/en.bf0a180fa87bdab5.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-096",
+      "name": "Liepard",
+      "rarity": "One Star",
+      "category": "Pokemon",
+      "hp": 90,
+      "types": [
+        "Darkness"
+      ],
+      "stage": "Stage1",
+      "evolveFrom": "Purrloin",
+      "attacks": [
+        {
+          "name": "Spike Draw",
+          "cost": [
+            "Darkness"
+          ],
+          "damage": 30,
+          "effect": "Draw a card."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Yoriyuki Ikegami",
+      "description": "Don't be fooled by its gorgeous fur and elegant figure. This is a moody and vicious Pokémon.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_023680_00/en.ce179e51ee0f17e9.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-097",
+      "name": "Dragapult",
+      "rarity": "One Star",
+      "category": "Pokemon",
+      "hp": 150,
+      "types": [
+        "Dragon"
+      ],
+      "stage": "Stage2",
+      "evolveFrom": "Drakloak",
+      "attacks": [
+        {
+          "name": "Dragon Darts",
+          "cost": [
+            "Fire",
+            "Psychic",
+            "Colorless"
+          ],
+          "effect": "This attack does 60 damage to 2 of your opponent's Pokémon."
+        }
+      ],
+      "weaknesses": [],
+      "retreat": 1,
+      "illustrator": "Apios",
+      "description": "Dragapult can make its whole body transparent by clearing its mind and focusing. Even the Dreepy in Dragapult's horns become invisible.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_023800_00/en.6395b6fc2774a1f6.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-098",
+      "name": "Shroodle",
+      "rarity": "One Star",
+      "category": "Pokemon",
+      "hp": 60,
+      "types": [
+        "Colorless"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Spray Fluid",
+          "cost": [
+            "Colorless"
+          ],
+          "damage": 20
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Hataya",
+      "description": "Though usually a mellow Pokémon, it will sink its sharp, poison-soaked front teeth into any that anger it, causing paralysis in the object of its ire.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_023860_00/en.d0e7773c03e6a326.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-099",
+      "name": "Silver Feather",
+      "rarity": "One Star",
+      "category": "Trainer",
+      "trainerType": "Item",
+      "effect": "Attach 2 {W} Energy from your discard pile to your Active Lugia ex.",
+      "illustrator": "matazo",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/TR_20_001810_00/en.75a20de8cb35b6c2.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-100",
+      "name": "Mega Delphox ex",
+      "rarity": "Two Star",
+      "category": "Pokemon",
+      "hp": 210,
+      "types": [
+        "Fire",
+        "Psychic"
+      ],
+      "stage": "Stage2",
+      "evolveFrom": "Braixen",
+      "attacks": [
+        {
+          "name": "Mystic Flare",
+          "cost": [
+            "Fire",
+            "Fire",
+            "Colorless"
+          ],
+          "damage": 110,
+          "effect": "Your opponent's Active Pokémon is now Burned and Confused."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Keisuke Azuma",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_023200_00/en.41c08219d4598dee.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-101",
+      "name": "Mega Starmie ex",
+      "rarity": "Two Star",
+      "category": "Pokemon",
+      "hp": 190,
+      "types": [
+        "Water"
+      ],
+      "stage": "Stage1",
+      "evolveFrom": "Staryu",
+      "attacks": [
+        {
+          "name": "Galaxy Knuckle",
+          "cost": [
+            "Water",
+            "Water",
+            "Water"
+          ],
+          "damage": 150,
+          "effect": "This Pokémon also does 20 damage to itself."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "5ban Graphics",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_023270_00/en.76d61b83983007da.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-102",
+      "name": "Piplup ex",
+      "rarity": "Two Star",
+      "category": "Pokemon",
+      "hp": 120,
+      "types": [
+        "Water"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Bratty Bubble",
+          "cost": [
+            "Water"
+          ],
+          "damage": 40,
+          "effect": "Take a {W} Energy from your Energy Zone and attach it to 1 of your Benched Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "PLANETA CG Works",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_023310_00/en.156d135527020db9.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-103",
+      "name": "Mega Eelektross ex",
+      "rarity": "Two Star",
+      "category": "Pokemon",
+      "hp": 220,
+      "types": [
+        "Lightning"
+      ],
+      "stage": "Stage2",
+      "evolveFrom": "Eelektrik",
+      "attacks": [
+        {
+          "name": "Thunderstrike Cannon",
+          "cost": [
+            "Lightning",
+            "Lightning",
+            "Lightning"
+          ],
+          "damage": "120+",
+          "effect": "If this Pokémon has at least 2 extra {L} Energy attached, this attack does 80 more damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "retreat": 3,
+      "illustrator": "PLANETA Mamiya",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_023420_00/en.c7a332c1be054f55.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-104",
+      "name": "Galarian Perrserker ex",
+      "rarity": "Two Star",
+      "category": "Pokemon",
+      "hp": 150,
+      "types": [
+        "Metal"
+      ],
+      "stage": "Stage1",
+      "evolveFrom": "Galarian Meowth",
+      "attacks": [
+        {
+          "name": "Scritch-Scratch Nails",
+          "cost": [
+            "Metal",
+            "Colorless"
+          ],
+          "damage": 70,
+          "effect": "Flip 2 coins. For each heads, discard a random Energy from your opponent's Active Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "retreat": 2,
+      "illustrator": "PLANETA CG Works",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_023750_00/en.179deb2d2e9e5b95.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-105",
+      "name": "Lugia ex",
+      "rarity": "Two Star",
+      "category": "Pokemon",
+      "hp": 150,
+      "types": [
+        "Colorless"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Cutting Wind",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 50
+        },
+        {
+          "name": "Sea Guardian's Storm",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 200,
+          "effect": "Discard all Energy from this Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "retreat": 2,
+      "illustrator": "PLANETA CG Works",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_023840_00/en.8ae0c6cbe3ea98c8.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-106",
+      "name": "Canari",
+      "rarity": "Two Star",
+      "category": "Trainer",
+      "trainerType": "Supporter",
+      "effect": "Put 2 random Basic {L} Pokémon from your deck into your hand.",
+      "illustrator": "Cona Nitanda",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/TR_20_001830_00/en.03778aa508ffb6b6.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-107",
+      "name": "Grimsley",
+      "rarity": "Two Star",
+      "category": "Trainer",
+      "trainerType": "Supporter",
+      "effect": "Flip a coin. If heads, during this turn, attacks used by your Liepard or Bisharp do +100 damage to your opponent's Active Pokémon.",
+      "illustrator": "hncl",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/TR_20_001840_00/en.71ce369c019d2d29.webp",
+      "confidence": "high"
+    },
+    {
+      "id": "C2-108",
+      "name": "Young Expeditioner",
+      "rarity": "Two Star",
+      "category": "Trainer",
+      "trainerType": "Supporter",
+      "effect": "During your opponent's next turn, all of your Basic Pokémon take -20 damage from attacks from your opponent's Pokémon.",
+      "illustrator": "Yuu Nishida",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/TR_20_001850_00/en.d72c4bfb5f198ac7.webp",
+      "confidence": "high"
+    },
+    {
+      "id": "C2-109",
+      "name": "Mega Delphox ex",
+      "rarity": "Two Star",
+      "category": "Pokemon",
+      "hp": 210,
+      "types": [
+        "Fire",
+        "Psychic"
+      ],
+      "stage": "Stage2",
+      "evolveFrom": "Braixen",
+      "attacks": [
+        {
+          "name": "Mystic Flare",
+          "cost": [
+            "Fire",
+            "Fire",
+            "Colorless"
+          ],
+          "damage": 110,
+          "effect": "Your opponent's Active Pokémon is now Burned and Confused."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Tika Matsuno",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_023200_01/en.c1aa782b06fd0216.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-110",
+      "name": "Mega Starmie ex",
+      "rarity": "Two Star",
+      "category": "Pokemon",
+      "hp": 190,
+      "types": [
+        "Water"
+      ],
+      "stage": "Stage1",
+      "evolveFrom": "Staryu",
+      "attacks": [
+        {
+          "name": "Galaxy Knuckle",
+          "cost": [
+            "Water",
+            "Water",
+            "Water"
+          ],
+          "damage": 150,
+          "effect": "This Pokémon also does 20 damage to itself."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Tomokazu Komiya",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_023270_01/en.cda41106930441a9.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-111",
+      "name": "Piplup ex",
+      "rarity": "Two Star",
+      "category": "Pokemon",
+      "hp": 120,
+      "types": [
+        "Water"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Bratty Bubble",
+          "cost": [
+            "Water"
+          ],
+          "damage": 40,
+          "effect": "Take a {W} Energy from your Energy Zone and attach it to 1 of your Benched Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Takeshi Nakamura",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_023310_01/en.54592058252d3a7f.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-112",
+      "name": "Mega Eelektross ex",
+      "rarity": "Two Star",
+      "category": "Pokemon",
+      "hp": 220,
+      "types": [
+        "Lightning"
+      ],
+      "stage": "Stage2",
+      "evolveFrom": "Eelektrik",
+      "attacks": [
+        {
+          "name": "Thunderstrike Cannon",
+          "cost": [
+            "Lightning",
+            "Lightning",
+            "Lightning"
+          ],
+          "damage": "120+",
+          "effect": "If this Pokémon has at least 2 extra {L} Energy attached, this attack does 80 more damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "retreat": 3,
+      "illustrator": "Kazuki Minami",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_023420_01/en.75062a8d6d14573f.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-113",
+      "name": "Galarian Perrserker ex",
+      "rarity": "Two Star",
+      "category": "Pokemon",
+      "hp": 150,
+      "types": [
+        "Metal"
+      ],
+      "stage": "Stage1",
+      "evolveFrom": "Galarian Meowth",
+      "attacks": [
+        {
+          "name": "Scritch-Scratch Nails",
+          "cost": [
+            "Metal",
+            "Colorless"
+          ],
+          "damage": 70,
+          "effect": "Flip 2 coins. For each heads, discard a random Energy from your opponent's Active Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "retreat": 2,
+      "illustrator": "MINAMINAMI Take",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_023750_01/en.3edd0481bce93a3d.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-114",
+      "name": "Lugia ex",
+      "rarity": "Two Star",
+      "category": "Pokemon",
+      "hp": 150,
+      "types": [
+        "Colorless"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Cutting Wind",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 50
+        },
+        {
+          "name": "Sea Guardian's Storm",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 200,
+          "effect": "Discard all Energy from this Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "retreat": 2,
+      "illustrator": "danciao",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_023840_01/en.e6f6c8df5f59b6ae.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-115",
+      "name": "Alolan Raichu",
+      "rarity": "Three Star",
+      "category": "Pokemon",
+      "hp": 110,
+      "types": [
+        "Lightning"
+      ],
+      "stage": "Stage1",
+      "evolveFrom": "Pikachu",
+      "attacks": [
+        {
+          "name": "Zip-Zap Surfing",
+          "cost": [
+            "Lightning",
+            "Lightning",
+            "Lightning"
+          ],
+          "damage": 80,
+          "effect": "During this turn, if this Pokémon moved from your Bench to the Active Spot, your opponent's Active Pokémon is now Paralyzed."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "retreat": 2,
+      "illustrator": "Natsumi Yoshida",
+      "description": "It's believed that the weather, climate, and food of the Alola region all play a part in causing Pikachu to evolve into this form of Raichu.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_023360_00/en.409c7cf22a2a8182.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-116",
+      "name": "Lugia ex",
+      "rarity": "Three Star",
+      "category": "Pokemon",
+      "hp": 150,
+      "types": [
+        "Colorless"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Cutting Wind",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 50
+        },
+        {
+          "name": "Sea Guardian's Storm",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 200,
+          "effect": "Discard all Energy from this Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "retreat": 2,
+      "illustrator": "REND",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_023840_02/en.eb79d8ca83e6f5ff.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-117",
+      "name": "Venonat",
+      "rarity": "One Shiny",
+      "category": "Pokemon",
+      "hp": 60,
+      "types": [
+        "Grass"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Beam",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 30
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Souichirou Gunjima",
+      "description": "Poison oozes from all over its body. It catches small bug Pokémon at night that are attracted by light.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_023120_00/en.ec6cba1f6796122f.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-118",
+      "name": "Venomoth",
+      "rarity": "One Shiny",
+      "category": "Pokemon",
+      "hp": 80,
+      "types": [
+        "Grass"
+      ],
+      "stage": "Stage1",
+      "evolveFrom": "Venonat",
+      "abilities": [
+        {
+          "name": "Stinging Scales",
+          "effect": "Once during your turn, you may use this Ability. Do 10 damage to each of your opponent's Pokémon that has damage on it.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Flap",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 50
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Souichirou Gunjima",
+      "description": "The wings are covered with dustlike scales. Every time it flaps its wings, it looses highly toxic dust.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_023000_00/en.01ad959242e33099.webp",
+      "confidence": "high"
+    },
+    {
+      "id": "C2-119",
+      "name": "Wimpod",
+      "rarity": "One Shiny",
+      "category": "Pokemon",
+      "hp": 70,
+      "types": [
+        "Grass"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Ram",
+          "cost": [
+            "Grass",
+            "Colorless"
+          ],
+          "damage": 40
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "retreat": 2,
+      "illustrator": "Souichirou Gunjima",
+      "description": "It's nature's cleaner—it eats anything and everything, including garbage and rotten things. The ground near its nest is always clean.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_023140_00/en.ef3d04873087c854.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-120",
+      "name": "Golisopod",
+      "rarity": "One Shiny",
+      "category": "Pokemon",
+      "hp": 120,
+      "types": [
+        "Grass"
+      ],
+      "stage": "Stage1",
+      "evolveFrom": "Wimpod",
+      "attacks": [
+        {
+          "name": "Armor Press",
+          "cost": [
+            "Grass",
+            "Grass",
+            "Colorless"
+          ],
+          "damage": 60,
+          "effect": "During your opponent's next turn, this Pokémon takes -30 damage from attacks."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "retreat": 2,
+      "illustrator": "Souichirou Gunjima",
+      "description": "It will do anything to win, taking advantage of every opening and finishing opponents off with the small claws on its front legs.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_023150_00/en.5e62bccd9c786ae3.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-121",
+      "name": "Kingdra",
+      "rarity": "One Shiny",
+      "category": "Pokemon",
+      "hp": 150,
+      "types": [
+        "Water"
+      ],
+      "stage": "Stage2",
+      "evolveFrom": "Seadra",
+      "attacks": [
+        {
+          "name": "Aqua Burst",
+          "cost": [
+            "Water"
+          ],
+          "damage": "30x",
+          "effect": "This attack does 30 damage for each {W} Energy attached to this Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Taiga Kasai",
+      "description": "It sleeps deep on the ocean floor to build its energy. It is said to cause tornadoes as it wakes.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_023250_00/en.bd4d092c4414333b.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-122",
+      "name": "Wailmer",
+      "rarity": "One Shiny",
+      "category": "Pokemon",
+      "hp": 100,
+      "types": [
+        "Water"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Hold Still",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "effect": "Heal 30 damage from this Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "retreat": 3,
+      "illustrator": "MAHOU",
+      "description": "It shows off by spraying jets of seawater from the nostrils above its eyes. It eats a solid ton of Wishiwashi every day.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_023290_00/en.870d6b755404c538.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-123",
+      "name": "Tynamo",
+      "rarity": "One Shiny",
+      "category": "Pokemon",
+      "hp": 40,
+      "types": [
+        "Lightning"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Thunder Wave",
+          "cost": [
+            "Lightning"
+          ],
+          "damage": 10,
+          "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Souichirou Gunjima",
+      "description": "While one alone doesn't have much power, a chain of many Tynamo can be as powerful as lightning.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_023400_00/en.64bb78705590933c.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-124",
+      "name": "Eelektrik",
+      "rarity": "One Shiny",
+      "category": "Pokemon",
+      "hp": 80,
+      "types": [
+        "Lightning"
+      ],
+      "stage": "Stage1",
+      "evolveFrom": "Tynamo",
+      "attacks": [
+        {
+          "name": "Static Shock",
+          "cost": [
+            "Lightning"
+          ],
+          "damage": 30
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Souichirou Gunjima",
+      "description": "They coil around foes and shock them with electricity-generating organs that seem simply to be circular patterns.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_023410_00/en.49c608f4f6b83b34.webp",
+      "confidence": "high"
+    },
+    {
+      "id": "C2-125",
+      "name": "Morpeko",
+      "rarity": "One Shiny",
+      "category": "Pokemon",
+      "hp": 60,
+      "types": [
+        "Lightning"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Electro Ball",
+          "cost": [
+            "Lightning"
+          ],
+          "damage": 40
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "MAHOU",
+      "description": "Morpeko eats seeds constantly to keep its hunger at bay. If it's hungry for too long, it grows wild and brutish.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_023440_00/en.242cfa9dd42aaad5.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-126",
+      "name": "Sigilyph",
+      "rarity": "One Shiny",
+      "category": "Pokemon",
+      "hp": 80,
+      "types": [
+        "Psychic"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Powerjack",
+          "cost": [
+            "Colorless"
+          ],
+          "damage": "10+",
+          "effect": "If your opponent's Active Pokémon has an Ability, this attack does 40 more damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Darkness",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "Taiga Kasai",
+      "description": "Psychic power allows these Pokémon to fly. Some say they were the guardians of an ancient city. Others say they were the guardians' emissaries.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_023490_00/en.d233f0b53bea961c.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-127",
+      "name": "Alolan Exeggutor ex",
+      "rarity": "Two Shiny",
+      "category": "Pokemon",
+      "hp": 180,
+      "types": [
+        "Grass"
+      ],
+      "stage": "Stage1",
+      "evolveFrom": "Exeggcute",
+      "attacks": [
+        {
+          "name": "Long-Neck Hammering",
+          "cost": [
+            "Grass",
+            "Grass",
+            "Grass"
+          ],
+          "damage": 100,
+          "effect": "1 of your opponent's Benched Pokémon is chosen at random. This attack also does 50 damage to it."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "retreat": 4,
+      "illustrator": "PLANETA CG Works",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_021820_02/en.eb59b788f3f7e7b7.webp",
+      "confidence": "high"
+    },
+    {
+      "id": "C2-128",
+      "name": "Wailord ex",
+      "rarity": "Two Shiny",
+      "category": "Pokemon",
+      "hp": 250,
+      "types": [
+        "Water"
+      ],
+      "stage": "Stage1",
+      "evolveFrom": "Wailmer",
+      "attacks": [
+        {
+          "name": "Wondrous Waves",
+          "cost": [
+            "Water",
+            "Water",
+            "Water",
+            "Water"
+          ],
+          "damage": 100,
+          "effect": "This Pokémon recovers from all Special Conditions."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "retreat": 4,
+      "illustrator": "PLANETA CG Works",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_019980_02/en.47ed675482b71e37.webp",
+      "confidence": "high"
+    },
+    {
+      "id": "C2-129",
+      "name": "Rotom ex",
+      "rarity": "Two Shiny",
+      "category": "Pokemon",
+      "hp": 120,
+      "types": [
+        "Lightning"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Junk Spark",
+          "cost": [
+            "Lightning",
+            "Lightning"
+          ],
+          "damage": "30+",
+          "effect": "This attack does 10 more damage for each Item card in your discard pile."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "PLANETA CG Works",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_020160_02/en.1e23a4c46eb93bf7.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-130",
+      "name": "Mega Eelektross ex",
+      "rarity": "Two Shiny",
+      "category": "Pokemon",
+      "hp": 220,
+      "types": [
+        "Lightning"
+      ],
+      "stage": "Stage2",
+      "evolveFrom": "Eelektrik",
+      "attacks": [
+        {
+          "name": "Thunderstrike Cannon",
+          "cost": [
+            "Lightning",
+            "Lightning",
+            "Lightning"
+          ],
+          "damage": "120+",
+          "effect": "If this Pokémon has at least 2 extra {L} Energy attached, this attack does 80 more damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+20"
+        }
+      ],
+      "retreat": 3,
+      "illustrator": "PLANETA Mamiya",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_023420_02/en.de200750bd67f894.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-131",
+      "name": "Piplup ex",
+      "rarity": "Crown",
+      "category": "Pokemon",
+      "hp": 120,
+      "types": [
+        "Water"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Bratty Bubble",
+          "cost": [
+            "Water"
+          ],
+          "damage": 40,
+          "effect": "Take a {W} Energy from your Energy Zone and attach it to 1 of your Benched Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "PLANETA CG Works",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_023310_02/en.911ed213b00b88d0.webp",
+      "confidence": "medium"
+    },
+    {
+      "id": "C2-132",
+      "name": "Jirachi",
+      "rarity": "Crown",
+      "category": "Pokemon",
+      "hp": 60,
+      "types": [
+        "Metal"
+      ],
+      "stage": "Basic",
+      "attacks": [
+        {
+          "name": "Doom Desire",
+          "cost": [
+            "Metal",
+            "Colorless"
+          ],
+          "effect": "Discard all Energy from this Pokémon. At the end of your opponent's next turn, Knock Out the Defending Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "retreat": 1,
+      "illustrator": "PLANETA CG Works",
+      "description": "Once every 1,000 years, the singing of a pure voice will rouse this Pokémon from its near-perpetual slumber. It wakes for only seven days.",
+      "sourceImage": "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_023770_00/en.8eb053eda986c5c4.webp",
+      "confidence": "medium"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-128",
+  "locale": "zh-tw",
+  "sourceImageSha256": "335c15c49935bd48326da7284c7ad1b40515fd91ef6f470d15ec5334f40f9ef4",
+  "sourceImageBytes": 55918,
+  "chosen": {
+    "name": "吼鯨王ex",
+    "evolveFrom": "吼吼鯨",
+    "attacks": [
+      {
+        "name": "奇跡鯨濤",
+        "effect": "將這隻寶可夢的特殊狀態全部恢復。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "吼鯨王ex",
+        "illustrator": "PLANETA CG Works",
+        "hp": 250,
+        "evolvesFrom": "吼鯨洙",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "奇跡鯨濤",
+            "damage": "100",
+            "effect": "將這隻寶可夢可移動的特殊狀態全部恢復。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [
+          "evolvesFrom"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "奇跡鯨濤",
+        "effect0": "將這隻寶可夢的特殊狀態全部恢復。"
+      }
+    }
+  ]
+}

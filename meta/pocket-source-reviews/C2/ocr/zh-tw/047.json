@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-047",
+  "locale": "zh-tw",
+  "sourceImageSha256": "a0f40df799d367a8a67a35f734308a5d18269e1edc16474268a144267b97c980",
+  "sourceImageBytes": 67114,
+  "chosen": {
+    "name": "胡帕",
+    "description": "用扭曲空間的圓環將各種東西扔到遠處的麻煩製造者。",
+    "attacks": [
+      {
+        "name": "魔神之手",
+        "effect": "對手的寶可夢會隨機被選擇6次，被選擇的所有寶可夢受到被選擇的次數×20點傷害。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "胡帕",
+        "illustrator": "Souichirou Gunjima",
+        "hp": 120,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "魔神之手",
+            "damage": null,
+            "effect": "對手的寶可夢會隨機被選擇6次，被選擇的所有寶可夢受到被選擇的次數 × 20點傷害。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "用扭曲空間的圓環將各種東西扭到身體的前後及左右。",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "魔神之手",
+        "effect0": "對手的寶可夢會隨機被選擇6次，被選擇的所有寶可夢受到被選擇的次數×20點傷害。",
+        "flavor": "用扭曲空間的圓環 將各種東西誘到達感的 麻煩製造者。"
+      }
+    }
+  ]
+}

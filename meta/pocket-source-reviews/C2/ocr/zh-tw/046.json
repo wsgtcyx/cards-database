@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-046",
+  "locale": "zh-tw",
+  "sourceImageSha256": "20525cbc6f0f44e6e870ec8e9a9baca80d07d00b0c7f7b46d8e19066e5d45ea4",
+  "sourceImageBytes": 48380,
+  "chosen": {
+    "name": "胖嘟嘟",
+    "evolveFrom": "輕飄飄",
+    "description": "身體的絕大部分都由與海水相同的成分組成。會把沉船當成自己的城堡。",
+    "attacks": [
+      {
+        "name": "飛濺"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "胖嘟嘟",
+        "illustrator": "Takeshi Nakamura",
+        "hp": 120,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "飛濺",
+            "damage": "70",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "身體的絕大部分都由\n與海水相同的成分組成，\n會把沉船當成自己的城堡。",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "飛濺",
+        "flavor": "身體的絕大部分都由 與海水相同的成分組成。 會把沉船當成自己的城堡。"
+      }
+    }
+  ]
+}

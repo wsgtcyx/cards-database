@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-060",
+  "locale": "pt-br",
+  "sourceImageSha256": "ca7e9a2a0cadb34b25856ff4017ad26dc09bfdccadde9e04083e7c2cd70b2dfc",
+  "sourceImageBytes": 68750,
+  "chosen": {
+    "name": "Carvanha",
+    "description": "Nunca ataca quando está sozinho, nem mesmo ao avistar uma presa. Prefere esperar por outros Carvanha para então atacar em grupo.",
+    "attacks": [
+      {
+        "name": "Presa Sombria"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Carvanha",
+        "illustrator": "Mitsuhiro Arita",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Presa Sombria",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Nunca ataca quando está sozinho, nem mesmo ao avistar uma presa. Prefere esperar por outros Carvanha para então atacar em grupo.",
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Presa Sombria",
+        "flavor": "Nunca ataca quando está sozinho, nem mesmo ao avistar uma presa. Prefere esperar por outros Carvanha para então atacar em grupo."
+      }
+    }
+  ]
+}

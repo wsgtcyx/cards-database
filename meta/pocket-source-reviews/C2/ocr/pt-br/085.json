@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-085",
+  "locale": "pt-br",
+  "sourceImageSha256": "a5fa1d41e0ce3b415c89f54ebdc10a09e9fc6bbac589cf9a000ba0cbc0536a28",
+  "sourceImageBytes": 40908,
+  "chosen": {
+    "name": "Canari",
+    "effect": "Coloque 2 Pokémon {L} Básicos aleatórios do seu baralho na sua mão."
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Canari",
+        "illustrator": "Cona Niiando",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "Coloque 2 Pokémon [Lightning] Básicos aleatórios do seu baralho na sua mão.",
+        "flavor": null,
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "trainerEffect": "Coloque 2 Pokémon {L} Básicos aleatórios do seu baralho na sua mão."
+      }
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-072",
+  "locale": "es",
+  "sourceImageSha256": "3c3bcab1824fbae437f1e32b0318072b6b34d934359ca5b31a982179858b445b",
+  "sourceImageBytes": 67884,
+  "chosen": {
+    "name": "Jirachi",
+    "description": "El son de un canto puro y cristalino puede despertarlo de su sueño durante siete días una vez cada mil años.",
+    "attacks": [
+      {
+        "name": "Deseo Oculto",
+        "effect": "Descarta todas las Energías de este Pokémon. Al final del próximo turno de tu rival, deja Fuera de Combate al Pokémon Defensor."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Jirachi",
+        "illustrator": "mashow",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": {
+          "name": "Deseo Oculto",
+          "effect": "Descarta todas las Energías de este Pokémon. Al final del próximo turno de tu rival, deja Fuera de Combate al Pokémon Defensor."
+        },
+        "attacks": [],
+        "trainerEffect": null,
+        "flavor": "El son de un canto puro y cristalino puede despertarlo de su sueño durante siete días una vez cada mil años.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Deseo Oculto",
+        "effect0": "Descarta todas las Energías de este Pokémon. Al final del próximo turno de tu rival, deja Fuera de Combate al Pokémon Defensor.",
+        "flavor": "El son de un canto puro y cristalino puede despertarlo de su sueño durante siete días una vez cada mil años."
+      }
+    }
+  ]
+}

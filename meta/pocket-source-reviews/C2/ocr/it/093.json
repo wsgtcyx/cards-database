@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-093",
+  "locale": "it",
+  "sourceImageSha256": "4ed1d9be07e53ada6a30b06b43719eadb412cd83509325d904ab2fb0b10e36e7",
+  "sourceImageBytes": 78848,
+  "chosen": {
+    "name": "Togekiss",
+    "evolveFrom": "Togetic",
+    "description": "Non appare dove è in corso un conflitto o un litigio. Di recente non si vede quasi mai.",
+    "attacks": [
+      {
+        "name": "Alaveloce"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Esortazione Ventoincoda",
+        "effect": "Fintanto che questo Pokémon è in gioco, gli attacchi usati dai tuoi Pokémon Base infliggono +30 danni al Pokémon attivo del tuo avversario."
+      }
+    ]
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Togekiss",
+        "illustrator": "Mitsuhiro Arita",
+        "hp": 140,
+        "evolvesFrom": "Togetic",
+        "ability": {
+          "name": "Esortazione Ventoincoda",
+          "effect": "Fintanto che questo Pokémon è in gioco, gli attacchi usati dai tuoi Pokémon Base infliggono +30 danni al Pokémon attivo del tuo avversario."
+        },
+        "attacks": [
+          {
+            "name": "Alavevoce",
+            "damage": "60",
+            "effect": "debolizza +20 ritira [Colorless]"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Non appare spesso e si fa vedere in situazioni particolari: è un portafortuna per chi lo incontra.",
+        "uncertain": [
+          "illustrator",
+          "attack name",
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

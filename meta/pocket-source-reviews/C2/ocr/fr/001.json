@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-001",
+  "locale": "fr",
+  "sourceImageSha256": "24eeb98a1a181c3646fabc7544f1ab22690072aa033d991e8efa4b04cd99d7d4",
+  "sourceImageBytes": 47298,
+  "chosen": {
+    "name": "Mystherbe",
+    "description": "Son nom scientifique est « Têtkim Archus ». On dit que lorsqu’il fait nuit, il peut marcher sur plus de 300 mètres à l’aide de ses deux racines.",
+    "attacks": [
+      {
+        "name": "Ruée"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Mystherbe",
+        "illustrator": "Midori Harada",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Ruée",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Son nom scientifique est « Tēkkim Arehus ». On dit que lorsqu'il fait nuit, il peut marcher sur plus de 300 mètres à l'aide de ses deux racines.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Ruée",
+        "flavor": "Son nom scientifique est « Tetkim Arcius ». On dit que lorsqu'il fait nuit, il peut marcher sur plus de 300 mètres à l'aide de ses deux racines."
+      }
+    }
+  ]
+}

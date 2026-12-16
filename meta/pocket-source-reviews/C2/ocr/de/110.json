@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-110",
+  "locale": "de",
+  "sourceImageSha256": "ac64ce0731130b4dbe8f17025f0564af89eb9537b9ca9b63105aaf372f50c987",
+  "sourceImageBytes": 101408,
+  "chosen": {
+    "name": "Mega-Starmie-ex",
+    "evolveFrom": "Sterndu",
+    "attacks": [
+      {
+        "name": "Galaxienhieb",
+        "effect": "Dieses Pokémon fügt auch sich selbst 20 Schadenspunkte zu."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Mega-Starmie ex",
+        "illustrator": "PLANETA Mochizuki",
+        "hp": 190,
+        "evolvesFrom": "Sterndu",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Galaxienhieb",
+            "damage": "150",
+            "effect": "Dieses Pokémon fügt sich selbst 20 Schadenspunkte zu."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    }
+  ]
+}

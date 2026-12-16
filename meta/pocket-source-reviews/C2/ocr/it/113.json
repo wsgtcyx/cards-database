@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-113",
+  "locale": "it",
+  "sourceImageSha256": "9fcf68f008e1c4e77d9cfa9d19d22fd72cffc7d4cc006bb548ea265d3536e674",
+  "sourceImageBytes": 95746,
+  "chosen": {
+    "name": "Perrserker di Galar-ex",
+    "evolveFrom": "Meowth di Galar",
+    "attacks": [
+      {
+        "name": "Unghie Raschianti",
+        "effect": "Lancia 2 volte una moneta. Ogni volta che esce testa, scarta un'Energia a caso dal Pokémon attivo del tuo avversario."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Perrserker di Galar ex",
+        "illustrator": "miki kudo",
+        "hp": 150,
+        "evolvesFrom": "Meowth di Galar",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Unghie Raschianti",
+            "damage": "70",
+            "effect": "Lancia 2 volte una moneta. Ogni volta che esce testa, scarta un'Energia a caso dal Pokémon attivo del tuo avversario."
+          },
+          {
+            "name": "debolezza",
+            "damage": "+20",
+            "effect": "ritirata [Colorless][Colorless]"
+          }
+        ],
+        "trainerEffect": "Regola ex: Il tuo avversario guadagna 2 punti ogni volta che uno dei tuoi Pokémon ex va KO.",
+        "flavor": null,
+        "uncertain": [
+          "illustrator",
+          "trainerEffect"
+        ]
+      }
+    }
+  ]
+}

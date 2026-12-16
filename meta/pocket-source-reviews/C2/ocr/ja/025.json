@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-025",
+  "locale": "ja",
+  "sourceImageSha256": "b0a65053c5d55116d3daab427295e1c8b336bf89eb78acc424142955c40b8e7e",
+  "sourceImageBytes": 74828,
+  "chosen": {
+    "name": "ポッチャマex",
+    "attacks": [
+      {
+        "name": "わんぱくバブル",
+        "effect": "自分のエネルギーゾーンから{W}エネルギーを1個出し、ベンチポケモンにつける。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "ポッチャマ ex",
+        "illustrator": "PLANETA CG Works",
+        "hp": 120,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "わんぱくバブル",
+            "damage": "40",
+            "effect": "自分のエネルギーゾーンから[Water]エネルギーを1個出し、ベンチポケモンにつける。"
+          }
+        ],
+        "trainerEffect": "ポケモンexがきぜつしたとき、相手は2ポイントとる。",
+        "flavor": null,
+        "uncertain": [
+          "name"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "わんぱくバブル",
+        "effect0": "自分のエネルギーゾーンから{W}エネルギーを1個出し、ベンチポケモンにつける。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-031",
+  "locale": "zh-tw",
+  "sourceImageSha256": "da3a0b5c609333d8ee9c874c066f63d2f7bac0c647b45b94dfc575459b21186e",
+  "sourceImageBytes": 39772,
+  "chosen": {
+    "name": "燈籠魚",
+    "description": "在光線無法觸及的海底生活。讓觸手發光來與夥伴們交流。",
+    "attacks": [
+      {
+        "name": "重摑"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "燈籠魚",
+        "illustrator": "Yuko Moriz",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "重摔",
+            "damage": "30",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "在光線無法觸及的海底生活。  讓觸手發光來與夥伴們交流。",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "重撞",
+        "flavor": "在光線無法觸及的海底生活。 讓觸手發光來跟夥伴們交流。"
+      }
+    }
+  ]
+}

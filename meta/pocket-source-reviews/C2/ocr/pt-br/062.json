@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-062",
+  "locale": "pt-br",
+  "sourceImageSha256": "56bacfca835b58e01a77a708b99acec3262e99c94db0ec87989335d15d4744dd",
+  "sourceImageBytes": 67824,
+  "chosen": {
+    "name": "Purrloin",
+    "description": "Furta as pessoas só para se divertir com a frustração delas. Existe uma rivalidade entre este Pokémon e Nickit.",
+    "attacks": [
+      {
+        "name": "Chute do Gato"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Purrloin",
+        "illustrator": null,
+        "hp": 50,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Chute do Gato",
+            "damage": "30",
+            "effect": "Fraqueza [Grass] +20\nRecuo [Colorless]"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Fura as pessoas só para se divertir com a frustração delas. Existe uma rivalidade entre este Pokémon e Nicket.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Chute do Gato",
+        "flavor": "Furta as pessoas só para se divertir com a frustração delas. Existe uma rivalidade entre este Pokémon e Nickit."
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-110",
+  "locale": "pt-br",
+  "sourceImageSha256": "0dafe88f2ec58078fdeb0b038995646d45e5ac125fc16dfbc4a7ea3be4b0d532",
+  "sourceImageBytes": 101028,
+  "chosen": {
+    "name": "Mega Starmie ex",
+    "evolveFrom": "Staryu",
+    "attacks": [
+      {
+        "name": "Punho Galáctico",
+        "effect": "Este Pokémon também causa 20 pontos de dano a si mesmo."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Mega Starmie ex",
+        "illustrator": "5ban Graphics",
+        "hp": 190,
+        "evolvesFrom": "Staryu",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Punho Galáctico",
+            "damage": "150",
+            "effect": "Este Pokémon também causa 20 pontos de dano a si mesmo."
+          }
+        ],
+        "trainerEffect": "Fraqueza [Lightning] +20\nRecuo [Colorless]\nRegra de Megaevolução ex: Quando seu Pokémon ex de Megaevolução é Nocauteado, seu oponente pega 3 pontos.",
+        "flavor": null,
+        "uncertain": []
+      }
+    }
+  ]
+}

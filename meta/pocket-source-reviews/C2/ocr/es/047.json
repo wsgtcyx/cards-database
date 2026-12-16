@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-047",
+  "locale": "es",
+  "sourceImageSha256": "227e0fe506fc4449b0fd78a62ed983655dcb96ba9d73099982e959d1bb0dc957",
+  "sourceImageBytes": 69460,
+  "chosen": {
+    "name": "Hoopa",
+    "description": "Este problemático Pokémon envía cualquier objeto a lugares remotos mediante unos anillos que deforman el espacio.",
+    "attacks": [
+      {
+        "name": "Manos Diabólicas",
+        "effect": "Se elige 6 veces a un Pokémon aleatorio de tu rival. Haz a cada uno 20 puntos de daño por cada vez que haya resultado elegido."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Hoopa",
+        "illustrator": "Souichirou Gunjima",
+        "hp": 120,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Manos Diabólicas",
+            "damage": null,
+            "effect": "Se elige 6 veces a un Pokémon aleatorio de tu rival. Haz a cada uno 20 puntos de daño por cada vez que haya resultado elegido."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Este problemático Pokémon envía cualquier objeto a lugares remotos mediante unos anillos que deforman el espacio.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Manos Diabólicas",
+        "effect0": "Se elige 6 veces a un Pokémon aleatorio de tu rival. Haz a cada uno 20 puntos de daño por cada vez que haya resultado elegido.",
+        "flavor": "Este problemático Pokémon envía cualquier objeto a lugares remotos mediante unos anillos que deforman el espacio."
+      }
+    }
+  ]
+}

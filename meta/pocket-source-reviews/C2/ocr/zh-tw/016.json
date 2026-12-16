@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-016",
+  "locale": "zh-tw",
+  "sourceImageSha256": "bb4c1f4ec5279490d769911d5f05530e6c1a20cdbe5fd9eaaf664849792dad8d",
+  "sourceImageBytes": 63984,
+  "chosen": {
+    "name": "焚焰蚣",
+    "evolveFrom": "燒火蚣",
+    "description": "發熱時的體溫大約有８００度。會像鞭子那樣彎曲身體，朝著敵人彈跳過去。",
+    "attacks": [
+      {
+        "name": "高溫爬蟲"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "焚焰蚣",
+        "illustrator": "Shin Nagasawa",
+        "hp": 120,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "高溫爬蟲",
+            "damage": "120",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "發熱時的體溫大約有800度。會捲現子手並彎曲身軀，朝著敵人爬過去。",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "高溫爬蟲",
+        "flavor": "發熱時的體溫大的有８００度。會被裸子那樣燒出身體，朝著敵人頭頂泡去。"
+      }
+    }
+  ]
+}

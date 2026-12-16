@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-013",
+  "locale": "pt-br",
+  "sourceImageSha256": "4e0533f169da26ba074720dd71d15152b65a3cdbc10524e87a8e60f96d5b0222",
+  "sourceImageBytes": 65566,
+  "chosen": {
+    "name": "Braixen",
+    "evolveFrom": "Fennekin",
+    "description": "Acende e balança o graveto em sua cauda para alertar seus aliados. Para sinalizar perigo, usa a chama do graveto para desenhar círculos no ar.",
+    "attacks": [
+      {
+        "name": "Bola de Fogo Cativante",
+        "effect": "Mande 1 dos Pokémon no Banco do seu oponente para o Campo Ativo. Se fizer isso, este ataque causará 40 pontos de dano ao novo Pokémon Ativo."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Braixen",
+        "illustrator": "Mous. Ligon",
+        "hp": 90,
+        "evolvesFrom": "Evolui de Fennekin",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Bola de Fogo Cativante",
+            "damage": null,
+            "effect": "Mande 1 dos Pokémon no Banco do seu oponente para o Campo Ativo. Se fizer isso, este ataque causará 40 pontos de dano ao novo Pokémon Ativo."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Acende e balança o graveto em sua cauda para alertar seus aliados. Para sinalizar perigo, usa a chama do graveto para desenhar círculos no ar.",
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Bola de Fogo Cativante",
+        "effect0": "Mande 1 dos Pokémon no Banco do seu oponente para o Campo Ativo. Se fizer isso, este ataque causará 40 pontos de dano ao novo Pokémon Ativo.",
+        "flavor": "Acende e balança o graveto em sua cauda para alertar seus aliados. Para sinalizar perigo, usa a chama do graveto para desenhar círculos no ar."
+      }
+    }
+  ]
+}

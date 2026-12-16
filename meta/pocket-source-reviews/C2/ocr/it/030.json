@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-030",
+  "locale": "it",
+  "sourceImageSha256": "cd5f1dd7dc7c9a2167e0431894925a98e719cc21c97714fb09eb263198621403",
+  "sourceImageBytes": 52792,
+  "chosen": {
+    "name": "Raichu di Alola",
+    "evolveFrom": "Pikachu",
+    "description": "Si pensa che la sua evoluzione in questa forma particolare sia dovuta al cibo, all'ambiente e al clima della regione di Alola.",
+    "attacks": [
+      {
+        "name": "Elettrosurf",
+        "effect": "Durante questo turno, se questo Pokémon si è spostato dalla tua panchina in posizione attiva, il Pokémon attivo del tuo avversario viene paralizzato."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Raichu di Alola",
+        "illustrator": "Kouki Saitou",
+        "hp": 110,
+        "evolvesFrom": "Pikachu",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Elettrosurf",
+            "damage": "80",
+            "effect": "Durante questo turno, se questo Pokémon si è spostato dalla tua banchina in posizione attiva, il Pokémon attivo del tuo avversario viene paralizzato."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Si pensa che la sua evoluzione in questa forma particolare sia dovuta al cibo, all'ambiente e al clima della regione di Alola.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Elettrosurf",
+        "effect0": "Durante questo turno, se questo Pokémon si è spostato dalla tua panchina in posizione attiva, il Pokémon attivo del tuo avversario viene paralizzato.",
+        "flavor": "Si pensa che la sua evoluzione in questa forma particolare sia dovuta al cibo, all'ambiente e al clima della regione di Alola."
+      }
+    }
+  ]
+}

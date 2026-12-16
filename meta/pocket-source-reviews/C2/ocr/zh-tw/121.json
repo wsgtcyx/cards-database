@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-121",
+  "locale": "zh-tw",
+  "sourceImageSha256": "7063d8b8f78dc5d6e7b1defc7b4ccac92e91a6ab8146e23e4d5ab7a8fa9dd0d4",
+  "sourceImageBytes": 69922,
+  "chosen": {
+    "name": "刺龍王",
+    "evolveFrom": "海刺龍",
+    "description": "似乎會在深海的海底沉睡，藉此積蓄自身的力量。據說，當牠醒來就會刮起龍捲風。",
+    "attacks": [
+      {
+        "name": "水暴流",
+        "effect": "造成這隻寶可夢身上的{W}能量的數量×30點傷害。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "刺龍王",
+        "illustrator": "Toigo Kosai",
+        "hp": 150,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "水暴流",
+            "damage": "30×",
+            "effect": "造成這隻寶可夢身上的[Water]能量的數量 × 30點傷害。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "似乎喜在深海的海底沉睡，靠此增強自身的力量，並進行當場繁衍來創造族群。",
+        "uncertain": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-055",
+  "locale": "zh-tw",
+  "sourceImageSha256": "a8da4d39dc4b921182757a962ed85f41d617042b7fca3a51df65c340f4c8c394",
+  "sourceImageBytes": 55808,
+  "chosen": {
+    "name": "天秤偶",
+    "description": "用單腳一邊旋轉一邊移動。有時候也能看到顛倒過來旋轉的天秤偶。",
+    "attacks": [
+      {
+        "name": "沙沫"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "天秤偶",
+        "illustrator": "Kyoko Umemoto",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "沙漠",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "全國圖鑑NO.0343 泥偶寶可夢 身高：0.5m 體重：21.5kg",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "沙沫",
+        "flavor": "用厚膩一邊捲動一邊移動。 有時候也能看到順著風來旋轉的天籟雲。"
+      }
+    }
+  ]
+}

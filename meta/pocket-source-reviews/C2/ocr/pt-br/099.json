@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-099",
+  "locale": "pt-br",
+  "sourceImageSha256": "619bc762a1b959107a5f5be19ea700bc715c8801ad0104791d6d7fa8b61e6e5a",
+  "sourceImageBytes": 68276,
+  "chosen": {
+    "name": "Asa Prateada",
+    "effect": "Ligue 2 Energias {W} da sua pilha de descarte ao seu Lugia ex Ativo."
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Asa Prateada",
+        "illustrator": "Misa Tsukamoto",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "Ligue 2 Energias [Water] da sua pilha de descarte ao seu Lugia ex Ativo.",
+        "flavor": "Você pode jogar quantas cartas de Item quiser durante o seu turno.",
+        "uncertain": []
+      }
+    }
+  ]
+}

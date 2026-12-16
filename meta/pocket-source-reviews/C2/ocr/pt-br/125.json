@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-125",
+  "locale": "pt-br",
+  "sourceImageSha256": "2f0f7986442a8ca01b255331dfc34859670e99f15affe68667e03a73810f94ae",
+  "sourceImageBytes": 46994,
+  "chosen": {
+    "name": "Morpeko",
+    "description": "Morpeko come sementes o tempo todo para controlar sua fome. Se ficar com fome por muito tempo, fica rebelde e embrutecido.",
+    "attacks": [
+      {
+        "name": "Bola Elétrica"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Morpeko",
+        "illustrator": "MAHOU",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Bola Elétrica",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Morpeko come sementes o tempo todo para controlar sua fome. Se ficar com fome por muito tempo, fica rebelde e emburrado.",
+        "uncertain": []
+      }
+    }
+  ]
+}

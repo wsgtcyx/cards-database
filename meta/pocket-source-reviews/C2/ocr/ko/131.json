@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-131",
+  "locale": "ko",
+  "sourceImageSha256": "c941e63af53eb68acbd81a086ab07ab0f5750871d0c5e27a3d25bb9a3bb7aa16",
+  "sourceImageBytes": 66280,
+  "chosen": {
+    "name": "팽도리 ex",
+    "attacks": [
+      {
+        "name": "장난꾸러기 버블",
+        "effect": "자신의 에너지존에서 {W}에너지를 1개 내보내 벤치 포켓몬에게 붙인다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "팽도리 ex",
+        "illustrator": "PLANETA IGC Works",
+        "hp": 120,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "장난꾸러기 버블",
+            "damage": "40",
+            "effect": "자신의 에너지원에서 [Water] 에너지를 1개 내보내 벤치 포켓몬에게 붙인다."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": []
+      }
+    }
+  ]
+}

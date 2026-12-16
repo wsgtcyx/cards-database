@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-116",
+  "locale": "es",
+  "sourceImageSha256": "893eb4f811a575358fab1896a4a7b61ece7d7ef1af4b81aa8dc7277d96a4e766",
+  "sourceImageBytes": 60278,
+  "chosen": {
+    "name": "Lugia ex",
+    "attacks": [
+      {
+        "name": "Viento Helado"
+      },
+      {
+        "name": "Tormenta del Guardián",
+        "effect": "Descarta todas las Energías de este Pokémon."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Lugia ex",
+        "illustrator": "PLANETA Mochizuki",
+        "hp": 150,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Viento Helado",
+            "damage": "50",
+            "effect": null
+          },
+          {
+            "name": "Tormenta del Guardián",
+            "damage": "200",
+            "effect": "Descarta todas las Energías de este Pokémon."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    }
+  ]
+}

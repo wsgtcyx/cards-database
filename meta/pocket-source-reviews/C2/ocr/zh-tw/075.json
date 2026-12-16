@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-075",
+  "locale": "zh-tw",
+  "sourceImageSha256": "a1a6bba419cd007bb4af7b15789af10c406b920c84f6c96e4b3c85f2c386920f",
+  "sourceImageBytes": 59506,
+  "chosen": {
+    "name": "多龍巴魯托",
+    "evolveFrom": "多龍奇",
+    "description": "只要集中精神，就能夠讓全身變透明。甚至連角裡的多龍梅西亞也會變得看不見。",
+    "attacks": [
+      {
+        "name": "龍箭",
+        "effect": "對手的2隻寶可夢受到60點傷害。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "多龍巴魯托",
+        "illustrator": "Teeziro",
+        "hp": 150,
+        "evolvesFrom": "雙彈瓦斯進化",
+        "ability": {
+          "name": "龍箭",
+          "effect": "對手的2隻寶可夢可各受到60點傷害。"
+        },
+        "attacks": [],
+        "trainerEffect": null,
+        "flavor": "只要集中精神，就能夠讓全身都透明，甚至連角、尾巴和多麗梅西亞也會變得看不見。",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "龍箭",
+        "effect0": "對手的2隻寶可夢受到60點傷害。",
+        "flavor": "只要集中精神，就能夠 讓全身變透明，甚至連身旁的 多龍梅西亞也會變得看不見。"
+      }
+    }
+  ]
+}

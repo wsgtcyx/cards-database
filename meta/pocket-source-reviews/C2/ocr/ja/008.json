@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-008",
+  "locale": "ja",
+  "sourceImageSha256": "5f78a104b104d85b0aa9161da9054c0437b758025f75eb6d75b890e251d4ef3c",
+  "sourceImageBytes": 61522,
+  "chosen": {
+    "name": "グソクムシャ",
+    "evolveFrom": "コソクムシ",
+    "description": "勝つためには 手段を 問わない。 相手の 隙を ついて 前脚の 小さな ツメで とどめを 刺す。",
+    "attacks": [
+      {
+        "name": "アーマープレス",
+        "effect": "次の相手の番、このポケモンが受けるワザのダメージを-30する。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "グソクムシャ",
+        "illustrator": "Masakazu Fukuda",
+        "hp": 120,
+        "evolvesFrom": "コソクムシから進化",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "アーマープレス",
+            "damage": "60",
+            "effect": "次の相手の番、このポケモンが受けるワザのダメージを-30する。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "勝つためには 手段を 問わない。相手の 膝を ついて 前脚の小さな ツメで とどめを 刺す。",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "アーマープレス",
+        "effect0": "次の相手の番、このポケモンが受けるワザのダメージを-30する。",
+        "flavor": "勝つためには 手段を 問わない。相手の 隙を ついて 前脚の 小さな ツメで とどめを 刺す。"
+      }
+    }
+  ]
+}

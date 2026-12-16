@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-005",
+  "locale": "zh-tw",
+  "sourceImageSha256": "9fc6a341eab098f2b075a2e8878e318acd45ecb5f01eaf191094df26dadba85d",
+  "sourceImageBytes": 58312,
+  "chosen": {
+    "name": "摩魯蛾",
+    "evolveFrom": "毛球",
+    "description": "翅膀上附著鱗粉，每次翩翩拍動翅膀，就會散播劇毒的粉末。",
+    "attacks": [
+      {
+        "name": "羽擊"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "滲傷鱗粉",
+        "effect": "在自己的回合時，可使用1次。對手有受到傷害的所有寶可夢受到10點傷害。"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "摩魯蛾",
+        "illustrator": "Kagemaru Himeno",
+        "hp": 80,
+        "evolvesFrom": null,
+        "ability": {
+          "name": "滲傷鱗粉",
+          "effect": "在自己的回合時，可使用1次。對手有受到傷害的所有寶可夢受到10點傷害。"
+        },
+        "attacks": [
+          {
+            "name": "羽擊",
+            "damage": "50",
+            "effect": ""
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "全國圖鑑NO.0049 毒蛾寶可夢 身高：1.5m 體重：12.5kg",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "ability0": "滲傷鱗粉",
+        "abilityText0": "在自己的回合時，可使用1次。對手有受到傷害的所有寶可夢受到10點傷害。",
+        "attack0": "羽擊",
+        "flavor": "翅膀上附著鱗粉，每次顫動拍動翅膀，就會散播劇毒的粉末。"
+      }
+    }
+  ]
+}

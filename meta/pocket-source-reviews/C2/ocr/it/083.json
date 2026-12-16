@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-083",
+  "locale": "it",
+  "sourceImageSha256": "d940f0c823256a7340d7dcc29669d3fed5b02ce809a3d814cc4fe94bcc84f6ed",
+  "sourceImageBytes": 39412,
+  "chosen": {
+    "name": "Ala d'argento",
+    "effect": "Assegna al tuo Lugia-ex attivo 2 Energie {W} dalla tua pila degli scarti."
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Ala d'argento",
+        "illustrator": "Toyste Beach",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "Assegna al tuo Lugia-EX attivo 2 Energie [Water] dalla tua pila degli scarti.",
+        "flavor": null,
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "trainerEffect": "Assegna al tuo Lugia-ex attivo 2 Energie {W} dalla tua pila degli scarti."
+      }
+    }
+  ]
+}

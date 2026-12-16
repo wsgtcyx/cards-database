@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-097",
+  "locale": "es",
+  "sourceImageSha256": "1be8f9c2032f92f73c0d5766d8bbf2c09ff3d32cc2f1d32798de0c9d11bdacf0",
+  "sourceImageBytes": 73202,
+  "chosen": {
+    "name": "Dragapult",
+    "evolveFrom": "Drakloak",
+    "description": "Es capaz de volver todo su cuerpo transparente al agudizar la mente. Los Dreepy que residen en sus cuernos también se vuelven invisibles.",
+    "attacks": [
+      {
+        "name": "Dracoflechas",
+        "effect": "Este ataque hace 60 puntos de daño a 2 de los Pokémon de tu rival."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Dragapult",
+        "illustrator": "Mika Pikazo",
+        "hp": 150,
+        "evolvesFrom": "Drakloak",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Dracoflechas",
+            "damage": "",
+            "effect": "Este ataque hace 60 puntos de daño a 2 de los Pokémon de tu rival."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "No capta de valor todo su campo, y la mente de la ciencia. Los Dragapult viven en su entorno familiar.",
+        "uncertain": [
+          "illustrator",
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

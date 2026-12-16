@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-080",
+  "locale": "zh-tw",
+  "sourceImageSha256": "b32d843c60b96df975b0539808e0b71cfe1102f20c2cfdd34019b9f7896c0667",
+  "sourceImageBytes": 57066,
+  "chosen": {
+    "name": "智揮猩",
+    "description": "牠對著森林的寶可夢們接二連三下達指示的樣子，讓牠以前被認為是人類。",
+    "attacks": [
+      {
+        "name": "擊倒"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "智揮猩",
+        "illustrator": "Toshinoo Aoki",
+        "hp": 100,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "擊倒",
+            "damage": "50",
+            "effect": "弱點 [Fighting] +20；撤退 [Colorless][Colorless]"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "抱著野蠻的寶可夢\n按二連三下按指示的繩子，\n跟抱出面振認為是人類。",
+        "uncertain": [
+          "trainerEffect",
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "擊倒",
+        "flavor": "拖著彈簧般的寶可夢們 跳二連三下搖搖晃晃的樣子， 跟牠以前表演認為是人類。"
+      }
+    }
+  ]
+}

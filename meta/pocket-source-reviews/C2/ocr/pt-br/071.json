@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-071",
+  "locale": "pt-br",
+  "sourceImageSha256": "2fd7d4c40b255191acd4409794ade1206032e234d6b143970f83d0cab5b4ca6e",
+  "sourceImageBytes": 67960,
+  "chosen": {
+    "name": "Mawile",
+    "description": "Usa seu rosto dócil para fazer seus inimigos complacentes e então os morde com suas mandíbulas enormes sem dar trégua.",
+    "attacks": [
+      {
+        "name": "Ataque Surpresa",
+        "effect": "Jogue uma moeda. Se sair coroa, este ataque não fará nada."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Mawile",
+        "illustrator": "sowsow",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Ataque Surpresa",
+            "damage": "60",
+            "effect": "Jogue uma moeda. Se sair coroa, este ataque não fará nada."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Usa seu rosto dócil para fazer seus inimigos complacentes e então os morde com suas mandíbulas enormes sem dar trégua.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Ataque Surpresa",
+        "effect0": "Jogue uma moeda. Se sair coroa, este ataque não fará nada.",
+        "flavor": "Usa seu rosto dócil para fazer seus inimigos complacentes e então os morde com suas mandíbulas enormes sem dar trégua."
+      }
+    }
+  ]
+}

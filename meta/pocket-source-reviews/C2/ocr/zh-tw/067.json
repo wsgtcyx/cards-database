@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-067",
+  "locale": "zh-tw",
+  "sourceImageSha256": "7873801e390946ae68378b2253d1e5d864ca1828442130b924acbb8a4c1c00c2",
+  "sourceImageBytes": 80062,
+  "chosen": {
+    "name": "垃垃藻",
+    "description": "會把自己混進海上飄蕩的海藻屑裡以避開敵人的耳目。吃下腐爛的海藻後便能製造毒素。",
+    "attacks": [
+      {
+        "name": "毒液",
+        "effect": "將對手的戰鬥寶可夢中毒。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "垃垃藻",
+        "illustrator": "Tomokazu Komiya",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": {
+          "name": "毒液",
+          "effect": "將對手的戰鬥寶可夢中毒"
+        },
+        "attacks": [
+          {
+            "name": "弱點",
+            "damage": "+20",
+            "effect": "撤退"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "靠肥白色泡泡包覆在黑暗中的身體，使它的身體比較柔軟，吃下海裡的海藻當作營養來源。",
+        "uncertain": [
+          "attack name",
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "毒液",
+        "effect0": "將對手的戰鬥寶可夢中毒",
+        "flavor": "曾把自己毒液噴土兩面的 眾久對槃表陰敵人的耳目 吃下毒潮的神系也可能成疏賽"
+      }
+    }
+  ]
+}

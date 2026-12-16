@@ -1,0 +1,112 @@
+{
+  "pokeapi/languages.csv": {
+    "url": "https://raw.githubusercontent.com/PokeAPI/pokeapi/8ad646541e6b13fd4a51734ea7444bfd4da224be/data/v2/csv/languages.csv",
+    "retrievedAt": "2026-12-16T01:43:11.677Z",
+    "status": 200,
+    "bytes": 291,
+    "sha256": "fbb60019a6a461783d5671a995d5f590db61792a273e90faa0ed630d102a19b8",
+    "headers": {
+      "content-type": "text/plain; charset=utf-8",
+      "etag": "W/\"a9bb15444d7b70ce79e9253c99e30d61fdb1843da366def3894b5e1ad10d512b\"",
+      "date": "Wed, 16 Dec 2026 01:43:11 GMT",
+      "content-length": "192",
+      "content-encoding": "gzip"
+    }
+  },
+  "pokeapi/pokemon_species.csv": {
+    "url": "https://raw.githubusercontent.com/PokeAPI/pokeapi/8ad646541e6b13fd4a51734ea7444bfd4da224be/data/v2/csv/pokemon_species.csv",
+    "retrievedAt": "2026-12-16T01:43:11.685Z",
+    "status": 200,
+    "bytes": 56884,
+    "sha256": "e66e2eeb25fd3836b0ebab6bf87bbf01960aa3c0555e2bac495fa8393c5e0c45",
+    "headers": {
+      "content-type": "text/plain; charset=utf-8",
+      "etag": "W/\"bdf3952d65727bc0ec2111f286835b5755559e54d32cd1a0bb82d579d377a90f\"",
+      "date": "Wed, 16 Dec 2026 01:43:11 GMT",
+      "content-length": "18541",
+      "content-encoding": "gzip"
+    }
+  },
+  "pokeapi/pokemon_species_flavor_text.csv": {
+    "url": "https://raw.githubusercontent.com/PokeAPI/pokeapi/8ad646541e6b13fd4a51734ea7444bfd4da224be/data/v2/csv/pokemon_species_flavor_text.csv",
+    "retrievedAt": "2026-12-16T01:43:14.522Z",
+    "status": 200,
+    "bytes": 18705903,
+    "sha256": "6596b90c05d67f044a9f19faee2258571d87e3933afe11091d498356ced9ac2d",
+    "headers": {
+      "content-type": "text/plain; charset=utf-8",
+      "etag": "W/\"74e7d146c904dc7e31afe1c61f8d2e946eabec09ea2834c5290dcc70c99b0af8\"",
+      "date": "Wed, 16 Dec 2026 01:43:13 GMT",
+      "content-length": "4789429",
+      "content-encoding": "gzip"
+    }
+  },
+  "pokeapi/pokemon_species_names.csv": {
+    "url": "https://raw.githubusercontent.com/PokeAPI/pokeapi/8ad646541e6b13fd4a51734ea7444bfd4da224be/data/v2/csv/pokemon_species_names.csv",
+    "retrievedAt": "2026-12-16T01:43:11.853Z",
+    "status": 200,
+    "bytes": 414652,
+    "sha256": "dccdc3dfaae50ab69802b97eeeb7418d5aadf00664366d0c91f73c02345850ce",
+    "headers": {
+      "content-type": "text/plain; charset=utf-8",
+      "etag": "W/\"7ac667ac386a55979fe9cea702567153cacc450ef039c086c5c3c4807be0bb7d\"",
+      "date": "Wed, 16 Dec 2026 01:43:11 GMT",
+      "content-length": "139684",
+      "content-encoding": "gzip"
+    }
+  },
+  "pokeapi/versions.csv": {
+    "url": "https://raw.githubusercontent.com/PokeAPI/pokeapi/8ad646541e6b13fd4a51734ea7444bfd4da224be/data/v2/csv/versions.csv",
+    "retrievedAt": "2026-12-16T01:43:12.085Z",
+    "status": 200,
+    "bytes": 907,
+    "sha256": "70083465865a6a69a9aad2be3fc3915078c6ff740f14a090b1367d8ec9cfc3cd",
+    "headers": {
+      "content-type": "text/plain; charset=utf-8",
+      "etag": "W/\"f616505483f487fbe0424394c2f0200496c9e25e7b31bd2e1d999d5d0663c2e1\"",
+      "date": "Wed, 16 Dec 2026 01:43:12 GMT",
+      "content-length": "496",
+      "content-encoding": "gzip"
+    }
+  },
+  "cross/pidgey.html": {
+    "url": "https://tcgpocket.centropkmn.com/zh_TW/a3a/095-pidgey",
+    "retrievedAt": "2026-12-16T03:02:04.846Z",
+    "status": 200,
+    "bytes": 1614155,
+    "sha256": "3abe6866c28264483a633b9d16998d28e2b89c97469c423152aa71abbe8a8ce8",
+    "headers": {
+      "content-type": "text/html",
+      "date": "Wed, 16 Dec 2026 03:02:04 GMT",
+      "content-encoding": "br"
+    }
+  },
+  "zh-tree.json": {
+    "url": "https://api.github.com/repos/mianfeipiao123/PTCG-Pocket-cards/git/trees/e4e929c9275336dbb625ef72c9e71f6ae0d310f6?recursive=1",
+    "retrievedAt": "2026-12-16T01:31:51.093Z",
+    "status": 200,
+    "bytes": 1856071,
+    "sha256": "d9dcc2ed7d592816fd5e4a6c03f4fb822a9afe71461a2d3f8c4f01aa58989d3e",
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "last-modified": "Mon, 30 Nov 2026 01:48:09 GMT",
+      "etag": "W/\"584e27288dbe39f857618141ba7a4e7dffd87da60707587c28c8b0cbf6c6f806\"",
+      "date": "Wed, 16 Dec 2026 01:31:51 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  "DeckGym-LICENSE.txt": {
+    "url": "https://raw.githubusercontent.com/bcollazo/deckgym-core/4ca6a864610b5defec1eaeee55ce7f5700f0fbc6/LICENSE.txt",
+    "retrievedAt": "2026-12-16T01:20:20.077Z",
+    "status": 200,
+    "bytes": 34523,
+    "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef",
+    "headers": {
+      "content-type": "text/plain; charset=utf-8",
+      "etag": "W/\"8c10a791d2705c916c06db2d34783c1aacb58df56f3934b2f3a9f04158309a24\"",
+      "date": "Wed, 16 Dec 2026 01:20:20 GMT",
+      "content-length": "11778",
+      "content-encoding": "gzip"
+    }
+  }
+}

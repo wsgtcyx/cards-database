@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-111",
+  "locale": "fr",
+  "sourceImageSha256": "b1e485308d27fd9cd9fbd45c25f9c7d2f532bc5d237b8bd7b1664952f769ba1d",
+  "sourceImageBytes": 63016,
+  "chosen": {
+    "name": "Tiplouf-ex",
+    "attacks": [
+      {
+        "name": "Bulle Friponne",
+        "effect": "Prenez une Énergie {W} de votre zone Énergie et attachez-la à un de vos Pokémon de Banc."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Tiplouf ex",
+        "illustrator": "Yoshika Nakamura",
+        "hp": 120,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Bulle Friponne",
+            "damage": "40",
+            "effect": "Prenez une Énergie [Water] de votre zone Énergie et attachez-la à un de vos Pokémon de Banc."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": []
+      }
+    }
+  ]
+}

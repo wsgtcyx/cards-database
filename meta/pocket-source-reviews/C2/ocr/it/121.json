@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-121",
+  "locale": "it",
+  "sourceImageSha256": "47791cb652466b8bde3acc62064da0c9702804f5e17cfa74735e72190bbdb8f4",
+  "sourceImageBytes": 71578,
+  "chosen": {
+    "name": "Kingdra",
+    "evolveFrom": "Seadra",
+    "description": "Si dice che dorma sul fondo dell’oceano per ricaricarsi di energia e che svegliandosi provochi uragani.",
+    "attacks": [
+      {
+        "name": "Idroscoppio",
+        "effect": "Questo attacco infligge 30 danni per ogni Energia {W} assegnata a questo Pokémon."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Kingdra",
+        "illustrator": "Taigo Kasai",
+        "hp": 150,
+        "evolvesFrom": "Seadra",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Idroscoppio",
+            "damage": "30×",
+            "effect": "Questo attacco infligge 30 danni per ogni Energia [Water] assegnata a questo Pokémon."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Si dice che dorma sul fondo del oceano per ricaricarsi di energia e che svegliandosi provochi uragani.",
+        "uncertain": []
+      }
+    }
+  ]
+}

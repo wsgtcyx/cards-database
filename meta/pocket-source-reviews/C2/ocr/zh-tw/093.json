@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-093",
+  "locale": "zh-tw",
+  "sourceImageSha256": "c17cae710af221417a6ddb740a222bdc05f955d262b8f9097881a891e60b5dda",
+  "sourceImageBytes": 75516,
+  "chosen": {
+    "name": "波克基斯",
+    "evolveFrom": "波克基古",
+    "description": "不會出現在發生爭端和紛亂的地方。近來幾乎見不到牠的身影。",
+    "attacks": [
+      {
+        "name": "高速之翼"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "順風聲援",
+        "effect": "只要這隻寶可夢在場上，自己的基礎寶可夢使用的招式，對對手的戰鬥寶可夢造成的傷害+30點。"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "波克基斯",
+        "illustrator": "yuu",
+        "hp": 140,
+        "evolvesFrom": "波克基古",
+        "ability": {
+          "name": "順風管援",
+          "effect": "只要這隻寶可夢在場上，自己的基礎寶可夢使用的招式，對對手的戰鬥寶可夢造成的傷害+30點。"
+        },
+        "attacks": [
+          {
+            "name": "高速之翼",
+            "damage": "60",
+            "effect": ""
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [
+          "ability.name",
+          "illustrator"
+        ]
+      }
+    }
+  ]
+}

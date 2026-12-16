@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-077",
+  "locale": "it",
+  "sourceImageSha256": "122cb712bcb8f631a49bbce9ac3d6f0655328e21fa99f9df0dece669c81388e1",
+  "sourceImageBytes": 57698,
+  "chosen": {
+    "name": "Pidgeotto",
+    "evolveFrom": "Pidgey",
+    "description": "Grazie ai potenti artigli può trasportare una preda delle dimensioni di un Exeggcute per oltre 100 km.",
+    "attacks": [
+      {
+        "name": "Becchinsetto",
+        "effect": "Se il Pokémon attivo del tuo avversario è un Pokémon {G}, questo attacco infligge 40 danni in più."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Pidgeotto",
+        "illustrator": "Kariya",
+        "hp": 80,
+        "evolvesFrom": "Pidgey",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Becchinsetto",
+            "damage": "30+",
+            "effect": "Se il Pokémon attivo del tuo avversario è un Pokémon [Colorless], questo attacco infligge 40 danni in più."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Grazie ai potenti artigli può trasportare una preda delle dimensioni di un Exeggcute per oltre 100 km.",
+        "uncertain": [
+          "illustrator",
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Becchinsetto",
+        "effect0": "Se il Pokémon attivo del tuo avversario è un Pokémon {G}, questo attacco infligge 40 danni in più.",
+        "flavor": "Grazie ai potenti artigli può trasportare una preda delle dimensioni di un Exeggcute per oltre 100 km."
+      }
+    }
+  ]
+}

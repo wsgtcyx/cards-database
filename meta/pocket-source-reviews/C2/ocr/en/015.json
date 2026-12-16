@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-015",
+  "locale": "en",
+  "sourceImageSha256": "11514d185d60c18bf54c7745f9ade86c4e12af40392d2036ed8ca2152fbbdbf6",
+  "sourceImageBytes": 70930,
+  "chosen": {
+    "name": "Sizzlipede",
+    "description": "It stores flammable gas in its body and uses it to generate heat. The yellow sections on its belly get particularly hot.",
+    "attacks": [
+      {
+        "name": "Flare"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Sizzlipede",
+        "illustrator": "Yuka Morii",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Flare",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "It stores flammable gas in its body and uses it to generate heat. The yellow sections on its belly get particularly hot.",
+        "uncertain": []
+      }
+    }
+  ]
+}

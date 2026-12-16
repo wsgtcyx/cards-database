@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-042",
+  "locale": "en",
+  "sourceImageSha256": "f7fb2f228ca1237e8f1c85b47daf8853df3eae3948ef416db73737b2ea1d09e5",
+  "sourceImageBytes": 64183,
+  "chosen": {
+    "name": "Natu",
+    "description": "It is extremely good at climbing tree trunks and likes to eat the new sprouts on the trees.",
+    "attacks": [
+      {
+        "name": "Triple Strike",
+        "effect": "Flip 3 coins. This attack does 10 damage for each heads."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Natu",
+        "illustrator": "ryoma uratsuka",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Triple Strike",
+            "damage": "10×",
+            "effect": "Flip 3 coins. This attack does 10 damage for each heads."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "It is extremely good at climbing tree trunks and likes to eat the new sprouts on the trees.",
+        "uncertain": []
+      }
+    }
+  ]
+}

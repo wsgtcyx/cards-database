@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-096",
+  "locale": "it",
+  "sourceImageSha256": "122d115395106ac5121ed49a809a296fff9b1effb44f3d549c728a3fc401de88",
+  "sourceImageBytes": 83702,
+  "chosen": {
+    "name": "Liepard",
+    "evolveFrom": "Purrloin",
+    "description": "Pokémon dalla magnifica pelliccia e dalle linee aggraziate, dietro cui si nasconde un carattere volubile e feroce.",
+    "attacks": [
+      {
+        "name": "Battipesca",
+        "effect": "Pesca una carta."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Liepard",
+        "illustrator": "Kagemaru Himeno",
+        "hp": 90,
+        "evolvesFrom": "Purrloin",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Battipesca",
+            "damage": "30",
+            "effect": "Pesca una carta."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Potereggi grazie alle sue agili zampe, palline e dollie linee aggrovigliate, gioca con il mascherino a caramello e danza.",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

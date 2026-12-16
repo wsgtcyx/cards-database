@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-041",
+  "locale": "en",
+  "sourceImageSha256": "5de2e7dc2a5574bd26f09f8e74c52da4169190f7dc97e16e662f4c9756ecf8d3",
+  "sourceImageBytes": 72369,
+  "chosen": {
+    "name": "Togekiss",
+    "evolveFrom": "Togetic",
+    "description": "These Pokémon are never seen anywhere near conflict or turmoil. In recent times, they've hardly been seen at all.",
+    "attacks": [
+      {
+        "name": "Speed Wing"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Cheering Tailwind",
+        "effect": "As long as this Pokémon is in play, attacks used by your Basic Pokémon do +30 damage to your opponent's Active Pokémon."
+      }
+    ]
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Togekiss",
+        "illustrator": "Mitsuhiro Arita",
+        "hp": 140,
+        "evolvesFrom": "Togetic",
+        "ability": {
+          "name": "Cheering Tailwind",
+          "effect": "As long as this Pokémon is in play, attacks used by your Basic Pokémon do +30 damage to your opponent's Active Pokémon."
+        },
+        "attacks": [
+          {
+            "name": "Speed Wing",
+            "damage": "60",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "These Pokémon are never seen anywhere near conflict or turmoil. In recent times, they've hardly been seen at all.",
+        "uncertain": []
+      }
+    }
+  ]
+}

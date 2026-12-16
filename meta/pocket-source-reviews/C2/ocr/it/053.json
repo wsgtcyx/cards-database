@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-053",
+  "locale": "it",
+  "sourceImageSha256": "20cc6f3abbb7e98117ba4efc1df6e71170cffb06c02459023d1c7aa3a27a4001",
+  "sourceImageBytes": 64152,
+  "chosen": {
+    "name": "Barboach",
+    "description": "I suoi baffi sono un radar sensibilissimo in grado di individuare la preda persino nelle acque più torbide.",
+    "attacks": [
+      {
+        "name": "Coinvolgimento",
+        "effect": "Questo Pokémon infligge anche 10 danni a se stesso."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Barboach",
+        "illustrator": "Scav",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Coinvolgimento",
+            "damage": "30",
+            "effect": "Questo Pokémon infligge anche 10 danni a se stesso."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "I suoi baffi sono un radar sensibilissimo in grado di individuare la preda persino nelle acque più torbide.",
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Coinvolgimento",
+        "effect0": "Questo Pokémon infligge anche 10 danni a se stesso.",
+        "flavor": "I suoi baffi sono un radar sensibilissimo in grado di individuare le prede persino nelle acque più torbide."
+      }
+    }
+  ]
+}

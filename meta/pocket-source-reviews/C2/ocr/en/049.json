@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-049",
+  "locale": "en",
+  "sourceImageSha256": "67c1fd0be1cb4d951b4a24bb8d8a75990e9679b41f4eb320fd3596423e37969a",
+  "sourceImageBytes": 71447,
+  "chosen": {
+    "name": "Polteageist",
+    "evolveFrom": "Sinistea",
+    "description": "The tea that composes Polteageist's body has a distinct and enjoyable flavor. Drinking too much, however, can be fatal.",
+    "attacks": [
+      {
+        "name": "Poltergeist",
+        "effect": "Look at your opponent's hand, and this attack does 40 damage for each Trainer card you find there."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Polteageist",
+        "illustrator": "Apios",
+        "hp": 80,
+        "evolvesFrom": "Sinistea",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Poltergeist",
+            "damage": "40×",
+            "effect": "Look at your opponent's hand, and this attack does 40 damage for each Trainer card you find there."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "The tea that composes Polteageist's body has a distinct and enjoyable flavor. Drinking too much, however, can be fatal.",
+        "uncertain": []
+      }
+    }
+  ]
+}
