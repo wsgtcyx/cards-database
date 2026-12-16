@@ -1,0 +1,1718 @@
+[
+  {
+    "id": "C2-001",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/001.shtml",
+    "retrievedAt": "2026-12-16T01:42:59.308Z",
+    "status": 200,
+    "bytes": 54725,
+    "sha256": "a8e13de6e1fbd8bc25f4807f2be92cd3fcf93702c5dd1a5afce80bd357245ecf",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:42:59 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-002",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/002.shtml",
+    "retrievedAt": "2026-12-16T01:43:31.741Z",
+    "status": 200,
+    "bytes": 55050,
+    "sha256": "d3d44932ce2da3e7199389fa5c680f64201e70fe16f0d9c0071082cafaaf4cbf",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:31 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-003",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/003.shtml",
+    "retrievedAt": "2026-12-16T01:43:31.739Z",
+    "status": 200,
+    "bytes": 55216,
+    "sha256": "10f151ed01ed91f4b80c9c199d594fee8b5362755bd0dd260d2593866c73ff29",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:31 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-004",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/004.shtml",
+    "retrievedAt": "2026-12-16T01:43:31.742Z",
+    "status": 200,
+    "bytes": 55135,
+    "sha256": "e7ebf97a0d33dce7ffa3b46258e2c0e677a79d867ffb90c949dfa3aae8b0eb89",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:31 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-005",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/005.shtml",
+    "retrievedAt": "2026-12-16T01:43:32.023Z",
+    "status": 200,
+    "bytes": 55755,
+    "sha256": "bb8fe1dbed561ee6db27c211a6c71c83af18dfae8b966fc065d24b981e77788e",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:32 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-006",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/006.shtml",
+    "retrievedAt": "2026-12-16T01:43:32.020Z",
+    "status": 200,
+    "bytes": 55130,
+    "sha256": "541c8e81b0163833cc6a283a020a195939b4b070207aa3d03a8879165f9b334a",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:32 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-007",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/007.shtml",
+    "retrievedAt": "2026-12-16T01:43:32.026Z",
+    "status": 200,
+    "bytes": 55194,
+    "sha256": "705adabac13b81119adaabac97ae983526d1015ee5043c91b06b7ee5457e2a88",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:32 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-008",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/008.shtml",
+    "retrievedAt": "2026-12-16T01:43:32.299Z",
+    "status": 200,
+    "bytes": 55387,
+    "sha256": "2537543c4ac6a17a44dc204553bf935f82fecdfd9cd65062709eed1901a0249c",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:32 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-009",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/009.shtml",
+    "retrievedAt": "2026-12-16T01:43:32.306Z",
+    "status": 200,
+    "bytes": 55353,
+    "sha256": "f3b9c6119f20efce790a89f9e0e57e075f38ae39a212b3bdaff2079ee2ad54e5",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:32 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-010",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/010.shtml",
+    "retrievedAt": "2026-12-16T01:43:32.321Z",
+    "status": 200,
+    "bytes": 55190,
+    "sha256": "1376dc1d9dc7cdc942e9a30f2bc78eafcca385b04b3d390d5b0231f36b471aea",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:32 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-011",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/011.shtml",
+    "retrievedAt": "2026-12-16T01:43:32.603Z",
+    "status": 200,
+    "bytes": 55306,
+    "sha256": "80f6afc6986ef74c672a85409c8a3a94ac8a3bc00c3e4914cfd66746b90c46bf",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:32 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-012",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/012.shtml",
+    "retrievedAt": "2026-12-16T01:43:32.605Z",
+    "status": 200,
+    "bytes": 55083,
+    "sha256": "191c219f3b34fcf04387d8a9daefedf744125ac5e66eb6c132068a7230d992fa",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:32 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-013",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/013.shtml",
+    "retrievedAt": "2026-12-16T01:43:32.607Z",
+    "status": 200,
+    "bytes": 55278,
+    "sha256": "70c31673562e7c9cd9c40c112a4070e584232931edc7caf099fdbade6625c5cc",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:32 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-014",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/014.shtml",
+    "retrievedAt": "2026-12-16T01:42:59.225Z",
+    "status": 200,
+    "bytes": 55855,
+    "sha256": "0411e849b16b6fa335cd9629f9b9cb037c2629479ff92154a4dca5e141b87e42",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:42:59 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-015",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/015.shtml",
+    "retrievedAt": "2026-12-16T01:43:32.884Z",
+    "status": 200,
+    "bytes": 55247,
+    "sha256": "ec993c9f0d71037eedf11afa98312522165861e1db3e95d660fbe821d8f1d77e",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:32 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-016",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/016.shtml",
+    "retrievedAt": "2026-12-16T01:43:32.883Z",
+    "status": 200,
+    "bytes": 55460,
+    "sha256": "cdd645c6361c4daa9bb881276ae1bb36fc886aa4cec62555895a57dc3e984961",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:32 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-017",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/017.shtml",
+    "retrievedAt": "2026-12-16T01:43:32.890Z",
+    "status": 200,
+    "bytes": 55083,
+    "sha256": "d510e7168e601229167ae48022ba120a442002d23ad56a85a4eeef4c99577178",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:32 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-018",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/018.shtml",
+    "retrievedAt": "2026-12-16T01:43:33.166Z",
+    "status": 200,
+    "bytes": 55087,
+    "sha256": "1cb855020f8d415423a80684a1236e4897ef31224e0d81b26a4c92f14e682a5a",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:33 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-019",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/019.shtml",
+    "retrievedAt": "2026-12-16T01:43:33.175Z",
+    "status": 200,
+    "bytes": 55186,
+    "sha256": "085eeb392e2cf7950f394d2c1fac26ad7b2eca9d4669b14b792ea32ca21bc240",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:33 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-020",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/020.shtml",
+    "retrievedAt": "2026-12-16T01:43:33.506Z",
+    "status": 200,
+    "bytes": 55150,
+    "sha256": "3b834a24ae70a6523db0ac79268b96a8543fdcfa4965f85e30c62e9e98eccf4f",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:33 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-021",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/021.shtml",
+    "retrievedAt": "2026-12-16T01:43:33.507Z",
+    "status": 200,
+    "bytes": 55769,
+    "sha256": "08385edf7fcb9aea9a73c6b10ae4869378e19955db57b63c427fc897b498543d",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:33 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-022",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/022.shtml",
+    "retrievedAt": "2026-12-16T01:43:33.507Z",
+    "status": 200,
+    "bytes": 55352,
+    "sha256": "5f91b5a9d0aabe7f6d9dd8bfb8a84bc1aecf403709b80b4cfce13b4b45aa698d",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:33 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-023",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/023.shtml",
+    "retrievedAt": "2026-12-16T01:43:33.833Z",
+    "status": 200,
+    "bytes": 55383,
+    "sha256": "f8288d689971809a25024800f5e4d779bf6e0f340bb9382ebeab123245195e78",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:33 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-024",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/024.shtml",
+    "retrievedAt": "2026-12-16T01:43:33.806Z",
+    "status": 200,
+    "bytes": 55527,
+    "sha256": "a8839231aab913e25ee1b42c9ed77f1069dc3b78e4843962b695b15ef55a86ad",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:33 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-025",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/025.shtml",
+    "retrievedAt": "2026-12-16T01:43:33.807Z",
+    "status": 200,
+    "bytes": 55570,
+    "sha256": "567519b8fe29cb8a037deb949d3413445e209c4964537a933d42f67c4633dea9",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:33 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-026",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/026.shtml",
+    "retrievedAt": "2026-12-16T01:43:34.091Z",
+    "status": 200,
+    "bytes": 55221,
+    "sha256": "d4d4018e707b253d6f9aeb8a27c512ea686634a4eb646c823840afe259aba4a9",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:34 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-027",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/027.shtml",
+    "retrievedAt": "2026-12-16T01:43:34.097Z",
+    "status": 200,
+    "bytes": 55096,
+    "sha256": "e18a61f85a055b9391c9a4aef1c375aa9534e32c477c7d6d1e5fa7fe2078c23a",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:34 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-028",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/028.shtml",
+    "retrievedAt": "2026-12-16T01:43:34.143Z",
+    "status": 200,
+    "bytes": 55394,
+    "sha256": "4ac0de4341d1666770dd9747e69fb6f70566660a1b480c653d7b88279639a3e1",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:34 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-029",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/029.shtml",
+    "retrievedAt": "2026-12-16T01:43:34.389Z",
+    "status": 200,
+    "bytes": 55186,
+    "sha256": "d1413787d8656e10fc178e9894fb54274dc6ddc15df6b890971cb7c551a11487",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:34 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-030",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/030.shtml",
+    "retrievedAt": "2026-12-16T01:43:34.391Z",
+    "status": 200,
+    "bytes": 55554,
+    "sha256": "d92223596d4b2492dad49d9ed8a0c60a70e3a55bb4b455de40e7fa146127a324",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:34 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-031",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/031.shtml",
+    "retrievedAt": "2026-12-16T01:43:34.432Z",
+    "status": 200,
+    "bytes": 55165,
+    "sha256": "7fab442a591290ffdfe88abceb273c2ea238ffdba9873eace7e4c2c4fdf6ac4f",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:34 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-032",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/032.shtml",
+    "retrievedAt": "2026-12-16T01:43:34.670Z",
+    "status": 200,
+    "bytes": 55474,
+    "sha256": "0753109c9f365d439647b548ca924f140c1c83236897b7d77fa65a3aec415a72",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:34 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-033",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/033.shtml",
+    "retrievedAt": "2026-12-16T01:43:34.682Z",
+    "status": 200,
+    "bytes": 55216,
+    "sha256": "cc9566caa52a0adcc586b5c77e858ef33bb7c132a5691017f2f0b335fd3f8720",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:34 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-034",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/034.shtml",
+    "retrievedAt": "2026-12-16T01:43:34.719Z",
+    "status": 200,
+    "bytes": 55160,
+    "sha256": "06ba7b8cca63c7b9616d192d137e7623dd452e802f1857a1dbb53ba862dbf9aa",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:34 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-035",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/035.shtml",
+    "retrievedAt": "2026-12-16T01:43:34.956Z",
+    "status": 200,
+    "bytes": 55106,
+    "sha256": "2c1f0ab49df9ef7dbe9f07a6eba054f186df63464f3d8e4c2b403ab97b84e872",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:35 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-036",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/036.shtml",
+    "retrievedAt": "2026-12-16T01:43:34.978Z",
+    "status": 200,
+    "bytes": 56073,
+    "sha256": "fbbfa4fa0219e446cbde019aa6d7b5138ae2df28f5b818762d4b0ce1cc16c1fa",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:35 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-037",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/037.shtml",
+    "retrievedAt": "2026-12-16T01:43:35.011Z",
+    "status": 200,
+    "bytes": 55825,
+    "sha256": "c1cc09645466c26cbe1dc0307c3d2768a8a35a68cd9c7d5074b6869f0cda7eb5",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:35 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-038",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/038.shtml",
+    "retrievedAt": "2026-12-16T01:43:35.243Z",
+    "status": 200,
+    "bytes": 55113,
+    "sha256": "2533f30ebe13f7f882ac51b39c92bfd0ff62999bd7de93795af4585a2cefd1f9",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:35 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-039",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/039.shtml",
+    "retrievedAt": "2026-12-16T01:43:35.263Z",
+    "status": 200,
+    "bytes": 55098,
+    "sha256": "0c083f45197df8af98fb2019a346c4ebe64b0fa914f7e519cce08417b63008e4",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:35 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-040",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/040.shtml",
+    "retrievedAt": "2026-12-16T01:43:35.297Z",
+    "status": 200,
+    "bytes": 55087,
+    "sha256": "7da8df9f47383bd74f6b93c763c2ba3d000d8402500085ca34fa4e2baed58cd7",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:35 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-041",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/041.shtml",
+    "retrievedAt": "2026-12-16T01:42:59.240Z",
+    "status": 200,
+    "bytes": 55778,
+    "sha256": "7c4a7e3129f5d5fe05b1bef9b70fe77fa5b1db52aa870c3923d435a64fe02113",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:42:59 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-042",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/042.shtml",
+    "retrievedAt": "2026-12-16T01:43:35.531Z",
+    "status": 200,
+    "bytes": 55142,
+    "sha256": "2317a9f21d3a6c7da1fbebc3091960375328e327d21e01a6e5a0ee37aae209ac",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:35 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-043",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/043.shtml",
+    "retrievedAt": "2026-12-16T01:43:35.553Z",
+    "status": 200,
+    "bytes": 55203,
+    "sha256": "1492d834b3ab1f2e29df57b06b42534180f5c2a900648024fc3539b217784354",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:35 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-044",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/044.shtml",
+    "retrievedAt": "2026-12-16T01:43:35.589Z",
+    "status": 200,
+    "bytes": 55192,
+    "sha256": "fabcb96812093d1bd7022767eef469d044d3bec865f15e382b47ae65df233223",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:35 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-045",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/045.shtml",
+    "retrievedAt": "2026-12-16T01:43:35.821Z",
+    "status": 200,
+    "bytes": 55162,
+    "sha256": "abdc3c461ad4ebf648e67e362f0188931bb02928bcdd4e15e76d778e53447c75",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:35 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-046",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/046.shtml",
+    "retrievedAt": "2026-12-16T01:43:35.843Z",
+    "status": 200,
+    "bytes": 55334,
+    "sha256": "082750a5170a57d33e8dc03a03813aeef0d7b6d2afacbaf3be0a0693f4013fe2",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:35 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-047",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/047.shtml",
+    "retrievedAt": "2026-12-16T01:43:35.880Z",
+    "status": 200,
+    "bytes": 55425,
+    "sha256": "2496e1621578015c552d9c250c13239fc761a1e23bd4c582212067527dcd10b1",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:35 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-048",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/048.shtml",
+    "retrievedAt": "2026-12-16T01:43:36.105Z",
+    "status": 200,
+    "bytes": 55132,
+    "sha256": "1dfd84488c91b9761bac50e384e3c2a8d520e1f0eafcb0994d35b00271bca7b2",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:36 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-049",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/049.shtml",
+    "retrievedAt": "2026-12-16T01:43:36.131Z",
+    "status": 200,
+    "bytes": 55220,
+    "sha256": "259851e332803ce79d10fc8ede729e062b70759f08b76ca6a14e34b427de959c",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:36 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-050",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/050.shtml",
+    "retrievedAt": "2026-12-16T01:43:36.162Z",
+    "status": 200,
+    "bytes": 55263,
+    "sha256": "d75156a7e5597b36db854a28315edbce6d9f791c16bc5af52b7625613ed3ce62",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:36 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-051",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/051.shtml",
+    "retrievedAt": "2026-12-16T01:43:36.415Z",
+    "status": 200,
+    "bytes": 55301,
+    "sha256": "c470df50dd73a33e9e27a6e46849375ab3955b83d996d6875871749d489e97a8",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:36 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-052",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/052.shtml",
+    "retrievedAt": "2026-12-16T01:43:36.431Z",
+    "status": 200,
+    "bytes": 55522,
+    "sha256": "215cc3a5124c0b7e45497a5873836704ebca0554ba6e43761a0428ecb5dcb2b6",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:36 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-053",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/053.shtml",
+    "retrievedAt": "2026-12-16T01:43:36.444Z",
+    "status": 200,
+    "bytes": 55248,
+    "sha256": "374f36b0e2f52a57b4c9e9d91b72b5d0461b76b5892c578aec785ba7396f6436",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:36 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-054",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/054.shtml",
+    "retrievedAt": "2026-12-16T01:43:36.694Z",
+    "status": 200,
+    "bytes": 55414,
+    "sha256": "3df6b816a4a49183c83f8cce5b91dc179bdf4556ac1662935e6b33ec724184bc",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:36 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-055",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/055.shtml",
+    "retrievedAt": "2026-12-16T01:43:36.719Z",
+    "status": 200,
+    "bytes": 55095,
+    "sha256": "ce0a9fdc2f5e2d16d1c581e355a75335c1b3ca906c592240e355969b0bc6a647",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:36 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-056",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/056.shtml",
+    "retrievedAt": "2026-12-16T01:43:36.731Z",
+    "status": 200,
+    "bytes": 55845,
+    "sha256": "e17fcfdbd965efc337b66cf28c5aa31e1a03fbc107148c500599f2a43af9ed8e",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:36 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-057",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/057.shtml",
+    "retrievedAt": "2026-12-16T01:43:36.978Z",
+    "status": 200,
+    "bytes": 55346,
+    "sha256": "75dadfe880bfd9176412e328a588e4a98124704ce224b1a1a3fbb02b74a436cb",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:37 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-058",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/058.shtml",
+    "retrievedAt": "2026-12-16T01:43:37.004Z",
+    "status": 200,
+    "bytes": 55314,
+    "sha256": "d308caa85ed8009870375567eb754fd2444cfe581e7ff524e77666b843c191f9",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:37 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-059",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/059.shtml",
+    "retrievedAt": "2026-12-16T01:43:37.017Z",
+    "status": 200,
+    "bytes": 55566,
+    "sha256": "ec5b2e442d73cbd4a8c85a6cf839ee2d8501b02ae3476c147633ae0590f821f0",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:37 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-060",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/060.shtml",
+    "retrievedAt": "2026-12-16T01:43:37.261Z",
+    "status": 200,
+    "bytes": 55168,
+    "sha256": "1f9feededbaf8b8cffa19e5ace4b8f7f1e0897102626e90b09a6390c77f4659f",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:37 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-061",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/061.shtml",
+    "retrievedAt": "2026-12-16T01:43:37.290Z",
+    "status": 200,
+    "bytes": 55276,
+    "sha256": "735b65fff611b436caa465e448d602e8464a4c62a350f4ee222ddd0ade06d0b7",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:37 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-062",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/062.shtml",
+    "retrievedAt": "2026-12-16T01:43:37.305Z",
+    "status": 200,
+    "bytes": 55086,
+    "sha256": "6bca467d6d9cdc908ab054b4ead9aa91a5e6569f3f85ead67c7670583b9136d4",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:37 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-063",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/063.shtml",
+    "retrievedAt": "2026-12-16T01:43:37.570Z",
+    "status": 200,
+    "bytes": 55103,
+    "sha256": "78c78e6ccad5fda7525ac031574be18d9f365529516f36ee2560e5e2326c0ab4",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:37 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-064",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/064.shtml",
+    "retrievedAt": "2026-12-16T01:43:37.581Z",
+    "status": 200,
+    "bytes": 55093,
+    "sha256": "08cd30dd8a1e7477186556509bb460db745b6be5ab8614b53f2bcd56cb4745bb",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:37 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-065",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/065.shtml",
+    "retrievedAt": "2026-12-16T01:43:37.598Z",
+    "status": 200,
+    "bytes": 55223,
+    "sha256": "eb7721a424995100a87d85a8d95be8a680bc46580bfe78c659ee7c4bcb484491",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:37 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-066",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/066.shtml",
+    "retrievedAt": "2026-12-16T01:43:37.869Z",
+    "status": 200,
+    "bytes": 55497,
+    "sha256": "8942da4510cc6a87b3c35a7b91e1057b7d04b0a4d2e141f42780ff0a41fdcd66",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:37 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-067",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/067.shtml",
+    "retrievedAt": "2026-12-16T01:43:37.876Z",
+    "status": 200,
+    "bytes": 55154,
+    "sha256": "22c9e55424fd40464a546988cf5b53340ee9525c7944755903c7fa05bb1a6d62",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:37 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-068",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/068.shtml",
+    "retrievedAt": "2026-12-16T01:43:37.886Z",
+    "status": 200,
+    "bytes": 55262,
+    "sha256": "d861de6cb98423627dcb71041f982420b006c2599aea58ec8662ae7cbf8ef4cf",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:37 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-069",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/069.shtml",
+    "retrievedAt": "2026-12-16T01:43:38.155Z",
+    "status": 200,
+    "bytes": 55292,
+    "sha256": "802f77be59e25b7e42e26deaaa15d238d818a9605fed59fe3e53c75ee529cbc3",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:38 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-070",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/070.shtml",
+    "retrievedAt": "2026-12-16T01:43:38.167Z",
+    "status": 200,
+    "bytes": 55883,
+    "sha256": "64b0773682eaccc27a061ecb8d40e334f372a97381abd39a09d2ac57a58065fb",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:38 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-071",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/071.shtml",
+    "retrievedAt": "2026-12-16T01:43:38.171Z",
+    "status": 200,
+    "bytes": 55128,
+    "sha256": "d3964159cf2ae32b14c35125f4a02b03ac590f891656d38ae0c61d842da74170",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:38 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-072",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/072.shtml",
+    "retrievedAt": "2026-12-16T01:43:38.480Z",
+    "status": 200,
+    "bytes": 55256,
+    "sha256": "505abde2ae343df05d3659490935a4dedbadf79182aaa77a05fe131136658b41",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:38 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-073",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/073.shtml",
+    "retrievedAt": "2026-12-16T01:43:38.480Z",
+    "status": 200,
+    "bytes": 55009,
+    "sha256": "f45421b57220e1f275770d474900ffbf6bf55840aba25d75d573a8c83f814168",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:38 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-074",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/074.shtml",
+    "retrievedAt": "2026-12-16T01:43:38.479Z",
+    "status": 200,
+    "bytes": 55078,
+    "sha256": "9bcb5e58f6ce8d2a971b095d11f68558840fc66c9033878add628acc0c771bbe",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:38 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-075",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/075.shtml",
+    "retrievedAt": "2026-12-16T01:43:38.805Z",
+    "status": 200,
+    "bytes": 55196,
+    "sha256": "c7c3f7e76f5d6ad9d3ec9659411a5cba77a09419d8d67b9605d52d29eaca25a9",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:38 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-076",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/076.shtml",
+    "retrievedAt": "2026-12-16T01:43:38.804Z",
+    "status": 200,
+    "bytes": 55165,
+    "sha256": "73b4a492d7bf68d385cc938c39ad51ce71fc46864bb1e85a7e0f3bce4709cb98",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:38 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-077",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/077.shtml",
+    "retrievedAt": "2026-12-16T01:43:38.806Z",
+    "status": 200,
+    "bytes": 55264,
+    "sha256": "5e415b1e2e0350cdcf16d36d2730c60481ddbf6439706365926cf5e230f7d96a",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:38 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-078",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/078.shtml",
+    "retrievedAt": "2026-12-16T01:43:39.113Z",
+    "status": 200,
+    "bytes": 55704,
+    "sha256": "1827df18936e4fbcdc78155dae4452b20a375ecd5ce51539da0c1a01ed43c199",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:39 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-079",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/079.shtml",
+    "retrievedAt": "2026-12-16T01:43:39.096Z",
+    "status": 200,
+    "bytes": 56336,
+    "sha256": "10120ee986b888da2652f008445f93d25b35b9e4716fba8d68548a61202a0afe",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:39 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-080",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/080.shtml",
+    "retrievedAt": "2026-12-16T01:43:39.120Z",
+    "status": 200,
+    "bytes": 55263,
+    "sha256": "28cdde0b5f97864910bbc1cebebe192af5621c3bcb26d85196b69c8b8d486e63",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:39 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-081",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/081.shtml",
+    "retrievedAt": "2026-12-16T01:43:39.415Z",
+    "status": 200,
+    "bytes": 55121,
+    "sha256": "5ff1581aa95e5733c3b8958b4e32f68b5465fd3eff295371826b3ceccf680075",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:39 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-082",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/082.shtml",
+    "retrievedAt": "2026-12-16T01:43:39.423Z",
+    "status": 200,
+    "bytes": 55234,
+    "sha256": "cc7b82d4930f7e49a6ddba142b52c4c03321012f272340b03fdfb484ef6e18b5",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:39 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-083",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/083.shtml",
+    "retrievedAt": "2026-12-16T01:43:39.422Z",
+    "status": 200,
+    "bytes": 54221,
+    "sha256": "05cc2fd448b03e042aedd414d23f42e541ce0d8f7a3b2fb96cc1262b4434645a",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:39 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-084",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/084.shtml",
+    "retrievedAt": "2026-12-16T01:43:39.707Z",
+    "status": 200,
+    "bytes": 54562,
+    "sha256": "271b51a8fb23a17ebe952163bec95d65abef01e7d6fd2fa4bd6383e93e161ffe",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:39 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-085",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/085.shtml",
+    "retrievedAt": "2026-12-16T01:43:39.714Z",
+    "status": 200,
+    "bytes": 54329,
+    "sha256": "8f3651110a7bbda5d0f2c81d7be3a907fb1b63bb4ce2971ce872a79dc5dda366",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:39 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-086",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/086.shtml",
+    "retrievedAt": "2026-12-16T01:43:39.726Z",
+    "status": 200,
+    "bytes": 54393,
+    "sha256": "75fc15742edc86ef00b2ccace786a59695ba317e53af56fe99b79de671fb4014",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:39 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-087",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/087.shtml",
+    "retrievedAt": "2026-12-16T01:43:40.002Z",
+    "status": 200,
+    "bytes": 54480,
+    "sha256": "1307274ce5e8d137ee10eec345facf08bc52ba2b334d296d7872f591d343e6fa",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:40 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-088",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/088.shtml",
+    "retrievedAt": "2026-12-16T01:43:40.004Z",
+    "status": 200,
+    "bytes": 54453,
+    "sha256": "d3291db0a2167f55633f25a54c6a405c550584ad0643f14bebc4067e982b052b",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:40 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-089",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/089.shtml",
+    "retrievedAt": "2026-12-16T01:42:58.357Z",
+    "status": 200,
+    "bytes": 55225,
+    "sha256": "44a96ffe28840e95675f1d9280a95b65027f8dd085c1ed60d05744aed4bfe5e7",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:42:58 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-090",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/090.shtml",
+    "retrievedAt": "2026-12-16T01:43:40.018Z",
+    "status": 200,
+    "bytes": 55087,
+    "sha256": "eca7a38b5a7b4a6b02244e10aabb0eaadcdd6df2804b919967d3c08b48256e64",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:40 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-091",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/091.shtml",
+    "retrievedAt": "2026-12-16T01:43:40.564Z",
+    "status": 200,
+    "bytes": 55286,
+    "sha256": "0d3812a738bd65bd940fde54bf83bc6b7a37ce92a39f7e76702af0c783924ab9",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:40 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-092",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/092.shtml",
+    "retrievedAt": "2026-12-16T01:42:58.364Z",
+    "status": 200,
+    "bytes": 55220,
+    "sha256": "c4116b2fc46036ba3b519c4ccca7b13a50afa0d609c5b324da57625ff0071716",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:42:58 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-093",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/093.shtml",
+    "retrievedAt": "2026-12-16T01:43:40.282Z",
+    "status": 200,
+    "bytes": 55790,
+    "sha256": "8641ace17ef86fb0a3ba9a4be3ac403097e83fbd4a5dbd973ec16b0868109c6c",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:40 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-094",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/094.shtml",
+    "retrievedAt": "2026-12-16T01:42:58.346Z",
+    "status": 200,
+    "bytes": 55221,
+    "sha256": "9c096dbf5b11604c28bef1b0050783b3696c8aa228d7233e6885b02681825ffb",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:42:58 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-095",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/095.shtml",
+    "retrievedAt": "2026-12-16T01:42:58.371Z",
+    "status": 200,
+    "bytes": 55512,
+    "sha256": "ecea8063f749afa768a09d03586bfe83f2d92e7a7311e44e1190cccd029f5d4c",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:42:58 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-096",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/096.shtml",
+    "retrievedAt": "2026-12-16T01:42:58.636Z",
+    "status": 200,
+    "bytes": 55115,
+    "sha256": "a54a782834cdfb04d9119fc648925fd8830d888b9a6da7e2e620406218de6eb0",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:42:58 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-097",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/097.shtml",
+    "retrievedAt": "2026-12-16T01:42:58.646Z",
+    "status": 200,
+    "bytes": 55189,
+    "sha256": "6fa711f95553409443237f02efdc9b28c48804023c4e72936ed71cbea2d7d73e",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:42:58 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-098",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/098.shtml",
+    "retrievedAt": "2026-12-16T01:42:58.678Z",
+    "status": 200,
+    "bytes": 55101,
+    "sha256": "3736aa1f2f1c960fc85ab7af99f2e56d5a30dfc47947a23f05e9b3e86e152110",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:42:58 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-099",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/099.shtml",
+    "retrievedAt": "2026-12-16T01:42:58.684Z",
+    "status": 200,
+    "bytes": 54209,
+    "sha256": "74d72d1111effb75008945129bba9248bb907c8f62a499562cc4f49b0d98734e",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:42:58 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-100",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/100.shtml",
+    "retrievedAt": "2026-12-16T01:43:40.565Z",
+    "status": 200,
+    "bytes": 55862,
+    "sha256": "494e6d07cbddc28795920e24ea8e298d0c7fab529660295c1c9dc09bdac4c345",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:40 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-101",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/101.shtml",
+    "retrievedAt": "2026-12-16T01:43:40.566Z",
+    "status": 200,
+    "bytes": 55778,
+    "sha256": "e255718043fafbc9e422cf753ee8c1536bf20ef00f17774d511efabd701bc559",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:40 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-102",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/102.shtml",
+    "retrievedAt": "2026-12-16T01:43:40.860Z",
+    "status": 200,
+    "bytes": 55579,
+    "sha256": "cdafdfac9d97d5691656dd5a5f536cab70bfc2554400ffd8cd4c49cb4d85f965",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:40 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-103",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/103.shtml",
+    "retrievedAt": "2026-12-16T01:43:40.863Z",
+    "status": 200,
+    "bytes": 56081,
+    "sha256": "b6c2294b45d2ebdc4eef3b547394939cbb31bc6dee810f914268f529bd6a4808",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:40 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-104",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/104.shtml",
+    "retrievedAt": "2026-12-16T01:43:40.853Z",
+    "status": 200,
+    "bytes": 55901,
+    "sha256": "c694eb8d9cd4a4cb4e90a31bf09aec49368f60f24c3c47c7c9567d9caae5c27c",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:40 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-105",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/105.shtml",
+    "retrievedAt": "2026-12-16T01:43:41.156Z",
+    "status": 200,
+    "bytes": 56359,
+    "sha256": "0cf9eb4b93f9da3ce31096544148e5389f595ff3ad110edf4f7ff19ac363e245",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:41 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-106",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/106.shtml",
+    "retrievedAt": "2026-12-16T01:43:41.149Z",
+    "status": 200,
+    "bytes": 54338,
+    "sha256": "bdc65c6c168aa3c8cb8123fb0c0e3f5460bc8f6defb48cdb7d4c56d99f7317c0",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:41 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-107",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/107.shtml",
+    "retrievedAt": "2026-12-16T01:43:41.155Z",
+    "status": 200,
+    "bytes": 54402,
+    "sha256": "9dc875866cbedd296e4581c6ebb56b4abd4bcd8d8d39a8492513825f796f31d2",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:41 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-108",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/108.shtml",
+    "retrievedAt": "2026-12-16T01:43:41.436Z",
+    "status": 200,
+    "bytes": 54489,
+    "sha256": "af7d0fb50f68e06816b4f4a150e29110c306449d2430378d85e68a2921723104",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:41 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-109",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/109.shtml",
+    "retrievedAt": "2026-12-16T01:43:41.434Z",
+    "status": 200,
+    "bytes": 55862,
+    "sha256": "aa8c50d54d7d7d9ad4c132f1dbee18af3c77d6b27052d73053fa2a53f9800cf3",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:41 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-110",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/110.shtml",
+    "retrievedAt": "2026-12-16T01:42:58.929Z",
+    "status": 200,
+    "bytes": 55782,
+    "sha256": "4667c9e2f7dea9b1f18a6e3ac4a0a4c72598ba9341be99047f9bd7f8e07809ee",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:42:59 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-111",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/111.shtml",
+    "retrievedAt": "2026-12-16T01:43:41.441Z",
+    "status": 200,
+    "bytes": 55580,
+    "sha256": "14dd235e52a7430364e7b0d7f3ac89ad9ef22ad6000e853093649d1cb2f7458b",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:41 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-112",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/112.shtml",
+    "retrievedAt": "2026-12-16T01:42:58.938Z",
+    "status": 200,
+    "bytes": 56080,
+    "sha256": "e4de7ce5f4892595c4148d6c17ee2592313d0b1e75451f59c44ab7a1d2d092b7",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:42:59 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-113",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/113.shtml",
+    "retrievedAt": "2026-12-16T01:43:41.725Z",
+    "status": 200,
+    "bytes": 55900,
+    "sha256": "b8d427cf5c8f58fb4d86e4449593afe656a641c49f69899cdd60c6ecfdeb69ef",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:41 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-114",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/114.shtml",
+    "retrievedAt": "2026-12-16T01:42:58.975Z",
+    "status": 200,
+    "bytes": 56343,
+    "sha256": "afe50f124960c7f3576304551a526ae3396ead85f7721d85951c57c7dd3d64af",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:42:59 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-115",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/115.shtml",
+    "retrievedAt": "2026-12-16T01:43:41.723Z",
+    "status": 200,
+    "bytes": 55569,
+    "sha256": "1521c9b8ef2794bfe4856a212b8cb4e3ecef0bad6cf96d6885ba93236796c87b",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:41 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-116",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/116.shtml",
+    "retrievedAt": "2026-12-16T01:42:58.982Z",
+    "status": 200,
+    "bytes": 56337,
+    "sha256": "733fdf1d2a0ad225bc2a11832b620282da24a0e872c4c95079484ed18cb3daa9",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:42:59 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-117",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/117.shtml",
+    "retrievedAt": "2026-12-16T01:43:41.727Z",
+    "status": 200,
+    "bytes": 55163,
+    "sha256": "599544c8bc320161fd627fd14e02b24a053fccff5aff1981b1709b13fc644435",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:41 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-118",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/118.shtml",
+    "retrievedAt": "2026-12-16T01:43:42.007Z",
+    "status": 200,
+    "bytes": 55783,
+    "sha256": "9dd5e376c2fb524b06d13ea472511944b532bcd52570786ba5e6c6e62a4930ec",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:42 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-119",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/119.shtml",
+    "retrievedAt": "2026-12-16T01:43:42.003Z",
+    "status": 200,
+    "bytes": 55239,
+    "sha256": "6d732ca51f376cbc073557afce1e76db48a2cd75f48bce6ab8b6970a024378fc",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:42 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-120",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/120.shtml",
+    "retrievedAt": "2026-12-16T01:43:42.012Z",
+    "status": 200,
+    "bytes": 55415,
+    "sha256": "b9c645ad8e73a19e32cfdd15369faffd7736b443653d12d3e4fc0cfdeed8bcc5",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:42 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-121",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/121.shtml",
+    "retrievedAt": "2026-12-16T01:43:42.289Z",
+    "status": 200,
+    "bytes": 55184,
+    "sha256": "063ec1c28f33af24945ad8ca86ebce51cbe1632999549856c0d3ca0e3378b78b",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:42 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-122",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/122.shtml",
+    "retrievedAt": "2026-12-16T01:43:42.292Z",
+    "status": 200,
+    "bytes": 55380,
+    "sha256": "78062905d99e2a12a619e0211f9af7d675381ec28478fbd3daf3bf12f38ad94f",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:42 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-123",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/123.shtml",
+    "retrievedAt": "2026-12-16T01:43:42.299Z",
+    "status": 200,
+    "bytes": 55199,
+    "sha256": "3fa680400af94634453ea1cf3795e5e12854dc340c033fe4b43f508836966337",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:42 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-124",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/124.shtml",
+    "retrievedAt": "2026-12-16T01:43:42.601Z",
+    "status": 200,
+    "bytes": 55145,
+    "sha256": "3605f19aea0e9c4fe40b60d5d621cc46c718896db1f49630742855d865ef0494",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:42 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-125",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/125.shtml",
+    "retrievedAt": "2026-12-16T01:43:42.598Z",
+    "status": 200,
+    "bytes": 55104,
+    "sha256": "c7636acb78e89048f3d13b8699c7ab842a3c1db5cb8a84ee982f01ccacde4b02",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:42 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-126",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/126.shtml",
+    "retrievedAt": "2026-12-16T01:43:42.603Z",
+    "status": 200,
+    "bytes": 55208,
+    "sha256": "64f2e4d502860b5c98b5b80b68079d53ba5134b067f8a20db8e981c42251f587",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:42 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-127",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/127.shtml",
+    "retrievedAt": "2026-12-16T01:43:42.890Z",
+    "status": 200,
+    "bytes": 56108,
+    "sha256": "b18a041686722c636089fdf6ac3d7217c9cbeb0a72b6f5270619c4b85f76a20d",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:42 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-128",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/128.shtml",
+    "retrievedAt": "2026-12-16T01:43:42.886Z",
+    "status": 200,
+    "bytes": 55979,
+    "sha256": "6e935aa7e83aeae27fe535686ee2ffba7e7884ad85cb309892a83815046724e3",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:42 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-129",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/129.shtml",
+    "retrievedAt": "2026-12-16T01:43:42.894Z",
+    "status": 200,
+    "bytes": 55611,
+    "sha256": "03e5348ffeab4d3499f5dff8a878c7591367eeaf530560e48b7e58ea64e43822",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:42 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-130",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/130.shtml",
+    "retrievedAt": "2026-12-16T01:43:43.170Z",
+    "status": 200,
+    "bytes": 56083,
+    "sha256": "61e89cd9d143dff834e729e06492b1bf1c4a21bf85ddbd102c413f013bdf70a7",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:43 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-131",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/131.shtml",
+    "retrievedAt": "2026-12-16T01:43:43.173Z",
+    "status": 200,
+    "bytes": 55579,
+    "sha256": "fa6f201e39bfc0f4bcc67d69758abfc9e6aa133f6e78911262f5133707c4d694",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:43 GMT",
+      "content-encoding": "gzip"
+    }
+  },
+  {
+    "id": "C2-132",
+    "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/132.shtml",
+    "retrievedAt": "2026-12-16T01:43:43.176Z",
+    "status": 200,
+    "bytes": 54941,
+    "sha256": "fc6229e10c6a94c6f73187b5294692a86d28aa52c3dce1d182f929222fd91bb0",
+    "headers": {
+      "content-type": "text/html; charset=ISO-8859-1",
+      "date": "Wed, 16 Dec 2026 01:43:43 GMT",
+      "content-encoding": "gzip"
+    }
+  }
+]

@@ -10,6 +10,37 @@ import { renderReviewedSet } from './import-reviewed-pocket-set.mjs'
 
 const bindAudit = (cards, setId = 'T1') => ({ setId, passed: true, reviewedCardsSha256: createHash('sha256').update(JSON.stringify(cards)).digest('hex') })
 
+test('single-pack audit reads configured boosters when no CLI override is supplied', () => {
+	const root = fs.mkdtempSync(path.join(os.tmpdir(), 'pocket-audit-'))
+	try {
+		const review = 'meta/pocket-source-reviews/C2'
+		const config = JSON.parse(fs.readFileSync(`${review}/C2.source-config.json`, 'utf8'))
+		const configFile = path.join(root, 'config.json')
+		const manifestFile = path.join(root, 'manifest.json')
+		const manifest = {
+			set: { id: config.setId, file: config.setFile, total: config.total, names: config.setNames, official: config.officialCount, releaseDate: config.releaseDate, boosters: config.boosters.map(({ slug }) => ({ id: slug })), nonPackIds: config.nonPackIds },
+			metadata: { nameLocales: config.nameLocales },
+			images: { cardLanguages: {}, packLanguages: {} },
+		}
+		fs.writeFileSync(manifestFile, JSON.stringify(manifest))
+		const audit = (...args) => spawnSync(process.execPath, [
+			'.agents/skills/sync-pocket-set/scripts/audit-pocket-set.mjs',
+			...args,
+		], { encoding: 'utf8' })
+		const configured = ['--set-config', configFile, '--set-dir', `data/Pokémon TCG Pocket/${config.setFile}`, '--set-id', config.setId, '--expected-count', String(config.total)]
+		fs.writeFileSync(configFile, JSON.stringify(config))
+		assert.equal(audit(...configured).status, 0)
+		assert.match(audit('--manifest', manifestFile).stdout, /nameLanguages=9 .*status=ok/)
+		assert.equal(audit(...configured, '--manifest', manifestFile).status, 0)
+		fs.writeFileSync(configFile, JSON.stringify({ ...config, nonPackIds: ['C2-099'] }))
+		assert.match(audit(...configured).stderr, /116\.ts: single-pack card must omit boosters/)
+		assert.match(audit(...configured, '--manifest', manifestFile).stderr, /nonPackIds mismatch/)
+		manifest.set.nonPackIds = ['C2-099']
+		fs.writeFileSync(manifestFile, JSON.stringify(manifest))
+		assert.match(audit('--manifest', manifestFile).stderr, /116\.ts: single-pack card must omit boosters/)
+	} finally { fs.rmSync(root, { recursive: true, force: true }) }
+})
+
 test('reviewed importer preserves dual types and reward-only pack membership, rejects incomplete inputs', () => {
 	const config = { setId: 'T1', total: 1, setFile: 'Fixture', officialCount: 1, releaseDate: '2026-10-29', r2Origin: 'https://example.test', nameLocales: ['en'], ruleLocales: ['en'], setNames: { en: 'Fixture' }, boosters: [{ slug: 'one', names: { en: 'One' } }] }
 	const card = { name: { en: 'Fixture ex' }, illustrator: 'Artist', rarity: 'Four Diamond', category: 'Pokemon', hp: 100, types: ['Water', 'Darkness'], stage: 'Basic', suffix: 'EX', attacks: [], boosters: [] }
@@ -38,6 +69,9 @@ test('name-only locales receive explicit English rules and official English boos
 		assert(nativeFiles['Fixture.ts'].includes(`fr: "https://example.test/fr/tcgp/T1/boosters/one/${asset}"`))
 	}
 	assert.throws(() => renderReviewedSet({ ...localized, nonPackIds: ['T1-001'] }, cards, audit), /pack membership disagrees/)
+	for (const nonPackIds of [['T1-002'], 'T1-001', ['T1-001', 'T1-001']]) {
+		assert.throws(() => renderReviewedSet({ ...localized, nonPackIds }, cards, audit), /Invalid nonPackIds/)
+	}
 	assert.throws(() => renderReviewedSet({ ...config, imagesPolicy: { boosterImageLocales: ['en', 'xx'] } }, cards, audit), /Invalid booster image locales/)
 	assert.deepEqual(cards['T1-001'].effect, { en: 'Draw a card.' })
 	const modified = structuredClone(cards)

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "setId": "C2",
   "range": "001-132",
-  "generatedAt": "2026-12-16T02:31:10.959Z",
+  "generatedAt": "2026-12-16T04:10:50.002Z",
   "inputHashes": {
     "index": "00a9264de98692030cbf3d450c187726d0efec5ec54c15adee4212bf599e62a6",
     "deckGym": "a8a8787ca144eebc8f37c528c753e026a8c48db95e9c25daf35552fc2abef9f8",
@@ -73,35 +73,6 @@
         "ocr/en/006.json"
       ],
       "note": "Preserve printed damage modifiers and in-text energy symbols. Costs and damage agree with the game card index."
-    },
-    {
-      "id": "C2-014",
-      "field": "types",
-      "chosen": [
-        "Fire",
-        "Psychic"
-      ],
-      "candidates": [
-        {
-          "source": "deckGym",
-          "value": [
-            "Fire"
-          ]
-        },
-        {
-          "source": "pokemonMeta",
-          "value": [
-            "Fire",
-            "Psychic"
-          ]
-        }
-      ],
-      "evidence": [
-        "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023200_00/en.b6fdb82ae9e04e84.webp",
-        "sha256:b6fdb82ae9e04e840ec5fec5c817d70e2ee5c81f7c48a957655a56fa20e912fa",
-        "ocr/en/014.json"
-      ],
-      "note": "Match the printed type icons including both energy types on dual-type prints."
     },
     {
       "id": "C2-019",
@@ -1030,35 +1001,6 @@
       "note": "Preserve printed damage modifiers and in-text energy symbols. Costs and damage agree with the game card index."
     },
     {
-      "id": "C2-100",
-      "field": "types",
-      "chosen": [
-        "Fire",
-        "Psychic"
-      ],
-      "candidates": [
-        {
-          "source": "deckGym",
-          "value": [
-            "Fire"
-          ]
-        },
-        {
-          "source": "pokemonMeta",
-          "value": [
-            "Fire",
-            "Psychic"
-          ]
-        }
-      ],
-      "evidence": [
-        "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_023200_00/en.41c08219d4598dee.webp",
-        "sha256:41c08219d4598dee4813e9576f9cd0006c17d37d39f18a555a106d9f1ff9ba2e",
-        "ocr/en/100.json"
-      ],
-      "note": "Match the printed type icons including both energy types on dual-type prints."
-    },
-    {
       "id": "C2-103",
       "field": "attacks",
       "chosen": [
@@ -1111,35 +1053,6 @@
         "ocr/en/103.json"
       ],
       "note": "Preserve printed damage modifiers and in-text energy symbols. Costs and damage agree with the game card index."
-    },
-    {
-      "id": "C2-109",
-      "field": "types",
-      "chosen": [
-        "Fire",
-        "Psychic"
-      ],
-      "candidates": [
-        {
-          "source": "deckGym",
-          "value": [
-            "Fire"
-          ]
-        },
-        {
-          "source": "pokemonMeta",
-          "value": [
-            "Fire",
-            "Psychic"
-          ]
-        }
-      ],
-      "evidence": [
-        "https://tcgpockettrades.com/images/game-cards/20261216/PK_20_023200_01/en.c1aa782b06fd0216.webp",
-        "sha256:c1aa782b06fd02161d806af360ee9b0d8f22e2490fe6a5328ecb0d8353336fda",
-        "ocr/en/109.json"
-      ],
-      "note": "Match the printed type icons including both energy types on dual-type prints."
     },
     {
       "id": "C2-112",

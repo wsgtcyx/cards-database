@@ -3,6 +3,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { pathToFileURL } from 'node:url'
 import { createHash } from 'node:crypto'
+import { nonPackCardIds } from './utils/pocket-pack-membership.mjs'
 
 const objectSource = value => JSON.stringify(value, null, 4).replace(/^(\s*)"([A-Za-z_$][\w$]*)":/gm, '$1$2:')
 
@@ -22,6 +23,7 @@ export function renderReviewedSet(config, cards, audit) {
 	assert.equal(audit.passed, true, 'Localization audit must pass before metadata is written')
 	assert(Number.isSafeInteger(config.total) && config.total > 0, 'total must be a positive integer')
 	assert.equal(Object.keys(cards).length, config.total)
+	const nonPackIds = nonPackCardIds(config.nonPackIds, new Set(Object.keys(cards)))
 	const strictLocales = ['ja', 'ko'].filter(locale => config.nameLocales.includes(locale) || config.ruleLocales.includes(locale))
  for (const locale of strictLocales) {
   const language = locale === 'ja' ? 'Japanese' : 'Korean'
@@ -67,7 +69,7 @@ export function renderReviewedSet(config, cards, audit) {
 			if (item.effect) assert(item.effect[locale], `${id}.${group}: missing ${locale} effect`)
 		}
 		assert(Array.isArray(card.boosters) && card.boosters.every(id => config.boosters.some(b => b.slug === id)), `${id}: invalid pack membership`)
-		if (config.nonPackIds) assert.equal(card.boosters.length === 0, config.nonPackIds.includes(id), `${id}: pack membership disagrees with configuration`)
+		if (nonPackIds) assert.equal(card.boosters.length === 0, nonPackIds.has(id), `${id}: pack membership disagrees with configuration`)
 		const renderedCard = structuredClone(card)
 		if (config.boosters.length === 1 && renderedCard.boosters.length === 1) delete renderedCard.boosters
 		const fallbackText = text => ({ ...text, ...Object.fromEntries(config.nameLocales.filter(locale => !config.ruleLocales.includes(locale)).map(locale => [locale, text.en])) })

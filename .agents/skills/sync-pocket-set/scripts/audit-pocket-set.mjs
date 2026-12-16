@@ -4,6 +4,7 @@ import assert from 'node:assert/strict'
 import fs from 'node:fs'
 import path from 'node:path'
 import process from 'node:process'
+import { nonPackCardIds } from '../../../../scripts/utils/pocket-pack-membership.mjs'
 
 function parseArguments(argv) {
   const result = {}
@@ -87,6 +88,7 @@ const expectedCount = Number.parseInt(
 )
 const nameLanguages = splitList(
   options['name-languages']
+    ?? manifest?.metadata?.nameLocales?.join(',')
     ?? (manifest ? 'en,fr,es,it,de,pt-br,zh-tw' : ''),
 )
 const imageLanguages = splitList(
@@ -99,7 +101,8 @@ const packImageLanguages = splitList(
 )
 const boosterIds = splitList(
   options['booster-ids']
-    ?? (manifest ? manifest.set.boosters.map((booster) => booster.id).join(',') : ''),
+    ?? manifest?.set.boosters.map((booster) => booster.id).join(',')
+    ?? setConfig?.boosters?.map((booster) => booster.slug).join(','),
 )
 const imageOrigin = (options['image-origin'] ?? manifest?.r2?.origin)?.replace(/\/$/, '')
 
@@ -155,6 +158,12 @@ const files = fs
   .sort((left, right) => Number.parseInt(left) - Number.parseInt(right))
 
 assert.equal(files.length, expectedCount, 'Card file count does not match expected count')
+const cardIds = new Set(files.map(file => `${setId}-${path.basename(file, '.ts')}`))
+const configuredIds = nonPackCardIds(setConfig?.nonPackIds, cardIds)
+const manifestIds = nonPackCardIds(manifest?.set.nonPackIds, cardIds)
+if (configuredIds && manifestIds) assert.deepEqual(configuredIds, manifestIds, 'nonPackIds mismatch')
+const nonPackIds = configuredIds ?? manifestIds
+if (nonPackIds) assert.ok(boosterIds.length, 'Expected configured booster IDs')
 
 for (let index = 0; index < files.length; index += 1) {
   const expectedId = String(index + 1).padStart(3, '0')
@@ -196,12 +205,10 @@ for (let index = 0; index < files.length; index += 1) {
   }
 
   const cardHasBoosters = /^\s+["']?boosters["']?\s*:/m.test(source)
-  if (boosterIds.length === 1) {
-    if (setConfig?.nonPackIds?.includes(`${setId}-${cardId}`)) {
-      assert.match(source, /^\s+["']?boosters["']?\s*:\s*\[\s*\]/m, `${filename}: non-pack card must declare an empty booster list`)
-    } else {
-      assert.equal(cardHasBoosters, false, `${filename}: single-pack card must omit boosters`)
-    }
+  if (nonPackIds?.has(`${setId}-${cardId}`)) {
+    assert.match(source, /^\s+["']?boosters["']?\s*:\s*\[\s*\]/m, `${filename}: non-pack card must declare an empty booster list`)
+  } else if (boosterIds.length === 1) {
+    assert.equal(cardHasBoosters, false, `${filename}: single-pack card must omit boosters`)
   } else if (boosterIds.length > 1) {
     assert.equal(cardHasBoosters, true, `${filename}: multi-pack card must declare boosters`)
     const boostersMatch = source.match(/(?:["']boosters["']|\bboosters)\s*:\s*\[([^\]]*)\]/s)
@@ -209,6 +216,7 @@ for (let index = 0; index < files.length; index += 1) {
     const declared = [...boostersMatch[1].matchAll(/["']([^"']+)["']/g)].map(
       (match) => match[1],
     )
+    if (nonPackIds) assert.ok(declared.length > 0, `${filename}: expected at least one booster`)
     for (const booster of declared) {
       assert.ok(boosterIds.includes(booster), `${filename}: unknown booster ${booster}`)
     }

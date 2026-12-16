@@ -69,8 +69,9 @@ test('source merge preserves every modifier and refuses conflicting explicit mod
 	write('review', { schemaVersion: 1, setId: 'T1', cards: { 'T1-001': { fields: { illustrator: { value: 'Fixture', evidence: ['fixture'] } } } } })
 	write('sources', { index: {}, deckGym: {}, pokemonMeta: {} })
 	for (const [left, right, expected] of [[50, '50+', '50+'], [50, '50x', '50×'], [120, '120-', '120-'], ['50+', '50×', undefined], [50.9, '50-', 'reject-invalid'], [50, '50.9-', 'reject-invalid']]) {
-		write('deckgym', [{ Pokemon: { id: 'T1 001', name: 'Fixture ex', hp: 60, energy_type: 'Colorless', stage: 0, rarity: '◊', retreat_cost: [], attacks: [{ title: 'Test Attack', fixed_damage: left, energy_required: ['Colorless'] }] } }])
-		write('pokemon-meta', [{ pokemonId: 'T1-001', name: 'Fixture ex', cardType: 'Pokemon', hp: '60', energyType: ['Colorless'], subType: 'Basic', rarity: 'd-1', retreat: 0, moves: [{ name: 'Test Attack', hp: right, energyCost: ['Colorless'] }] }])
+		const types = right === '50+' ? ['Fire', 'Psychic'] : ['Colorless']
+		write('deckgym', [{ Pokemon: { id: 'T1 001', name: 'Fixture ex', hp: 60, energy_type: types[0], secondary_energy_type: types[1], stage: 0, rarity: '◊', retreat_cost: [], attacks: [{ title: 'Test Attack', fixed_damage: left, energy_required: ['Colorless'] }] } }])
+		write('pokemon-meta', [{ pokemonId: 'T1-001', name: 'Fixture ex', cardType: 'Pokemon', hp: '60', energyType: types, subType: 'Basic', rarity: 'd-1', retreat: 0, moves: [{ name: 'Test Attack', hp: right, energyCost: ['Colorless'] }] }])
 		const args = ['--set-id', 'T1', '--total', '1', '--images', path.join(dir, 'images'), '--output', dir]
 		for (const name of ['index', 'deckgym', 'pokemon-meta', 'review', 'sources']) args.push(`--${name}`, path.join(dir, `${name}.json`))
 		const result = spawnSync(process.execPath, [path.join(root, '.agents/skills/merge-pocket-card-sources/scripts/merge-pocket-card-sources.mjs'), ...args], { encoding: 'utf8' })
@@ -82,6 +83,7 @@ test('source merge preserves every modifier and refuses conflicting explicit mod
 		assert.ok([0, 2].includes(result.status), result.stderr)
 		const canonical = JSON.parse(fs.readFileSync(path.join(dir, 'T1.canonical.json'), 'utf8'))
 		const provenance = JSON.parse(fs.readFileSync(path.join(dir, 'T1.provenance.json'), 'utf8'))
+		assert.deepEqual(canonical.cards[0].types, types)
 		if (expected === undefined) assert.equal(provenance.cards[0].fields.attacks.status, 'unresolved')
 		else assert.equal(apiDamage(canonical.cards[0].attacks[0]), expected, `${left} vs ${right}`)
 	}

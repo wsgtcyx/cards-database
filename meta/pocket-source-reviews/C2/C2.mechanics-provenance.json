@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "setId": "C2",
-  "generatedAt": "2026-12-16T02:31:10.959Z",
+  "generatedAt": "2026-12-16T04:10:50.002Z",
   "inputHashes": {
     "index": "00a9264de98692030cbf3d450c187726d0efec5ec54c15adee4212bf599e62a6",
     "deckGym": "a8a8787ca144eebc8f37c528c753e026a8c48db95e9c25daf35552fc2abef9f8",
@@ -4267,12 +4267,13 @@
             "Fire",
             "Psychic"
           ],
-          "status": "resolved-conflict",
+          "status": "reviewed",
           "candidates": [
             {
               "source": "deckGym",
               "value": [
-                "Fire"
+                "Fire",
+                "Psychic"
               ]
             },
             {
@@ -29069,12 +29070,13 @@
             "Fire",
             "Psychic"
           ],
-          "status": "resolved-conflict",
+          "status": "reviewed",
           "candidates": [
             {
               "source": "deckGym",
               "value": [
-                "Fire"
+                "Fire",
+                "Psychic"
               ]
             },
             {
@@ -31255,12 +31257,13 @@
             "Fire",
             "Psychic"
           ],
-          "status": "resolved-conflict",
+          "status": "reviewed",
           "candidates": [
             {
               "source": "deckGym",
               "value": [
-                "Fire"
+                "Fire",
+                "Psychic"
               ]
             },
             {

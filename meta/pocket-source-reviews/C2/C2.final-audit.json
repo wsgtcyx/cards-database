@@ -8,7 +8,7 @@
     "C2-099",
     "C2-116"
   ],
-  "mechanicsResolutions": 29,
+  "mechanicsResolutions": 26,
   "unresolved": 0,
   "ocrFiles": 1188,
   "secondPasses": 728,
@@ -28,9 +28,9 @@
     "C2.sources.json": "7254b5e878fe866a66ab6f5b1a90049294531ce3d0753bd1841c6d29a65db889",
     "C2.index.json": "00a9264de98692030cbf3d450c187726d0efec5ec54c15adee4212bf599e62a6",
     "C2.review.json": "247ed7da2372f8ea86f4127bc92ccac2339ca1bdc08b1600df9ff54182b095f5",
-    "C2.mechanics-audit.json": "e547dab0829e4ba7ac946cf09751185e95912b2ff7bd84390f654c91d6d06133",
+    "C2.mechanics-audit.json": "f0090f2ed2e4504726e5e961491e96ee319c4618923c6844d8183c2fd0032073",
     "C2.mechanics-details.json": "0fd244fd0e867f6911bc8070bcff7cd80a2e811f6aae6c9e9f9d8a7a294c9ab3",
-    "C2.mechanics-provenance.json": "a8c645afb671ef1ec5b90ce47de22ff5f0f7b0bb6dabde10675e2ea2ebd11940",
+    "C2.mechanics-provenance.json": "919cadd72e6786bdf2b1be77caae726f79f3191101518a8604d10cb983389020",
     "C2.mechanics-canonical.json": "d48448ece2d59fc0465c4b9d53aaf8d0abd6c5f8239b74efba3ff95caedf35c4",
     "C2.faces.json": "bd1b0eed7e0325d7567dbacd4f1f54621c00f0481509cc1d83df4a09f81a19b1",
     "C2.preflight.json": "47de8aeb1cde4740d189c1b08363cc9ecaa0737e3d2ecc4f60bf23809bd24d70",
@@ -49,7 +49,9 @@
     "C2.r2-public-preflight.json": "f82188e86b06f464836b45b2d8fb45e85fb212e7e7ee4357837c7607dd5fef4d",
     "C2.r2-verification.json": "2a536720ba664e15402b8e5d921e503d8618cdb5244185406bafcb39240ed4f1",
     "C2.review-bindings.json": "05e0a9e5f13208ceb70ad92da70d164ced8f7a7e4b28c17c1de419c278c6835d",
-    "C2.ocr-hashes.json": "9aeefecbf8dab5685e15d90d1c4914d2243d1dd13028b8580a2b6ff787f7bcc6"
+    "C2.ocr-hashes.json": "9aeefecbf8dab5685e15d90d1c4914d2243d1dd13028b8580a2b6ff787f7bcc6",
+    "C2.serebii-details.json": "2596f66967dcb121190513647f96d7223e9eb7de491edbe5ef2cb4105f5275cc",
+    "C2.manifest.json": "f0bf1064f4fcdd2cca152f86a77c9d2a1c377bf3e13c654defa61e807362b058"
   },
   "passed": true
 }
