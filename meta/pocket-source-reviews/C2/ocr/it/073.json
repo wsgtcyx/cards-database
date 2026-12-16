@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-073",
+  "locale": "it",
+  "sourceImageSha256": "ed2b1fc12178cff4805172b8245b6bfbee2dc012ba0723e5b1cd83adf9027308",
+  "sourceImageBytes": 62688,
+  "chosen": {
+    "name": "Dreepy",
+    "description": "Quando cala la sera, gruppi di Dreepy sorvolano ad altissima velocità la superficie marina, divertendosi a punzecchiare i Pokémon in acqua.",
+    "attacks": [
+      {
+        "name": "Morso"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Dreepy",
+        "illustrator": "Akira Komayama",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Morso",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Quando cala la sera, gruppi di Dreepy sorvolano ad altissima velocità la superficie marina, divertendosi a punzecchiare i Pokémon in acqua.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Morso",
+        "flavor": "Quando cala la sera, gruppi di Dreepy sorvolano ad altissima velocità la superficie marina, divertendosi a punzecchiare i Pokémon in acqua."
+      }
+    }
+  ]
+}

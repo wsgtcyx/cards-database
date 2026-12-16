@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-032",
+  "locale": "fr",
+  "sourceImageSha256": "205ec5954e86ead93f838e5b14f887172c15a81cac805e51c973f76cb41cc4bd",
+  "sourceImageBytes": 56936,
+  "chosen": {
+    "name": "Lanturn",
+    "evolveFrom": "Loupio",
+    "description": "Les organes lumineux de ce Pokémon résultent de la mutation d’une partie de sa nageoire dorsale. Il s’en sert pour attirer ses proies.",
+    "attacks": [
+      {
+        "name": "Aqua-Étincelle",
+        "effect": "Si de l’Énergie {W} est attachée à ce Pokémon, cette attaque inflige 60 dégâts supplémentaires."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Lanturn",
+        "illustrator": "Gemi",
+        "hp": 120,
+        "evolvesFrom": "Loupio",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Aqua-Étincelle",
+            "damage": "60+",
+            "effect": "Si de l’Énergie [Fire] est attachée à ce Pokémon, cette attaque inflige 60 dégâts supplémentaires."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Les organes lumineux de ce Pokémon résultent de la mutation d’une partie de sa nageoire dorsale. Il s’en sert pour attirer ses proies.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Aqua-Étincelle",
+        "effect0": "Si de l’Énergie {W} est attachée à ce Pokémon, cette attaque inflige 60 dégâts supplémentaires.",
+        "flavor": "Les organes lumineux de ce Pokémon résultent de la mutation d’une partie de sa nageoire dorsale. Il s’en sert pour attirer ses proies."
+      }
+    }
+  ]
+}

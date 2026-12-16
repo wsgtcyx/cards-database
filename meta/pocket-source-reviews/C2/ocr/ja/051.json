@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-051",
+  "locale": "ja",
+  "sourceImageSha256": "7c70760880965d0d4813b918b05be8f261775c2c3779c0039418a10f07ad375a",
+  "sourceImageBytes": 66042,
+  "chosen": {
+    "name": "ゴーリキー",
+    "evolveFrom": "ワンリキー",
+    "description": "すごく 強靭な 肉体なので パワーセーブ ベルトを つけて 強さを 制御している。",
+    "attacks": [
+      {
+        "name": "せいけんづき"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "ゴーリキー",
+        "illustrator": "Shin Nagasawa",
+        "hp": 100,
+        "evolvesFrom": "ワンリキー",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "せいけんづき",
+            "damage": "70",
+            "effect": "弱点 [Psychic] +20"
+          },
+          {
+            "name": "にげる",
+            "damage": null,
+            "effect": "[Colorless][Colorless]"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "すごく 強靭な 肉体なので パワーセーブ ベルトを つけて 強さを 制御している。",
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "せいけんづき",
+        "flavor": "すごく 強靭な 肉体なので パワーセーブ ベルトを つけて 強さを 制御している。"
+      }
+    }
+  ]
+}

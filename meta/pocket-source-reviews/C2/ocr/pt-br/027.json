@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-027",
+  "locale": "pt-br",
+  "sourceImageSha256": "1bfccec9d4d009aa4f9ad7f6265c40be4158aaf91adeb238715eb0c4ade5afb8",
+  "sourceImageBytes": 69886,
+  "chosen": {
+    "name": "Mareanie",
+    "description": "Este Pokémon vaga pelo litoral em busca de comida. Sempre leva choques elétricos dos espinhos quebrados de Pincurchin que tenta comer.",
+    "attacks": [
+      {
+        "name": "Bicada"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Mareanie",
+        "illustrator": "Sanosuke Sakumo",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Bicada",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Este Pokémon vaga pelo litoral em busca de comida. Sempre leva choques elétricos dos espinhos quebrados de Pincurchin que tenta comer.",
+        "uncertain": [
+          "attack effect",
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Bicada",
+        "flavor": "Este Pokémon vaga pelo litoral em busca de comida. Sempre leva choques elétricos dos espinhos quebrados de Pincurchin que tenta comer."
+      }
+    }
+  ]
+}

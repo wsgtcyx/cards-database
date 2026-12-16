@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-118",
+  "locale": "pt-br",
+  "sourceImageSha256": "bfb714b2bfd019662368b29992e15c9c7b7f624af5cf81cc2370f8a916981890",
+  "sourceImageBytes": 59588,
+  "chosen": {
+    "name": "Venomoth",
+    "evolveFrom": "Venonat",
+    "description": "As suas asas são cobertas por escamas semelhantes a poeira. Toda vez que bate as asas, libera uma poeira altamente tóxica.",
+    "attacks": [
+      {
+        "name": "Asa"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Escamas Dolorosas",
+        "effect": "Uma vez durante o seu turno, você poderá usar esta Habilidade. Cause 10 pontos de dano a cada um dos Pokémon do seu oponente que estiver danificado."
+      }
+    ]
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Venomoth",
+        "illustrator": "Souichirou Gunjima",
+        "hp": 80,
+        "evolvesFrom": "Venonat",
+        "ability": {
+          "name": "Escamas Dolorosas",
+          "effect": "Uma vez durante o seu turno, você poderá usar esta Habilidade. Cause 10 pontos de dano a cada um dos Pokémon do seu oponente que estiver danificado."
+        },
+        "attacks": [
+          {
+            "name": "Asa",
+            "damage": "50",
+            "effect": ""
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "As suas asas são cobertas por escamas semelhantes a poeira. Toda vez que bate as asas, libera uma poeira altamente tóxica.",
+        "uncertain": []
+      }
+    }
+  ]
+}

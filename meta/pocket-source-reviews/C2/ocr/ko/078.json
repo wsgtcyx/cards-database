@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-078",
+  "locale": "ko",
+  "sourceImageSha256": "f04ebc56bbd76af56397108d933e71a102f25089095a4ce154a9711efe5512e2",
+  "sourceImageBytes": 64832,
+  "chosen": {
+    "name": "피죤투",
+    "evolveFrom": "피죤",
+    "description": "먹이를 찾을 때 수면을 아슬아슬하게 미끄러지듯 날아 잉어킹 등을 움켜잡는다.",
+    "attacks": [
+      {
+        "name": "날개치기"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "마하 드로",
+        "effect": "자신의 차례에 1번 사용할 수 있다. 자신의 덱을 1장 뽑는다."
+      }
+    ]
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "피죤투",
+        "illustrator": "Tomokazu Komiya",
+        "hp": 130,
+        "evolvesFrom": "피죤",
+        "ability": {
+          "name": "마하 드로",
+          "effect": "자신의 차례에 1번 사용할 수 있다. 자신의 덱을 1장 뽑는다."
+        },
+        "attacks": [
+          {
+            "name": "날개치기",
+            "damage": "70",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "먹이를 찾을 때 수면을 아슬아슬하게 미끄러지듯 날아 잉어킹 등을 움켜잡는다.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "ability0": "마하 드로",
+        "abilityText0": "자신의 차례에 1번 사용할 수 있다. 자신의 덱을 1장 뽑는다.",
+        "attack0": "날개치기",
+        "flavor": "먹이를 찾을 때 수면을 아슬아슬하게 미끄러지듯 날아 잉어킹 등을 움켜잡는다."
+      }
+    }
+  ]
+}

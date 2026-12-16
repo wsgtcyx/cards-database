@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-070",
+  "locale": "zh-tw",
+  "sourceImageSha256": "5bd916f16ea8314b9f670a880ad5b2f3da7ffcf8ea7eed7b572074ebc46d5303",
+  "sourceImageBytes": 78264,
+  "chosen": {
+    "name": "伽勒爾喵頭目ex",
+    "evolveFrom": "伽勒爾喵喵",
+    "attacks": [
+      {
+        "name": "嚓喀銳爪",
+        "effect": "擲2次硬幣，將對手的戰鬥寶可夢身上的能量隨機丟棄與正面出現的次數相同的數量。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "伽勒爾 喵頭目 ex",
+        "illustrator": "Nisota Niso",
+        "hp": 150,
+        "evolvesFrom": "喵喵",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "噪音銳爪",
+            "damage": "70",
+            "effect": "擲2次硬幣。將對手的戰鬥寶可夢身上的能量與機率丟與正面出現的次數相同的數量。"
+          }
+        ],
+        "trainerEffect": "寶可夢ex規則：當可擊倒ex寶可夢時，對手將可獲得2分。",
+        "flavor": null,
+        "uncertain": [
+          "evolvesFrom",
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "喀喀銳爪",
+        "effect0": "擲2次硬幣，將對手的戰鬥寶可夢身上的能量隨機丟棄與正面出現的次數相同的數量。"
+      }
+    }
+  ]
+}

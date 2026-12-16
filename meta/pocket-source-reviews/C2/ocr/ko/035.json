@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-035",
+  "locale": "ko",
+  "sourceImageSha256": "b251326a12bb298c3bb70257b009668b16e37da34db42a8846af5d56bc385648",
+  "sourceImageBytes": 45846,
+  "chosen": {
+    "name": "저리릴",
+    "evolveFrom": "저리어",
+    "description": "둥근 무늬가 발전 기관이다. 상대를 휘감은 후 무늬를 딱 붙여서 전기를 흘려보낸다.",
+    "attacks": [
+      {
+        "name": "찌릿찌릿"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "저리릴",
+        "illustrator": "Uno",
+        "hp": 80,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "찌릿찌릿",
+            "damage": "30",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "둥근 무늬가 발전 기라이다. 상대를 휘감은 후 무늬를 딱 붙여서 전기를 흘려보낸다.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "찌릿찌릿",
+        "flavor": "둥근 무늬가 발전 기관이다. 상대를 휘감은 후 무늬를 딱 붙여서 전기를 흘려보낸다."
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-043",
+  "locale": "zh-tw",
+  "sourceImageSha256": "fbe79f59b255e39304a699f34498077b366daa3c21ecb8b38b343232d9650346",
+  "sourceImageBytes": 56116,
+  "chosen": {
+    "name": "天然鳥",
+    "evolveFrom": "天然雀",
+    "description": "人們相信牠之所以幾乎不動也不叫地靜靜待著，是因為牠正注視著過去和未來。",
+    "attacks": [
+      {
+        "name": "精神強念",
+        "effect": "增加對手的戰鬥寶可夢身上的能量的數量×40點傷害。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "天然鳥",
+        "illustrator": "sui",
+        "hp": 80,
+        "evolvesFrom": "天然雀",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "精神強念",
+            "damage": "10+",
+            "effect": "增加對手的戰鬥寶可夢身上的能量的數量 × 40點傷害。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "人們相傳牠把之所以總平不動地不叫地高高轉轉，是因為牠正注視著過去和未來。",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "精神強念",
+        "effect0": "增加對手的戰鬥寶可夢身上的能量的數量×40點傷害。",
+        "flavor": "人們相信牠之所以幾乎不怕也不叫牠怖納帕特萊，是因為牠正在觀著過去和未來。"
+      }
+    }
+  ]
+}

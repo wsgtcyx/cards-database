@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-076",
+  "locale": "es",
+  "sourceImageSha256": "ee6447d0cf415d4d503836f648acfe0da331c673cb52dc7f65d790702b915c8d",
+  "sourceImageBytes": 53772,
+  "chosen": {
+    "name": "Pidgey",
+    "description": "Muy común en bosques y selvas. Aletea al nivel del suelo para levantar la gravilla.",
+    "attacks": [
+      {
+        "name": "Ataque Rápido",
+        "effect": "Lanza 1 moneda. Si sale cara, este ataque hace 20 puntos de daño más."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Pidgey",
+        "illustrator": "Sumiyoshi Kizuki",
+        "hp": 50,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Ataque Rápido",
+            "damage": "10+",
+            "effect": "Lanza 1 moneda. Si sale cara, este ataque hace 20 puntos de daño más."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Muy común en bosques y selvas. Aletea al nivel del suelo para levantar la gravilla.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Ataque Rápido",
+        "effect0": "Lanza 1 moneda. Si sale cara, este ataque hace 20 puntos de daño más.",
+        "flavor": "Muy común en bosques y selvas. Aletea al nivel del suelo para levantar la gravilla."
+      }
+    }
+  ]
+}

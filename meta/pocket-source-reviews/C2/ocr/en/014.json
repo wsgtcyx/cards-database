@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-014",
+  "locale": "en",
+  "sourceImageSha256": "e93f13ee3d661ddbabeed13e62b23c70a61e0b2ba7754e294d94a3949f0fc0be",
+  "sourceImageBytes": 101368,
+  "chosen": {
+    "name": "Mega Delphox ex",
+    "evolveFrom": "Braixen",
+    "attacks": [
+      {
+        "name": "Mystic Flare",
+        "effect": "Your opponent's Active Pokémon is now Burned and Confused."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Mega Delphox ex",
+        "illustrator": "Ketsuke Akeyama",
+        "hp": 210,
+        "evolvesFrom": "Braixen",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Mystic Flare",
+            "damage": "110",
+            "effect": "Your opponent's Active Pokémon is now Burned and Confused."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": []
+      }
+    }
+  ]
+}

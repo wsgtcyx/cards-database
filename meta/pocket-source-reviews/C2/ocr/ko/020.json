@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-020",
+  "locale": "ko",
+  "sourceImageSha256": "a0156ea2025ba076a332fc136cb077b1579f6b50ea2aab104fb9e1b7aee6d911",
+  "sourceImageBytes": 70996,
+  "chosen": {
+    "name": "별가사리",
+    "description": "늦여름 해변에 가면 규칙적인 리듬으로 빛나는 별가사리의 무리를 볼 수 있다.",
+    "attacks": [
+      {
+        "name": "회전어택"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "별가사리",
+        "illustrator": "Sumiyoshi Kizuki",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "회전어택",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "늦여름 해변에 가면 규칙적인 리듬으로 빛나는 별가사리의 무리를 볼 수 있다.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "회전어택",
+        "flavor": "늦여름 해변에 가면 규칙적인 리듬으로 빛나는 별가사리의 무리를 볼 수 있다."
+      }
+    }
+  ]
+}

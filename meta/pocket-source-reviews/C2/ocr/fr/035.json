@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-035",
+  "locale": "fr",
+  "sourceImageSha256": "db8dd19c0a5ad5c3b04ad2816fd19fe479d5a672d7052f04d7f08d4ebbd39aff",
+  "sourceImageBytes": 47408,
+  "chosen": {
+    "name": "Lampéroie",
+    "evolveFrom": "Anchwatt",
+    "description": "Ses taches rondes sont des organes qui émettent de l’électricité. Il s’enroule autour de ses proies et les électrocute.",
+    "attacks": [
+      {
+        "name": "Choc Statique"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Lampéroie",
+        "illustrator": "Uta",
+        "hp": 80,
+        "evolvesFrom": "Anchwatt",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Choc Statique",
+            "damage": "30",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Ses taches rondes sont des organes qui émettent de l'électricité. Il s'enroule autour de ses proies et les électrocute.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Choc Statique",
+        "flavor": "Ses taches rondes sont des organes qui émettent de l'électricité. Il s'enroule autour de ses proies et les électrocute."
+      }
+    }
+  ]
+}

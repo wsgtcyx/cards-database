@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-050",
+  "locale": "it",
+  "sourceImageSha256": "39f539aa07f2b20b95951abb9ab46bca3443b926111914ac47d42950a50f5893",
+  "sourceImageBytes": 57894,
+  "chosen": {
+    "name": "Machop",
+    "description": "Il suo corpo è formato interamente da muscoli. Non è più alto di un bambino, ma può sollevare e lanciare 100 adulti.",
+    "attacks": [
+      {
+        "name": "Allenamento",
+        "effect": "Prendi un'Energia {F} dalla tua Zona Energia e assegnala a questo Pokémon."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Machop",
+        "illustrator": "HYOGONOSUKE",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "debolezza",
+            "damage": "+20",
+            "effect": null
+          },
+          {
+            "name": "ritirata",
+            "damage": null,
+            "effect": null
+          }
+        ],
+        "trainerEffect": "Prendi un'Energia [Fighting] dalla tua Zona Energia e assegnala a questo Pokémon.",
+        "flavor": "Il suo corpo è formato interamente da muscoli. Non è più alto di un bambino, ma può sollevare e lanciare 100 adulti.",
+        "uncertain": [
+          "attack damage for ritirata"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Allenamento",
+        "effect0": "Prendi un'Energia {F} dalla tua Zona Energia e assegnala a questo Pokémon.",
+        "flavor": "Il suo corpo è formato interamente da muscoli. Non è più alto di un bambino, ma può sollevare e lanciare 100 adulti."
+      }
+    }
+  ]
+}

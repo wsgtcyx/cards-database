@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-069",
+  "locale": "en",
+  "sourceImageSha256": "d334820ad8f95e1411e11647d4d1c5a46b7a3e2078e5fadeffd56538b80466d6",
+  "sourceImageBytes": 65699,
+  "chosen": {
+    "name": "Galarian Meowth",
+    "description": "Living with a savage, seafaring people has toughened this Pokémon's body so much that parts of it have turned to iron.",
+    "attacks": [
+      {
+        "name": "Metal Claw"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Galarian Meowth",
+        "illustrator": "kirisAki",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Metal Claw",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Living with a savage, seafaring people has toughened this Pokémon’s body so much that parts of it have turned to iron.",
+        "uncertain": []
+      }
+    }
+  ]
+}

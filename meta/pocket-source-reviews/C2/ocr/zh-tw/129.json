@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-129",
+  "locale": "zh-tw",
+  "sourceImageSha256": "7c3a73ed1588c46ef7644db2aee3988272341cbd8b3679587775b452b53def7c",
+  "sourceImageBytes": 57166,
+  "chosen": {
+    "name": "洛托姆ex",
+    "attacks": [
+      {
+        "name": "廢品電光",
+        "effect": "增加自己的棄牌區的物品卡張數×10點傷害。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "洛托姆 ex",
+        "illustrator": "PLANETA CG Works",
+        "hp": 120,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "廢品電光",
+            "damage": "30+",
+            "effect": "增加自己的棄牌區的物品卡張數×10點傷害。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "廢品電光",
+        "effect0": "增加自己的棄牌區的物品卡張數×10點傷害。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-061",
+  "locale": "ja",
+  "sourceImageSha256": "bdacfcc6df2bb7d2b15ba8773cfb5a5ffb3dd4360a7a6ebda3e2970b607f4017",
+  "sourceImageBytes": 72584,
+  "chosen": {
+    "name": "サメハダー",
+    "evolveFrom": "キバニア",
+    "description": "獲物の 匂いを 嗅ぎとると お尻から 海水を 噴射して 時速１２０キロで 襲撃する。",
+    "attacks": [
+      {
+        "name": "かみくだく",
+        "effect": "相手のバトルポケモンからエネルギーをランダムに1個トラッシュ。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "サメハダー",
+        "illustrator": "Tony Matsuno",
+        "hp": 100,
+        "evolvesFrom": "キバニア",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "かみくだく",
+            "damage": "70",
+            "effect": "相手のバトルポケモンからエネルギーをランダムに1個トラッシュ。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "群れの  目  いそ  お尻から  海水を  噴射して  時速120キロで  突進する。",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "かみくだく",
+        "effect0": "相手のバトルポケモンからエネルギーをランダムに1個トラッシュ。",
+        "flavor": "獲物の 匂いを 嗅ぎとると お尻から 海水を 噴射して 時速120キロで 突撃する。"
+      }
+    }
+  ]
+}

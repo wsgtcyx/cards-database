@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-015",
+  "locale": "es",
+  "sourceImageSha256": "5a05dc829ef3e25dcceaa75c84b816bfa55c94c59e28b64fbe44d6cf69bf06f4",
+  "sourceImageBytes": 59288,
+  "chosen": {
+    "name": "Sizzlipede",
+    "description": "Genera calor consumiendo el gas inflamable que almacena en su cuerpo. Los círculos amarillos del abdomen están particularmente calientes.",
+    "attacks": [
+      {
+        "name": "Llama"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Sizzlipede",
+        "illustrator": "Yoko Morii",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Llama",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Genera calor consumiendo el gas inflamable que almacena en su cuerpo. Los círculos amarillos del abdomen están particularmente calientes.",
+        "uncertain": [
+          "attack_effects"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Llama",
+        "flavor": "Genera calor consumiendo el gas inflamable que almacena en su cuerpo. Los círculos amarillos del abdomen están particularmente calientes."
+      }
+    }
+  ]
+}

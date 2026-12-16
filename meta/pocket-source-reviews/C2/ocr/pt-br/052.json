@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-052",
+  "locale": "pt-br",
+  "sourceImageSha256": "7e8b239cea18aa55c500f0da23bd99f9543a72c23b1493de6519b83fb58c6779",
+  "sourceImageBytes": 71272,
+  "chosen": {
+    "name": "Machamp",
+    "evolveFrom": "Machoke",
+    "description": "Ele balança velozmente seus quatro braços para atingir seus oponentes com socos e pancadas incessantes de todos os ângulos.",
+    "attacks": [
+      {
+        "name": "Golpe Defensor",
+        "effect": "Durante o próximo turno do seu oponente, ele não poderá receber nenhum ponto."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Machamp",
+        "illustrator": "Nisota Niso",
+        "hp": 150,
+        "evolvesFrom": "Machoke",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Golpe Defensor",
+            "damage": "100",
+            "effect": "Durante o próximo turno do seu oponente, ele não poderá receber nenhum ponto."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Ele balança velozmente seus quatro braços para atingir seus oponentes com socos e pancadas incessantes de todos os ângulos.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Golpe Defensor",
+        "effect0": "Durante o próximo turno do seu oponente, ele não poderá receber nenhum ponto.",
+        "flavor": "Ele balança velozmente seus quatro braços para atingir seus oponentes com socos e pancadas incessantes de todos os ângulos."
+      }
+    }
+  ]
+}

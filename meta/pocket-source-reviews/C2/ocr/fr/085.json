@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-085",
+  "locale": "fr",
+  "sourceImageSha256": "b587ef8d939c1d3fdbe5212d704203d08f7816cf729d3c4f7661b1a9cf200770",
+  "sourceImageBytes": 41248,
+  "chosen": {
+    "name": "Narica",
+    "effect": "Ajoutez au hasard 2 Pokémon {L} de base de votre deck à votre main."
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Narica",
+        "illustrator": "Cono Nivonda",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "Ajoutez au hasard 2 Pokémon de base de votre deck à votre main.",
+        "flavor": null,
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "trainerEffect": "Ajoutez au hasard 2 Pokémon {L} de base de votre deck à votre main."
+      }
+    }
+  ]
+}

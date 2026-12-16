@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-091",
+  "locale": "zh-tw",
+  "sourceImageSha256": "124696513eac07f6a484892eb41340f71844f255b8eaf1c4c977b5bcadb93d74",
+  "sourceImageBytes": 84680,
+  "chosen": {
+    "name": "長尾火狐",
+    "evolveFrom": "火狐狸",
+    "description": "會揮動尾巴的樹枝點燃的火焰，向夥伴發送信號。身陷危險時會轉動樹枝畫圈。",
+    "attacks": [
+      {
+        "name": "誘導火球",
+        "effect": "選擇對手的1隻備戰寶可夢，與戰鬥寶可夢互換。然後，新上場的寶可夢受到40點傷害。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "長尾火狐",
+        "illustrator": "Yiko Moegino",
+        "hp": 90,
+        "evolvesFrom": "火狐狸",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "誘導火球",
+            "damage": "",
+            "effect": "選擇對手的1隻備戰寶可夢。與戰鬥寶可夢互換。然後，新上場的寶可夢受到40點傷害。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "當發揮力量的爆發性愈高，火狐本身就會徹底地將尾巴甩動。",
+        "uncertain": [
+          "evolvesFrom",
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

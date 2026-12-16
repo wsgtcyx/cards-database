@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-003",
+  "locale": "de",
+  "sourceImageSha256": "16911e8eb86f36d66b53147f02473ee1a97b19c70f21e4ae10c064938a1ba933",
+  "sourceImageBytes": 54696,
+  "chosen": {
+    "name": "Blubella",
+    "evolveFrom": "Duflor",
+    "description": "Durch den Einfluss des Sonnensteins ist es nun tagaktiv. Es tanzt gern in der Sonne.",
+    "attacks": [
+      {
+        "name": "Blütenwirbel",
+        "effect": "Diese Attacke fügt jedem Pokémon deines Gegners 40 Schadenspunkte zu."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Blubella",
+        "illustrator": "Kouki Saitou",
+        "hp": 130,
+        "evolvesFrom": "Duflor",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Blütenwirbel",
+            "damage": null,
+            "effect": "Diese Attacke fügt jedem Pokémon deines Gegners 40 Schadenspunkte zu."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Durch den Einfluss des Sonnensteins ist es nun tagaktiv. Es tanzt gern in der Sonne.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Blütenwirbel",
+        "effect0": "Diese Attacke fügt jedem Pokémon deines Gegners 40 Schadenspunkte zu.",
+        "flavor": "Durch den Einfluss des Sonnensteins ist es nun tagaktiv. Es tanzt gern in der Sonne."
+      }
+    }
+  ]
+}

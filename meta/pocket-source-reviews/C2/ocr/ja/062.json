@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-062",
+  "locale": "ja",
+  "sourceImageSha256": "a1d095ce3dd13173dcbd866ba7e70f67ef9b24fc564b72ab5e99e8e5b38b66c6",
+  "sourceImageBytes": 67812,
+  "chosen": {
+    "name": "チョロネコ",
+    "description": "困った 姿を 見るために ひとの ものを 盗みだす。 クスネとは ライバルなのだ。",
+    "attacks": [
+      {
+        "name": "ねこキック"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "チョロネコ",
+        "illustrator": "0313",
+        "hp": 50,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "ねこキック",
+            "damage": "30",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "困った姿を見るために ひとの ものを 盗みだす。 クネクネと ラインけいの むだに。",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "ねこキック",
+        "flavor": "困った 顔を 見るために ひとの ものを 盗みだす クスネは ライバルなのだ。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-048",
+  "locale": "zh-tw",
+  "sourceImageSha256": "81d9df27db5a2dfc50fdd4ad86966a78de35e15372f4ac42796ad0d126648876",
+  "sourceImageBytes": 53096,
+  "chosen": {
+    "name": "來悲茶",
+    "description": "死於孤獨的死者之魂附在了喝剩的紅茶上。會在旅館或民宅出現。",
+    "attacks": [
+      {
+        "name": "雙雙抽出",
+        "effect": "雙方玩家各從牌庫抽出1張卡。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "來悲茶",
+        "illustrator": "Kōki Saitou",
+        "hp": 30,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "雙雙抽出",
+            "damage": null,
+            "effect": "雙方玩家各從牌庫抽出1張卡。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "死於到頭的死者之魂 附在了喝乾的紅茶上。 會在熱悶的森民宅出現。",
+        "uncertain": [
+          "illustrator",
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "雙雙抽出",
+        "effect0": "雙方玩家各從牌庫抽出1張卡。",
+        "flavor": "死於孤獨的死者之靈 附在了頭飾的紅茶上。 會在旅館或民宅出現。"
+      }
+    }
+  ]
+}

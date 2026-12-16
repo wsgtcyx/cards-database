@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-051",
+  "locale": "en",
+  "sourceImageSha256": "abe90346e6e1031127190ec512b892398b41775a8872287d7eb9bb1e4763e4d4",
+  "sourceImageBytes": 75612,
+  "chosen": {
+    "name": "Machoke",
+    "evolveFrom": "Machop",
+    "description": "Its muscular body is so powerful, it must wear a power-save belt to be able to regulate its motions.",
+    "attacks": [
+      {
+        "name": "Beatdown"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Machoke",
+        "illustrator": "Shin Nagasawa",
+        "hp": 100,
+        "evolvesFrom": "Machop",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Beatdown",
+            "damage": "70",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Its muscular body is so powerful, it must wear a power-save belt to be able to regulate its motions.",
+        "uncertain": []
+      }
+    }
+  ]
+}

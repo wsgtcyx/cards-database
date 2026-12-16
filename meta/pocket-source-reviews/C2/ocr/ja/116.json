@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-116",
+  "locale": "ja",
+  "sourceImageSha256": "0fdb8e0e9a51c2e939a3fee4ea0f71e3a15f8c7609d7dbb71eecff83c0bc4c97",
+  "sourceImageBytes": 59744,
+  "chosen": {
+    "name": "ルギアex",
+    "attacks": [
+      {
+        "name": "カッターウインド"
+      },
+      {
+        "name": "わだつみのあらし",
+        "effect": "このポケモンからエネルギーをすべてトラッシュ。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "ルギアex",
+        "illustrator": null,
+        "hp": 150,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "カッターウインド",
+            "damage": "50",
+            "effect": null
+          },
+          {
+            "name": "わだつみのあらし",
+            "damage": "200",
+            "effect": "このポケモンから、エネルギーをすべてトラッシュ。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    }
+  ]
+}

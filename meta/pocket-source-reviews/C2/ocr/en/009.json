@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-009",
+  "locale": "en",
+  "sourceImageSha256": "d3638b6cde41a197d594ce6b73b3ad11549df1dd5452462f879e06deab245731",
+  "sourceImageBytes": 72657,
+  "chosen": {
+    "name": "Dhelmise",
+    "description": "After a piece of seaweed merged with debris from a sunken ship, it was reborn as this ghost Pokémon.",
+    "attacks": [
+      {
+        "name": "Push Down",
+        "effect": "Switch out your opponent's Active Pokémon to the Bench. (Your opponent chooses the new Active Pokémon.)"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Dhelmise",
+        "illustrator": "Midori Harada",
+        "hp": 100,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Push Down",
+            "damage": "50",
+            "effect": "Switch out your opponent's Active Pokémon to the Bench. (Your opponent chooses the new Active Pokémon.)"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "After a piece of seaweed merged with debris from a sunken ship, it was reborn as this ghost Pokémon.",
+        "uncertain": []
+      }
+    }
+  ]
+}

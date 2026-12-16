@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-106",
+  "locale": "de",
+  "sourceImageSha256": "bcd352b0a32653f83f198352d95516175110d40ba3fd8ca08c797f09edd198b9",
+  "sourceImageBytes": 72548,
+  "chosen": {
+    "name": "Canary",
+    "effect": "Nimm 2 zufällige Basis-{L}-Pokémon aus deinem Deck auf deine Hand."
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Canary",
+        "illustrator": "Washi Chiyomori",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "Nimm 2 zufällige Basis-4-Pokémon aus deinem Deck auf deine Hand.",
+        "flavor": null,
+        "uncertain": [
+          "hp",
+          "ability",
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

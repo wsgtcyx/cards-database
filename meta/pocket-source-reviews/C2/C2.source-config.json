@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "setId": "C2",
+  "total": 132,
+  "officialCount": 88,
+  "releaseDate": "2026-12-16",
+  "setFile": "Legend of the Silver Ocean",
+  "slug": "legend-of-the-silver-ocean",
+  "sourceId": 1319,
+  "setNames": {
+    "en": "Legend of the Silver Ocean",
+    "fr": "Légende des Océans d’Argent",
+    "es": "La Leyenda del Mar Plateado",
+    "it": "La Leggenda del Mare Argentato",
+    "de": "Legende des Silbernen Meeres",
+    "pt-br": "Lenda do Oceano Prateado",
+    "zh-tw": "銀海傳說",
+    "ja": "銀海の伝説",
+    "ko": "은빛 바다의 전설"
+  },
+  "nameLocales": [
+    "en",
+    "fr",
+    "es",
+    "it",
+    "de",
+    "pt-br",
+    "zh-tw",
+    "ja",
+    "ko"
+  ],
+  "ruleLocales": [
+    "en",
+    "fr",
+    "es",
+    "it",
+    "de",
+    "pt-br",
+    "zh-tw",
+    "ja",
+    "ko"
+  ],
+  "boosters": [
+    {
+      "slug": "legend-of-the-silver-ocean",
+      "sku": "C2_1",
+      "gameId": "CN002_0010_00_000",
+      "names": {
+        "en": "Legend of the Silver Ocean",
+        "fr": "Légende des Océans d’Argent",
+        "es": "La Leyenda del Mar Plateado",
+        "it": "La Leggenda del Mare Argentato",
+        "de": "Legende des Silbernen Meeres",
+        "pt-br": "Lenda do Oceano Prateado",
+        "zh-tw": "銀海傳說",
+        "ja": "銀海の伝説",
+        "ko": "은빛 바다의 전설"
+      }
+    }
+  ],
+  "r2Origin": "https://game.pokemontcgpocket.app",
+  "nonPackIds": [
+    "C2-099",
+    "C2-116"
+  ],
+  "imagesPolicy": {
+    "cardLocales": [
+      "en",
+      "fr",
+      "es",
+      "it",
+      "de",
+      "pt-br",
+      "zh-tw",
+      "ja",
+      "ko"
+    ],
+    "boosterImageLocales": [
+      "en",
+      "fr",
+      "es",
+      "it",
+      "de",
+      "pt-br",
+      "zh-tw",
+      "ja",
+      "ko"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-094",
+  "locale": "zh-tw",
+  "sourceImageSha256": "18bfdf66fa0f3863fbc14c8ec6eae137ac46568de2c9942c26aa53dacabf3726",
+  "sourceImageBytes": 92742,
+  "chosen": {
+    "name": "怖思壺",
+    "evolveFrom": "來悲茶",
+    "description": "以紅茶構成的身體風味獨特卻不失美味，但飲用過量可能致死。",
+    "attacks": [
+      {
+        "name": "靈騷",
+        "effect": "查看對手所有手牌的正面，造成其中訓練家卡的張數×40點傷害。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "怖思壺",
+        "illustrator": "hnclr16",
+        "hp": 80,
+        "evolvesFrom": "怖思壺",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "靈騷",
+            "damage": "40×",
+            "effect": "查看對手所有手牌的正面，造成其中訓練家卡的張數 × 40 點傷害。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": []
+      }
+    }
+  ]
+}

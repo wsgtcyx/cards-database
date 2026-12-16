@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-115",
+  "locale": "fr",
+  "sourceImageSha256": "aa287a2f3cf39a3b66e4a7e276b45a53758ba1f1b5deb8a8ec888ea754f64e91",
+  "sourceImageBytes": 63852,
+  "chosen": {
+    "name": "Raichu d'Alola",
+    "evolveFrom": "Pikachu",
+    "description": "Les chercheurs supposent qu’il a évolué ainsi à cause de la nourriture et du climat d’Alola.",
+    "attacks": [
+      {
+        "name": "Surf Électrisant",
+        "effect": "Pendant ce tour, si ce Pokémon a été déplacé de votre Banc vers le Poste Actif, le Pokémon Actif de votre adversaire est maintenant Paralysé."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Raichu d’Alola",
+        "illustrator": "Yoshiozaki",
+        "hp": 110,
+        "evolvesFrom": "Pikachu",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Surf Électrisant",
+            "damage": "80",
+            "effect": "Pendant ce tour, si ce Pokémon a été déplacé de votre Banc vers le Poste Actif, le Pokémon Actif de votre adversaire est maintenant Paralysé."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Les électeurs exposent qu’il a besoin d’une masse de la nourriture et de fruits d’Alola.",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

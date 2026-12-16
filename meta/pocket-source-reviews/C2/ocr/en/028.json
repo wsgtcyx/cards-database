@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-028",
+  "locale": "en",
+  "sourceImageSha256": "7a0a5575d7d4f7235a3e48a1d1bf3d549c1eac67da0f6f77b90616d3dcc6328a",
+  "sourceImageBytes": 84099,
+  "chosen": {
+    "name": "Toxapex",
+    "evolveFrom": "Mareanie",
+    "description": "This Pokémon lives within a dome made by its own legs. Toxapex monitors its surroundings by sensing the flow of the tide through its spikes.",
+    "attacks": [
+      {
+        "name": "Pin Missile",
+        "effect": "Flip 4 coins. This attack does 40 damage for each heads."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Toxapex",
+        "illustrator": "Masakazu Fukuda",
+        "hp": 110,
+        "evolvesFrom": "Mareanie",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Pin Missile",
+            "damage": "40×",
+            "effect": "Flip 4 coins. This attack does 40 damage for each heads."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "This Pokémon lives within a dome made by its own legs. Toxapex monitors its surroundings by sensing the flow of the tide through its spikes.",
+        "uncertain": []
+      }
+    }
+  ]
+}

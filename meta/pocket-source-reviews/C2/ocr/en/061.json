@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-061",
+  "locale": "en",
+  "sourceImageSha256": "2918879adcef820db6f039e9354040f322a9b859227a7348e9006d2b2b7d89ea",
+  "sourceImageBytes": 80108,
+  "chosen": {
+    "name": "Sharpedo",
+    "evolveFrom": "Carvanha",
+    "description": "As soon as it catches the scent of prey, Sharpedo will jet seawater from its backside, hurtling toward the target to attack at 75 mph.",
+    "attacks": [
+      {
+        "name": "Crunch",
+        "effect": "Discard a random Energy from your opponent's Active Pokémon."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Sharpedo",
+        "illustrator": "Toni Matsuno",
+        "hp": 100,
+        "evolvesFrom": "Carvanha",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Crunch",
+            "damage": "70",
+            "effect": "Discard a random Energy from your opponent's Active Pokémon."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "As soon as it catches the scent of prey, Sharpedo will jet seawater from its back and hurtle toward the target to attack at 75 mph!",
+        "uncertain": []
+      }
+    }
+  ]
+}

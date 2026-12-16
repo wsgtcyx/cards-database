@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-018",
+  "locale": "fr",
+  "sourceImageSha256": "5d9676c7562399ef9112ee4e9fdce6aabde659eb01750eeacbd6a5f4d0ba3da0",
+  "sourceImageBytes": 63338,
+  "chosen": {
+    "name": "Hypocéan",
+    "evolveFrom": "Hypotrempe",
+    "description": "C’est le mâle qui élève les petits. Il repousse quiconque l’approche avec ses pointes empoisonnées.",
+    "attacks": [
+      {
+        "name": "Aileron Aiguisé"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Hypocéan",
+        "illustrator": "AYUMI ODASHIMA",
+        "hp": 80,
+        "evolvesFrom": "Hypotrempe",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Aileron Aiguisé",
+            "damage": "30",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "C’est le mâle qui élève les œufs. Il repousse quiconque l’approche avec ses pointes empoisonnées.",
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Aileron Aiguisé",
+        "flavor": "C'est le mâle qui élève les petits. Il repousse quiconque l'approche avec ses pointes empoisonnées."
+      }
+    }
+  ]
+}

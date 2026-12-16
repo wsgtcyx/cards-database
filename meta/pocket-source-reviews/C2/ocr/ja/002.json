@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-002",
+  "locale": "ja",
+  "sourceImageSha256": "3306e27a7343b1f1349bfbc24bd1b34047b812a2319919cfc10a527470098c17",
+  "sourceImageBytes": 61364,
+  "chosen": {
+    "name": "クサイハナ",
+    "evolveFrom": "ナゾノクサ",
+    "description": "少しずつ 染みだしてくるのはよだれではない。 蜜のような汁で獲物を おびき寄せているのだ。",
+    "attacks": [
+      {
+        "name": "ビンタ"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "クサイハナ",
+        "illustrator": "Haru Akasaka",
+        "hp": 70,
+        "evolvesFrom": "ナゾノクサ",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "ビンタ",
+            "damage": "40",
+            "effect": "[Grass] +20"
+          },
+          {
+            "name": "にげる",
+            "damage": null,
+            "effect": "[Colorless]"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "少しずつ　染みだしてくるのは\nよだれではない、蜜のような汁で\n獲物を　おびき寄せているのだ。",
+        "uncertain": [
+          "trainerEffect",
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "ビンタ",
+        "flavor": "少しずつ 染みだしてくるのは よだれではない。蜜のような汁で 獲物を おびき寄せているのだ。"
+      }
+    }
+  ]
+}

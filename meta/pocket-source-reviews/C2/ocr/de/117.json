@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-117",
+  "locale": "de",
+  "sourceImageSha256": "1a1d40eddb59f5db300c05727f50b7abfb2618c7f3de2201672c137f7fed43aa",
+  "sourceImageBytes": 47612,
+  "chosen": {
+    "name": "Bluzuk",
+    "description": "Aus seinem ganzen Körper tritt Gift aus. Es fängt und frisst nachts kleine Käfer-Pokémon, die von Licht angelockt wurden.",
+    "attacks": [
+      {
+        "name": "Strahl"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Bluzuk",
+        "illustrator": "Sowachirou Gunjimo",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Strahl",
+            "damage": "30",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Aus seinem ganzen Körper tritt Gift aus. Es fängt und frisst nachts kleine Käfer-Pokémon, die von Licht angelocke wurden.",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

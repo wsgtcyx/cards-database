@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-024",
+  "locale": "es",
+  "sourceImageSha256": "f28f3e9d4ce8e78449c72c8ca1ed04a40a5883dd6304768822ca01f60acc5f7c",
+  "sourceImageBytes": 71386,
+  "chosen": {
+    "name": "Wailord",
+    "evolveFrom": "Wailmer",
+    "description": "Puede dejar fuera de combate a sus oponentes con el impacto de su enorme cuerpo al caer en el agua tras uno de sus saltos.",
+    "attacks": [
+      {
+        "name": "Impacto Pesado"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Wailord",
+        "illustrator": "OOYAMA",
+        "hp": 200,
+        "evolvesFrom": "Wailmer",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Impacto Pesado",
+            "damage": "100",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Puede dejar fuera de combate a sus oponentes con el impacto de su enorme cuerpo al caer en el agua tras uno de sus saltos.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Impacto Pesado",
+        "flavor": "Puede dejar fuera de combate a sus oponentes con el impacto de su enorme cuerpo al caer en el agua tras uno de sus saltos."
+      }
+    }
+  ]
+}

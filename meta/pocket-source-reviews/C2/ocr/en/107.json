@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-107",
+  "locale": "en",
+  "sourceImageSha256": "fe149b3e8692f9de232b2a593308339d507ab418ac03306a29b2474cd01fdab3",
+  "sourceImageBytes": 88965,
+  "chosen": {
+    "name": "Grimsley",
+    "effect": "Flip a coin. If heads, during this turn, attacks used by your Liepard or Bisharp do +100 damage to your opponent's Active Pokémon."
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Grimsley",
+        "illustrator": "hncl",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "Flip a coin. If heads, during this turn, attacks used by your Liepard or Bisharp do +100 damage to your opponent's Active Pokémon.",
+        "flavor": null,
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    }
+  ]
+}

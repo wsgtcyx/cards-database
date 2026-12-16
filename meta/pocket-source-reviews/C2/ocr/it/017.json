@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-017",
+  "locale": "it",
+  "sourceImageSha256": "bd0f9ab08b76b6b008ac773bfec621ddb1eec22970087db0faed53e5e1a2ee47",
+  "sourceImageBytes": 82876,
+  "chosen": {
+    "name": "Horsea",
+    "description": "Anche se viene attaccato da un nemico di grandi dimensioni, si mette facilmente in salvo nuotando agilmente con la pinna dorsale ben sviluppata.",
+    "attacks": [
+      {
+        "name": "Pinnalama"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Horsea",
+        "illustrator": "Yuriko Akase",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Pinnalama",
+            "damage": "20",
+            "effect": null
+          },
+          {
+            "name": "debolezza",
+            "damage": "+20",
+            "effect": null
+          },
+          {
+            "name": "ritirata",
+            "damage": null,
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Anche se viene attaccato da un nemico di grandi dimensioni, si mette facilmente in salvo nuotando agilmente con la pinna dorsale ben sviluppata.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Pinnalama",
+        "flavor": "Anche se viene attaccato da un nemico di grandi dimensioni, si mette facilmente in salvo nuotando agilmente con la pinna dorsale ben sviluppata."
+      }
+    }
+  ]
+}

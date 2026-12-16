@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-101",
+  "locale": "zh-tw",
+  "sourceImageSha256": "9621da518258a6cb2617238347894b1a77306817c05f6171ac8aa84189408c75",
+  "sourceImageBytes": 76172,
+  "chosen": {
+    "name": "超級寶石海星ex",
+    "evolveFrom": "海星星",
+    "attacks": [
+      {
+        "name": "銀河拳擊",
+        "effect": "這隻寶可夢也受到20點傷害。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "超級寶石海星ex",
+        "illustrator": "Shin Nagasawa",
+        "hp": 190,
+        "evolvesFrom": "寶石海星",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "銀河拳擊",
+            "damage": "150",
+            "effect": "這隻寶可夢也受到20點傷害。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [
+          "illustrator",
+          "evolvesFrom"
+        ]
+      }
+    }
+  ]
+}

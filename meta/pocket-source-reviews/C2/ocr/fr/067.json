@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-067",
+  "locale": "fr",
+  "sourceImageSha256": "f5fc9676989ae4ae0ba08eaa081b5f7e8da10cfba8dc1cb24b55da2eb92ea854",
+  "sourceImageBytes": 82684,
+  "chosen": {
+    "name": "Venalgue",
+    "description": "Il dissimule sa présence en se mêlant aux algues qui flottent à la surface et mange celles qui sont en décomposition pour en faire du poison.",
+    "attacks": [
+      {
+        "name": "Crache-Venin",
+        "effect": "Le Pokémon Actif de votre adversaire est maintenant Empoisonné."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Venalgue",
+        "illustrator": "Tomokazu Komiya",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Crache-Venin",
+            "damage": null,
+            "effect": "Le Pokémon Actif de votre adversaire est maintenant Empoisonné."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Il dissimule sa présence en se mêlant aux algues qui flottent à la surface et mange celles qui sont en décomposition pour en tirer du poison.",
+        "uncertain": [
+          "trainerEffect",
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Crache-Venin",
+        "effect0": "Le Pokémon Actif de votre adversaire est maintenant Empoisonné.",
+        "flavor": "Il dissimule sa présence en se mêlant aux algues qui flottent à la surface et mange celles qui sont en décomposition pour en faire du poison."
+      }
+    }
+  ]
+}

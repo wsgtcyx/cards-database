@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-027",
+  "locale": "de",
+  "sourceImageSha256": "00d897c99e3a567e8ae50e4468a8f9b35601878ec8b01271f1d750ebf22591e6",
+  "sourceImageBytes": 69878,
+  "chosen": {
+    "name": "Garstella",
+    "description": "Auf Futtersuche wandert es an Küsten entlang. Versucht es, abgebrochene Britzigel-Stacheln zu essen, bekommt es oft einen elektrischen Schlag.",
+    "attacks": [
+      {
+        "name": "Pikser"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Garstella",
+        "illustrator": "Sanosuke Sakuma",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Pikser",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Auf Futtersuche wandert es an Küsten entlang. Versucht es, abgebrochene Britzel-Stacheln zu essen, bekommt es oft einen elektrischen Schlag.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Pikser",
+        "flavor": "Auf Futtersuche wandert es an Küsten entlang. Versucht es, abgebrochene Britzigel-Stacheln zu essen, bekommt es oft einen elektrischen Schlag."
+      }
+    }
+  ]
+}

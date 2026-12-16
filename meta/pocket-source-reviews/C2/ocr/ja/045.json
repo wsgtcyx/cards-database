@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-045",
+  "locale": "ja",
+  "sourceImageSha256": "ec9b57869af942811fcdf95062c7690c8bdaa7b441ef8b673fc52ab1436a770c",
+  "sourceImageBytes": 48322,
+  "chosen": {
+    "name": "プルリル",
+    "description": "ベールの ような 手足で 獲物を 抱きかかえ ８０００メートルの 深海へと 引きずり込む。",
+    "attacks": [
+      {
+        "name": "みずかけ"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "プルリル",
+        "illustrator": "miki kudo",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "みずかけ",
+            "damage": "30",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "ベールの　ような　手足で　獲物を　抱きかかえ　８０００メートルの　深海へと　引きずり込む。",
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "みずかけ",
+        "flavor": "ベールの ような 手足で 獲物を 抱きかかえ 8000メートルの 深海へと 引きずり込む。"
+      }
+    }
+  ]
+}

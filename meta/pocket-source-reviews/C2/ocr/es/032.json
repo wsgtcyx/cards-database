@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-032",
+  "locale": "es",
+  "sourceImageSha256": "32714b301852d287ffafa3629d7664ef9b9037b69486275ede05a947600e66bd",
+  "sourceImageBytes": 56280,
+  "chosen": {
+    "name": "Lanturn",
+    "evolveFrom": "Chinchou",
+    "description": "Las esferas luminiscentes con las que atrae a sus presas son en realidad el resultado de la mutación parcial de su aleta dorsal.",
+    "attacks": [
+      {
+        "name": "Chispa Aqua",
+        "effect": "Si este Pokémon tiene alguna Energía {W} unida a él, este ataque hace 60 puntos de daño más."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Lanturn",
+        "illustrator": "Gemi",
+        "hp": 120,
+        "evolvesFrom": "Chinchou",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Chispa Aqua",
+            "damage": "60+",
+            "effect": "Si este Pokémon tiene alguna Energía [Lightning] unida a él, este ataque hace 60 puntos de daño más."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Las esferas luminescentes con las que atrae a sus presas son en realidad el resultado de la mutación parcial de su aleta dorsal.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Chispa Aqua",
+        "effect0": "Si este Pokémon tiene alguna Energía {W} unida a él, este ataque hace 60 puntos de daño más.",
+        "flavor": "Las esferas luminiscentes con las que atrae a sus presas son en realidad el resultado de la mutación parcial de su aleta dorsal."
+      }
+    }
+  ]
+}

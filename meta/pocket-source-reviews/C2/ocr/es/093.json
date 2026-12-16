@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-093",
+  "locale": "es",
+  "sourceImageSha256": "f9f60e08c1bdf21f44e9fa13c07af106c32460e1e1a9ad50797dedcbfc7d2f26",
+  "sourceImageBytes": 78850,
+  "chosen": {
+    "name": "Togekiss",
+    "evolveFrom": "Togetic",
+    "description": "Este Pokémon jamás se muestra en lugares donde reine la discordia y la disensión. Últimamente apenas se avistan ejemplares.",
+    "attacks": [
+      {
+        "name": "Ala Veloz"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Viento Afín Alentador",
+        "effect": "Mientras este Pokémon esté en juego, los ataques de tus Pokémon Básicos hacen +30 puntos de daño al Pokémon Activo de tu rival."
+      }
+    ]
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Togekiss",
+        "illustrator": "Yoshinobu Saito",
+        "hp": 140,
+        "evolvesFrom": "Togetic",
+        "ability": {
+          "name": "Viento Afín/Alentador",
+          "effect": "Mientras este Pokémon esté en juego, los ataques de tus Pokémon Básicos hacen +30 puntos de daño al Pokémon Activo de tu rival."
+        },
+        "attacks": [
+          {
+            "name": "Ala Veloz",
+            "damage": "60",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Estos Pokémon, vistos en un bosque, son tanas como el viento y de afecto. Últimamente, tienen su propio santuario.",
+        "uncertain": [
+          "illustrator",
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

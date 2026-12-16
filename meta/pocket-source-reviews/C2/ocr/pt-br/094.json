@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-094",
+  "locale": "pt-br",
+  "sourceImageSha256": "35b8b28071cc768ac361ebbe782b1594ce79899035bc44ce4837bee219889c55",
+  "sourceImageBytes": 96716,
+  "chosen": {
+    "name": "Polteageist",
+    "evolveFrom": "Sinistea",
+    "description": "O chá que compõe o corpo de Polteageist tem um sabor único e agradável. Beber demais, no entanto, pode ser fatal.",
+    "attacks": [
+      {
+        "name": "Poltergeist",
+        "effect": "Olhe a mão do seu oponente, e este ataque causa 40 pontos de dano para cada carta de Treinador que você encontrar lá."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Polteageist",
+        "illustrator": "Nissa Kishita",
+        "hp": 80,
+        "evolvesFrom": "Sinistea",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Poltergeist",
+            "damage": "40×",
+            "effect": "Olhe a mão do seu oponente, e este ataque causa 40 pontos de dano para cada carta de Treinador que você encontrar lá."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Até que consiga eventos de Poltergeist como um chá? É tão agradável. Beba devagar, no momento, pois é quente.",
+        "uncertain": [
+          "illustrator",
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

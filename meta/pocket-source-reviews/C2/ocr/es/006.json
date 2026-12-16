@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-006",
+  "locale": "es",
+  "sourceImageSha256": "9bf8b0221e23ad2e2bd6a6360e4aa85eedc3193b68bd658c77cce273ad2f07be",
+  "sourceImageBytes": 47392,
+  "chosen": {
+    "name": "Shuckle",
+    "description": "Almacena bayas dentro de su concha. Para evitar ataques, se esconde inmóvil bajo las rocas.",
+    "attacks": [
+      {
+        "name": "Doble Latigazo",
+        "effect": "Lanza 2 monedas. Este ataque hace 30 puntos de daño por cada cara."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Shuckle",
+        "illustrator": "Kawato So",
+        "hp": 80,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Doble Latigazo",
+            "damage": "30×",
+            "effect": "Lanza 2 monedas. Este ataque hace 30 puntos de daño por cada cara."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Almacena bayas dentro de su concha. Para evitar ataques, se esconde inmóvil bajo las rocas.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Doble Latigazo",
+        "effect0": "Lanza 2 monedas. Este ataque hace 30 puntos de daño por cada cara.",
+        "flavor": "Almacena bayas dentro de su concha. Para evitar ataques, se esconde inmóvil bajo las rocas."
+      }
+    }
+  ]
+}

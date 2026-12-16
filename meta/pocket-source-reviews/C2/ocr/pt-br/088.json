@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-088",
+  "locale": "pt-br",
+  "sourceImageSha256": "f57c3b3979bd7b38692d25fc867383f6696c44a45244e1d0ee1f44d3f7117ec2",
+  "sourceImageBytes": 48758,
+  "chosen": {
+    "name": "Templo Submerso",
+    "effect": "Previna todo o dano causado aos Pokémon no Banco (seus e do seu oponente) por ataques e Habilidades do oponente."
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Templo Submerso",
+        "illustrator": "AYUMI ODASHIMA",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "Previna todo o dano causado aos Pokémon no Banco (seus e do seu oponente) por ataques e Habilidades do oponente.",
+        "flavor": null,
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "trainerEffect": "Previna todo o dano causado aos Pokémon no Banco (seus e do seu oponente) por ataques e Habilidades do oponente."
+      }
+    }
+  ]
+}

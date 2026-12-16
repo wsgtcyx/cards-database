@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-016",
+  "locale": "ja",
+  "sourceImageSha256": "cfed68546844baea4efeed3ab704d976515e4a434d14aa09f2b8a32714746e36",
+  "sourceImageBytes": 64790,
+  "chosen": {
+    "name": "マルヤクデ",
+    "evolveFrom": "ヤクデ",
+    "description": "発熱時の 体温は およそ ８００度。 体を 鞭のように しならせて 跳びかかってくるぞ。",
+    "attacks": [
+      {
+        "name": "ヒートクローラー"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "マルヤクデ",
+        "illustrator": "Shin Nagasawa",
+        "hp": 120,
+        "evolvesFrom": "ヤクデ",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "ヒートクローラー",
+            "damage": "120",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "発熱時の　体温は　およそ８００度。体を　鞭のようにしならせて　這いまわってくるぞ。",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "ヒートクローラー",
+        "flavor": "発熱時の 体温は およそ 800度。体を 鞭のように しならせて 飛びかかってくるぞ。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-031",
+  "locale": "ja",
+  "sourceImageSha256": "8b63f64341363767ad0d01beefc1cb3a9882b5e9fe7906a02878342ce664b970",
+  "sourceImageBytes": 40792,
+  "chosen": {
+    "name": "チョンチー",
+    "description": "光の 届かない 海底に暮らす。 触手を 光らせ仲間と コミュニケーション。",
+    "attacks": [
+      {
+        "name": "ひっぱたく"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "チョンチー",
+        "illustrator": "Yuko Mori",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "ひっぱたく",
+            "damage": "30",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "光の　届かない　海底に\n暮らす、触手を　光らせ\n仲間と　コミュニケーション。",
+        "uncertain": [
+          "attack 1 effect",
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "ひっぱたく",
+        "flavor": "光の 届かない 海底に 暮らす。触手を 光らせ 仲間と コミュニケーション。"
+      }
+    }
+  ]
+}

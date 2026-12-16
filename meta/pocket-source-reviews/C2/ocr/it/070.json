@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-070",
+  "locale": "it",
+  "sourceImageSha256": "560e059f20e7219f0ad973a16807c4b535eb09cc297862412f8958d04fcae700",
+  "sourceImageBytes": 82692,
+  "chosen": {
+    "name": "Perrserker di Galar-ex",
+    "evolveFrom": "Meowth di Galar",
+    "attacks": [
+      {
+        "name": "Unghie Raschianti",
+        "effect": "Lancia 2 volte una moneta. Ogni volta che esce testa, scarta un'Energia a caso dal Pokémon attivo del tuo avversario."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Perserker di Galar ex",
+        "illustrator": "Nisota Niso",
+        "hp": 150,
+        "evolvesFrom": "Meowth di Galar",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Unghie Raschianti",
+            "damage": "70",
+            "effect": "Lancia 2 volte una moneta. Ogni volta che esce testa, scarta un'Energia a caso dal Pokémon attivo del tuo avversario."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Unghie Raschianti",
+        "effect0": "Lancia 2 volte una moneta. Ogni volta che esce testa, scarta un'Energia a caso dal Pokémon attivo del tuo avversario."
+      }
+    }
+  ]
+}

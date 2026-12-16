@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-084",
+  "locale": "fr",
+  "sourceImageSha256": "499a46d6bdae89f0636231e16224d0a62adf8678af8dbb2e8afd764f5ddda615",
+  "sourceImageBytes": 51482,
+  "chosen": {
+    "name": "Bombe Géante",
+    "effect": "Si cette carte est attachée à un Pokémon, défaussez-la à la fin du tour de votre adversaire. Si le Pokémon auquel cette carte est attachée est sur le Poste Actif et qu'il subit 120 dégâts ou plus provenant d'une attaque d'un des Pokémon de votre adversaire, infligez 80 dégâts au Pokémon Attaquant."
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Bombe Géante",
+        "illustrator": "Studio Bora Inc.",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "Si cette carte est attachée à un Pokémon, défaussez-la à la fin du tour de votre adversaire.\n\nSi le Pokémon auquel cette carte est attachée est sur le Poste Actif et qu'il subit 120 dégâts ou plus provenant d'une attaque d'un des Pokémon de votre adversaire, infligez 80 dégâts au Pokémon Attaquant.",
+        "flavor": null,
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "trainerEffect": "Si cette carte est attachée à un Pokémon, défaussez-la à la fin du tour de votre adversaire. Si le Pokémon auquel cette carte est attachée est sur le Poste Actif et qu'il subit 120 dégâts ou plus provenant d'une attaque d'un des Pokémon de votre adversaire, infligez 80 dégâts au Pokémon Attaquant."
+      }
+    }
+  ]
+}

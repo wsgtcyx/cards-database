@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-097",
+  "locale": "ja",
+  "sourceImageSha256": "4b991a2e2021da27304ac668752f03af1be1a16d24089ea7364c80dcc0893cb6",
+  "sourceImageBytes": 71094,
+  "chosen": {
+    "name": "ドラパルト",
+    "evolveFrom": "ドロンチ",
+    "description": "意識を 研ぎ澄ますと 全身を透明に できる。 ツノの 中のドラメシヤも 見えなくなるのだ。",
+    "attacks": [
+      {
+        "name": "ドラゴンアロー",
+        "effect": "相手のポケモン2匹に60ダメージ。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "ドラパルト",
+        "illustrator": null,
+        "hp": 150,
+        "evolvesFrom": "ドロンチから進化",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "ドラゴンアロー",
+            "damage": null,
+            "effect": "相手のポケモン2匹に60ダメージ。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "相手のポケモン2匹に60ダメージ。",
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    }
+  ]
+}

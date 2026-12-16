@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-011",
+  "locale": "de",
+  "sourceImageSha256": "70df0b4151e340a6ca5e083c1f2dcffc111027b65d0970de55e58c83a1866654",
+  "sourceImageBytes": 63188,
+  "chosen": {
+    "name": "Ramoth",
+    "evolveFrom": "Ignivor",
+    "description": "In heißen Gebieten ist sein brennender Körper unbeliebt, aber in kalten Gegenden wird es als Verkörperung der Sonne verehrt.",
+    "attacks": [
+      {
+        "name": "Hitzewelle",
+        "effect": "Das Aktive Pokémon deines Gegners ist jetzt verbrannt."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Ramoth",
+        "illustrator": "mogimiso",
+        "hp": 120,
+        "evolvesFrom": "Ignivor",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Hitzewelle",
+            "damage": "30",
+            "effect": "Das Aktive Pokémon deines Gegners ist jetzt verbrannt."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "In heißen Gebieten ist sein brennender Körper unbeliebt, aber in kalten Gegenden wird es als Verkörperung der Sonne verehrt.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Hitzewelle",
+        "effect0": "Das Aktive Pokémon deines Gegners ist jetzt verbrannt.",
+        "flavor": "In heißen Gebieten ist sein brennender Körper unbeliebt, aber in kalten Gegenden wird es als Verkörperung der Sonne verehrt."
+      }
+    }
+  ]
+}

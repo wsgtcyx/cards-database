@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-088",
+  "locale": "de",
+  "sourceImageSha256": "74bc76a386054b335d38837faa885f7a3a163a67172d80f3568f4a07e569a99c",
+  "sourceImageBytes": 51862,
+  "chosen": {
+    "name": "Versunkener Tempel",
+    "effect": "Verhindere allen Schaden, der Pokémon auf der Bank (deine und die deines Gegners) durch Attacken oder Fähigkeiten des Gegners zugefügt wird."
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Versunkener Tempel",
+        "illustrator": "AYUMI ODAShIMA",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "Verhindere allen Schaden, der Pokémon auf der Bank (deine und die deines Gegners) durch Attacken oder Fähigkeiten des Gegners zugefügt wird.",
+        "flavor": null,
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "trainerEffect": "Verhindere allen Schaden, der Pokémon auf der Bank (deine und die deines Gegners) durch Attacken oder Fähigkeiten des Gegners zugefügt wird."
+      }
+    }
+  ]
+}

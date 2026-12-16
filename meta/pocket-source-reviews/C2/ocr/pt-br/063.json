@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-063",
+  "locale": "pt-br",
+  "sourceImageSha256": "3fd12db6ab22658b3ee2b5011ca1a5f5fe822ce8bed2fcdec21575682b0598e3",
+  "sourceImageBytes": 67424,
+  "chosen": {
+    "name": "Liepard",
+    "evolveFrom": "Purrloin",
+    "description": "Não se deixe enganar pela sua pelugem fantástica e figura elegante. Este Pokémon é instável e perverso.",
+    "attacks": [
+      {
+        "name": "Comprada Espinhosa",
+        "effect": "Compre 1 carta."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Liepard",
+        "illustrator": "Yoshinobu",
+        "hp": 90,
+        "evolvesFrom": "Envolui de Purrloin",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Comprada Espinhosa",
+            "damage": "30",
+            "effect": "Compre 1 carta."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Não se deixe enganar pela sua pelugem fantástica e figura elegante. Este Pokémon é astuto e perverso.",
+        "uncertain": [
+          "illustrator",
+          "evolvesFrom",
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Comprada Espinhosa",
+        "effect0": "Compre 1 carta.",
+        "flavor": "Não se deixe enganar pela sua pelugem fantástica e figura elegante. Este Pokémon é instável e perverso."
+      }
+    }
+  ]
+}

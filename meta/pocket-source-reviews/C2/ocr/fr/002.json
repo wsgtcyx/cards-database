@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-002",
+  "locale": "fr",
+  "sourceImageSha256": "ab6f1b76bc71c4b4f5575fcfccaf23366b360a849dcd8ded6350afd3551b25b8",
+  "sourceImageBytes": 60902,
+  "chosen": {
+    "name": "Ortide",
+    "evolveFrom": "Mystherbe",
+    "description": "Le liquide qui s’écoule lentement de sa bouche n’est pas de la bave, mais une sorte de nectar qu’il utilise pour appâter sa proie.",
+    "attacks": [
+      {
+        "name": "Gifle"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Ortide",
+        "illustrator": "Haru Akasaka",
+        "hp": 70,
+        "evolvesFrom": "Mystherbe",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Gifle",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Le liquide qui s'écoule lentement de sa bouche n'est pas de la bave, mais une sorte de nectar qu'il utilise pour appâter sa proie.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Gifle",
+        "flavor": "Le liquide qui s'écoule lentement de sa bouche n'est pas de la bave, mais une sorte de nectar qu'il utilise pour appâter sa proie."
+      }
+    }
+  ]
+}

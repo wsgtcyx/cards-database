@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-054",
+  "locale": "pt-br",
+  "sourceImageSha256": "3907f144b10b0282277b0415cd2376c74f04f4492601d6568df563637535a7d3",
+  "sourceImageBytes": 63786,
+  "chosen": {
+    "name": "Whiscash",
+    "evolveFrom": "Barboach",
+    "description": "Protege seu território com muito afinco. Se algum inimigo se aproxima, ataca-o usando tremores perversos.",
+    "attacks": [
+      {
+        "name": "Devolver Ataque",
+        "effect": "Se este Pokémon estiver danificado, este ataque causará 60 pontos de dano a mais."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Whiscash",
+        "illustrator": "Mitsuhiro Arita",
+        "hp": 120,
+        "evolvesFrom": "Barboach",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Devolver Ataque",
+            "damage": "40+",
+            "effect": "Se este Pokémon estiver danificado, este ataque causará 60 pontos de dano a mais."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Protege seu território com muito afinco. Se algum inimigo se aproxima, ataca-o usando tremores perversos.",
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Devolver Ataque",
+        "effect0": "Se este Pokémon estiver danificado, este ataque causará 60 pontos de dano a mais.",
+        "flavor": "Protege seu território com muito afinco. Se algum inimigo se aproxima, ataca-o usando tremores perversos."
+      }
+    }
+  ]
+}

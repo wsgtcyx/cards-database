@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-039",
+  "locale": "ko",
+  "sourceImageSha256": "ccfda6bc5638d96fc43f6833bcf930cff9813a2f62d4d94460eb3a873d560d10",
+  "sourceImageBytes": 60376,
+  "chosen": {
+    "name": "토게피",
+    "description": "껍질 안에 행복이 가득 차 있어서 상냥하게 대해준 사람에게 행운을 나누어 준다고 한다.",
+    "attacks": [
+      {
+        "name": "요정의바람"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "토게피",
+        "illustrator": "Natsumi Yoshida",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "요정의바람",
+            "damage": "10",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "껍질 안에 행복이 가득 차 있어서 성당하게 대해야 사람에게 행운을 나누어 준다고 한다.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "요정의바람",
+        "flavor": "껍질 안에 행복이 가득 차 있어서 상냥하게 대하는 사람에게 행운을 나누어 준다고 한다."
+      }
+    }
+  ]
+}

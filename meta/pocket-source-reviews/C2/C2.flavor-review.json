@@ -1,0 +1,1748 @@
+{
+  "C2-001": {
+    "speciesId": "43",
+    "versionId": "40",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "べつめい アルキメンデス。よるになると ２ほんの ねっこで３００メートルも あるくという。",
+      "ko": "별명은 걸어 다니는 독초. 밤이 되면 2개의 뿌리로 300m나 걷는다고 한다.",
+      "zh-tw": "別名謎行草。據說每到夜裡，牠會用２條根走上長達３００公尺的距離。",
+      "fr": "Son nom scientifique est « Têtkim Archus ». On dit que lorsqu’il fait nuit, il peut marcher sur plus de 300 mètres à l’aide de ses deux racines.",
+      "de": "Es ist auch als „Oddium Wanderus“ bekannt. Nachts kann es knapp 300 m auf seinen zwei Wurzeln zurücklegen.",
+      "es": "Su nombre científico es Oddium viandantis. Se dice que, cuando cae la noche, puede llegar a desplazarse hasta 300 m con sus dos raíces.",
+      "it": "Nome scientifico: \"Oddium Viandantis\". Percorre fino a 300 m in una notte sulle due radici.",
+      "en": "Its scientific name is Oddium wanderus. It is said to cover distances as far as 1,000 feet when night falls, walking on its two roots.",
+      "ja": "別名 アルキメンデス。夜になると ２本の 根っこで３００メートルも 歩くという。",
+      "zh-hans": "别名谜行草。据说到了晚上，会用２条根走上长达３００米的距离。",
+      "es-419": "Su nombre científico es Oddium viandantis. Se dice que, cuando cae la noche, puede llegar a desplazarse hasta 300 m con sus dos raíces."
+    }
+  },
+  "C2-002": {
+    "speciesId": "44",
+    "versionId": "40",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "すこしずつ しみだしてくるのはよだれではない。 みつのようなしるでえものを おびきよせているのだ。",
+      "ko": "조금씩 배어 나오는 것은 침이 아니다. 꿀 같은 즙으로 먹잇감을 유인하는 것이다.",
+      "zh-tw": "從口中緩緩滲出的不是口水，而是類似花蜜的汁液，被牠用來引誘獵物接近。",
+      "fr": "Le liquide qui s’écoule lentement de sa bouche n’est pas de la bave, mais une sorte de nectar qu’il utilise pour appâter sa proie.",
+      "de": "Was aus seinem Mund sickert, ist kein Speichel, sondern eine Art Nektar, mit dem es seine Beute anlockt.",
+      "es": "El fluido que le cae lentamente de la boca no es saliva, sino una especie de néctar que utiliza para atraer a sus presas.",
+      "it": "Il fluido che gli esce dalla bocca non è bava. È un nettare usato per attirare le prede.",
+      "en": "The fluid that oozes from its mouth isn’t drool. It is a nectar that is used to attract prey.",
+      "ja": "少しずつ 染みだしてくるのはよだれではない。 蜜のような汁で獲物を おびき寄せているのだ。",
+      "zh-hans": "从口中渐渐渗出的不是口水，而是像蜜一样的汁液，被它用来引诱猎物接近。",
+      "es-419": "El fluido que le cae lentamente de la boca no es saliva, sino una especie de néctar que utiliza para atraer a sus presas."
+    }
+  },
+  "C2-003": {
+    "speciesId": "182",
+    "versionId": "40",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "たいようのいしの えいきょうでひるに かつどうするように なった。ひだまりのなかで おどるのが すき。",
+      "ko": "태양의돌의 영향으로 낮에 활동하게 되었다. 양지에서 춤추는 것을 좋아한다.",
+      "zh-tw": "在日之石的影響下，變成了會在白天活動。喜歡在暖暖的陽光下跳舞。",
+      "fr": "Influencé par la Pierre Soleil, il est devenu diurne. Il aime particulièrement danser à la lumière du jour.",
+      "de": "Durch den Einfluss des Sonnensteins ist es nun tagaktiv. Es tanzt gern in der Sonne.",
+      "es": "Se ha vuelto diurno gracias a la influencia de la Piedra Solar. Le gusta bailar en lugares bañados por el sol.",
+      "it": "È diventato diurno per effetto della Pietrasolare. Ama danzare sotto i raggi del sole.",
+      "en": "Due to the effects of the Sun Stone, it is now active during the daytime. It likes to dance in pools of sunlight.",
+      "ja": "たいようのいしの 影響で昼に 活動するように なった。陽だまりのなかで 踊るのが 好き。",
+      "zh-hans": "在日之石的影响下变成了昼行性宝可梦。喜欢在太阳底下跳舞。",
+      "es-419": "Se ha vuelto diurno gracias a la influencia de la Piedra Solar. Le gusta bailar en lugares bañados por el sol."
+    }
+  },
+  "C2-004": {
+    "speciesId": "48",
+    "versionId": "40",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "ぜんしんから どくが にじみでる。くらくなると あかりに むらがったちいさな むしポケモンを とらえる。",
+      "ko": "전신에서 독이 스며 나온다. 어두워지면 밝은 곳에 모인 작은 벌레포켓몬을 잡아먹는다.",
+      "zh-tw": "全身上下都會滲出毒素。天黑後就會去捕捉聚在燈光處的小型蟲寶可夢。",
+      "fr": "Son corps sécrète un poison redoutable. La nuit, il capture de petits Pokémon Insecte attirés par la lumière.",
+      "de": "Aus seinem ganzen Körper tritt Gift aus. Es fängt und frisst nachts kleine Käfer-Pokémon, die von Licht angelockt wurden.",
+      "es": "Rezuma veneno por todo su cuerpo. De noche, atrapa y come pequeños Pokémon insecto atraídos por la luz.",
+      "it": "Da tutto il suo corpo trasuda veleno. Di notte cattura piccoli Pokémon Coleottero attratti dalla luce.",
+      "en": "Poison oozes from all over its body. It catches small bug Pokémon at night that are attracted by light.",
+      "ja": "全身から 毒が にじみでる。暗くなると 灯りに 群がった小さな 虫ポケモンを 捕らえる。",
+      "zh-hans": "全身上下都会渗出毒物。天黑后就会去捕捉聚在灯光处的小型虫宝可梦。",
+      "es-419": "Rezuma veneno por todo su cuerpo. De noche, atrapa y come pequeños Pokémon insecto atraídos por la luz."
+    }
+  },
+  "C2-005": {
+    "speciesId": "49",
+    "versionId": "40",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "はねに りんぷんが ついていてヒラヒラと はばたくたびにもうどくのこなを ばらまく。",
+      "ko": "날개에 가루가 묻어 있어 팔락팔락 날갯짓을 할 때마다 맹독 가루를 흩뿌린다.",
+      "zh-tw": "翅膀上附著鱗粉，每次翩翩拍動翅膀，就會散播劇毒的粉末。",
+      "fr": "Ses ailes sont couvertes d’écailles poudreuses. À chaque battement d’ailes, il laisse tomber de la poudre hautement toxique.",
+      "de": "Seine Flügel sind mit staubähnlichen Schuppen überzogen. Mit jedem Flügelschlag verstreut es hochgiftigen Puder.",
+      "es": "Tiene las alas cubiertas de escamas. Cada vez que las bate, esparce un polvillo sumamente venenoso.",
+      "it": "Le ali sono ricoperte di scaglie. Ogni volta che le batte, viene liberata nell’aria una polvere velenosa.",
+      "en": "The wings are covered with dustlike scales. Every time it flaps its wings, it looses highly toxic dust.",
+      "ja": "翅に りんぷんが ついていてヒラヒラと 羽ばたくたびに猛毒の粉を ばらまく。",
+      "zh-hans": "翅膀上附着着鳞粉，每次翩翩扇动翅膀，就会播撒剧毒的粉末。",
+      "es-419": "Tiene las alas cubiertas de escamas. Cada vez que las bate, esparce un polvillo sumamente venenoso."
+    }
+  },
+  "C2-006": {
+    "speciesId": "213",
+    "versionId": "33",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "こうらに きのみを たくわえている。 おそわれないように いわの したに こもって じっとしている。",
+      "ko": "껍질 속에 열매가 비축되어 있다. 공격받지 않도록 바위 밑에 틀어박혀 꼼짝하지 않는다.",
+      "zh-tw": "甲殼裡儲存著樹果。 為了避免受到襲擊， 會一動不動地躲在岩石下面。",
+      "fr": "Il garde des Baies dans sa carapace. Pour éviter de se faire attaquer, il s’immobilise sous un rocher.",
+      "de": "Es sammelt Beeren in seiner Schale. Um sich vor Attacken zu schützen, versteckt es sich unter Steinen und verharrt dort regungslos.",
+      "es": "Almacena bayas dentro de su concha. Para evitar ataques, se esconde inmóvil bajo las rocas.",
+      "it": "Nel guscio raccoglie delle bacche. Per evitare gli attacchi, si nasconde sotto le rocce e rimane immobile senza fare alcun rumore.",
+      "en": "It stores berries inside its shell. To avoid attacks, it hides beneath rocks and remains completely still.",
+      "ja": "甲羅に 木の実を たくわえている。 襲われないように 岩の 下に こもって じっとしている。",
+      "zh-hans": "甲壳里储存着树果。 为了避免受到袭击， 它会一动不动地躲在岩石下面。",
+      "es-419": "Almacena bayas dentro de su concha. Para evitar ataques, se esconde inmóvil bajo las rocas."
+    }
+  },
+  "C2-007": {
+    "speciesId": "767",
+    "versionId": "33",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "くさったものや ゴミでも なんでも たべまわる しぜんの そうじや。 すの まわりは いつも きれい。",
+      "ko": "상한 것이든 쓰레기든 닥치는 대로 먹어 치우는 자연의 청소부. 둥지 주변은 언제나 깨끗하다.",
+      "zh-tw": "無論是腐爛的東西還是垃圾 都能吃光光，是大自然的清道夫。 巢穴附近總是保持乾淨。",
+      "fr": "Ce véritable nettoyeur de la nature mange tout, même la nourriture avariée et les déchets. Les environs de son nid sont toujours impeccables.",
+      "de": "Sie sind natürliche Reinigungskräfte und fressen alles, inklusive vergammeltem Essen und Müll. In der Nähe ihrer Nester ist es immer sauber.",
+      "es": "Hace de barrendero natural al ir devorándolo todo, basura y podredumbre incluidas. Alrededor de su nido reina siempre la mayor pulcritud.",
+      "it": "Poiché mangia di tutto, anche immondizia e sostanze putrescenti, è detto lo spazzino della natura. Attorno alla sua tana regna la pulizia.",
+      "en": "It’s nature’s cleaner—it eats anything and everything, including garbage and rotten things. The ground near its nest is always clean.",
+      "ja": "腐ったものや ゴミでも なんでも 食べまわる 自然の 掃除屋。 巣の まわりは いつも きれい。",
+      "zh-hans": "无论是腐烂的东西还是垃圾 都能吃光光，是大自然的清道夫。 巢穴附近总是保持干净。",
+      "es-419": "Hace de barrendero natural al ir devorándolo todo, basura y podredumbre incluidas. Alrededor de su nido reina siempre la mayor pulcritud."
+    }
+  },
+  "C2-008": {
+    "speciesId": "768",
+    "versionId": "33",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "かつためには しゅだんを とわない。 あいての すきを ついて まえあしの ちいさな ツメで とどめを さす。",
+      "ko": "이기기 위해서는 수단을 가리지 않는다. 상대의 빈틈을 찌른 뒤 앞발의 작은 발톱으로 마무리한다.",
+      "zh-tw": "為了勝利不擇手段。 會看準敵人疏忽的時機， 用前腳上的小爪子解決對方。",
+      "fr": "Il ne recule devant rien pour gagner. Il profite de l’inattention de son adversaire pour lui administrer un coup décisif de ses petites griffes antérieures.",
+      "de": "Es schreckt vor nichts zurück, um zu gewinnen. Sieht es eine Chance, schlägt es zu und gibt dem Opfer mit seinen Klauen schließlich den Rest.",
+      "es": "Hace lo que sea por conseguir la victoria. Si el rival se descuida, aprovecha para asestarle un golpe letal con sus pequeñas garras frontales.",
+      "it": "È disposto a tutto per vincere. Colpisce l’avversario quando abbassa la guardia e lo finisce con i piccoli artigli degli arti anteriori.",
+      "en": "It will do anything to win, taking advantage of every opening and finishing opponents off with the small claws on its front legs.",
+      "ja": "勝つためには 手段を 問わない。 相手の 隙を ついて 前脚の 小さな ツメで とどめを 刺す。",
+      "zh-hans": "为了胜利会不择手段。 看准敌人疏忽的时机， 用前脚上的小爪子解决对方。",
+      "es-419": "Hace lo que sea por conseguir la victoria. Si el rival se descuida, aprovecha para asestarle un golpe letal con sus pequeñas garras frontales."
+    }
+  },
+  "C2-009": {
+    "speciesId": "781",
+    "versionId": "33",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "かいていを ただよう もくずが ちんぼつせんの ぶひんを とりこんで ゴーストポケモンに うまれかわった。",
+      "ko": "해저를 떠도는 해초가 침몰선의 부품을 거두어들여서 고스트포켓몬으로 다시 태어났다.",
+      "zh-tw": "在海底飄蕩的海藻 吸收了沉船的零件後 轉生而成的幽靈寶可夢。",
+      "fr": "Ce Pokémon Spectre naît lorsque les algues dérivant au fond de l’océan se fixent sur des morceaux d’épaves de navire.",
+      "de": "Dieses Geister-Pokémon entstand, als sich vom Meeresgrund stammendes Seegras auf Bruchstücken eines Schiffswracks ablagerte.",
+      "es": "Este Pokémon de tipo Fantasma no es sino la reencarnación de las algas que flotan a la deriva y arrastran consigo vestigios de barcos hundidos.",
+      "it": "Alcune alghe, impigliandosi a dei pezzi di relitti sul fondo del mare, si sono tramutate in questo Pokémon di tipo Spettro.",
+      "en": "After a piece of seaweed merged with debris from a sunken ship, it was reborn as this ghost Pokémon.",
+      "ja": "海底を 漂う 藻屑が 沈没船の 部品を 取りこんで ゴーストポケモンに 生まれ変わった。",
+      "zh-hans": "在海底飘荡的海藻 吸收了沉船的零件后 转生而成的幽灵宝可梦。",
+      "es-419": "Este Pokémon de tipo Fantasma no es sino la reencarnación de las algas que flotan a la deriva y arrastran consigo vestigios de barcos hundidos."
+    }
+  },
+  "C2-010": {
+    "speciesId": "636",
+    "versionId": "40",
+    "match": 0.985781990521327,
+    "descriptions": {
+      "ja-hrkt": "たいようを ぬすんだ ようちゅうとよばれていた。 ツノから ふきだすほのおは てっぱんも やききる。",
+      "ko": "태양을 훔친 유충이라 불렸었다. 뿔을 통해 분출하는 불꽃은 철판도 끊어 버릴 수 있다.",
+      "zh-tw": "過去被稱為盜日幼蟲。從角噴出來的火焰，就連鐵板都能燒斷。",
+      "fr": "On l’appelait autrefois « la larve qui a dérobé le soleil ». Les flammes qui jaillissent de ses cornes peuvent découper une plaque de fer.",
+      "de": "Man nannte es die „Larve, welche die Sonne stahl“. Die Flammen, die es aus seinen Hörnern feuert, können selbst Eisenplatten zerteilen.",
+      "es": "Antaño lo llamaron la Larva que Hurtó el Sol. Las llamas que brotan de sus cuernos pueden fundir sin problema una plancha de acero.",
+      "it": "Veniva chiamato la \"larva che ha rubato il sole\". Con le fiamme che lancia dalle corna può tagliare anche lastre di ferro.",
+      "en": "This Pokémon was called the Larva That Stole the Sun. The fire Larvesta spouts from its horns can cut right through a sheet of iron.",
+      "ja": "太陽を 盗んだ 幼虫と呼ばれていた。 ツノから 噴き出す炎は 鉄板も 焼き切る。",
+      "zh-hans": "过去被称为盗日幼虫。从角喷出来的火焰就连铁板都能烧断。",
+      "es-419": "Antaño lo llamaron la Larva que Hurtó el Sol. Las llamas que brotan de sus cuernos pueden fundir sin problema una plancha de acero."
+    }
+  },
+  "C2-011": {
+    "speciesId": "637",
+    "versionId": "40",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "あつい とちでは もえる からだはいやがられるが さむい とちではたいようのけしん と あがめられる。",
+      "ko": "더운 곳에서는 타오르는 몸 때문에 미움을 받지만, 추운 곳에서는 태양의 화신이라며 받들어진다.",
+      "zh-tw": "燃燒的身體在炎熱之地備受嫌棄，但在寒冷之地卻被信奉為太陽的化身。",
+      "fr": "Son corps brûlant le rend impopulaire dans les régions chaudes. Toutefois, on le vénère comme l’incarnation du soleil dans les régions froides.",
+      "de": "In heißen Gebieten ist sein brennender Körper unbeliebt, aber in kalten Gegenden wird es als Verkörperung der Sonne verehrt.",
+      "es": "El calor que irradia le granjea pocas simpatías en tierras cálidas. Por el contrario, en las regiones más frías lo veneran como encarnación del sol.",
+      "it": "Chi vive in regioni calde odia il suo corpo infuocato, ma nelle terre più fredde viene venerato come l’incarnazione stessa del sole.",
+      "en": "Its burning body causes it to be unpopular in hot parts of the world, but in cold ones, Volcarona is revered as an embodiment of the sun.",
+      "ja": "暑い 土地では 燃える 体は嫌がられるが 寒い 土地では太陽の化身 と 崇められる。",
+      "zh-hans": "在炎热之地因其燃烧的身体而备受嫌弃，但在寒冷之地却被信奉为太阳的化身。",
+      "es-419": "El calor que irradia le granjea pocas simpatías en tierras cálidas. Por el contrario, en las regiones más frías lo veneran como encarnación del sol."
+    }
+  },
+  "C2-012": {
+    "speciesId": "653",
+    "versionId": "40",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "きもちが たかぶりやすい せいかく。たいおんも あがりすぎるので みみでほうねつして れいせいになるのだ。",
+      "ko": "흥분하기 쉬운 성격이다. 체온도 과하게 오르기 때문에 귀로 열을 내보내 냉정을 유지한다.",
+      "zh-tw": "擁有容易亢奮的性情。由於體溫也容易變得過高，因此會從耳朵散熱來冷靜下來。",
+      "fr": "Il a tendance à s’exciter facilement. Comme son corps peut surchauffer, il évacue la chaleur par ses oreilles pour se calmer.",
+      "de": "Es regt sich sehr schnell auf. Da dabei auch sein Körper überhitzt, gibt es Wärme über seine Ohren ab, um sich zu beruhigen.",
+      "es": "Tiende a exaltarse con facilidad. Su temperatura corporal también aumenta en exceso, por lo que expulsa el calor por las orejas para calmarse.",
+      "it": "Si infervora facilmente e, quando capita, il suo corpo si surriscalda, quindi rilascia calore dalle orecchie per calmarsi.",
+      "en": "This Pokémon gets worked up easily. Its body can also overheat, so it uses its ears to dissipate the heat and calm down.",
+      "ja": "気持ちが 昂りやすい 性格。体温も 上がり過ぎるので 耳で放熱して 冷静になるのだ。",
+      "zh-hans": "拥有容易亢奋的性格。体温也很容易变得过高，因此会利用耳朵放热冷静下来。",
+      "es-419": "Tiende a exaltarse con facilidad. Su temperatura corporal también aumenta en exceso, por lo que expulsa el calor por las orejas para calmarse."
+    }
+  },
+  "C2-013": {
+    "speciesId": "654",
+    "versionId": "40",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "しっぽの きのえだに つけた ひをふって なかまに あいずを おくる。きけんなときは クルクル まわす。",
+      "ko": "꼬리의 나뭇가지에 붙인 불꽃을 휘둘러서 동료에게 신호를 보낸다. 위험한 순간에는 빙글빙글 돌린다.",
+      "zh-tw": "會揮動尾巴的樹枝點燃的火焰，向夥伴發送信號。身陷危險時會轉動樹枝畫圈。",
+      "fr": "Il envoie des signaux à ses congénères en mettant le feu à la branche de sa queue et en agitant la flamme. En cas de danger, il la fait tourner.",
+      "de": "Es entzündet den Zweig aus seinem Schweif und schwenkt ihn, um seinen Artgenossen Signale zu geben. Bei Gefahr lässt es ihn kreisen.",
+      "es": "Agita la rama candente de la cola para enviar señales a sus compañeros. En caso de peligro, la mueve describiendo una trayectoria circular.",
+      "it": "Invia segnali ai suoi compagni incendiando e agitando il rametto che ha nella coda. In caso di pericolo lo fa roteare.",
+      "en": "It ignites the twig from its tail and waves the twig around to signal its allies. To indicate danger, it draws circles in the air with the twig’s flame.",
+      "ja": "尻尾の 木の枝に つけた 火を振って 仲間に 合図を 送る。危険なときは クルクル 回す。",
+      "zh-hans": "会点燃尾巴上的树枝并挥动它向伙伴传递信号。遇到危险时会转动树枝画圈。",
+      "es-419": "Agita la rama candente de la cola para enviar señales a sus compañeros. En caso de peligro, la mueve describiendo una trayectoria circular."
+    }
+  },
+  "C2-015": {
+    "speciesId": "850",
+    "versionId": "33",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "からだに ためた かねんガスで はつねつ。 とくに おなかの きいろい ぶぶんが あついのだ。",
+      "ko": "몸속에 모아둔 가연성 가스로 열을 낸다. 특히 배 쪽의 노란 부분이 뜨겁다.",
+      "zh-tw": "靠儲存在體內的可燃氣體 來發熱。熱度最高的是 腹部的黃色部分。",
+      "fr": "Il produit de la chaleur grâce au gaz inflammable qu’il emmagasine dans son corps. La partie jaune de son abdomen est particulièrement brûlante.",
+      "de": "Mit dem entzündlichen Gas in seinem Körper erzeugt es Hitze. Die gelben Stellen an seinem Bauch werden besonders heiß.",
+      "es": "Genera calor consumiendo el gas inflamable que almacena en su cuerpo. Los círculos amarillos del abdomen están particularmente calientes.",
+      "it": "Genera calore grazie ai gas combustibili accumulati nel suo corpo. Le parti gialle del suo addome sono particolarmente calde.",
+      "en": "It stores flammable gas in its body and uses it to generate heat. The yellow sections on its belly get particularly hot.",
+      "ja": "体に 溜めた 可燃ガスで 発熱。 とくに お腹の 黄色い 部分が 熱いのだ。",
+      "zh-hans": "靠储存在体内的可燃气体 来发热。热度最高的是 腹部的黄色部分。",
+      "es-419": "Genera calor consumiendo el gas inflamable que almacena en su cuerpo. Los círculos amarillos del abdomen están particularmente calientes."
+    }
+  },
+  "C2-016": {
+    "speciesId": "851",
+    "versionId": "33",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "はつねつじの たいおんは およそ ８００ど。 からだを ムチのように しならせて とびかかってくるぞ。",
+      "ko": "발열 시의 체온은 약 800도. 몸을 채찍처럼 휘면서 덤벼든다.",
+      "zh-tw": "發熱時的體溫大約有８００度。 會像鞭子那樣彎曲身體， 朝著敵人彈跳過去。",
+      "fr": "Quand il génère de la chaleur, sa température est d’environ 800 °C. Il se sert de son corps comme d’un fouet pour sauter sur ses ennemis.",
+      "de": "Wenn es Hitze erzeugt, beträgt seine Temperatur etwa 800 ºC. Es bewegt seinen Körper wie eine Peitsche, um dann den Gegner anzuspringen.",
+      "es": "Cuando genera calor, su temperatura corporal alcanza aproximadamente los 800 °C. Usa el cuerpo a modo de látigo para lanzarse al ataque.",
+      "it": "Quando genera calore, la temperatura del suo corpo raggiunge gli 800 ºC. Si lancia all’attacco usando il corpo come una frusta.",
+      "en": "When it heats up, its body temperature reaches about 1,500 degrees Fahrenheit. It lashes its body like a whip and launches itself at enemies.",
+      "ja": "発熱時の 体温は およそ ８００度。 体を 鞭のように しならせて 跳びかかってくるぞ。",
+      "zh-hans": "发热时的体温大约有８００度。 会像鞭子那样弯曲身体 朝着敌人弹跳过去。",
+      "es-419": "Cuando genera calor, su temperatura corporal alcanza aproximadamente los 800 °C. Usa el cuerpo a modo de látigo para lanzarse al ataque."
+    }
+  },
+  "C2-017": {
+    "speciesId": "116",
+    "versionId": "40",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "おおきな あいてに おそわれてもはったつした せびれを あやつりすいちゅうを じゆうに にげる。",
+      "ko": "커다란 상대에게 습격당해도 발달한 등지느러미를 사용해 수중에서 자유롭게 도망친다.",
+      "zh-tw": "即使被體型大的對手襲擊，也能操控發達的背鰭，在水中自由自在地逃跑。",
+      "fr": "S’il est attaqué par des adversaires de grande taille, il s’enfuit en nageant agilement grâce à sa nageoire dorsale développée.",
+      "de": "Auch bei Angriffen durch größere Gegner kann es mühelos davonschwimmen, indem es seine gut ausgebildete Rückenflosse einsetzt.",
+      "es": "Si es atacado por un enemigo, por muy grande que sea, nada veloz a un lugar seguro gracias a su fornida aleta dorsal.",
+      "it": "Anche se viene attaccato da un nemico di grandi dimensioni, si mette facilmente in salvo nuotando agilmente con la pinna dorsale ben sviluppata.",
+      "en": "If attacked—even by a large enemy—Horsea effortlessly swims to safety by utilizing its well-developed dorsal fin.",
+      "ja": "大きな 相手に 襲われても発達した 背びれを 操り水中を 自由に 逃げる。",
+      "zh-hans": "即使被体型大的对手袭击，也能操控发达的背鳍，在水中自由自在地逃跑。",
+      "es-419": "Si es atacado por un enemigo, por muy grande que sea, nada veloz a un lugar seguro gracias a su fornida aleta dorsal."
+    }
+  },
+  "C2-018": {
+    "speciesId": "117",
+    "versionId": "40",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "オスが こどもを そだてる。そのとき ちかづくものは もうどくのトゲを つかって おいはらう。",
+      "ko": "수컷이 새끼를 키운다. 이때 접근하는 자가 있으면 맹독을 띠는 가시로 쫓아낸다.",
+      "zh-tw": "是由雄性來養育孩子。育兒時會用帶有劇毒的刺趕走靠近牠們的對象。",
+      "fr": "C’est le mâle qui élève les petits. Il repousse quiconque l’approche avec ses pointes empoisonnées.",
+      "de": "Das Männchen zieht den Nachwuchs auf. Nähert sich in dieser Zeit ein Störenfried, setzt es hochgiftige Stacheln ein, um ihn zu vertreiben.",
+      "es": "En esta especie, es el macho quien se ocupa de cuidar a las crías, a las que defiende con sus púas venenosas de cualquiera que se les acerque.",
+      "it": "Il maschio si occupa dei piccoli e li protegge scacciando con i suoi aculei velenosi chiunque si avvicini.",
+      "en": "The male raises the young. If it is approached while caring for young, it will use its toxic spines to fend off the intruder.",
+      "ja": "オスが 子供を 育てる。そのとき 近づくものは 猛毒のトゲを 使って 追い払う。",
+      "zh-hans": "由雄性负责抚养孩子。育儿期间会用带剧毒的刺赶走靠近它们的东西。",
+      "es-419": "En esta especie, es el macho quien se ocupa de cuidar a las crías, a las que defiende con sus púas venenosas de cualquiera que se les acerque."
+    }
+  },
+  "C2-019": {
+    "speciesId": "230",
+    "versionId": "40",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "ちからを たくわえるため ふかいかいていで ねむっているらしい。めざめると たつまきに なるという。",
+      "ko": "힘을 비축하기 위해 깊은 해저에서 잠들어 있는 듯하다. 눈을 뜨면 회오리를 일으킨다고 전해진다.",
+      "zh-tw": "似乎會在深海的海底沉睡，藉此積蓄自身的力量。據說，當牠醒來就會刮起龍捲風。",
+      "fr": "On raconte qu’il dort au plus profond de l’océan pour accumuler de l’énergie, et qu’à son réveil, il déclenche une tornade.",
+      "de": "Es soll tief unten am Meeresboden schlafen, um Kraft zu sammeln. Man sagt, wenn es aufwacht, löse es einen Tornado aus.",
+      "es": "Se dice que duerme en el fondo del océano para recargar energía y que crea remolinos cuando despierta.",
+      "it": "Si dice che dorma sul fondo dell’oceano per ricaricarsi di energia e che svegliandosi provochi uragani.",
+      "en": "It sleeps deep on the ocean floor to build its energy. It is said to cause tornadoes as it wakes.",
+      "ja": "力を 蓄えるため 深い海底で 眠っているらしい。目覚めると 竜巻に なるという。",
+      "zh-hans": "似乎会为了积蓄力量而在深深的海底沉睡。据说醒来时会刮起龙卷风。",
+      "es-419": "Se dice que duerme en el fondo del océano para recargar energía y que crea remolinos cuando despierta."
+    }
+  },
+  "C2-020": {
+    "speciesId": "120",
+    "versionId": "33",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "なつのおわりの はまべに いくと きそくてきな リズムで ひかる ヒトデマンの むれが みられるよ。",
+      "ko": "늦여름 해변에 가면 규칙적인 리듬으로 빛나는 별가사리의 무리를 볼 수 있다.",
+      "zh-tw": "在夏天快結束時到海邊， 就能看見成群的海星星 有規律地一閃一閃發光。",
+      "fr": "Lorsqu’on se rend en bord de mer à la fin de l’été, on peut voir des groupes de Stari clignoter à un rythme régulier.",
+      "de": "Bei spätsommerlichen Strandbesuchen kann man Gruppen von Sterndu begegnen, deren Kerne in gleichmäßigem Rhythmus aufblinken.",
+      "es": "A finales de verano, se pueden ver grupos de Staryu en la orilla de la playa sincronizando el brillo de sus núcleos a ritmo regular.",
+      "it": "Alla fine dell’estate, sui litorali è possibile osservare gruppi di Staryu che emettono luce a un ritmo regolare.",
+      "en": "If you visit a beach at the end of summer, you’ll be able to see groups of Staryu lighting up in a steady rhythm.",
+      "ja": "夏の終わりの 浜辺に 行くと 規則的な リズムで 光る ヒトデマンの 群れが 見られるよ。",
+      "zh-hans": "夏季快结束时去海边， 就能看到以有规律的节奏 发光的海星星族群。",
+      "es-419": "A finales de verano, se pueden ver grupos de Staryu en la orilla de la playa sincronizando el brillo de sus núcleos a ritmo regular."
+    }
+  },
+  "C2-022": {
+    "speciesId": "131",
+    "versionId": "40",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "ひとを せなかにのせて うみをいく。きげんがいいと きれいな なきごえでうたうことも あるらしい。",
+      "ko": "사람을 등에 태우고 바다를 건넌다. 기분이 좋으면 아름다운 목소리로 노래를 하기도 하는 듯하다.",
+      "zh-tw": "會把人類載在背上渡過大海。據說在牠心情好的時候，還會用美妙的叫聲來唱歌。",
+      "fr": "Il traverse les mers en transportant les gens sur son dos. Il semblerait qu’il chante un air agréable quand il est de bonne humeur.",
+      "de": "Es trägt Menschen auf seinem Rücken übers Meer. Wenn es gut gelaunt ist, stimmt es anscheinend manchmal ein entzückendes Lied an.",
+      "es": "Surca los mares transportando gente sobre el lomo. Al parecer, a veces entona un melodioso canto si está de buen humor.",
+      "it": "Trasporta la gente per il mare sul suo dorso. Se è di buon umore emette un verso dolce e melodioso.",
+      "en": "It ferries people across the sea on its back. It may sing an enchanting cry if it is in a good mood.",
+      "ja": "人を 背中に乗せて 海を行く。機嫌がいいと きれいな 鳴き声で歌うことも あるらしい。",
+      "zh-hans": "会让人坐在自己的背上畅游大海。据说当它心情好的时候，有时还会用悦耳的叫声来唱歌。",
+      "es-419": "Surca los mares transportando gente sobre el lomo. Al parecer, a veces entona un melodioso canto si está de buen humor."
+    }
+  },
+  "C2-023": {
+    "speciesId": "320",
+    "versionId": "33",
+    "match": 0.9844559585492227,
+    "descriptions": {
+      "ja-hrkt": "のみこんだ かいすいを めの うえの はなの あなから ふきだし アピール。 まいにち １トンの ヨワシを くう。",
+      "ko": "들이마신 바닷물을 눈 위의 콧구멍으로 뿜어내어 어필한다. 매일 1톤의 약어리를 먹는다.",
+      "zh-tw": "把喝入的海水從眼睛上方的 鼻孔中噴出來吸引他人。 每天要吃１噸弱丁魚。",
+      "fr": "Il aime faire le beau en recrachant par son évent l’eau qu’il a avalée. Il gobe une tonne de Froussardine chaque jour.",
+      "de": "Es prustet Meerwasser aus den Nasenlöchern, die über seinen Augen liegen. Außerdem frisst es täglich eine Tonne Lusardin.",
+      "es": "Wailmer se come una tonelada de Wishiwashi cada día. Le gusta llamar la atención expulsando chorros de agua marina por su espiráculo.",
+      "it": "Gioca spruzzando l’acqua di mare dalle narici situate sopra gli occhi. Mangia una tonnellata di Wishiwashi al giorno.",
+      "en": "It shows off by spraying jets of seawater from the nostrils above its eyes. It eats a solid ton of Wishiwashi every day.",
+      "ja": "飲みこんだ 海水を 目の 上の 鼻の 穴から 噴き出し アピール。 毎日 １トンの ヨワシを 食う。",
+      "zh-hans": "把喝入的海水从眼睛上方的 鼻孔中喷出来吸引他人。 每天要吃１吨弱丁鱼。",
+      "es-419": "Wailmer se come una tonelada de Wishiwashi cada día. Le gusta llamar la atención expulsando chorros de agua marina por su espiráculo."
+    }
+  },
+  "C2-024": {
+    "speciesId": "321",
+    "versionId": "33",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "おおきな からだを なみのうえで ジャンプさせ しょうげきを うみだし あいてを きぜつ させることがある。",
+      "ko": "커다란 몸으로 파도 위에서 점프해서 그 충격으로 상대를 기절시킬 때가 있다.",
+      "zh-tw": "有時會讓大大的身體 在波浪上跳躍，藉此 製造出衝擊讓對手昏迷。",
+      "fr": "L’énorme fracas causé par ses sauts par-dessus les vagues peut faire perdre connaissance à ses adversaires.",
+      "de": "Springt es mit seinem gewaltigen Körper von einer Welle ab, kann es Gegner allein mit der Wucht des Aufpralls besiegen.",
+      "es": "Puede dejar fuera de combate a sus oponentes con el impacto de su enorme cuerpo al caer en el agua tras uno de sus saltos.",
+      "it": "Con l’impatto creato dal suo enorme corpo quando salta sulle onde è perfino in grado di far perdere i sensi all’avversario.",
+      "en": "It can sometimes knock out opponents with the shock created by breaching and crashing its big body onto the water.",
+      "ja": "大きな 体を 波の上で ジャンプさせ 衝撃を 生みだし 相手を 気絶 させることがある。",
+      "zh-hans": "有时会让大大的身体在波浪上跳跃， 并以此来产生冲击让对手昏迷。",
+      "es-419": "Puede dejar fuera de combate a sus oponentes con el impacto de su enorme cuerpo al caer en el agua tras uno de sus saltos."
+    }
+  },
+  "C2-026": {
+    "speciesId": "746",
+    "versionId": "33",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "１ぴきでは とても ひよわなため むれることで てきに たちむかう のうりょくを かくとくした。",
+      "ko": "1마리로는 너무나도 허약해서 무리를 지어 상대에게 맞서는 능력을 습득했다.",
+      "zh-tw": "單獨１隻十分弱小， 所以學會了透過群體行動， 來對抗敵人的能力。",
+      "fr": "Individuellement, ils sont très faibles. Ils ont donc développé une tactique de déplacement en banc pour résister aux ennemis.",
+      "de": "Weil es alleine unheimlich schwach ist, hat es die Fähigkeit erworben, einen Schwarm zu formen. So kann es sich seinen Gegnern stellen.",
+      "es": "Debido a su manifiesta debilidad cuando van solos, han adquirido la capacidad de agruparse en bancos a la hora de enfrentarse a un enemigo.",
+      "it": "Presi singolarmente sono estremamente deboli. Ciò li ha portati ad acquisire l’abilità di formare un banco quando affrontano il nemico.",
+      "en": "Individually, they’re incredibly weak. It’s by gathering up into schools that they’re able to confront opponents.",
+      "ja": "１匹では とても ひ弱なため 群れることで 敵に 立ち向かう 能力を 獲得した。",
+      "zh-hans": "单独１只十分弱小， 所以学会了通过群体行动 来对抗敌人的能力。",
+      "es-419": "Debido a su manifiesta debilidad cuando van solos, han adquirido la capacidad de agruparse en bancos a la hora de enfrentarse a un enemigo."
+    }
+  },
+  "C2-027": {
+    "speciesId": "747",
+    "versionId": "40",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "エサを さがし うみべを うろつく。おれた バチンウニの トゲをたべようとして よく しびれている。",
+      "ko": "먹이를 찾아 해변을 배회한다. 부러진 찌르성게의 가시를 먹으려다 마비되어 있는 경우가 많다.",
+      "zh-tw": "會在海邊徘徊覓食。不時都會因為要吃啪嚓海膽斷掉的刺而被電得發麻。",
+      "fr": "Il erre en bord de mer en quête de nourriture. Il s’électrocute souvent en essayant de manger des épines de Wattapik trouvées par terre.",
+      "de": "Auf Futtersuche wandert es an Küsten entlang. Versucht es, abgebrochene Britzigel-Stacheln zu essen, bekommt es oft einen elektrischen Schlag.",
+      "es": "Vaga por las orillas en busca de sustento. Suele llevarse calambrazos al intentar comerse las púas rotas de Pincurchin que encuentra.",
+      "it": "Vaga qua e là per le spiagge in cerca di prede. Di tanto in tanto cerca di mangiarsi un aculeo caduto da un Pincurchin e prende la scossa.",
+      "en": "This Pokémon wanders the seaside looking for food. It often gets electric shocks from broken Pincurchin spines that it tries to eat.",
+      "ja": "エサを 探し 海辺を うろつく。折れた バチンウニの トゲを食べようとして よく 痺れている。",
+      "zh-hans": "会在海边徘徊觅食。时常会因为要吃啪嚓海胆断掉的刺而被电得发麻。",
+      "es-419": "Vaga por las orillas en busca de sustento. Suele llevarse calambrazos al intentar comerse las púas rotas de Pincurchin que encuentra."
+    }
+  },
+  "C2-028": {
+    "speciesId": "748",
+    "versionId": "40",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "じぶんの あしで つくった ドームがすみか。 しおの ながれを ツノでさっちして しゅういを さぐる。",
+      "ko": "자신의 다리로 만든 돔이 보금자리다. 조류를 뿔로 감지해서 주위를 살핀다.",
+      "zh-tw": "會把自己的腳搭起的圓頂當成住處。能夠用角偵測海流來探查四周的狀況。",
+      "fr": "Il vit sous le dôme formé par ses pattes. Ses pointes lui permettent d’analyser les courants marins et ainsi de surveiller les alentours.",
+      "de": "Seine Beine bilden eine Kuppel, in der es lebt. Mit seinen Hörnern erkennt es den Strom der Gezeiten und erkundet seine Umgebung.",
+      "es": "Vive dentro de la cúpula que forma con las extremidades. Usa sus pinchos para sentir el flujo de las mareas y analizar sus alrededores.",
+      "it": "Vive in una cupola creata coi suoi stessi tentacoli. Usa gli artigli per scandagliare i dintorni e percepire i movimenti della marea.",
+      "en": "This Pokémon lives within a dome made by its own legs. Toxapex monitors its surroundings by sensing the flow of the tide through its spikes.",
+      "ja": "自分の 脚で 作った ドームが棲み処。 潮の 流れを ツノで察知して 周囲を 探る。",
+      "zh-hans": "会把自己的脚搭起的圆顶当成住处。通过角感知潮水的流动来探查四周。",
+      "es-419": "Vive dentro de la cúpula que forma con las extremidades. Usa sus pinchos para sentir el flujo de las mareas y analizar sus alrededores."
+    }
+  },
+  "C2-029": {
+    "speciesId": "25",
+    "versionId": "40",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "りょうほほには でんきを ためこむふくろがある。 おこると ためこんだでんきを いっきに はなってくる。",
+      "ko": "양 볼에는 전기를 저장하는 주머니가 있다. 화가 나면 저장한 전기를 단숨에 방출한다.",
+      "zh-tw": "雙頰上有儲存電力的囊袋。一旦生氣就會把儲存的電力一口氣釋放出來。",
+      "fr": "Quand il s’énerve, il libère instantanément l’énergie emmagasinée dans les poches de ses joues.",
+      "de": "Ist es wütend, entlädt sich augenblicklich die Elektrizität, die es in seinen Backentaschen gespeichert hat.",
+      "es": "Cuando se enfada, este Pokémon descarga la energía que almacena en el interior de las bolsas de las mejillas.",
+      "it": "Quando s’arrabbia, libera subito l’energia accumulata nelle sacche sulle guance.",
+      "en": "When it is angered, it immediately discharges the energy stored in the pouches in its cheeks.",
+      "ja": "両頬には 電気を 溜めこむ袋がある。 怒ると 溜めこんだ電気を 一気に 放ってくる。",
+      "zh-hans": "两颊上有储存电力的囊袋。一旦生气就会把储存的电力一口气释放出来。",
+      "es-419": "Cuando se enfada, este Pokémon descarga la energía que almacena en el interior de las bolsas de las mejillas."
+    }
+  },
+  "C2-030": {
+    "speciesId": "26",
+    "versionId": "27",
+    "match": 0.3431372549019608,
+    "descriptions": {
+      "ja-hrkt": "でんげきは １０まんボルトに たっすることもあり ヘタにさわると インドぞうでも きぜつする。",
+      "ko": "전격은 10만볼트에 이르기도 해서 잘못 만지면 인도코끼리라도 기절한다.",
+      "zh-tw": "電擊有時候會達到十萬伏特， 不小心碰到的話， 連印度象也會昏厥。",
+      "fr": "Ce Pokémon peut accumuler jusqu’à 100 000 volts. Il peut ainsi assommer un éléphant juste en le touchant.",
+      "de": "Seine elektrischen Ladungen erreichen bis zu 100 000 V. Bei unvorsichtigem Kontakt wird sogar ein indischer Elefant bewusstlos.",
+      "es": "Suelta descargas eléctricas de hasta 100 000 voltios, con lo que es capaz de derribar al mayor de los Pokémon.",
+      "it": "Le sue scariche elettriche, che raggiungono i 100.000 volt, potrebbero far svenire persino un elefante indiano.",
+      "en": "It unleashes electric shocks that can reach 100,000 volts. When agitated, it can knock out even an Indian elephant.",
+      "ja": "電撃は １０万ボルトに 達することもあり ヘタに触ると インド象でも 気絶する。",
+      "zh-hans": "电击有时候会达到十万伏特， 不小心碰到的话， 连印度象也会昏厥。",
+      "es-419": "Suelta descargas eléctricas de hasta 100 000 voltios, con lo que es capaz de derribar al mayor de los Pokémon."
+    }
+  },
+  "C2-031": {
+    "speciesId": "170",
+    "versionId": "40",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "ひかりの とどかない かいていにくらす。 しょくしゅを ひからせなかまと コミュニケーション。",
+      "ko": "빛이 닿지 않는 해저에 산다. 촉수를 빛내 동료들과 커뮤니케이션을 한다.",
+      "zh-tw": "在光線無法觸及的海底生活。讓觸手發光來與夥伴們交流。",
+      "fr": "Ce Pokémon vit dans les profondeurs marines que le soleil n’atteint pas. Il communique avec ses congénères à l’aide de ses antennes lumineuses.",
+      "de": "Es lebt in den Tiefen des Meeres, zu denen kein Licht durchdringt. Es kommuniziert mit anderen Lampi, indem es seine Antennen aufblitzen lässt.",
+      "es": "Vive en lo más profundo del océano, donde ya no alcanza la luz. Se comunica con los de su especie emitiendo luces con las antenas.",
+      "it": "Vive nelle profondità marine al riparo dalla luce del sole. Comunica con i propri simili emettendo luce dalle antenne.",
+      "en": "It lives in ocean depths beyond the reach of sunlight. It flashes lights on its antennae to communicate with others of its kind.",
+      "ja": "光の 届かない 海底に暮らす。 触手を 光らせ仲間と コミュニケーション。",
+      "zh-hans": "在光线都无法到达的海底生活。让触手发光来与伙伴们交流。",
+      "es-419": "Vive en lo más profundo del océano, donde ya no alcanza la luz. Se comunica con los de su especie emitiendo luces con las antenas."
+    }
+  },
+  "C2-032": {
+    "speciesId": "171",
+    "versionId": "40",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "エサを おびきよせるためにまぶしく かがやく ぶぶんはせびれの いちぶが へんかしたもの。",
+      "ko": "먹이를 유인하기 위해 눈부시게 빛나는 부분은 등지느러미의 일부가 변화한 것이다.",
+      "zh-tw": "為了引誘食物上門而發出耀眼亮光的部分，是由背鰭的一部分變化而成。",
+      "fr": "Les organes lumineux de ce Pokémon résultent de la mutation d’une partie de sa nageoire dorsale. Il s’en sert pour attirer ses proies.",
+      "de": "Die grell leuchtenden Fortsätze, mit denen dieses Pokémon Beute anlockt, haben sich aus seiner Rückenflosse entwickelt.",
+      "es": "Las esferas luminiscentes con las que atrae a sus presas son en realidad el resultado de la mutación parcial de su aleta dorsal.",
+      "it": "Parte della sua pinna dorsale è mutata nelle sfere luminose con cui attira le prede.",
+      "en": "Portions of its dorsal fin mutated, becoming the parts that glow brightly to lure prey.",
+      "ja": "エサを 誘き寄せるために眩しく 輝く 部分は背びれの 一部が 変化したもの。",
+      "zh-hans": "它身上为了吸引猎物而发出耀眼光芒的部分，是由背鳍的一部分变化而来的。",
+      "es-419": "Las esferas luminiscentes con las que atrae a sus presas son en realidad el resultado de la mutación parcial de su aleta dorsal."
+    }
+  },
+  "C2-033": {
+    "speciesId": "479",
+    "versionId": "40",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "でんきのような からだは いちぶのきかいに はいりこむことが できる。そして そのからだで いたずらする。",
+      "ko": "전기 같은 몸은 일부 기계에 들어갈 수 있다. 그리고 그 몸으로 장난을 친다.",
+      "zh-tw": "如同電一般的身體能進到一部分的機器裡，並用其作為身體來惡作劇。",
+      "fr": "Son corps semblable à de l’électricité lui permet de prendre le contrôle de certains appareils ménagers pour jouer des tours aux autres.",
+      "de": "Sein Körper ähnelt Elektrizität und erlaubt es ihm, in einige Geräte einzudringen, um dann damit für Chaos zu sorgen.",
+      "es": "Con su cuerpo eléctrico puede infiltrarse en algunos aparatos para controlarlos y hacer travesuras.",
+      "it": "Il suo corpo simile all’elettricità può introdursi in alcuni apparecchi, di cui prende il controllo per combinare guai.",
+      "en": "Its electricity-like body can enter some kinds of machines and take control in order to make mischief.",
+      "ja": "電気のような 体は 一部の機械に 入り込むことが できる。そして その体で いたずらする。",
+      "zh-hans": "如同电一般的身体能够进入到一部分机器里，并将其作为躯体来恶作剧。",
+      "es-419": "Con su cuerpo eléctrico puede infiltrarse en algunos aparatos para controlarlos y hacer travesuras."
+    }
+  },
+  "C2-034": {
+    "speciesId": "602",
+    "versionId": "40",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "１ぴきの でんりょくは ちいさいがたくさんの シビシラスが つながるとかみなりと おなじ いりょくになる。",
+      "ko": "한 마리의 전력은 적지만 많은 저리어가 연결되면 번개와 같은 위력이 된다.",
+      "zh-tw": "１隻的電力雖小，但只要多隻麻麻小魚聚集在一起，威力便可媲美雷電。",
+      "fr": "Tout seuls, ils ne dégagent pas beaucoup d’électricité, mais un banc d’Anchwatt produit la même puissance qu’un éclair.",
+      "de": "Allein erzeugt es nur wenig Strom, doch wenn sich viele Zapplardin miteinander verbinden, gleicht ihre Kraft der eines Blitzes.",
+      "es": "La electricidad de uno solo es insignificante, pero, si multitud de Tynamo se conectan, consiguen la potencia de un rayo.",
+      "it": "La carica elettrica di un Tynamo è debole, ma se più esemplari si uniscono raggiungono la potenza di un fulmine.",
+      "en": "While one alone doesn’t have much power, a chain of many Tynamo can be as powerful as lightning.",
+      "ja": "１匹の 電力は 小さいがたくさんの シビシラスが つながると雷と 同じ 威力になる。",
+      "zh-hans": "１条的电力虽小，但是许多麻麻小鱼聚在一起，其威力可以比得上雷电。",
+      "es-419": "La electricidad de uno solo es insignificante, pero, si multitud de Tynamo se conectan, consiguen la potencia de un rayo."
+    }
+  },
+  "C2-035": {
+    "speciesId": "603",
+    "versionId": "40",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "まるい もようが はつでん きかん。あいてに まきついてから もようをおしつけて でんきを ながすのだ。",
+      "ko": "둥근 무늬가 발전 기관이다. 상대를 휘감은 후 무늬를 딱 붙여서 전기를 흘려보낸다.",
+      "zh-tw": "圓圓的花紋是發電器官。會先纏住對手，然後把花紋壓在對手身上後放出電流。",
+      "fr": "Ses taches rondes sont des organes qui émettent de l’électricité. Il s’enroule autour de ses proies et les électrocute.",
+      "de": "Die runden Flecken sind Organe, die Strom erzeugen. Es schlingt sich um seinen Gegner, presst sie gegen ihn und aktiviert sie.",
+      "es": "Las motas redondas componen su aparato electrificador. Enrolla a su rival y deja que la corriente fluya por ellas.",
+      "it": "I motivi circolari sono organi generatori di corrente. Si avvolge al nemico premendoglieli addosso per poi rilasciare una scarica elettrica.",
+      "en": "They coil around foes and shock them with electricity-generating organs that seem simply to be circular patterns.",
+      "ja": "丸い 模様が 発電 器官。相手に 巻きついてから 模様を押しつけて 電気を 流すのだ。",
+      "zh-hans": "圆圆的花纹是发电器官。会先缠住对手，然后把花纹压在对手身上后放出电流。",
+      "es-419": "Las motas redondas componen su aparato electrificador. Enrolla a su rival y deja que la corriente fluya por ellas."
+    }
+  },
+  "C2-037": {
+    "speciesId": "618",
+    "versionId": "33",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "ひがたが すみか。 どろに すむ さいきんに よって でんきを つくる きかんが はったつした。",
+      "ko": "갯벌이 보금자리다. 진흙 속에 사는 세균에 의해 전기를 만드는 기관이 발달했다.",
+      "zh-tw": "潮間帶便是牠的巢穴。 製造電的器官由於 泥裡的細菌而發達起來。",
+      "fr": "Les vasières sont son habitat de prédilection. Il a développé un organe générant de l’électricité grâce aux bactéries présentes dans la boue.",
+      "de": "Dieses Pokémon lebt im Morast. Dank der dortigen Bakterien hat es ein Organ entwickelt, mit dem es Strom erzeugen kann.",
+      "es": "Vive en humedales costeros. Ha desarrollado un órgano que produce electricidad gracias a una bacteria que vive en el lodo.",
+      "it": "Abita i fondali che emergono durante la bassa marea. Ha sviluppato un organo che produce elettricità grazie a un batterio che vive nel fango.",
+      "en": "Thanks to bacteria that lived in the mud flats with it, this Pokémon developed the organs it uses to generate electricity.",
+      "ja": "干潟が すみか。 泥に 棲む 細菌に よって 電気を つくる 器官が 発達した。",
+      "zh-hans": "潮间带便是它的巢穴。 制造电的器官由于 泥里的细菌而发达起来。",
+      "es-419": "Vive en humedales costeros. Ha desarrollado un órgano que produce electricidad gracias a una bacteria que vive en el lodo."
+    }
+  },
+  "C2-038": {
+    "speciesId": "877",
+    "versionId": "40",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "いつも タネを たべて くうふくをおさえているが くうふくが すぎるとこころが すさんで そぼうになる。",
+      "ko": "항상 씨앗을 먹으며 배고픔을 억누르고 있으나, 너무 배가 고프면 성격이 거칠고 난폭해진다.",
+      "zh-tw": "總是靠吃種子來抑制飢餓感。但若是餓肚子餓過了頭，就會心煩意亂，變得粗暴。",
+      "fr": "Il mange constamment des graines pour satisfaire son appétit. Quand il est trop affamé, il s’énerve et devient violent.",
+      "de": "Es frisst immerzu Samen, um seinen Hunger zu stillen. Wird dieser jedoch zu groß, verliert es die Nerven und verfällt in rasende Wut.",
+      "es": "Come semillas continuamente para aplacar el apetito, pero, cuando tiene demasiada hambre, pierde los estribos y se pone hecho una furia.",
+      "it": "Mangia semi in continuazione per cercare di placare la fame, ma quando ne ha troppa s’innervosisce e diventa una furia.",
+      "en": "Morpeko eats seeds constantly to keep its hunger at bay. If it’s hungry for too long, it grows wild and brutish.",
+      "ja": "いつも タネを 食べて 空腹を抑えているが 空腹が 過ぎると心が 荒んで 粗暴になる。",
+      "zh-hans": "虽然总是在靠吃种子来抑制饥饿感，但若是饿过头，就会心烦意乱变得粗暴。",
+      "es-419": "Come semillas continuamente para aplacar el apetito, pero, cuando tiene demasiada hambre, pierde los estribos y se pone hecho una furia."
+    }
+  },
+  "C2-039": {
+    "speciesId": "175",
+    "versionId": "33",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "カラのなかに しあわせが たくさん つまっているらしく やさしくされると こううんを わけあたえる という。",
+      "ko": "껍질 안에 행복이 가득 차 있어서 상냥하게 대해준 사람에게 행운을 나누어 준다고 한다.",
+      "zh-tw": "殼內好像塞滿了許多幸福， 據說只要溫柔地對待牠， 牠就會把幸運分給對方。",
+      "fr": "Sa coquille est remplie de joie. On dit que s’il est bien traité, il porte chance.",
+      "de": "Seine Schale ist voll von Freude. Es heißt, wenn man es freundlich und gut behandelt, teile es sein Glück.",
+      "es": "El cascarón parece estar lleno de alegría. Dicen que trae buena suerte si se le trata con cariño.",
+      "it": "Sembra che il suo guscio sia ricolmo di felicità. Si dice che porti fortuna se lo si tratta bene.",
+      "en": "The shell seems to be filled with joy. It is said that it will share good luck when treated kindly.",
+      "ja": "殻の中に 幸せが たくさん つまっているらしく 優しくされると 幸運を 分け与える という。",
+      "zh-hans": "壳内好像塞满了很多幸福， 据说如果能温柔对待它， 它就会把幸运分给对方。",
+      "es-419": "El cascarón parece estar lleno de alegría. Dicen que trae buena suerte si se le trata con cariño."
+    }
+  },
+  "C2-040": {
+    "speciesId": "176",
+    "versionId": "33",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "こころやさしい ひとの まえに しあわせを もたらすため すがたを あらわすと いわれている。",
+      "ko": "마음 착한 사람에게 행복을 가져다주기 위해 모습을 드러낸다고 전해진다.",
+      "zh-tw": "據說牠會為了將 幸福帶給心地善良 的人而現身。",
+      "fr": "On dit qu’il se montre aux personnes dotées d’un cœur pur pour leur apporter joie et bonheur.",
+      "de": "Man sagt, es zeige sich nur gutherzigen und einfühlsamen Menschen und überschütte sie dann mit Freude.",
+      "es": "Dicen que se le aparece a la gente de buen corazón y la inunda de felicidad.",
+      "it": "Si dice che appaia alle persone buone e premurose, inondandole di felicità.",
+      "en": "They say that it will appear before kindhearted, caring people and shower them with happiness.",
+      "ja": "心優しい 人の 前に 幸せを もたらすため 姿を 現すと 言われている。",
+      "zh-hans": "据说它是为了将幸福带给 性格温柔的人而现身的。",
+      "es-419": "Dicen que se le aparece a la gente de buen corazón y la inunda de felicidad."
+    }
+  },
+  "C2-041": {
+    "speciesId": "468",
+    "versionId": "33",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "あらそいごとや もめごとが おこる ばしょには すがたを みせない。 ちかごろは ほとんど みかけない。",
+      "ko": "분쟁이나 다툼이 일어나는 장소에는 모습을 드러내지 않는다. 최근에는 거의 보이지 않는다.",
+      "zh-tw": "不會出現在發生 爭端和紛亂的地方。 近來幾乎見不到牠的身影。",
+      "fr": "Il ne se montre jamais en temps de guerre ou de conflit. Ces derniers temps, il est rare de le croiser.",
+      "de": "Es zeigt sich nie an Orten, wo Streit und Zwietracht herrschen. In letzter Zeit wird es kaum noch gesehen.",
+      "es": "Este Pokémon jamás se muestra en lugares donde reine la discordia y la disensión. Últimamente apenas se avistan ejemplares.",
+      "it": "Non appare dove è in corso un conflitto o un litigio. Di recente non si vede quasi mai.",
+      "en": "These Pokémon are never seen anywhere near conflict or turmoil. In recent times, they’ve hardly been seen at all.",
+      "ja": "争い事や もめ事が 起こる 場所には 姿を 見せない。 近ごろは ほとんど 見かけない。",
+      "zh-hans": "不会出现在发生 争端和纷乱的地方。 近来几乎见不到它的身影。",
+      "es-419": "Este Pokémon jamás se muestra en lugares donde reine la discordia y la disensión. Últimamente apenas se avistan ejemplares."
+    }
+  },
+  "C2-042": {
+    "speciesId": "177",
+    "versionId": "33",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "きように きのみきを かけのぼる。 えださきに できた あたらしい きのめを このんで ついばむ。",
+      "ko": "능숙하게 나무줄기를 타고 올라간다. 가지 끝에 새로 자란 나무순을 즐겨 먹는다.",
+      "zh-tw": "能夠靈巧地跳上樹幹。 喜歡在枝頭上啄食 新長出來的嫩芽。",
+      "fr": "Il est très doué pour grimper aux arbres et ainsi manger les bourgeons dont il raffole.",
+      "de": "Es ist ein hervorragender Kletterer. Besonders gern steigt es auf Bäume und frisst die jungen Triebe ab.",
+      "es": "Trepa con gran habilidad por el tronco de los árboles, donde aprovecha para picotear los brotes nuevos.",
+      "it": "È molto bravo ad arrampicarsi sui tronchi degli alberi per mangiare i germogli appena spuntati.",
+      "en": "It is extremely good at climbing tree trunks and likes to eat the new sprouts on the trees.",
+      "ja": "器用に 木の幹を 駆け登る。 枝先に できた 新しい 木の芽を 好んで ついばむ。",
+      "zh-hans": "能够灵巧地跳上树干。 喜欢在枝头上啄食 新长出来的嫩芽。",
+      "es-419": "Trepa con gran habilidad por el tronco de los árboles, donde aprovecha para picotear los brotes nuevos."
+    }
+  },
+  "C2-043": {
+    "speciesId": "178",
+    "versionId": "33",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "ほとんど うごかず なきもせず じっとするのは かこと みらいを みているからだと しんじられている。",
+      "ko": "움직이거나 울음소리를 내지 않고 가만히 있는 것은 과거와 미래를 보고 있기 때문이라고 여겨진다.",
+      "zh-tw": "人們相信牠之所以幾乎 不動也不叫地靜靜待著， 是因為牠正注視著過去和未來。",
+      "fr": "On dit qu’il reste immobile et silencieux parce qu’il observe simultanément le passé et le futur.",
+      "de": "Man sagt, es sei so still und in sich gekehrt, weil es die Zukunft und die Vergangenheit parallel sieht.",
+      "es": "Dicen que se mantiene prácticamente inmóvil y en silencio porque observa el pasado y el futuro al mismo tiempo.",
+      "it": "Si dice che se ne stia immobile e in silenzio perché sta osservando passato e futuro allo stesso tempo.",
+      "en": "They say that it stays still and quiet because it is seeing both the past and future at the same time.",
+      "ja": "ほとんど 動かず 鳴きもせず じっとするのは 過去と 未来を 見ているからだと 信じられている。",
+      "zh-hans": "人们相信它之所以会几乎一动不动， 也不鸣叫，就那么呆着， 是因为它在注视着过去和未来。",
+      "es-419": "Dicen que se mantiene prácticamente inmóvil y en silencio porque observa el pasado y el futuro al mismo tiempo."
+    }
+  },
+  "C2-044": {
+    "speciesId": "561",
+    "versionId": "33",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "サイコパワーで そらを とぶ。 こだいとしの まもりがみ とも そのつかいとも いわれている。",
+      "ko": "사이코 파워로 하늘을 난다. 고대 도시의 수호신 또는 수호신의 사자로 일컬어진다.",
+      "zh-tw": "利用精神力量在空中飛翔， 被稱為古代都市的守護神。 也有人認為牠是守護神的使者。",
+      "fr": "Il vole grâce à ses pouvoirs psychiques. Certains disent qu’il était le dieu protecteur d’une ville antique, d’autres, son messager.",
+      "de": "Es fliegt mithilfe seiner Psycho-Kräfte. Einige sagen, es war einst der Wächter einer Stadt aus uralten Zeiten. Andere sagen, es war sein Bote.",
+      "es": "Vuela gracias a sus poderes psíquicos. Dicen que había sido la deidad protectora de una antigua ciudad, si bien otros creen que era su mensajero.",
+      "it": "Vola grazie ai suoi poteri psichici. Si dice che fosse lo spirito custode di un’antica città o il suo messaggero.",
+      "en": "Psychic power allows these Pokémon to fly. Some say they were the guardians of an ancient city. Others say they were the guardians’ emissaries.",
+      "ja": "サイコパワーで 空を 飛ぶ。 古代都市の 守り神 とも その遣いとも いわれている。",
+      "zh-hans": "利用精神力量在空中飞翔， 被称为古代都市的守护神。 也有人认为它是守护神的使者。",
+      "es-419": "Vuela gracias a sus poderes psíquicos. Dicen que había sido la deidad protectora de una antigua ciudad, si bien otros creen que era su mensajero."
+    }
+  },
+  "C2-045": {
+    "speciesId": "592",
+    "versionId": "33",
+    "match": 0.9942857142857143,
+    "descriptions": {
+      "ja-hrkt": "ベールの ような てあしで エモノを だきかかえ ８０００メートルの しんかいへと ひきずりこむ。",
+      "ko": "베일과도 같은 손발로 먹이를 끌어안아 8000m 아래의 심해로 끌고 들어간다.",
+      "zh-tw": "會用薄紗般的手腳 纏住獵物，將對手拖進 ８０００公尺深的海中。",
+      "fr": "Il utilise ses membres en forme de voiles pour enlacer ses proies et les entraîner à 8 000 m de profondeur sous la surface de l’eau.",
+      "de": "Es hält seine Beute mit seinen schleierartigen Armen fest und zerrt sie 8 000 m tief ins Meer.",
+      "es": "Atenaza a las presas con sus tentáculos en forma de velo y las sumerge a 8000 m de profundidad.",
+      "it": "Agguanta la preda con i suoi tentacoli a forma di velo e poi la trascina a 8.000 m sotto il livello del mare.",
+      "en": "It envelops its prey in its veillike arms and draws it down to the deeps, five miles below the ocean’s surface.",
+      "ja": "ベールの ような 手足で 獲物を 抱きかかえ ８０００メートルの 深海へと 引きずり込む。",
+      "zh-hans": "会用薄纱般的手脚 缠住猎物，将对手拖进 ８０００米深的海中。",
+      "es-419": "Atenaza a las presas con sus tentáculos en forma de velo y las sumerge a 8000 m de profundidad."
+    }
+  },
+  "C2-046": {
+    "speciesId": "593",
+    "versionId": "33",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "からだの ほとんどが かいすいと おなじ せいぶんで できている。 ちんぼつせんを ねじろにする。",
+      "ko": "몸의 대부분이 바닷물과 같은 성분으로 이루어져 있다. 침몰선을 거처로 삼는다.",
+      "zh-tw": "身體的絕大部分都由 與海水相同的成分組成。 會把沉船當成自己的城堡。",
+      "fr": "Son corps est composé presque entièrement d’une substance identique à l’eau de mer. Les épaves de navires sont ses bastions.",
+      "de": "Sein Körper besteht zum größten Teil aus den gleichen Elementen wie Meerwasser. Es nutzt versunkene Schiffe als Basis.",
+      "es": "Su cuerpo está compuesto en su mayor parte de agua salada. Crea su guarida con navíos hundidos.",
+      "it": "Il suo corpo è costituito per la maggior parte dagli stessi elementi che compongono l’acqua marina. Si serve dei relitti delle navi come tana.",
+      "en": "Most of this Pokémon’s body composition is identical to sea water. It makes sunken ships its lair.",
+      "ja": "体の ほとんどが 海水と 同じ 成分で できている。 沈没船を 根城にする。",
+      "zh-hans": "身体的绝大部分都由 与海水相同的成分组成。 会把沉船当成自己的城堡。",
+      "es-419": "Su cuerpo está compuesto en su mayor parte de agua salada. Crea su guarida con navíos hundidos."
+    }
+  },
+  "C2-047": {
+    "speciesId": "720",
+    "versionId": "23",
+    "match": 0.9942196531791907,
+    "descriptions": {
+      "ja-hrkt": "くうかんを ゆがめる リングで あらゆる ものを はなれた ばしょへ とばしてしまう トラブルメーカー。",
+      "ko": "공간을 뒤트는 링으로 모든 것을 멀리 떨어진 곳으로 날려버리고 마는 트러블메이커다.",
+      "fr": "Ce fauteur de troubles est doté d’anneaux qui déforment l’espace et lui permettent d’expédier au loin n’importe quel objet.",
+      "de": "Mittels seiner Ringe, die Raumkrümmungen verursachen, verfrachtet dieser Unruhestifter alles und jeden an die entlegensten Orte.",
+      "es": "Este problemático Pokémon envía cualquier objeto a lugares remotos mediante unos anillos que deforman el espacio.",
+      "it": "È un gran combinaguai e spedisce lontano tutto ciò che gli capita a tiro grazie ai suoi anelli in grado di piegare lo spazio.",
+      "en": "This troublemaker sends anything and everything to faraway places using its loop, which can warp space.",
+      "ja": "空間を ゆがめる リングで あらゆる ものを 離れた 場所へ 飛ばしてしまう トラブルメーカー。",
+      "es-419": "Este problemático Pokémon envía cualquier objeto a lugares remotos mediante unos anillos que deforman el espacio."
+    }
+  },
+  "C2-048": {
+    "speciesId": "854",
+    "versionId": "40",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "さびしく しんだものの たましいがのみのこしの こうちゃに とりついた。ホテルや みんかに あらわれる。",
+      "ko": "외롭게 죽은 자의 영혼이 마시다 남은 홍차에 깃들었다. 호텔이나 민가에 나타난다.",
+      "zh-tw": "死於孤獨的死者之魂附在了喝剩的紅茶上。會在旅館或民宅出現。",
+      "fr": "Ce Pokémon naît quand l’âme d’une personne esseulée prend possession des restes de thé noir. Il apparaît dans les hôtels et les maisons.",
+      "de": "Die Seele eines einsam Verstorbenen hat von halb ausgetrunkenem Schwarztee Besitz ergriffen. Fatalitee zeigt sich in Hotels und Wohnhäusern.",
+      "es": "Surgen cuando el alma de alguien que haya muerto en soledad posee un té a medio beber. Aparecen en hoteles y residencias.",
+      "it": "Nasce quando l’anima di una persona morta in solitudine prende possesso di una tazza di tè lasciata a metà. Si palesa spesso in case e hotel.",
+      "en": "The soul of someone who died alone possessed some leftover tea. This Pokémon appears in hotels and houses.",
+      "ja": "寂しく 死んだ者の 魂が飲み残しの 紅茶に 取り憑いた。ホテルや 民家に 現れる。",
+      "zh-hans": "死于孤独的死者之魂附在了喝剩的红茶上。会在旅馆或民宅出现。",
+      "es-419": "Surgen cuando el alma de alguien que haya muerto en soledad posee un té a medio beber. Aparecen en hoteles y residencias."
+    }
+  },
+  "C2-049": {
+    "speciesId": "855",
+    "versionId": "40",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "こうちゃで できた からだはクセは あるものの おいしいがのみすぎると しんでしまうことも。",
+      "ko": "홍차로 된 몸은 독특하면서도 맛있지만 너무 마시면 죽을 수도 있다.",
+      "zh-tw": "以紅茶構成的身體風味獨特卻不失美味，但飲用過量可能致死。",
+      "fr": "Son corps constitué de thé noir a un goût assez particulier, mais délicieux. Néanmoins, en boire trop peut être fatal.",
+      "de": "Sein aus Schwarztee bestehender Körper hat ein markantes, doch angenehmes Aroma. Übermäßiger Genuss kann aber zum Tod führen.",
+      "es": "Su cuerpo, hecho de té, tiene un sabor particular pero agradable. Sin embargo, beber demasiado puede resultar mortal.",
+      "it": "Il suo corpo, costituito di tè, ha un sapore peculiare ma piacevole. Tuttavia, berne troppo può essere fatale.",
+      "en": "The tea that composes Polteageist’s body has a distinct and enjoyable flavor. Drinking too much, however, can be fatal.",
+      "ja": "紅茶で できた 体はクセは あるものの 美味しいが飲みすぎると 死んでしまうことも。",
+      "zh-hans": "由红茶组成的身体风味独特又不失美味，但饮用过量可能会致死。",
+      "es-419": "Su cuerpo, hecho de té, tiene un sabor particular pero agradable. Sin embargo, beber demasiado puede resultar mortal."
+    }
+  },
+  "C2-050": {
+    "speciesId": "66",
+    "versionId": "47",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "ぜんしんが きんにくになっておりこどもほどの おおきさしかないのにおとな １００にんを なげとばせる。",
+      "ko": "몸집은 어린아이만 하지만 온몸이 근육으로 되어 있어서 어른 100명은 날려 버릴 수 있다.",
+      "zh-tw": "全身都是肌肉，雖然體型只有小孩那麼大，卻可以扔飛１００個大人。",
+      "fr": "Son corps est entièrement composé de muscles. Même s’il fait la taille d’un petit enfant, il peut projeter en l’air une centaine d’adultes.",
+      "de": "Sein ganzer Körper besteht aus Muskeln. Auch wenn es nur so groß wie ein Menschenkind ist, kann es 100 Erwachsene durch die Luft werfen.",
+      "es": "Es una masa de músculos y, pese a su pequeño tamaño, tiene fuerza de sobra para levantar en brazos a cien personas.",
+      "it": "Il suo corpo è formato interamente da muscoli. Non è più alto di un bambino, ma può sollevare e lanciare 100 adulti.",
+      "en": "Its whole body is composed of muscles. Even though it’s the size of a human child, it can hurl 100 grown-ups.",
+      "ja": "全身が 筋肉になっており子供ほどの 大きさしかないのに大人 １００人を 投げ飛ばせる。",
+      "zh-hans": "全身都是肌肉，虽然只有小孩那么大，却可以扔飞１００个成年人。",
+      "es-419": "Es una masa de músculos y, pese a su pequeño tamaño, tiene fuerza de sobra para levantar con sus brazos a cien personas."
+    }
+  },
+  "C2-051": {
+    "speciesId": "67",
+    "versionId": "33",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "すごく きょうじんな にくたいなので パワーセーブ ベルトを つけて つよさを せいぎょしている。",
+      "ko": "엄청나게 강한 육체를 지녔기 때문에 파워 세이브 벨트를 차서 힘을 제어하고 있다.",
+      "zh-tw": "因為肉體非常強韌， 所以戴著力量限制腰帶 來控制力量。",
+      "fr": "Son corps est si puissant qu’il lui faut une ceinture pour maîtriser sa force.",
+      "de": "Dieses Pokémon ist superstark. Es kann sich nur mit einem kraftregulierenden Gürtel bewegen.",
+      "es": "Su musculoso cuerpo es tan fuerte que usa un cinto antifuerza para controlar sus movimientos.",
+      "it": "Il suo corpo muscoloso è così forte che usa una cintura per contenere la sua potenza.",
+      "en": "Its muscular body is so powerful, it must wear a power-save belt to be able to regulate its motions.",
+      "ja": "すごく 強靭な 肉体なので パワーセーブ ベルトを つけて 強さを 制御している。",
+      "zh-hans": "因为肉体非常强韧， 所以戴着力量限制腰带 来控制力量。",
+      "es-419": "Su musculoso cuerpo es tan fuerte que usa un cinto antifuerza para controlar sus movimientos."
+    }
+  },
+  "C2-052": {
+    "speciesId": "68",
+    "versionId": "33",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "４ほんのうでを すばやく うごかし あらゆる かくどから やすむことなく パンチや チョップを たたきこむ。",
+      "ko": "4개의 팔을 재빠르게 움직여서 모든 각도에서 쉬지 않고 펀치와 당수를 날린다.",
+      "zh-tw": "能夠迅速活動４隻手臂， 從各種角度毫不停歇地 使出拳擊或手刀。",
+      "fr": "Il peut bouger ses quatre bras à grande vitesse et frapper du poing ou du tranchant de la main dans toutes les directions sans se fatiguer.",
+      "de": "Es verwendet seine vier Arme, um seine Gegner unermüdlich mit schnellen Schlägen aus allen Winkeln einzudecken.",
+      "es": "Mueve rápidamente sus cuatro brazos para asestar incesantes golpes y puñetazos desde todos los ángulos.",
+      "it": "Agita velocemente le quattro braccia tempestando gli avversari di pugni e colpi da ogni direzione.",
+      "en": "It quickly swings its four arms to rock its opponents with ceaseless punches and chops from all angles.",
+      "ja": "４本の腕を すばやく 動かし あらゆる 角度から 休むことなく パンチや チョップを 叩きこむ。",
+      "zh-hans": "能够迅速活动４只手臂， 从各个角度毫不停歇地 使出拳击或手刀。",
+      "es-419": "Mueve rápidamente sus cuatro brazos para asestar incesantes golpes y puñetazos desde todos los ángulos."
+    }
+  },
+  "C2-053": {
+    "speciesId": "339",
+    "versionId": "40",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "２ほんのヒゲは びんかんなレーダー。どろで にごった みずの なかでもえものの いちを さっちするぞ。",
+      "ko": "2개의 수염은 민감한 레이더이다. 진흙으로 탁해진 물속에서도 먹이의 위치를 감지한다.",
+      "zh-tw": "２根鬍子是靈敏的雷達。即使在因為泥濘而渾濁的水中，也能偵查到獵物的位置。",
+      "fr": "Il se sert de ses barbillons comme d’un radar ultrasophistiqué. Ils lui permettent de détecter ses proies même dans l’eau boueuse.",
+      "de": "Seine zwei Barteln dienen ihm als empfindliches Radarsystem. Selbst in schlammigem Wasser kann es so die Position seiner Beute ausmachen.",
+      "es": "Sus bigotes son muy sensibles y le sirven de radar. Puede detectar la posición de su presa incluso en el agua turbia de los lodazales.",
+      "it": "I suoi baffi sono un radar sensibilissimo in grado di individuare la preda persino nelle acque più torbide.",
+      "en": "Its two whiskers provide a sensitive radar. Even in muddy waters, it can detect its prey’s location.",
+      "ja": "２本のヒゲは 敏感なレーダー。泥で 濁った 水の 中でも獲物の 位置を 察知するぞ。",
+      "zh-hans": "２根胡子是灵敏的雷达。即使在泥泞浑浊的水中，也能侦查到猎物的位置。",
+      "es-419": "Sus bigotes son muy sensibles y le sirven de radar. Puede detectar la posición de su presa incluso en el agua turbia de los lodazales."
+    }
+  },
+  "C2-054": {
+    "speciesId": "340",
+    "versionId": "40",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "なわばりいしきが とても つよくがいてきが ちかづくと はげしくじめんを ゆらして おそいかかる。",
+      "ko": "영역 의식이 매우 강하여 외부의 적이 다가오면 격렬하게 지면을 울리며 덤벼든다.",
+      "zh-tw": "地盤意識非常強烈，如果有外敵靠近，就會劇烈搖晃地面發動襲擊。",
+      "fr": "Il est très protecteur vis-à-vis de son territoire. Si des ennemis approchent, il le défend en déclenchant des secousses terribles.",
+      "de": "Es hat ein ausgeprägtes Revierverhalten. Nähert sich ein Feind, greift es diesen an, indem es die Erde heftig beben lässt.",
+      "es": "Protege su territorio por encima de todo. Si se acerca un enemigo, lo ataca con violentos temblores de tierra.",
+      "it": "È molto protettivo del suo territorio e, se un nemico si avvicina, reagisce facendo tremare violentemente la terra.",
+      "en": "It is extremely protective of its territory. If any foe approaches, it attacks using vicious tremors.",
+      "ja": "縄張り意識が とても 強く外敵が 近づくと 激しく地面を 揺らして 襲いかかる。",
+      "zh-hans": "领地意识非常强烈。如果有外敌接近，就会剧烈摇晃地面并发动袭击。",
+      "es-419": "Protege su territorio por encima de todo. Si se acerca un enemigo, lo ataca con violentos temblores de tierra."
+    }
+  },
+  "C2-055": {
+    "speciesId": "343",
+    "versionId": "33",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "いっぽんあしで かいてん しながら いどうする。 さかさまに なって かいてんする ヤジロンも みかける。",
+      "ko": "한 다리로 회전하면서 이동한다. 거꾸로 회전하는 오뚝군도 발견된다.",
+      "zh-tw": "用單腳一邊旋轉一邊移動。 有時候也能看到 顛倒過來旋轉的天秤偶。",
+      "fr": "Il se déplace en tournoyant sur son pied. On le voit parfois faire de même sur la tête.",
+      "de": "Es bewegt sich, indem es auf seinem Fuß kreiselt. Vereinzelt sieht man auch Puppance, die dies kopfüber tun.",
+      "es": "Se mueve girando una única extremidad. Se han avistado algunos ejemplares capaces de hacerlo cabeza abajo.",
+      "it": "Si sposta piroettando sull’estremità inferiore del proprio corpo. Alcuni Baltoy sono stati visti piroettare a testa in giù.",
+      "en": "It moves while spinning around on its single foot. Some Baltoy have been seen spinning on their heads.",
+      "ja": "一本足で 回転しながら 移動する。 逆さまに なって 回転する ヤジロンも 見かける。",
+      "zh-hans": "会用单脚旋转着移动。 也能看到颠倒过来旋转的天秤偶。",
+      "es-419": "Se mueve girando una única extremidad. Se han avistado algunos ejemplares capaces de hacerlo cabeza abajo."
+    }
+  },
+  "C2-056": {
+    "speciesId": "344",
+    "versionId": "33",
+    "match": 0.9866666666666667,
+    "descriptions": {
+      "ja-hrkt": "２まんねんまえの こだいじんが つくった ドロにんぎょうから うまれたらしい ナゾの ポケモン。",
+      "ko": "2만 년 전 고대인이 만든 진흙인형에서 태어난 듯한 의문의 포켓몬.",
+      "zh-tw": "似乎是由２萬年前的 古代人製作的泥偶 蛻變而來的謎之寶可夢。",
+      "fr": "Ce Pokémon mystérieux serait né d’une figurine d’argile vieille de près de 20 000 ans.",
+      "de": "Dieses rätselhafte Pokémon ist aus einer Lehmpuppe entstanden, die vor 20 000 Jahren von einem uralten Volk angefertigt wurde.",
+      "es": "Al parecer, este misterioso Pokémon nació a partir de una figurilla de barro creada por una civilización de hace más de 20 000 años.",
+      "it": "Un Pokémon enigmatico nato da una statuetta d’argilla costruita dagli antichi 20.000 anni or sono.",
+      "en": "This mysterious Pokémon started life as an ancient clay figurine made over 20,000 years ago.",
+      "ja": "２万年前の 古代人が つくった 泥人形から 生まれたらしい 謎の ポケモン。",
+      "zh-hans": "似乎是由２万年前的 古代人制作的泥偶 蜕变而来的谜之宝可梦。",
+      "es-419": "Al parecer, este misterioso Pokémon nació a partir de una figurilla de barro creada por una civilización de hace más de 20 000 años."
+    }
+  },
+  "C2-057": {
+    "speciesId": "369",
+    "versionId": "33",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "いわのように かたい ウロコと あぶらの つまった うきぶくろで しんかいの すいあつに たえる。",
+      "ko": "바위처럼 단단한 비늘과 기름으로 가득 찬 부레로 심해의 수압을 견딘다.",
+      "zh-tw": "如岩石般堅硬的鱗片 以及裝滿了油脂的鰾囊， 讓牠能承受深海的水壓。",
+      "fr": "Il peut supporter la pression des profondeurs grâce à ses écailles aussi solides que le roc et à ses vessies natatoires remplies de graisse.",
+      "de": "Dank seiner steinharten Schuppen und mit Fett gefüllten Schwimmblasen kann es dem Wasserdruck der Tiefsee standhalten.",
+      "es": "Es capaz de soportar la alta presión del fondo marino gracias a sus escamas, duras como rocas, y a sus vejigas natatorias llenas de grasa.",
+      "it": "Riesce a sopportare la pressione degli abissi marini grazie alle sue scaglie dure come la roccia e alle vesciche natatorie piene di grasso.",
+      "en": "Rock-hard scales and oil-filled swim bladders allow this Pokémon to survive the intense water pressure of the deep sea.",
+      "ja": "岩のように 硬い ウロコと 脂の 詰まった 浮袋で 深海の 水圧に 耐える。",
+      "zh-hans": "如岩石般坚硬的鳞片 和富含脂肪的浮囊使它 能够耐得住深海的水压。",
+      "es-419": "Es capaz de soportar la alta presión del fondo marino gracias a sus escamas, duras como rocas, y a sus vejigas natatorias llenas de grasa."
+    }
+  },
+  "C2-058": {
+    "speciesId": "769",
+    "versionId": "40",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "スコップを なくすと きのえだなどをかわりに さし あらたな スコップがみつかるまで きを まぎらわす。",
+      "ko": "삽을 잃어버리면 나뭇가지 등을 대신 꽂고 다니며 새로운 삽을 찾을 때까지 마음을 달랜다.",
+      "zh-tw": "萬一鏟子弄丟了，就會用樹枝等東西插著代替，好讓牠在找到新鏟子前能分散注意力。",
+      "fr": "S’il perd sa pelle, il la remplacera par un autre objet, comme une branche, en attendant d’en trouver une nouvelle.",
+      "de": "Wenn es seine Schaufel verliert, steckt es etwas anderes in seinen Kopf, zum Beispiel einen Zweig. So lenkt es sich ab, bis es eine neue findet.",
+      "es": "Si pierde su pala, busca otra cosa para clavarse en la cabeza, como una rama, y así salir del paso hasta que encuentre otra pala.",
+      "it": "Se gli capita di perdere la paletta si infila in testa un ramo o un altro oggetto per distrarsi in attesa di trovarne una nuova.",
+      "en": "If it loses its shovel, it will stick something else— like a branch—in its head to make do until it finds another shovel.",
+      "ja": "スコップを なくすと 木の枝などを代わりに 挿し 新たな スコップが見つかるまで 気を 紛らわす。",
+      "zh-hans": "如果小铲子弄丢了，就会插上树枝之类的来作为代替，好让它在找到新铲子前分散注意力。",
+      "es-419": "Si pierde su pala, busca otra cosa para clavarse en la cabeza, como una rama, y así salir del paso hasta que encuentre otra pala."
+    }
+  },
+  "C2-059": {
+    "speciesId": "770",
+    "versionId": "40",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "ちいさな ポケモンを すなのからだにひきずりこみ すきなときに せいきをすいとる おそろしい ポケモン。",
+      "ko": "작은 포켓몬을 모래로 된 몸 안으로 끌어들인 뒤, 자신이 원할 때 생기를 빨아들이는 무서운 포켓몬.",
+      "zh-tw": "會把小型寶可夢吸進沙子構成的身體裡，任憑自己吸取精氣的恐怖寶可夢。",
+      "fr": "Trépassable est terrifiant. Il attire de petits Pokémon à l’intérieur de son corps de sable afin d’aspirer leur énergie vitale à sa guise.",
+      "de": "Das furchterregende Colossand zieht kleinere Pokémon in seinen Körper aus Sand und saugt ihnen nach Belieben die Lebenskraft aus.",
+      "es": "Un Pokémon terrorífico que atrapa a Pokémon pequeños dentro de su cuerpo arenoso y les absorbe la vitalidad cuando se le antoja.",
+      "it": "Questo Pokémon spaventoso trascina nel suo corpo sabbioso i Pokémon più piccoli e ne assorbe l’energia vitale quando gli pare.",
+      "en": "The terrifying Palossand drags smaller Pokémon into its sandy body. Once its victims are trapped, it drains them of their vitality whenever it pleases.",
+      "ja": "小さな ポケモンを 砂の体に引きずり込み 好きなときに 生気を吸い取る 恐ろしい ポケモン。",
+      "zh-hans": "把小型宝可梦吸进由沙子构成的身体里，然后任意吸取对方的精气，是非常恐怖的宝可梦。",
+      "es-419": "Un Pokémon terrorífico que atrapa a Pokémon pequeños dentro de su cuerpo arenoso y les absorbe la vitalidad cuando se le antoja."
+    }
+  },
+  "C2-060": {
+    "speciesId": "318",
+    "versionId": "33",
+    "match": 0.9515418502202643,
+    "descriptions": {
+      "ja-hrkt": "えものを みつけても １ぴきのときは おそわない。 なかまが くるのを まって しゅうだんで おそいかかる。",
+      "ko": "먹이를 발견해도 혼자일 때는 공격하지 않는다. 동료가 오는 것을 기다린 다음 집단으로 공격한다.",
+      "zh-tw": "只有１隻時即使發現了獵物 也不會發動攻擊。會等到 夥伴來之後，再結隊襲擊。",
+      "fr": "Il ne s’attaque jamais à une proie tout seul, préférant attendre l’arrivée de ses congénères pour lancer l’assaut.",
+      "de": "Kanivanha jagt Beute nicht im Alleingang, sondern wartet auf seine Artgenossen, um mit ihnen im Schwarm anzugreifen.",
+      "es": "Nunca aborda a su presa en solitario, sino que espera a que lleguen sus semejantes para atacar en grupo.",
+      "it": "Se è da solo, non assale la preda. Preferisce aspettare i suoi compagni per attaccare in gruppo.",
+      "en": "It won’t attack while it’s alone—not even if it spots prey. Instead, it waits for other Carvanha to join it, and then the Pokémon attack as a group.",
+      "ja": "獲物を 見つけても １匹のときは 襲わない。 仲間が 来るのを 待って 集団で 襲いかかる。",
+      "zh-hans": "即使发现猎物也不会单独 发起攻击。会等待伙伴的 到来，发动集体攻击。",
+      "es-419": "Nunca aborda a su presa en solitario, sino que espera a que lleguen sus semejantes para atacar en grupo."
+    }
+  },
+  "C2-061": {
+    "speciesId": "319",
+    "versionId": "33",
+    "match": 0.957345971563981,
+    "descriptions": {
+      "ja-hrkt": "えものの においを かぎとると おしりから かいすいを ふんしゃして じそく１２０キロで しゅうげきする。",
+      "ko": "먹이의 냄새를 맡으면 엉덩이로 바닷물을 내뿜어서 시속 120km의 속도로 습격한다.",
+      "zh-tw": "當牠嗅到獵物的氣味， 就會從臀部噴射出海水， 發動時速１２０公里的襲擊。",
+      "fr": "Dès qu’il détecte l’odeur d’une proie, il fonce sur elle à une vitesse de 120 km/h en propulsant de l’eau de mer par son postérieur.",
+      "de": "Wittert es Beute, schießt es Wasser aus seinem Hinterteil und jagt ihr mit einer Geschwindigkeit von 120 km/h hinterher.",
+      "es": "En cuanto detecta el olor de una presa, expele agua marina para propulsarse hacia delante y atacar a una velocidad de 120 km/h.",
+      "it": "Se fiuta l’odore di una preda, la assale alla velocità di 120 km/h, che raggiunge espellendo acqua marina dalla parte posteriore del corpo.",
+      "en": "As soon as it catches the scent of prey, Sharpedo will jet seawater from its backside, hurtling toward the target to attack at 75 mph.",
+      "ja": "獲物の 匂いを 嗅ぎとると お尻から 海水を 噴射して 時速１２０キロで 襲撃する。",
+      "zh-hans": "嗅到猎物的味道后， 会从臀部喷射海水， 以１２０公里的时速发动袭击。",
+      "es-419": "En cuanto detecta el olor de una presa, expele agua marina para propulsarse hacia delante y atacar a una velocidad de 120 km/h."
+    }
+  },
+  "C2-062": {
+    "speciesId": "509",
+    "versionId": "33",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "こまった すがたを みるために ひとの ものを ぬすみだす。 クスネとは ライバルなのだ。",
+      "ko": "곤란해하는 모습을 보기 위해 사람의 물건을 훔친다. 훔처우와는 라이벌 관계다.",
+      "zh-tw": "為了要看見人們困擾的樣子 而去偷盜他們的物品。 和偷兒狐是競爭對手。",
+      "fr": "Il vole les biens des personnes rien que pour voir leur visage désemparé. Son plus grand rival est Goupilou.",
+      "de": "Es bestiehlt liebend gerne Leute, um sich an ihrer Frustration zu erfreuen. Mit Kleptifux verbindet es eine tiefe Rivalität.",
+      "es": "Sustrae las pertenencias de las personas solo para verlas pasar apuros. Es un rival encarnizado de Nickit.",
+      "it": "Ruba le cose alle persone per vederle in difficoltà. Nickit è il suo rivale.",
+      "en": "It steals things from people just to amuse itself with their frustration. A rivalry exists between this Pokémon and Nickit.",
+      "ja": "困った 姿を 見るために ひとの ものを 盗みだす。 クスネとは ライバルなのだ。",
+      "zh-hans": "为了要看见人们困扰的样子 而去偷盗他们的物品。 和狡小狐是竞争对手。",
+      "es-419": "Sustrae las pertenencias de las personas solo para verlas pasar apuros. Es un rival encarnizado de Nickit."
+    }
+  },
+  "C2-063": {
+    "speciesId": "510",
+    "versionId": "33",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "うつくしい けなみと スタイルに まどわされがちだが きまぐれで きょうぼうな ポケモンなのだ。",
+      "ko": "아름다운 털과 스타일에 쉽게 매료되지만 변덕스럽고 흉포한 포켓몬이다.",
+      "zh-tw": "雖然人們容易被牠美麗的 毛皮和姿態所迷惑，但牠其實 是一種善變而凶暴的寶可夢。",
+      "fr": "On se laisse facilement éblouir par son pelage magnifique et son allure élégante, mais gare à son caractère imprévisible et agressif.",
+      "de": "Man wird schnell von seinem schönen Fell und seiner Anmut verleitet, aber es ist ein sehr launisches und gewalttätiges Pokémon.",
+      "es": "Bajo su hermoso pelaje y cautivador estilo, que puede llevar fácilmente a engaño, se oculta un carácter imprevisible y agresivo.",
+      "it": "Pokémon dalla magnifica pelliccia e dalle linee aggraziate, dietro cui si nasconde un carattere volubile e feroce.",
+      "en": "Don’t be fooled by its gorgeous fur and elegant figure. This is a moody and vicious Pokémon.",
+      "ja": "美しい 毛並みと スタイルに 惑わされがちだが 気まぐれで 狂暴な ポケモンなのだ。",
+      "zh-hans": "虽然人们容易被它美丽的 毛发和身姿所迷惑，但它其实 是一种善变而凶暴的宝可梦。",
+      "es-419": "Bajo su hermoso pelaje y cautivador estilo, que puede llevar fácilmente a engaño, se oculta un carácter imprevisible y agresivo."
+    }
+  },
+  "C2-064": {
+    "speciesId": "624",
+    "versionId": "40",
+    "match": 0.9385964912280702,
+    "descriptions": {
+      "ja-hrkt": "きょうてきにも おそれず いどむ。いざとなると あいてに しがみつきからだじゅうの やいばで つらぬく。",
+      "ko": "강한 상대에게도 겁먹지 않고 덤빈다. 여차하면 상대에게 달라붙어서 몸에 달린 칼날로 찌른다.",
+      "zh-tw": "遇上強敵也是不畏挑戰。在緊要關頭時會緊緊抓住對手，以身上的刀刃將其刺穿。",
+      "fr": "Il n’hésite pas à s’attaquer à ses ennemis, même les plus féroces. Il s’accroche à eux et les transperce en utilisant les lames sur son corps.",
+      "de": "Furchtlos stellt es sich selbst starken Gegnern. Im Ernstfall hält es sich an ihnen fest und sticht mit den vielen Klingen an seinem Körper zu.",
+      "es": "Desafía sin temor a enemigos poderosos. Si es necesario, se aferra al rival y le clava las cuchillas que le recubren el cuerpo.",
+      "it": "Sfida anche i nemici più potenti senza timore. Se necessario, si aggrappa all’avversario e lo trafigge con le lame che ha sul corpo.",
+      "en": "Pawniard will fearlessly challenge even powerful foes. In a pinch, it will cling to opponents and pierce them with the blades all over its body.",
+      "ja": "強敵にも 恐れず 挑む。いざとなると 相手に しがみつき体中の 刃で 貫く。",
+      "zh-hans": "即使面对强敌也不惧挑战。在紧要关头会紧紧抓住对手，然后用身上的刀刃将其刺穿。",
+      "es-419": "Desafía sin temor a enemigos poderosos. Si es necesario, se aferra al rival y le clava las cuchillas que le recubren el cuerpo."
+    }
+  },
+  "C2-065": {
+    "speciesId": "625",
+    "versionId": "40",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "コマタナを ひきいて むれを なす。なわばりを かけて あらそい まけたむれは きゅうしゅうされていくのだ。",
+      "ko": "자망칼을 거느리며 무리를 만든다. 영역을 건 싸움에서 진 무리는 이긴 쪽에 흡수된다.",
+      "zh-tw": "率領駒刀小兵成群結隊。輸掉賭上地盤之爭的群體，會一個接一個地遭到吸收。",
+      "fr": "Il dirige des cohortes de Scalpion. Les groupes qui sont vaincus lors de guerres de territoires rejoignent les vainqueurs.",
+      "de": "Es dient als Anführer einer Schar Gladiantri. Nach Revierkämpfen werden die Verlierer in die Gewinnerschar assimiliert.",
+      "es": "Dirige a varios Pawniard para conformar grupos. Tras una disputa territorial, el grupo victorioso incorpora a los vencidos.",
+      "it": "Comanda dei gruppi di Pawniard. I gruppi che risultano perdenti nelle lotte per il territorio vengono assorbiti dai vincitori.",
+      "en": "This Pokémon commands a group of several Pawniard. Groups that are defeated in territorial disputes are absorbed by the winning side.",
+      "ja": "コマタナを 率いて 群れを 成す。縄張りを 賭けて 争い 負けた群れは 吸収されていくのだ。",
+      "zh-hans": "率领着驹刀小兵成群结队。在地盘之争中落败的群体，会一个接一个地被吸收。",
+      "es-419": "Dirige a varios Pawniard para conformar grupos. Tras una disputa territorial, el grupo victorioso incorpora a los vencidos."
+    }
+  },
+  "C2-066": {
+    "speciesId": "983",
+    "versionId": "40",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "ドドゲザンに しんかできるのはだいぐんぜいの ちょうてんに たった１ぴきの キリキザンだけなのだ。",
+      "ko": "큰 군세의 정점에 올라선 단 한 마리의 절각참만이 대도각참으로 진화할 수 있다.",
+      "zh-tw": "在勢力浩大的軍團中，唯有站上頂點的那１隻劈斬司令，才能進化成仆斬將軍。",
+      "fr": "Seul un Scalproie qui s’est hissé au plus haut rang d’une grande armée peut évoluer en Scalpereur.",
+      "de": "Allein das Caesurio an der Spitze seiner riesigen Armee kann sich zu Gladimperio entwickeln.",
+      "es": "Solo el Bisharp más destacado entre las filas de cada gran ejército tiene el honor de evolucionar a Kingambit.",
+      "it": "Solo il Bisharp che si erge alla vetta della propria armata può evolversi in Kingambit.",
+      "en": "Only a Bisharp that stands above all others in its vast army can evolve into Kingambit.",
+      "ja": "ドドゲザンに 進化できるのは大軍勢の 頂点に 立った１匹の キリキザンだけなのだ。",
+      "zh-hans": "在气势磅礴的军团中，只有站上顶点的那只劈斩司令才能进化成仆刀将军。",
+      "es-419": "Solo el Bisharp más destacado entre las filas de cada gran ejército tiene el honor de evolucionar a Kingambit."
+    }
+  },
+  "C2-067": {
+    "speciesId": "690",
+    "versionId": "40",
+    "match": 0.9411764705882353,
+    "descriptions": {
+      "ja-hrkt": "うみに ただよう もくずに まぎれててきの めを ごまかす。 くさったかいそうを たべて どくを つくる。",
+      "ko": "바다에 떠 있는 해초에 섞여서 적의 눈을 속인다. 썩은 해초를 먹어서 독을 만든다.",
+      "zh-tw": "會把自己混進海上飄蕩的海藻屑裡以避開敵人的耳目。吃下腐爛的海藻後便能製造毒素。",
+      "fr": "Il dissimule sa présence en se mêlant aux algues qui flottent à la surface et mange celles qui sont en décomposition pour en faire du poison.",
+      "de": "Algitt versteckt sich zwischen im Meer treibenden Algen vor Feinden. Es frisst verfaulten Seetang, um Gift herzustellen.",
+      "es": "Se oculta de sus enemigos mezclándose con las algas que flotan a la deriva. Elabora su veneno a partir de las algas podridas que ingiere.",
+      "it": "Galleggia nel mare fra le alghe fluttuanti per nascondersi agli occhi dei nemici. Genera il suo veleno divorando alghe putrefatte.",
+      "en": "Skrelp evades its enemies by hiding amid drifting seaweed. It eats rotten seaweed to create its poison.",
+      "ja": "海に 漂う 藻屑に 紛れて敵の 目を ごまかす。 腐った海藻を 食べて 毒を 作る。",
+      "zh-hans": "混进漂于海上的碎藻里，以此来避开敌方的耳目。吃下腐坏的海藻后就能制造出毒素。",
+      "es-419": "Se oculta de sus enemigos mezclándose con las algas que flotan a la deriva. Elabora su veneno a partir de las algas podridas que ingiere."
+    }
+  },
+  "C2-068": {
+    "speciesId": "691",
+    "versionId": "40",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "なわばりに はいりこんだ あいてをみさかいなく どくえきで こうげき。ふなぞこを くさらせる もうどくだ。",
+      "ko": "영역에 들어온 상대를 다짜고짜 독액으로 공격한다. 배의 밑바닥을 썩게 만드는 맹독을 지녔다.",
+      "zh-tw": "會不分青紅皂白地用毒液攻擊闖入自己地盤的對手。毒液所含的劇毒能夠腐蝕船底。",
+      "fr": "Il attaque tout intrus pénétrant sur son territoire avec un poison si puissant qu’il est capable de dissoudre la coque des bateaux.",
+      "de": "Die giftige Flüssigkeit, mit der es wahllos jeden Eindringling in seinem Revier angreift, ist ätzend genug, um sich durch Schiffsrümpfe zu fressen.",
+      "es": "Ataca indiscriminadamente a quien ose invadir su territorio escupiéndole un veneno tan cáustico que es capaz de corroer el casco de un barco.",
+      "it": "Attacca chiunque osi entrare nel suo territorio con un veleno talmente potente da corrodere persino il fondo delle barche.",
+      "en": "Using a liquid poison, Dragalge indiscriminately attacks anything that wanders into its territory. This poison can corrode the undersides of boats.",
+      "ja": "縄張りに 入り込んだ 相手を見境なく 毒液で 攻撃。船底を 腐らせる 猛毒だ。",
+      "zh-hans": "会不由分说地用毒液攻击闯入自己地盘的对手。这种剧毒可以腐蚀船底。",
+      "es-419": "Ataca indiscriminadamente a quien ose invadir su territorio escupiéndole un veneno tan cáustico que es capaz de corroer el casco de un barco."
+    }
+  },
+  "C2-069": {
+    "speciesId": "52",
+    "versionId": "9",
+    "match": 0.37962962962962965,
+    "descriptions": {
+      "ja-hrkt": "するどい ツメを ひっこめて ぬきあし さしあしあしおとを たてずに あるくことが できる。キラキラ ひかる コインが なぜか だいすきだ。",
+      "fr": "MIAOUSS peut rentrer ses griffes dans ses pattes pour rôder gracieusement sans laisser de traces. Il raffole des pièces d'or qui brillent à la lumière.",
+      "de": "MAUZI zieht seine scharfen Krallen ein, um umherschleichen zu können, ohne Spuren zu hinterlassen. Dieses POKéMON hat eine Vorliebe für Münzen, die im Licht glitzern.",
+      "es": "Retrae sus afiladas uñas en las zarpas y camina a hurtadillas. Así pasa inadvertido. No se sabe por qué, pero adora las monedas brillantes que resplandecen con la luz.",
+      "it": "MEOWTH ritira i suoi artigli affilati all'interno delle zampe per poter aggirarsi furtivo. Per ragioni oscure, è attratto dalle monetine che splendono alla luce.",
+      "en": "MEOWTH withdraw their sharp claws into their paws to silently sneak about. For some reason, this POKéMON loves shiny coins that glitter with light."
+    }
+  },
+  "C2-071": {
+    "speciesId": "303",
+    "versionId": "33",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "おとなしい かおで あいてを ゆだん させてから おおあごで がぶり。 かみつくと ぜったいに はなさない。",
+      "ko": "얌전한 얼굴로 상대를 방심하게 만들고 큰 턱으로 덥석 문다. 한번 물면 절대로 놓지 않는다.",
+      "zh-tw": "用溫順的長相讓對手大意， 然後用大顎一口咬住對手。 咬住後就絕不會鬆口。",
+      "fr": "Trompés par son visage innocent, ses ennemis se font happer par ses énormes mâchoires et ne peuvent plus s’échapper.",
+      "de": "Mit seinem friedlichen Gesicht wiegt es Gegner in Sicherheit und beißt dann mit seinem riesigen Kiefer zu. Danach gibt es kein Entkommen mehr.",
+      "es": "Con su cara inocente hace que el rival se confíe y, al bajar la guardia, le da un mordisco con sus enormes fauces del que no se puede liberar.",
+      "it": "Distrae i nemici con la sua faccia innocente, per poi azzannarli con le sue possenti mascelle. Non molla la presa a nessun costo.",
+      "en": "It uses its docile-looking face to lull foes into complacency, then bites with its huge, relentless jaws.",
+      "ja": "おとなしい 顔で 相手を 油断 させてから おおあごで がぶり。 噛みつくと 絶対に 放さない。",
+      "zh-hans": "会用温顺的长相让对手大意， 然后再用大颚一口咬住对手。 咬住后就绝不会松口。",
+      "es-419": "Con su cara inocente hace que el rival se confíe y, al bajar la guardia, le da un mordisco con sus enormes fauces del que no se puede liberar."
+    }
+  },
+  "C2-072": {
+    "speciesId": "385",
+    "versionId": "33",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "１０００ねんに いちど きよらかな うたごえを きくことで ７にちの あいだ だけ めを さます。",
+      "ko": "1000년에 한 번 밝고 맑은 노랫소리를 듣고 7일 동안 눈을 뜬다.",
+      "zh-tw": "每１０００年讓牠聽一次 清澈的歌聲，就能讓牠 維持７天的清醒。",
+      "fr": "Une fois tous les mille ans, le chant d’une voix pure le tire de son sommeil pour sept jours seulement.",
+      "de": "Durch den Klang einer reinen Singstimme kann es ein Mal alle 1 000 Jahre für genau sieben Tage aus seinem Schlaf erwachen.",
+      "es": "El son de un canto puro y cristalino puede despertarlo de su sueño durante siete días una vez cada mil años.",
+      "it": "Una volta ogni mille anni, si sveglia per sette giorni al canto di una voce pura e cristallina.",
+      "en": "Once every 1,000 years, the singing of a pure voice will rouse this Pokémon from its near- perpetual slumber. It wakes for only seven days.",
+      "ja": "１０００年に 一度 清らかな 歌声を 聞くことで ７日の あいだ だけ 目を 覚ます。",
+      "zh-hans": "每１０００年让它听一次 清澈的歌声，就能让它 维持７天的清醒。",
+      "es-419": "El son de un canto puro y cristalino puede despertarlo de su sueño durante siete días una vez cada mil años."
+    }
+  },
+  "C2-073": {
+    "speciesId": "885",
+    "versionId": "40",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "ゆうぐれに むれで うみのうえをこうそくで かいゆうし すいちゅうのポケモンを つついて あそぶ。",
+      "ko": "해 질 녘에 무리 지어 바다 위를 고속으로 돌아다니며 물속의 포켓몬을 쪼면서 논다.",
+      "zh-tw": "傍晚時會成群結隊飛快地環繞在海上，戳著水裡的寶可夢玩。",
+      "fr": "Au crépuscule, on voit des groupes de Fantyrm qui volent à vive allure au-dessus des mers et s’amusent à taquiner les Pokémon dans l’eau.",
+      "de": "Gruppen von ihnen fliegen abends in hohem Tempo übers Meer und machen sich einen Spaß daraus, nach Pokémon im Wasser zu schnappen.",
+      "es": "Al atardecer, recorren en manada la superficie marina a toda velocidad y juegan a darles golpecitos a los Pokémon que hay en el agua.",
+      "it": "Quando cala la sera, gruppi di Dreepy sorvolano ad altissima velocità la superficie marina, divertendosi a punzecchiare i Pokémon in acqua.",
+      "en": "In the evening, groups of Dreepy will fly at high speeds over the ocean and poke at Pokémon in the water for fun.",
+      "ja": "夕暮れに 群れで 海の上を高速で 回遊し 水中のポケモンを つついて 遊ぶ。",
+      "zh-hans": "傍晚时会成群结队地快速环游在海上，戳水里的宝可梦玩。",
+      "es-419": "Al atardecer, recorren en manada la superficie marina a toda velocidad y juegan a darles golpecitos a los Pokémon que hay en el agua."
+    }
+  },
+  "C2-074": {
+    "speciesId": "886",
+    "versionId": "40",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "じそく ２００キロで とびまわる。たたかいに まけると ドラメシヤはあっさり どこかへ いってしまう。",
+      "ko": "시속 200km로 날아다닌다. 싸움에서 지면 드라꼰은 금세 어딘가로 가 버린다.",
+      "zh-tw": "能以時速２００公里四處飛行。一旦輸了對戰，多龍梅西亞就會二話不說地消失無蹤。",
+      "fr": "Ce Pokémon vole à une vitesse de 200 km/h. S’il perd un combat, son Fantyrm s’en ira sans demander son reste.",
+      "de": "Beim Fliegen ist es bis zu 200 km/h schnell. Verliert es im Kampf, macht sich sein Grolldra ohne zu zögern aus dem Staub.",
+      "es": "Vuela a 200 km/h. Si pierde un combate, el Dreepy que lo acompaña no dudará un segundo en emprender la huida.",
+      "it": "Vola a una velocità di 200 km/h. Se viene sconfitto in una lotta, il Dreepy che è con lui lo pianta in asso senza troppi complimenti.",
+      "en": "This Pokémon flies around at over 120 miles per hour. If a Drakloak is defeated in a battle, its Dreepy will wander off without a second thought.",
+      "ja": "時速 ２００キロで 飛びまわる。戦いに 負けると ドラメシヤはあっさり どこかへ 行ってしまう。",
+      "zh-hans": "能以时速２００公里四处飞行。一旦输了对战，多龙梅西亚会二话不说地消失无踪。",
+      "es-419": "Vuela a 200 km/h. Si pierde un combate, el Dreepy que lo acompaña no dudará un segundo en emprender la huida."
+    }
+  },
+  "C2-075": {
+    "speciesId": "887",
+    "versionId": "40",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "いしきを とぎすますと ぜんしんをとうめいに できる。 ツノの なかのドラメシヤも みえなくなるのだ。",
+      "ko": "신경을 곤두세우면 온몸을 투명하게 만들 수 있다. 뿔 안의 드라꼰도 보이지 않게 된다.",
+      "zh-tw": "只要集中精神，就能夠讓全身變透明。甚至連角裡的多龍梅西亞也會變得看不見。",
+      "fr": "Il est capable de devenir transparent en se concentrant intensément. Même les Fantyrm nichés dans ses cornes deviennent alors invisibles.",
+      "de": "Konzentriert es sich stark, kann es sich unsichtbar machen. Selbst die Grolldra in seinen Hörnern sind dann nicht mehr zu sehen.",
+      "es": "Es capaz de volver todo su cuerpo transparente al agudizar la mente. Los Dreepy que residen en sus cuernos también se vuelven invisibles.",
+      "it": "Con la sola forza della concentrazione può rendere completamente invisibile se stesso e i Dreepy all’interno delle sue corna.",
+      "en": "Dragapult can make its whole body transparent by clearing its mind and focusing. Even the Dreepy in Dragapult’s horns become invisible.",
+      "ja": "意識を 研ぎ澄ますと 全身を透明に できる。 ツノの 中のドラメシヤも 見えなくなるのだ。",
+      "zh-hans": "磨炼意志，就能让全身变透明。就连角里的多龙梅西亚也变得看不到。",
+      "es-419": "Es capaz de volver todo su cuerpo transparente al agudizar la mente. Los Dreepy que residen en sus cuernos también se vuelven invisibles."
+    }
+  },
+  "C2-076": {
+    "speciesId": "16",
+    "versionId": "23",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "もりや はやしに おおく ぶんぷ。 ちじょうでも はげしく はばたいて すなを かけたりする。",
+      "ko": "숲이나 수풀에 많이 분포해 있다. 땅에서도 격렬한 날갯짓으로 모래를 뿌리기도 한다.",
+      "fr": "On l’aperçoit souvent dans les forêts. Avec ses ailes, il brasse l’air près du sol pour projeter du sable.",
+      "de": "Ein vorwiegend in Wäldern lebendes Pokémon, das zur Verteidigung mit den Flügeln Sand aufwirbelt.",
+      "es": "Muy común en bosques y selvas. Aletea al nivel del suelo para levantar la gravilla.",
+      "it": "Molto comune in boschi e foreste, sbatte le ali a livello del suolo per sollevare sabbia accecante.",
+      "en": "A common sight in forests and woods. It flaps its wings at ground level to kick up blinding sand.",
+      "ja": "森や 林に 多く 分布。 地上でも 激しく はばたいて 砂を かけたりする。",
+      "es-419": "Muy común en bosques y selvas. Aletea al nivel del suelo para levantar la gravilla."
+    }
+  },
+  "C2-077": {
+    "speciesId": "17",
+    "versionId": "23",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "あしの ツメが はったつしている。 エサの タマタマを つかんで １００キロさきの す まで はこぶ。",
+      "ko": "발톱이 발달해 있다. 먹이인 아라리를 잡아 100km 떨어져 있는 둥지까지 나른다.",
+      "fr": "Grâce à ses griffes très puissantes, il est capable de transporter des Noeunoeuf vers un nid éloigné de plus de 100 km.",
+      "de": "Die Krallen an seinen Füßen sind sehr ausgeprägt. Es kann sogar ein Owei zu seinem Nest in 100 km Entfernung tragen.",
+      "es": "Tiene unas garras desarrolladas. Puede atrapar un Exeggcute y transportarlo desde una distancia de casi 100 km.",
+      "it": "Grazie ai potenti artigli può trasportare una preda delle dimensioni di un Exeggcute per oltre 100 km.",
+      "en": "The claws on its feet are well developed. It can carry prey such as an Exeggcute to its nest over 60 miles away.",
+      "ja": "足の ツメが 発達している。 エサの タマタマを つかんで １００キロ先の 巣まで 運ぶ。",
+      "es-419": "Tiene unas garras desarrolladas. Puede atrapar un Exeggcute y transportarlo desde una distancia de casi 100 km."
+    }
+  },
+  "C2-078": {
+    "speciesId": "18",
+    "versionId": "23",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "エサを さがすとき すいめん すれすれを すべるように とんで コイキングなどを わしづかみにする。",
+      "ko": "먹이를 찾을 때 수면을 아슬아슬하게 미끄러지듯 날아 잉어킹 등을 움켜잡는다.",
+      "fr": "Il survole la surface de l’eau pour repérer une proie et plonge en piqué pour l’attraper.",
+      "de": "Dieses Pokémon schnellt bei der Jagd blitzschnell unter Wasser, um seine ahnungslose Beute zu fangen.",
+      "es": "Cuando caza, vuela muy deprisa a ras del agua y sorprende a inocentes presas como Magikarp.",
+      "it": "Quando caccia, vola velocissimo sul pelo dell’acqua e cattura ignare prede come Magikarp.",
+      "en": "When hunting, it skims the surface of water at high speed to pick off unwary prey such as Magikarp.",
+      "ja": "エサを 探すとき 水面 すれすれを 滑るように 飛んで コイキングなどを わしづかみにする。",
+      "es-419": "Cuando caza, vuela muy deprisa a ras del agua y sorprende a inocentes presas como Magikarp."
+    }
+  },
+  "C2-080": {
+    "speciesId": "765",
+    "versionId": "40",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "もりの ポケモンたちにつぎつぎと しじを だす すがたからむかしは にんげんだと おもわれていた。",
+      "ko": "숲의 포켓몬들에게 계속해서 지시를 내리는 모습 때문에 옛날에는 인간이었던 것으로 여겨지고 있다.",
+      "zh-tw": "牠對著森林的寶可夢們接二連三下達指示的樣子，讓牠以前被認為是人類。",
+      "fr": "On le prenait autrefois pour un être humain, car on le voyait souvent donner des ordres aux Pokémon de la forêt.",
+      "de": "Wegen der Art und Weise, wie sie den Pokémon des Waldes ständig Befehle erteilen, hielt man sie vor langer Zeit für Menschen.",
+      "es": "Por la forma que tiene de dar una orden tras otra a los Pokémon del bosque, en la antigüedad se pensaba que se trataba de un ser humano.",
+      "it": "Vedendolo dare ordini agli altri Pokémon nella foresta, in passato la gente lo scambiava spesso per un essere umano.",
+      "en": "People used to mistake Oranguru for a human when they saw it issue command after command to the other Pokémon of the forest.",
+      "ja": "森の ポケモンたちにつぎつぎと 指示を だす 姿から昔は 人間だと 思われていた。",
+      "zh-hans": "它那对着森林的宝可梦们接二连三下达指示的样子，使其曾经被认为是人类。",
+      "es-419": "Por la forma que tiene de dar una orden tras otra a los Pokémon del bosque, en la antigüedad se pensaba que se trataba de un ser humano."
+    }
+  },
+  "C2-081": {
+    "speciesId": "944",
+    "versionId": "40",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "おんこうだが おこらせると どくがしみこんだ するどい まえばでかみつき しびれさせてくるぞ。",
+      "ko": "온화하지만 화가 나게 하면 독이 밴 날카로운 앞니로 물어서 상대를 마비시킨다.",
+      "zh-tw": "雖然性情溫馴，但一旦被激怒，就會用滲入了毒素的尖銳門牙過來咬住你，讓你全身麻痺不已。",
+      "fr": "Ce Pokémon est d’un naturel doux, mais lorsqu’il se met en colère, il mord à l’aide de ses incisives acérées et imprégnées de venin paralysant.",
+      "de": "Wer dieses friedfertige Pokémon verärgert, wird durch einen Biss mit seinen scharfen, giftgetränkten Schneidezähnen gelähmt.",
+      "es": "Es manso, pero muerde y paraliza a quien lo enfada con sus afilados incisivos impregnados de toxinas.",
+      "it": "È di natura mite, ma se qualcuno lo fa arrabbiare lo morde con gli incisivi impregnati di un veleno paralizzante.",
+      "en": "Though usually a mellow Pokémon, it will sink its sharp, poison-soaked front teeth into any that anger it, causing paralysis in the object of its ire.",
+      "ja": "温厚だが 怒らせると 毒が染みこんだ 鋭い 前歯で咬みつき 痺れさせてくるぞ。",
+      "zh-hans": "虽然性格温和，但一旦被谁激怒，就会用渗入了毒的锋利门牙咬住对方，使其全身麻痹。",
+      "es-419": "Es manso, pero muerde y paraliza a quien lo enfada con sus afilados incisivos impregnados de toxinas."
+    }
+  },
+  "C2-082": {
+    "speciesId": "945",
+    "versionId": "40",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "エサによって いろが へんかするどくの だえきを ゆびに まぶしてもりの きぎに もようを えがく。",
+      "ko": "먹이에 따라 색이 변하는 독성의 침을 손가락에 묻혀서 숲의 나무들에 무늬를 그린다.",
+      "zh-tw": "會將能隨著吃下的食物而變色的毒唾液塗在指頭上，在森林的樹木描繪上圖案。",
+      "fr": "Sa salive toxique change de couleur selon son alimentation. Il en enduit ses doigts pour dessiner des motifs sur les arbres de la forêt.",
+      "de": "Es beschmiert seine Finger mit giftigem Speichel, der je nach Futter anders gefärbt ist, und malt damit Muster auf die Bäume im Wald.",
+      "es": "El color de su saliva venenosa varía según su alimentación. Se embadurna los dedos con ella para pintar motivos en los árboles del bosque.",
+      "it": "Traccia dei motivi sugli alberi della foresta con le dita imbrattate di saliva velenosa, il cui colore cambia in base all’alimentazione.",
+      "en": "The color of the poisonous saliva depends on what the Pokémon eats. Grafaiai covers its fingers in its saliva and draws patterns on trees in forests.",
+      "ja": "エサによって 色が 変化する毒の 唾液を 指に 塗して森の 木々に 模様を 描く。",
+      "zh-hans": "它会把随着自己所吃食物而变色的毒唾液涂在指头上，然后在森林的树木上画图案。",
+      "es-419": "El color de su saliva venenosa varía según su alimentación. Se embadurna los dedos con ella para pintar motivos en los árboles del bosque."
+    }
+  },
+  "C2-089": {
+    "speciesId": "182",
+    "versionId": "6",
+    "match": 0.4027777777777778,
+    "descriptions": {
+      "ja-hrkt": "キレイハナたちがおどりだすとはなびらどうし ふれあってきれいで ここちよい おとがする",
+      "fr": "Si des JOLIFLOR dansent ensemble, le frottement deleurs feuilles produit un doux son apaisant.",
+      "de": "Tanzen sie zusam- men, reiben ihre Blätter aneinanderund erzeugen ein sehr entspannendes Geräusch.",
+      "es": "Si los BELLOSSOM se ponen a bailar juntos, el roce delos pétalos produ- ce unos sonidos muy relajantes.",
+      "it": "Quando danzano insieme, sfregano i petali tra loroproducendo suoni piacevoli e rilassanti.",
+      "en": "When these dance together, their petals rub against each other, making pretty, relaxing sounds."
+    }
+  },
+  "C2-090": {
+    "speciesId": "653",
+    "versionId": "40",
+    "match": 0.8854166666666666,
+    "descriptions": {
+      "ja-hrkt": "きもちが たかぶりやすい せいかく。たいおんも あがりすぎるので みみでほうねつして れいせいになるのだ。",
+      "ko": "흥분하기 쉬운 성격이다. 체온도 과하게 오르기 때문에 귀로 열을 내보내 냉정을 유지한다.",
+      "zh-tw": "擁有容易亢奮的性情。由於體溫也容易變得過高，因此會從耳朵散熱來冷靜下來。",
+      "fr": "Il a tendance à s’exciter facilement. Comme son corps peut surchauffer, il évacue la chaleur par ses oreilles pour se calmer.",
+      "de": "Es regt sich sehr schnell auf. Da dabei auch sein Körper überhitzt, gibt es Wärme über seine Ohren ab, um sich zu beruhigen.",
+      "es": "Tiende a exaltarse con facilidad. Su temperatura corporal también aumenta en exceso, por lo que expulsa el calor por las orejas para calmarse.",
+      "it": "Si infervora facilmente e, quando capita, il suo corpo si surriscalda, quindi rilascia calore dalle orecchie per calmarsi.",
+      "en": "This Pokémon gets worked up easily. Its body can also overheat, so it uses its ears to dissipate the heat and calm down.",
+      "ja": "気持ちが 昂りやすい 性格。体温も 上がり過ぎるので 耳で放熱して 冷静になるのだ。",
+      "zh-hans": "拥有容易亢奋的性格。体温也很容易变得过高，因此会利用耳朵放热冷静下来。",
+      "es-419": "Tiende a exaltarse con facilidad. Su temperatura corporal también aumenta en exceso, por lo que expulsa el calor por las orejas para calmarse."
+    }
+  },
+  "C2-091": {
+    "speciesId": "654",
+    "versionId": "40",
+    "match": 0.9583333333333334,
+    "descriptions": {
+      "ja-hrkt": "しっぽの きのえだに つけた ひをふって なかまに あいずを おくる。きけんなときは クルクル まわす。",
+      "ko": "꼬리의 나뭇가지에 붙인 불꽃을 휘둘러서 동료에게 신호를 보낸다. 위험한 순간에는 빙글빙글 돌린다.",
+      "zh-tw": "會揮動尾巴的樹枝點燃的火焰，向夥伴發送信號。身陷危險時會轉動樹枝畫圈。",
+      "fr": "Il envoie des signaux à ses congénères en mettant le feu à la branche de sa queue et en agitant la flamme. En cas de danger, il la fait tourner.",
+      "de": "Es entzündet den Zweig aus seinem Schweif und schwenkt ihn, um seinen Artgenossen Signale zu geben. Bei Gefahr lässt es ihn kreisen.",
+      "es": "Agita la rama candente de la cola para enviar señales a sus compañeros. En caso de peligro, la mueve describiendo una trayectoria circular.",
+      "it": "Invia segnali ai suoi compagni incendiando e agitando il rametto che ha nella coda. In caso di pericolo lo fa roteare.",
+      "en": "It ignites the twig from its tail and waves the twig around to signal its allies. To indicate danger, it draws circles in the air with the twig’s flame.",
+      "ja": "尻尾の 木の枝に つけた 火を振って 仲間に 合図を 送る。危険なときは クルクル 回す。",
+      "zh-hans": "会点燃尾巴上的树枝并挥动它向伙伴传递信号。遇到危险时会转动树枝画圈。",
+      "es-419": "Agita la rama candente de la cola para enviar señales a sus compañeros. En caso de peligro, la mueve describiendo una trayectoria circular."
+    }
+  },
+  "C2-092": {
+    "speciesId": "746",
+    "versionId": "33",
+    "match": 0.8210526315789474,
+    "descriptions": {
+      "ja-hrkt": "１ぴきでは とても ひよわなため むれることで てきに たちむかう のうりょくを かくとくした。",
+      "ko": "1마리로는 너무나도 허약해서 무리를 지어 상대에게 맞서는 능력을 습득했다.",
+      "zh-tw": "單獨１隻十分弱小， 所以學會了透過群體行動， 來對抗敵人的能力。",
+      "fr": "Individuellement, ils sont très faibles. Ils ont donc développé une tactique de déplacement en banc pour résister aux ennemis.",
+      "de": "Weil es alleine unheimlich schwach ist, hat es die Fähigkeit erworben, einen Schwarm zu formen. So kann es sich seinen Gegnern stellen.",
+      "es": "Debido a su manifiesta debilidad cuando van solos, han adquirido la capacidad de agruparse en bancos a la hora de enfrentarse a un enemigo.",
+      "it": "Presi singolarmente sono estremamente deboli. Ciò li ha portati ad acquisire l’abilità di formare un banco quando affrontano il nemico.",
+      "en": "Individually, they’re incredibly weak. It’s by gathering up into schools that they’re able to confront opponents.",
+      "ja": "１匹では とても ひ弱なため 群れることで 敵に 立ち向かう 能力を 獲得した。",
+      "zh-hans": "单独１只十分弱小， 所以学会了通过群体行动 来对抗敌人的能力。",
+      "es-419": "Debido a su manifiesta debilidad cuando van solos, han adquirido la capacidad de agruparse en bancos a la hora de enfrentarse a un enemigo."
+    }
+  },
+  "C2-093": {
+    "speciesId": "468",
+    "versionId": "33",
+    "match": 0.4020618556701031,
+    "descriptions": {
+      "ja-hrkt": "あらそいごとや もめごとが おこる ばしょには すがたを みせない。 ちかごろは ほとんど みかけない。",
+      "ko": "분쟁이나 다툼이 일어나는 장소에는 모습을 드러내지 않는다. 최근에는 거의 보이지 않는다.",
+      "zh-tw": "不會出現在發生 爭端和紛亂的地方。 近來幾乎見不到牠的身影。",
+      "fr": "Il ne se montre jamais en temps de guerre ou de conflit. Ces derniers temps, il est rare de le croiser.",
+      "de": "Es zeigt sich nie an Orten, wo Streit und Zwietracht herrschen. In letzter Zeit wird es kaum noch gesehen.",
+      "es": "Este Pokémon jamás se muestra en lugares donde reine la discordia y la disensión. Últimamente apenas se avistan ejemplares.",
+      "it": "Non appare dove è in corso un conflitto o un litigio. Di recente non si vede quasi mai.",
+      "en": "These Pokémon are never seen anywhere near conflict or turmoil. In recent times, they’ve hardly been seen at all.",
+      "ja": "争い事や もめ事が 起こる 場所には 姿を 見せない。 近ごろは ほとんど 見かけない。",
+      "zh-hans": "不会出现在发生 争端和纷乱的地方。 近来几乎见不到它的身影。",
+      "es-419": "Este Pokémon jamás se muestra en lugares donde reine la discordia y la disensión. Últimamente apenas se avistan ejemplares."
+    }
+  },
+  "C2-094": {
+    "speciesId": "855",
+    "versionId": "34",
+    "match": 0.3786407766990291,
+    "descriptions": {
+      "ja-hrkt": "のこされた こうちゃを みかけると じぶんの からだを そそぎこむ。 その こうちゃは ポットデスになる。",
+      "ko": "남겨진 홍차를 발견하면 자신의 몸을 흘러 들어가게 한다. 그 홍차는 포트데스가 된다.",
+      "zh-tw": "每當發現喝剩的紅茶， 牠就會把自己的身體倒進去， 讓那壺紅茶變成怖思壺。",
+      "fr": "Dès qu’il voit un reste de thé noir, il se verse dedans pour donner naissance à un Polthégeist.",
+      "de": "Entdeckt es zurückgelassenen Schwarztee, so gießt es seinen Körper hinein. Der Tee wird dann zu einem Mortipot.",
+      "es": "Si avista una taza de té abandonada a su suerte, la rellena vertiendo parte de su propio cuerpo para generar otro Polteageist.",
+      "it": "Se trova una tazza di tè abbandonata, ci versa dentro un po’ del suo corpo per far nascere un Polteageist.",
+      "en": "Leaving leftover black tea unattended is asking for this Pokémon to come along and pour itself into it, turning the tea into a new Polteageist.",
+      "ja": "残された 紅茶を 見かけると 自分の 体を 注ぎこむ。 その 紅茶は ポットデスになる。",
+      "zh-hans": "每当发现喝剩的红茶， 它就会把自己的身体倒进去， 让那壶红茶变成怖思壶。",
+      "es-419": "Si avista una taza de té abandonada a su suerte, la rellena vertiendo parte de su propio cuerpo para generar otro Polteageist."
+    }
+  },
+  "C2-095": {
+    "speciesId": "68",
+    "versionId": "33",
+    "match": 0.9418604651162791,
+    "descriptions": {
+      "ja-hrkt": "４ほんのうでを すばやく うごかし あらゆる かくどから やすむことなく パンチや チョップを たたきこむ。",
+      "ko": "4개의 팔을 재빠르게 움직여서 모든 각도에서 쉬지 않고 펀치와 당수를 날린다.",
+      "zh-tw": "能夠迅速活動４隻手臂， 從各種角度毫不停歇地 使出拳擊或手刀。",
+      "fr": "Il peut bouger ses quatre bras à grande vitesse et frapper du poing ou du tranchant de la main dans toutes les directions sans se fatiguer.",
+      "de": "Es verwendet seine vier Arme, um seine Gegner unermüdlich mit schnellen Schlägen aus allen Winkeln einzudecken.",
+      "es": "Mueve rápidamente sus cuatro brazos para asestar incesantes golpes y puñetazos desde todos los ángulos.",
+      "it": "Agita velocemente le quattro braccia tempestando gli avversari di pugni e colpi da ogni direzione.",
+      "en": "It quickly swings its four arms to rock its opponents with ceaseless punches and chops from all angles.",
+      "ja": "４本の腕を すばやく 動かし あらゆる 角度から 休むことなく パンチや チョップを 叩きこむ。",
+      "zh-hans": "能够迅速活动４只手臂， 从各个角度毫不停歇地 使出拳击或手刀。",
+      "es-419": "Mueve rápidamente sus cuatro brazos para asestar incesantes golpes y puñetazos desde todos los ángulos."
+    }
+  },
+  "C2-096": {
+    "speciesId": "510",
+    "versionId": "33",
+    "match": 0.6486486486486487,
+    "descriptions": {
+      "ja-hrkt": "うつくしい けなみと スタイルに まどわされがちだが きまぐれで きょうぼうな ポケモンなのだ。",
+      "ko": "아름다운 털과 스타일에 쉽게 매료되지만 변덕스럽고 흉포한 포켓몬이다.",
+      "zh-tw": "雖然人們容易被牠美麗的 毛皮和姿態所迷惑，但牠其實 是一種善變而凶暴的寶可夢。",
+      "fr": "On se laisse facilement éblouir par son pelage magnifique et son allure élégante, mais gare à son caractère imprévisible et agressif.",
+      "de": "Man wird schnell von seinem schönen Fell und seiner Anmut verleitet, aber es ist ein sehr launisches und gewalttätiges Pokémon.",
+      "es": "Bajo su hermoso pelaje y cautivador estilo, que puede llevar fácilmente a engaño, se oculta un carácter imprevisible y agresivo.",
+      "it": "Pokémon dalla magnifica pelliccia e dalle linee aggraziate, dietro cui si nasconde un carattere volubile e feroce.",
+      "en": "Don’t be fooled by its gorgeous fur and elegant figure. This is a moody and vicious Pokémon.",
+      "ja": "美しい 毛並みと スタイルに 惑わされがちだが 気まぐれで 狂暴な ポケモンなのだ。",
+      "zh-hans": "虽然人们容易被它美丽的 毛发和身姿所迷惑，但它其实 是一种善变而凶暴的宝可梦。",
+      "es-419": "Bajo su hermoso pelaje y cautivador estilo, que puede llevar fácilmente a engaño, se oculta un carácter imprevisible y agresivo."
+    }
+  },
+  "C2-097": {
+    "speciesId": "887",
+    "versionId": "34",
+    "match": 0.3576158940397351,
+    "descriptions": {
+      "ja-hrkt": "ツノに はいった ドラメシヤは マッハの スピードで とばされるのを こころまちに しているらしい。",
+      "ko": "뿔에 들어간 드라꼰은 마하의 속도로 날려지기를 기대하고 있는 것 같다.",
+      "zh-tw": "牠角裡的多龍梅西亞 似乎滿心期待著能被 以音速發射出去。",
+      "fr": "Il paraît que les Fantyrm installés dans ses cornes attendent impatiemment le moment où ils seront propulsés à la vitesse du son.",
+      "de": "Die Grolldra, die in seinen Hörnern sitzen, warten angeblich voller Spannung darauf, mit Mach-Geschwindigkeit abgefeuert zu werden.",
+      "es": "Al parecer, los Dreepy que residen en sus cuernos esperan con ilusión el momento de ser propulsados a velocidad supersónica.",
+      "it": "I Dreepy che vivono nelle sue corna attendono ansiosamente di essere sparati alla velocità del suono.",
+      "en": "Apparently the Dreepy inside Dragapult’s horns eagerly look forward to being launched out at Mach speeds.",
+      "ja": "ツノに 入った ドラメシヤは マッハの スピードで 飛ばされるのを 心待ちに しているらしい。",
+      "zh-hans": "它角里的多龙梅西亚 似乎满心期待着能被 以音速发射出去。",
+      "es-419": "Al parecer, los Dreepy que residen en sus cuernos esperan con ilusión el momento de ser propulsados a velocidad supersónica."
+    }
+  },
+  "C2-098": {
+    "speciesId": "944",
+    "versionId": "40",
+    "match": 0.41624365482233505,
+    "descriptions": {
+      "ja-hrkt": "おんこうだが おこらせると どくがしみこんだ するどい まえばでかみつき しびれさせてくるぞ。",
+      "ko": "온화하지만 화가 나게 하면 독이 밴 날카로운 앞니로 물어서 상대를 마비시킨다.",
+      "zh-tw": "雖然性情溫馴，但一旦被激怒，就會用滲入了毒素的尖銳門牙過來咬住你，讓你全身麻痺不已。",
+      "fr": "Ce Pokémon est d’un naturel doux, mais lorsqu’il se met en colère, il mord à l’aide de ses incisives acérées et imprégnées de venin paralysant.",
+      "de": "Wer dieses friedfertige Pokémon verärgert, wird durch einen Biss mit seinen scharfen, giftgetränkten Schneidezähnen gelähmt.",
+      "es": "Es manso, pero muerde y paraliza a quien lo enfada con sus afilados incisivos impregnados de toxinas.",
+      "it": "È di natura mite, ma se qualcuno lo fa arrabbiare lo morde con gli incisivi impregnati di un veleno paralizzante.",
+      "en": "Though usually a mellow Pokémon, it will sink its sharp, poison-soaked front teeth into any that anger it, causing paralysis in the object of its ire.",
+      "ja": "温厚だが 怒らせると 毒が染みこんだ 鋭い 前歯で咬みつき 痺れさせてくるぞ。",
+      "zh-hans": "虽然性格温和，但一旦被谁激怒，就会用渗入了毒的锋利门牙咬住对方，使其全身麻痹。",
+      "es-419": "Es manso, pero muerde y paraliza a quien lo enfada con sus afilados incisivos impregnados de toxinas."
+    }
+  },
+  "C2-115": {
+    "speciesId": "26",
+    "versionId": "27",
+    "match": 0.34,
+    "descriptions": {
+      "ja-hrkt": "でんげきは １０まんボルトに たっすることもあり ヘタにさわると インドぞうでも きぜつする。",
+      "ko": "전격은 10만볼트에 이르기도 해서 잘못 만지면 인도코끼리라도 기절한다.",
+      "zh-tw": "電擊有時候會達到十萬伏特， 不小心碰到的話， 連印度象也會昏厥。",
+      "fr": "Ce Pokémon peut accumuler jusqu’à 100 000 volts. Il peut ainsi assommer un éléphant juste en le touchant.",
+      "de": "Seine elektrischen Ladungen erreichen bis zu 100 000 V. Bei unvorsichtigem Kontakt wird sogar ein indischer Elefant bewusstlos.",
+      "es": "Suelta descargas eléctricas de hasta 100 000 voltios, con lo que es capaz de derribar al mayor de los Pokémon.",
+      "it": "Le sue scariche elettriche, che raggiungono i 100.000 volt, potrebbero far svenire persino un elefante indiano.",
+      "en": "It unleashes electric shocks that can reach 100,000 volts. When agitated, it can knock out even an Indian elephant.",
+      "ja": "電撃は １０万ボルトに 達することもあり ヘタに触ると インド象でも 気絶する。",
+      "zh-hans": "电击有时候会达到十万伏特， 不小心碰到的话， 连印度象也会昏厥。",
+      "es-419": "Suelta descargas eléctricas de hasta 100 000 voltios, con lo que es capaz de derribar al mayor de los Pokémon."
+    }
+  },
+  "C2-117": {
+    "speciesId": "48",
+    "versionId": "40",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "ぜんしんから どくが にじみでる。くらくなると あかりに むらがったちいさな むしポケモンを とらえる。",
+      "ko": "전신에서 독이 스며 나온다. 어두워지면 밝은 곳에 모인 작은 벌레포켓몬을 잡아먹는다.",
+      "zh-tw": "全身上下都會滲出毒素。天黑後就會去捕捉聚在燈光處的小型蟲寶可夢。",
+      "fr": "Son corps sécrète un poison redoutable. La nuit, il capture de petits Pokémon Insecte attirés par la lumière.",
+      "de": "Aus seinem ganzen Körper tritt Gift aus. Es fängt und frisst nachts kleine Käfer-Pokémon, die von Licht angelockt wurden.",
+      "es": "Rezuma veneno por todo su cuerpo. De noche, atrapa y come pequeños Pokémon insecto atraídos por la luz.",
+      "it": "Da tutto il suo corpo trasuda veleno. Di notte cattura piccoli Pokémon Coleottero attratti dalla luce.",
+      "en": "Poison oozes from all over its body. It catches small bug Pokémon at night that are attracted by light.",
+      "ja": "全身から 毒が にじみでる。暗くなると 灯りに 群がった小さな 虫ポケモンを 捕らえる。",
+      "zh-hans": "全身上下都会渗出毒物。天黑后就会去捕捉聚在灯光处的小型虫宝可梦。",
+      "es-419": "Rezuma veneno por todo su cuerpo. De noche, atrapa y come pequeños Pokémon insecto atraídos por la luz."
+    }
+  },
+  "C2-118": {
+    "speciesId": "49",
+    "versionId": "40",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "はねに りんぷんが ついていてヒラヒラと はばたくたびにもうどくのこなを ばらまく。",
+      "ko": "날개에 가루가 묻어 있어 팔락팔락 날갯짓을 할 때마다 맹독 가루를 흩뿌린다.",
+      "zh-tw": "翅膀上附著鱗粉，每次翩翩拍動翅膀，就會散播劇毒的粉末。",
+      "fr": "Ses ailes sont couvertes d’écailles poudreuses. À chaque battement d’ailes, il laisse tomber de la poudre hautement toxique.",
+      "de": "Seine Flügel sind mit staubähnlichen Schuppen überzogen. Mit jedem Flügelschlag verstreut es hochgiftigen Puder.",
+      "es": "Tiene las alas cubiertas de escamas. Cada vez que las bate, esparce un polvillo sumamente venenoso.",
+      "it": "Le ali sono ricoperte di scaglie. Ogni volta che le batte, viene liberata nell’aria una polvere velenosa.",
+      "en": "The wings are covered with dustlike scales. Every time it flaps its wings, it looses highly toxic dust.",
+      "ja": "翅に りんぷんが ついていてヒラヒラと 羽ばたくたびに猛毒の粉を ばらまく。",
+      "zh-hans": "翅膀上附着着鳞粉，每次翩翩扇动翅膀，就会播撒剧毒的粉末。",
+      "es-419": "Tiene las alas cubiertas de escamas. Cada vez que las bate, esparce un polvillo sumamente venenoso."
+    }
+  },
+  "C2-119": {
+    "speciesId": "767",
+    "versionId": "33",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "くさったものや ゴミでも なんでも たべまわる しぜんの そうじや。 すの まわりは いつも きれい。",
+      "ko": "상한 것이든 쓰레기든 닥치는 대로 먹어 치우는 자연의 청소부. 둥지 주변은 언제나 깨끗하다.",
+      "zh-tw": "無論是腐爛的東西還是垃圾 都能吃光光，是大自然的清道夫。 巢穴附近總是保持乾淨。",
+      "fr": "Ce véritable nettoyeur de la nature mange tout, même la nourriture avariée et les déchets. Les environs de son nid sont toujours impeccables.",
+      "de": "Sie sind natürliche Reinigungskräfte und fressen alles, inklusive vergammeltem Essen und Müll. In der Nähe ihrer Nester ist es immer sauber.",
+      "es": "Hace de barrendero natural al ir devorándolo todo, basura y podredumbre incluidas. Alrededor de su nido reina siempre la mayor pulcritud.",
+      "it": "Poiché mangia di tutto, anche immondizia e sostanze putrescenti, è detto lo spazzino della natura. Attorno alla sua tana regna la pulizia.",
+      "en": "It’s nature’s cleaner—it eats anything and everything, including garbage and rotten things. The ground near its nest is always clean.",
+      "ja": "腐ったものや ゴミでも なんでも 食べまわる 自然の 掃除屋。 巣の まわりは いつも きれい。",
+      "zh-hans": "无论是腐烂的东西还是垃圾 都能吃光光，是大自然的清道夫。 巢穴附近总是保持干净。",
+      "es-419": "Hace de barrendero natural al ir devorándolo todo, basura y podredumbre incluidas. Alrededor de su nido reina siempre la mayor pulcritud."
+    }
+  },
+  "C2-120": {
+    "speciesId": "768",
+    "versionId": "33",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "かつためには しゅだんを とわない。 あいての すきを ついて まえあしの ちいさな ツメで とどめを さす。",
+      "ko": "이기기 위해서는 수단을 가리지 않는다. 상대의 빈틈을 찌른 뒤 앞발의 작은 발톱으로 마무리한다.",
+      "zh-tw": "為了勝利不擇手段。 會看準敵人疏忽的時機， 用前腳上的小爪子解決對方。",
+      "fr": "Il ne recule devant rien pour gagner. Il profite de l’inattention de son adversaire pour lui administrer un coup décisif de ses petites griffes antérieures.",
+      "de": "Es schreckt vor nichts zurück, um zu gewinnen. Sieht es eine Chance, schlägt es zu und gibt dem Opfer mit seinen Klauen schließlich den Rest.",
+      "es": "Hace lo que sea por conseguir la victoria. Si el rival se descuida, aprovecha para asestarle un golpe letal con sus pequeñas garras frontales.",
+      "it": "È disposto a tutto per vincere. Colpisce l’avversario quando abbassa la guardia e lo finisce con i piccoli artigli degli arti anteriori.",
+      "en": "It will do anything to win, taking advantage of every opening and finishing opponents off with the small claws on its front legs.",
+      "ja": "勝つためには 手段を 問わない。 相手の 隙を ついて 前脚の 小さな ツメで とどめを 刺す。",
+      "zh-hans": "为了胜利会不择手段。 看准敌人疏忽的时机， 用前脚上的小爪子解决对方。",
+      "es-419": "Hace lo que sea por conseguir la victoria. Si el rival se descuida, aprovecha para asestarle un golpe letal con sus pequeñas garras frontales."
+    }
+  },
+  "C2-121": {
+    "speciesId": "230",
+    "versionId": "40",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "ちからを たくわえるため ふかいかいていで ねむっているらしい。めざめると たつまきに なるという。",
+      "ko": "힘을 비축하기 위해 깊은 해저에서 잠들어 있는 듯하다. 눈을 뜨면 회오리를 일으킨다고 전해진다.",
+      "zh-tw": "似乎會在深海的海底沉睡，藉此積蓄自身的力量。據說，當牠醒來就會刮起龍捲風。",
+      "fr": "On raconte qu’il dort au plus profond de l’océan pour accumuler de l’énergie, et qu’à son réveil, il déclenche une tornade.",
+      "de": "Es soll tief unten am Meeresboden schlafen, um Kraft zu sammeln. Man sagt, wenn es aufwacht, löse es einen Tornado aus.",
+      "es": "Se dice que duerme en el fondo del océano para recargar energía y que crea remolinos cuando despierta.",
+      "it": "Si dice che dorma sul fondo dell’oceano per ricaricarsi di energia e che svegliandosi provochi uragani.",
+      "en": "It sleeps deep on the ocean floor to build its energy. It is said to cause tornadoes as it wakes.",
+      "ja": "力を 蓄えるため 深い海底で 眠っているらしい。目覚めると 竜巻に なるという。",
+      "zh-hans": "似乎会为了积蓄力量而在深深的海底沉睡。据说醒来时会刮起龙卷风。",
+      "es-419": "Se dice que duerme en el fondo del océano para recargar energía y que crea remolinos cuando despierta."
+    }
+  },
+  "C2-122": {
+    "speciesId": "320",
+    "versionId": "33",
+    "match": 0.9844559585492227,
+    "descriptions": {
+      "ja-hrkt": "のみこんだ かいすいを めの うえの はなの あなから ふきだし アピール。 まいにち １トンの ヨワシを くう。",
+      "ko": "들이마신 바닷물을 눈 위의 콧구멍으로 뿜어내어 어필한다. 매일 1톤의 약어리를 먹는다.",
+      "zh-tw": "把喝入的海水從眼睛上方的 鼻孔中噴出來吸引他人。 每天要吃１噸弱丁魚。",
+      "fr": "Il aime faire le beau en recrachant par son évent l’eau qu’il a avalée. Il gobe une tonne de Froussardine chaque jour.",
+      "de": "Es prustet Meerwasser aus den Nasenlöchern, die über seinen Augen liegen. Außerdem frisst es täglich eine Tonne Lusardin.",
+      "es": "Wailmer se come una tonelada de Wishiwashi cada día. Le gusta llamar la atención expulsando chorros de agua marina por su espiráculo.",
+      "it": "Gioca spruzzando l’acqua di mare dalle narici situate sopra gli occhi. Mangia una tonnellata di Wishiwashi al giorno.",
+      "en": "It shows off by spraying jets of seawater from the nostrils above its eyes. It eats a solid ton of Wishiwashi every day.",
+      "ja": "飲みこんだ 海水を 目の 上の 鼻の 穴から 噴き出し アピール。 毎日 １トンの ヨワシを 食う。",
+      "zh-hans": "把喝入的海水从眼睛上方的 鼻孔中喷出来吸引他人。 每天要吃１吨弱丁鱼。",
+      "es-419": "Wailmer se come una tonelada de Wishiwashi cada día. Le gusta llamar la atención expulsando chorros de agua marina por su espiráculo."
+    }
+  },
+  "C2-123": {
+    "speciesId": "602",
+    "versionId": "40",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "１ぴきの でんりょくは ちいさいがたくさんの シビシラスが つながるとかみなりと おなじ いりょくになる。",
+      "ko": "한 마리의 전력은 적지만 많은 저리어가 연결되면 번개와 같은 위력이 된다.",
+      "zh-tw": "１隻的電力雖小，但只要多隻麻麻小魚聚集在一起，威力便可媲美雷電。",
+      "fr": "Tout seuls, ils ne dégagent pas beaucoup d’électricité, mais un banc d’Anchwatt produit la même puissance qu’un éclair.",
+      "de": "Allein erzeugt es nur wenig Strom, doch wenn sich viele Zapplardin miteinander verbinden, gleicht ihre Kraft der eines Blitzes.",
+      "es": "La electricidad de uno solo es insignificante, pero, si multitud de Tynamo se conectan, consiguen la potencia de un rayo.",
+      "it": "La carica elettrica di un Tynamo è debole, ma se più esemplari si uniscono raggiungono la potenza di un fulmine.",
+      "en": "While one alone doesn’t have much power, a chain of many Tynamo can be as powerful as lightning.",
+      "ja": "１匹の 電力は 小さいがたくさんの シビシラスが つながると雷と 同じ 威力になる。",
+      "zh-hans": "１条的电力虽小，但是许多麻麻小鱼聚在一起，其威力可以比得上雷电。",
+      "es-419": "La electricidad de uno solo es insignificante, pero, si multitud de Tynamo se conectan, consiguen la potencia de un rayo."
+    }
+  },
+  "C2-124": {
+    "speciesId": "603",
+    "versionId": "40",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "まるい もようが はつでん きかん。あいてに まきついてから もようをおしつけて でんきを ながすのだ。",
+      "ko": "둥근 무늬가 발전 기관이다. 상대를 휘감은 후 무늬를 딱 붙여서 전기를 흘려보낸다.",
+      "zh-tw": "圓圓的花紋是發電器官。會先纏住對手，然後把花紋壓在對手身上後放出電流。",
+      "fr": "Ses taches rondes sont des organes qui émettent de l’électricité. Il s’enroule autour de ses proies et les électrocute.",
+      "de": "Die runden Flecken sind Organe, die Strom erzeugen. Es schlingt sich um seinen Gegner, presst sie gegen ihn und aktiviert sie.",
+      "es": "Las motas redondas componen su aparato electrificador. Enrolla a su rival y deja que la corriente fluya por ellas.",
+      "it": "I motivi circolari sono organi generatori di corrente. Si avvolge al nemico premendoglieli addosso per poi rilasciare una scarica elettrica.",
+      "en": "They coil around foes and shock them with electricity-generating organs that seem simply to be circular patterns.",
+      "ja": "丸い 模様が 発電 器官。相手に 巻きついてから 模様を押しつけて 電気を 流すのだ。",
+      "zh-hans": "圆圆的花纹是发电器官。会先缠住对手，然后把花纹压在对手身上后放出电流。",
+      "es-419": "Las motas redondas componen su aparato electrificador. Enrolla a su rival y deja que la corriente fluya por ellas."
+    }
+  },
+  "C2-125": {
+    "speciesId": "877",
+    "versionId": "40",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "いつも タネを たべて くうふくをおさえているが くうふくが すぎるとこころが すさんで そぼうになる。",
+      "ko": "항상 씨앗을 먹으며 배고픔을 억누르고 있으나, 너무 배가 고프면 성격이 거칠고 난폭해진다.",
+      "zh-tw": "總是靠吃種子來抑制飢餓感。但若是餓肚子餓過了頭，就會心煩意亂，變得粗暴。",
+      "fr": "Il mange constamment des graines pour satisfaire son appétit. Quand il est trop affamé, il s’énerve et devient violent.",
+      "de": "Es frisst immerzu Samen, um seinen Hunger zu stillen. Wird dieser jedoch zu groß, verliert es die Nerven und verfällt in rasende Wut.",
+      "es": "Come semillas continuamente para aplacar el apetito, pero, cuando tiene demasiada hambre, pierde los estribos y se pone hecho una furia.",
+      "it": "Mangia semi in continuazione per cercare di placare la fame, ma quando ne ha troppa s’innervosisce e diventa una furia.",
+      "en": "Morpeko eats seeds constantly to keep its hunger at bay. If it’s hungry for too long, it grows wild and brutish.",
+      "ja": "いつも タネを 食べて 空腹を抑えているが 空腹が 過ぎると心が 荒んで 粗暴になる。",
+      "zh-hans": "虽然总是在靠吃种子来抑制饥饿感，但若是饿过头，就会心烦意乱变得粗暴。",
+      "es-419": "Come semillas continuamente para aplacar el apetito, pero, cuando tiene demasiada hambre, pierde los estribos y se pone hecho una furia."
+    }
+  },
+  "C2-126": {
+    "speciesId": "561",
+    "versionId": "33",
+    "match": 1.0,
+    "descriptions": {
+      "ja-hrkt": "サイコパワーで そらを とぶ。 こだいとしの まもりがみ とも そのつかいとも いわれている。",
+      "ko": "사이코 파워로 하늘을 난다. 고대 도시의 수호신 또는 수호신의 사자로 일컬어진다.",
+      "zh-tw": "利用精神力量在空中飛翔， 被稱為古代都市的守護神。 也有人認為牠是守護神的使者。",
+      "fr": "Il vole grâce à ses pouvoirs psychiques. Certains disent qu’il était le dieu protecteur d’une ville antique, d’autres, son messager.",
+      "de": "Es fliegt mithilfe seiner Psycho-Kräfte. Einige sagen, es war einst der Wächter einer Stadt aus uralten Zeiten. Andere sagen, es war sein Bote.",
+      "es": "Vuela gracias a sus poderes psíquicos. Dicen que había sido la deidad protectora de una antigua ciudad, si bien otros creen que era su mensajero.",
+      "it": "Vola grazie ai suoi poteri psichici. Si dice che fosse lo spirito custode di un’antica città o il suo messaggero.",
+      "en": "Psychic power allows these Pokémon to fly. Some say they were the guardians of an ancient city. Others say they were the guardians’ emissaries.",
+      "ja": "サイコパワーで 空を 飛ぶ。 古代都市の 守り神 とも その遣いとも いわれている。",
+      "zh-hans": "利用精神力量在空中飞翔， 被称为古代都市的守护神。 也有人认为它是守护神的使者。",
+      "es-419": "Vuela gracias a sus poderes psíquicos. Dicen que había sido la deidad protectora de una antigua ciudad, si bien otros creen que era su mensajero."
+    }
+  },
+  "C2-132": {
+    "speciesId": "385",
+    "versionId": "33",
+    "match": 0.6,
+    "descriptions": {
+      "ja-hrkt": "１０００ねんに いちど きよらかな うたごえを きくことで ７にちの あいだ だけ めを さます。",
+      "ko": "1000년에 한 번 밝고 맑은 노랫소리를 듣고 7일 동안 눈을 뜬다.",
+      "zh-tw": "每１０００年讓牠聽一次 清澈的歌聲，就能讓牠 維持７天的清醒。",
+      "fr": "Une fois tous les mille ans, le chant d’une voix pure le tire de son sommeil pour sept jours seulement.",
+      "de": "Durch den Klang einer reinen Singstimme kann es ein Mal alle 1 000 Jahre für genau sieben Tage aus seinem Schlaf erwachen.",
+      "es": "El son de un canto puro y cristalino puede despertarlo de su sueño durante siete días una vez cada mil años.",
+      "it": "Una volta ogni mille anni, si sveglia per sette giorni al canto di una voce pura e cristallina.",
+      "en": "Once every 1,000 years, the singing of a pure voice will rouse this Pokémon from its near- perpetual slumber. It wakes for only seven days.",
+      "ja": "１０００年に 一度 清らかな 歌声を 聞くことで ７日の あいだ だけ 目を 覚ます。",
+      "zh-hans": "每１０００年让它听一次 清澈的歌声，就能让它 维持７天的清醒。",
+      "es-419": "El son de un canto puro y cristalino puede despertarlo de su sueño durante siete días una vez cada mil años."
+    }
+  }
+}

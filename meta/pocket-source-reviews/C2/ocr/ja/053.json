@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-053",
+  "locale": "ja",
+  "sourceImageSha256": "e6cc04233633b14f091558346b3d86d28d37c91456da304d81bfa516ddf72d23",
+  "sourceImageBytes": 63774,
+  "chosen": {
+    "name": "ドジョッチ",
+    "description": "２本のヒゲは 敏感なレーダー。泥で 濁った 水の 中でも獲物の 位置を 察知するぞ。",
+    "attacks": [
+      {
+        "name": "ちょっとつっこむ",
+        "effect": "このポケモンにも10ダメージ。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "ドジョッチ",
+        "illustrator": "Scav",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "ちょっとつっこむ",
+            "damage": "30",
+            "effect": "このポケモンにも10ダメージ。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "2本のヒゲは 鋭敏なレーダー。泥で 濁った 水の 中でも 遠野の 位置を 探知するぞ。",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "ちょっとつっこむ",
+        "effect0": "このポケモンにも10ダメージ。",
+        "flavor": "2本のヒゲは 敏感なレーダー。 泥で 濁った 水の 中でも 獲物の 位置を 探知するぞ。"
+      }
+    }
+  ]
+}

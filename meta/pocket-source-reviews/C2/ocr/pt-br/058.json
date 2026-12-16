@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-058",
+  "locale": "pt-br",
+  "sourceImageSha256": "d5c8267fe20c5ca7f4cb1118350b4e1e857283d5f3c76123482bac22ec94a8ba",
+  "sourceImageBytes": 59314,
+  "chosen": {
+    "name": "Sandygast",
+    "description": "Se perder sua pá, colocará qualquer coisa na cabeça, como um graveto, até encontrar outra.",
+    "attacks": [
+      {
+        "name": "Gancho"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Sandygast",
+        "illustrator": "Masakazu Fukuda",
+        "hp": 80,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Gancho",
+            "damage": "50",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Se perder sua pá, colocará qualquer coisa na cabeça, como um graveto, até encontrar outra.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Gancho",
+        "flavor": "Se perder sua pá, colocará qualquer coisa na cabeça, como um graveto, até encontrar outra."
+      }
+    }
+  ]
+}

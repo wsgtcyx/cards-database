@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-080",
+  "locale": "es",
+  "sourceImageSha256": "4a90e83d5aaf7956f338f7eaed3bbdc4a7feddc80887beb4ca7e9356559fc4c6",
+  "sourceImageBytes": 57796,
+  "chosen": {
+    "name": "Oranguru",
+    "description": "Por la forma que tiene de dar una orden tras otra a los Pokémon del bosque, en la antigüedad se pensaba que se trataba de un ser humano.",
+    "attacks": [
+      {
+        "name": "Zurrar"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Oranguru",
+        "illustrator": "Yoshinobu Aoki",
+        "hp": 100,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Zurrar",
+            "damage": "50",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Por la forma que tiene de dar una orden tras otra a los Pokémon del bosque, en la antigüedad se pensaba que se trataba de un ser humano.",
+        "uncertain": [
+          "evolvesFrom",
+          "ability",
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Zurrar",
+        "flavor": "Por la forma que tiene de dar una orden tras otra a los Pokémon del bosque, en la antigüedad se pensaba que se trataba de un ser humano."
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-032",
+  "locale": "de",
+  "sourceImageSha256": "0c82538317863d665aa7ec2ae396cbe645335643fa9030e81e445ec4c1839c53",
+  "sourceImageBytes": 57866,
+  "chosen": {
+    "name": "Lanturn",
+    "evolveFrom": "Lampi",
+    "description": "Die grell leuchtenden Fortsätze, mit denen dieses Pokémon Beute anlockt, haben sich aus seiner Rückenflosse entwickelt.",
+    "attacks": [
+      {
+        "name": "Aquafunke",
+        "effect": "Wenn an dieses Pokémon mindestens 1 {W}-Energie angelegt ist, fügt diese Attacke 60 Schadenspunkte mehr zu."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Lanturn",
+        "illustrator": "Gemi",
+        "hp": 120,
+        "evolvesFrom": "entwickelt sich aus Lampi",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Aquafunke",
+            "damage": "60+",
+            "effect": "Wenn an dieses Pokémon mindestens 1 [Water]-Energie angelegt ist, fügt diese Attacke 60 Schadenspunkte mehr zu."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Die grell leuchtenden Fortsätze, mit denen dieses Pokémon Beute anlockt, haben sich aus seiner Rückenflosse entwickelt.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Aquafunke",
+        "effect0": "Wenn an dieses Pokémon mindestens 1 {L}-Energie angelegt ist, fügt diese Attacke 60 Schadenspunkte mehr zu.",
+        "flavor": "Die grell leuchtenden Fortsätze, mit denen dieses Pokémon Beute anlockt, haben sich aus seiner Rückenflosse entwickelt."
+      }
+    }
+  ]
+}

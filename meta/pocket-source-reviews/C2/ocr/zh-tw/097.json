@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-097",
+  "locale": "zh-tw",
+  "sourceImageSha256": "d66f74faf656068dfb495fb926ad6e9cf9d76bf9d83e8bae34bd38de966dcf10",
+  "sourceImageBytes": 70504,
+  "chosen": {
+    "name": "多龍巴魯托",
+    "evolveFrom": "多龍奇",
+    "description": "只要集中精神，就能夠讓全身變透明。甚至連角裡的多龍梅西亞也會變得看不見。",
+    "attacks": [
+      {
+        "name": "龍箭",
+        "effect": "對手的2隻寶可夢受到60點傷害。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "多龍巴魯托",
+        "illustrator": "5ban Graphics",
+        "hp": 150,
+        "evolvesFrom": "伽勒爾多龍梅西亞",
+        "ability": {
+          "name": "龍箭",
+          "effect": "對手的2隻寶可夢各受到60點傷害。"
+        },
+        "attacks": [
+          {
+            "name": "咬擊",
+            "damage": "160",
+            "effect": null
+          },
+          {
+            "name": "散退",
+            "damage": null,
+            "effect": "將這隻寶可夢與附加在它身上的所有卡牌放回牌庫。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "身體會以驚人的速度飛行。能以尾巴攜帶兩隻多龍梅西亞。",
+        "uncertain": [
+          "evolvesFrom",
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

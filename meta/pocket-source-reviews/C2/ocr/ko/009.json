@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-009",
+  "locale": "ko",
+  "sourceImageSha256": "657bcf6885ef07ad1df5761dc8e77ccd57e910ed1a89a574e5456dff3e69e30c",
+  "sourceImageBytes": 57048,
+  "chosen": {
+    "name": "타타륜",
+    "description": "해저를 떠도는 해초가 침몰선의 부품을 거두어들여서 고스트포켓몬으로 다시 태어났다.",
+    "attacks": [
+      {
+        "name": "들이밀치기",
+        "effect": "상대의 배틀 포켓몬을 벤치 포켓몬과 교체한다. (배틀필드로 내보낼 포켓몬은 상대가 선택한다.)"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "타타륜",
+        "illustrator": "Midori Harada",
+        "hp": 100,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "돌이밀치기",
+            "damage": "50",
+            "effect": "상대의 배틀 포켓몬을 벤치 포켓몬과 교체한다. (배틀필드로 내보낼 포켓몬은 상대가 선택한다.)"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "전국도감No. 0781 해초초과포켓몬 키 : 3.9m 몸무게 : 210.0kg",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "들이밀치기",
+        "effect0": "상대의 배틀 포켓몬을 벤치 포켓몬과 교체한다. (배틀필드로 내보낼 포켓몬은 상대가 선택한다.)",
+        "flavor": "해저를 떠도는 해초가 침몰선의 부품을 거두어들이면서 고스트포켓몬으로 다시 태어났다."
+      }
+    }
+  ]
+}

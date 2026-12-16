@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-002",
+  "locale": "pt-br",
+  "sourceImageSha256": "997fe9ed313aa5c85d9ed67e46a4cc2cccf821e4ea14c19efe4db21ef519c020",
+  "sourceImageBytes": 60154,
+  "chosen": {
+    "name": "Gloom",
+    "evolveFrom": "Oddish",
+    "description": "O líquido que escorre da sua boca não é saliva, mas um néctar usado para atrair suas presas.",
+    "attacks": [
+      {
+        "name": "Tapa"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Gloom",
+        "illustrator": "Haru Akasaka",
+        "hp": 70,
+        "evolvesFrom": "Envoluir de Oddish",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Tapa",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "O líquido que escorre da sua boca não é saliva, mas um néctar usado para atrair suas presas.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Tapa",
+        "flavor": "O líquido que escorre da sua boca não é saliva, mas um néctar usado para atrair suas presas."
+      }
+    }
+  ]
+}

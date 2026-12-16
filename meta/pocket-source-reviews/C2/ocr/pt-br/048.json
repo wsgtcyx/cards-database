@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-048",
+  "locale": "pt-br",
+  "sourceImageSha256": "1fa03cf66a213b7c192965a5293e4c0e4e243cf2cf74e1ed999c0f01a2beaa86",
+  "sourceImageBytes": 54776,
+  "chosen": {
+    "name": "Sinistea",
+    "description": "A alma de uma pessoa que morreu sozinha possuiu um resto de chá. Este Pokémon aparece em casas e hotéis.",
+    "attacks": [
+      {
+        "name": "Retirada Dupla",
+        "effect": "Cada jogador compra 1 carta."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Sinistea",
+        "illustrator": "Kouki Saitou",
+        "hp": 30,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Retirada Dupla",
+            "damage": null,
+            "effect": "Cada jogador compra 1 carta."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "A alma de uma pessoa que morreu sozinha possuiu um resto de chá. Este Pokémon aparece em casas e hotéis.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Retirada Dupla",
+        "effect0": "Cada jogador compra 1 carta.",
+        "flavor": "A alma de uma pessoa que morreu sozinha possui um resto de chá. Este Pokémon aparece em casas e hotéis."
+      }
+    }
+  ]
+}

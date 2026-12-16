@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-022",
+  "locale": "ja",
+  "sourceImageSha256": "126b954a3a609370f9df5a868e0f7b049f78b88e67096cdfd5e172d08362ef24",
+  "sourceImageBytes": 68464,
+  "chosen": {
+    "name": "ラプラス",
+    "description": "人を 背中に乗せて 海を行く。機嫌がいいと きれいな 鳴き声で歌うことも あるらしい。",
+    "attacks": [
+      {
+        "name": "トルネードショット",
+        "effect": "このポケモンから{W}エネルギーを1個トラッシュし、相手のベンチポケモン1匹にも30ダメージ。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "ラプラス",
+        "illustrator": "kedoma",
+        "hp": 100,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "トルネードショット",
+            "damage": "40",
+            "effect": "このポケモンから[Water]エネルギーを1個トラッシュし、相手のベンチポケモン1匹にも30ダメージ。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "人を 背中に乗せて 海を行く。 穏やかないと きれいな 海なら 泳ぎまわって 暮らすことも あるらしい。",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "トルネードショット",
+        "effect0": "このポケモンから{W}エネルギーを1個トラッシュし、相手のベンチポケモン1匹にも30ダメージ。",
+        "flavor": "人を 背中に乗せて 海を行く。機嫌がいいと きれいな 鳴き声で 歌うことも あるらしい。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-118",
+  "locale": "zh-tw",
+  "sourceImageSha256": "26efd538ba749b5d5be2ee6a0fca72c9953db4f7d0a0b0287cf28be87e173f7e",
+  "sourceImageBytes": 55204,
+  "chosen": {
+    "name": "摩魯蛾",
+    "evolveFrom": "毛球",
+    "description": "翅膀上附著鱗粉，每次翩翩拍動翅膀，就會散播劇毒的粉末。",
+    "attacks": [
+      {
+        "name": "羽擊"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "滲傷鱗粉",
+        "effect": "在自己的回合時，可使用1次。對手有受到傷害的所有寶可夢受到10點傷害。"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "摩魯蠻",
+        "illustrator": "Souichirou Gunjima",
+        "hp": 80,
+        "evolvesFrom": null,
+        "ability": {
+          "name": "滲傷鱗粉",
+          "effect": "在自己的回合時，可使用1次。對手有受到傷害的所有寶可夢受到10點傷害。"
+        },
+        "attacks": [
+          {
+            "name": "羽擊",
+            "damage": "50",
+            "effect": ""
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "翅膀上附著鱗粉，每次扇動拍動翅膀，粉末散播威脅的粉末。",
+        "uncertain": []
+      }
+    }
+  ]
+}

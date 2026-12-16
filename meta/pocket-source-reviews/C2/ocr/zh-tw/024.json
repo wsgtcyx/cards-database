@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-024",
+  "locale": "zh-tw",
+  "sourceImageSha256": "fd3b3687c48dfe0ae37c1db2787a470b855c84b4dad9217f6dc8c6fff2bdc81a",
+  "sourceImageBytes": 70942,
+  "chosen": {
+    "name": "吼鯨王",
+    "evolveFrom": "吼吼鯨",
+    "description": "有時會讓大大的身體在波浪上跳躍，藉此製造出衝擊讓對手昏迷。",
+    "attacks": [
+      {
+        "name": "重磅衝擊"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "吼鯨王",
+        "illustrator": "OOYAMA",
+        "hp": 200,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "重磅衝擊",
+            "damage": "100",
+            "effect": "[Lightning] +20"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "有時會躍出大大的身體 在海灣上跳躍，據此 敲定出新學期的手臂法。",
+        "uncertain": [
+          "trainerEffect",
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "重磅衝擊",
+        "flavor": "有時會讓大大的身體在波浪上跳躍，藉此襲擊出現率頗高的手首族。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-089",
+  "locale": "it",
+  "sourceImageSha256": "9a5b2e1f6d9439af1a5f9f1e62562d4093a430256d6dc86b61bbb2433f256f7a",
+  "sourceImageBytes": 88170,
+  "chosen": {
+    "name": "Bellossom",
+    "evolveFrom": "Gloom",
+    "description": "È diventato diurno per effetto della Pietrasolare. Ama danzare sotto i raggi del sole.",
+    "attacks": [
+      {
+        "name": "Fiortempesta",
+        "effect": "Questo attacco infligge 40 danni a ciascuno dei Pokémon del tuo avversario."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Bellossom",
+        "illustrator": "Misa Tsutsui",
+        "hp": 130,
+        "evolvesFrom": "Si evolve da Gloom",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Fiortempesta",
+            "damage": null,
+            "effect": "Questo attacco infligge 40 danni a ciascuno dei Pokémon del tuo avversario."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "È sempre lieta per effetto della luce del sole.",
+        "uncertain": [
+          "illustrator",
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-055",
+  "locale": "es",
+  "sourceImageSha256": "62c8d16938a8c4b8a0e93a11684a7f61ef897a64b731298eb60388e9a95c03b2",
+  "sourceImageBytes": 56556,
+  "chosen": {
+    "name": "Baltoy",
+    "description": "Se mueve girando una única extremidad. Se han avistado algunos ejemplares capaces de hacerlo cabeza abajo.",
+    "attacks": [
+      {
+        "name": "Rociado de Arena"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Baltoy",
+        "illustrator": "Kyoko Umemoto",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Rociado de Arena",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Se mueve girando una única extremidad. Se han avistado algunos ejemplares capaces de hacerlo cabeza abajo.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Rociado de Arena",
+        "flavor": "Se mueve girando una única extremidad. Se han avistado algunos ejemplares capaces de hacerlo cabeza abajo."
+      }
+    }
+  ]
+}

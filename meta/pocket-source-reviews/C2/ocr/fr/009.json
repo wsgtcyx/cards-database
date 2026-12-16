@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-009",
+  "locale": "fr",
+  "sourceImageSha256": "f24afdbe908a018223bed6fe1605bb90d7dfb4e0f603f4f88b864aada8dd4578",
+  "sourceImageBytes": 58928,
+  "chosen": {
+    "name": "Sinistrail",
+    "description": "Ce Pokémon Spectre naît lorsque les algues dérivant au fond de l’océan se fixent sur des morceaux d’épaves de navire.",
+    "attacks": [
+      {
+        "name": "Recul",
+        "effect": "Échangez le Pokémon Actif de votre adversaire avec l'un de ses Pokémon de Banc. (Votre adversaire choisit le nouveau Pokémon Actif.)"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Sinistrail",
+        "illustrator": "Midori Harada",
+        "hp": 100,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Recul",
+            "damage": "50",
+            "effect": "Échangez le Pokémon Actif de votre adversaire avec l’un de ses Pokémon de Banc. (Votre adversaire choisit le nouveau Pokémon Actif.)"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Ce Pokémon Spectre naît lorsque les algues dérivant au fond de l’océan se fixent sur des morceaux d’épaves de navire.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Recul",
+        "effect0": "Échangez le Pokémon Actif de votre adversaire avec l'un de ses Pokémon de Banc. (Votre adversaire choisit le nouveau Pokémon Actif.)",
+        "flavor": "Ce Pokémon Spectre naît lorsque les algues dérivant au fond de l'océan se fixent sur des morceaux d'épaves de navire."
+      }
+    }
+  ]
+}

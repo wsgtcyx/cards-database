@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-006",
+  "locale": "de",
+  "sourceImageSha256": "1538f568ee7aa3b8f27fc5095cc6f8d64aaf5bb613861eb41cc4941e9a733191",
+  "sourceImageBytes": 49802,
+  "chosen": {
+    "name": "Pottrott",
+    "description": "Es sammelt Beeren in seiner Schale. Um sich vor Attacken zu schützen, versteckt es sich unter Steinen und verharrt dort regungslos.",
+    "attacks": [
+      {
+        "name": "Doppelpeitsche",
+        "effect": "Wirf 2 Münzen. Diese Attacke fügt 30 Schadenspunkte pro Kopf zu."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Pottrott",
+        "illustrator": "Kurata So",
+        "hp": 80,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Doppelpeitsche",
+            "damage": "30×",
+            "effect": "Wirf 2 Münzen. Diese Attacke fügt 30 Schadenspunkte pro Kopf zu."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Es sammelt Beeren in seiner Schale. Um sich vor Attacken zu schützen, versteckt es sich unter Steinen und verharrt dort regungslos.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Doppelpeitsche",
+        "effect0": "Wirf 2 Münzen. Diese Attacke fügt 30 Schadenspunkte pro Kopf zu.",
+        "flavor": "Es sammelt Beeren in seiner Schale. Um sich vor Attacken zu schützen, versteckt es sich unter Steinen und verharrt dort regungslos."
+      }
+    }
+  ]
+}

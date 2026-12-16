@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-129",
+  "locale": "ko",
+  "sourceImageSha256": "b45c44f566d08751350f1dc7af355599abfb008bcd2168fb3cc971d264de8060",
+  "sourceImageBytes": 57732,
+  "chosen": {
+    "name": "로토무 ex",
+    "attacks": [
+      {
+        "name": "정크스파크",
+        "effect": "자신의 트래쉬에 있는 아이템의 장수 × 10데미지를 추가한다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "로토무 ex",
+        "illustrator": "PLANETA I.G.Works",
+        "hp": 120,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "정크스파크",
+            "damage": "30+",
+            "effect": "자신의 트래쉬에 있는 아이템의 장수 × 10데미지를 추가한다."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [
+          "ability",
+          "trainerEffect",
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "정크스파크",
+        "effect0": "자신의 트래쉬에 있는 아이템의 장수 × 10데미지를 추가한다."
+      }
+    }
+  ]
+}

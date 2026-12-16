@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-030",
+  "locale": "zh-tw",
+  "sourceImageSha256": "67bf984adacc6b854eec8e28f9a93b450e7b3037faf5aa307947a08165d68e6c",
+  "sourceImageBytes": 48112,
+  "chosen": {
+    "name": "阿羅拉雷丘",
+    "evolveFrom": "皮卡丘",
+    "description": "人們認為，牠會進化成這個樣子，是受到了阿羅拉地區的氣候、風土以及食物的影響。",
+    "attacks": [
+      {
+        "name": "麻麻衝浪",
+        "effect": "在這個回合，若從備戰區將這隻寶可夢放置於戰鬥場，則將對手的戰鬥寶可夢麻痺。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "阿羅拉 雷丘",
+        "illustrator": "Kouki Saitou",
+        "hp": 110,
+        "evolvesFrom": "阿羅拉雷丘",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "麻麻衝浪",
+            "damage": "80",
+            "effect": "在這個回合，若從備戰區將這隻寶可夢放置於戰鬥場，則將對手的戰鬥寶可夢麻痺。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "入門招考，抱著進化成這個樣子，是受到了阿羅拉地區的氣候、風土以及食物的影響。",
+        "uncertain": [
+          "evolvesFrom"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "麻麻衝浪",
+        "effect0": "在這個回合，若從備戰區將這隻寶可夢放置於戰鬥場，則將對手的戰鬥寶可夢麻痺。",
+        "flavor": "人們認為，牠普遍化成這個樣子， 是受到了阿羅拉地區的氣候、 風土以及食物的影響。"
+      }
+    }
+  ]
+}

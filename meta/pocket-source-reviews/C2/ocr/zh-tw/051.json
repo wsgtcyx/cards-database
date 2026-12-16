@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-051",
+  "locale": "zh-tw",
+  "sourceImageSha256": "911490c7e18083be6f82cd32f2e841838ce454993b704c97e638b4c44f611361",
+  "sourceImageBytes": 64706,
+  "chosen": {
+    "name": "豪力",
+    "evolveFrom": "腕力",
+    "description": "因為肉體非常強韌，所以戴著力量限制腰帶來控制力量。",
+    "attacks": [
+      {
+        "name": "正拳突"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "豪力",
+        "illustrator": "Shin Nagasawa",
+        "hp": 100,
+        "evolvesFrom": "腕力",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "正拳突",
+            "damage": "70",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "因為肉體非常強韌，所以能發著力氣很好地來控制力量。",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "正拳突",
+        "flavor": "因為內臟非常強韌，所以或者力量跟訓練帶來控制力量。"
+      }
+    }
+  ]
+}

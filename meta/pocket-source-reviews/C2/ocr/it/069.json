@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-069",
+  "locale": "it",
+  "sourceImageSha256": "ec8a719d52819b5dc2379da667af27b6c7a36786571fa82f51be8b51c600a78a",
+  "sourceImageBytes": 64892,
+  "chosen": {
+    "name": "Meowth di Galar",
+    "description": "Parte del suo corpo si è trasformata in ferro dopo un lungo soggiorno e continui allenamenti con un battagliero popolo del mare.",
+    "attacks": [
+      {
+        "name": "Ferrartigli"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Meowth di Galar",
+        "illustrator": "kirisAki",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "debolezza",
+            "damage": "+20",
+            "effect": null
+          },
+          {
+            "name": "ritirata",
+            "damage": null,
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Parte del suo corpo si è trasformata in ferro dopo un lungo soggiorno e continui allenamenti con un battagliero popolo del mare.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Ferrartigli",
+        "flavor": "Parte del suo corpo si è trasformata in ferro dopo un lungo soggiorno e continui allenamenti con un battagliero popolo del mare."
+      }
+    }
+  ]
+}

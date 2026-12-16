@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-075",
+  "locale": "en",
+  "sourceImageSha256": "a984df4bea58b1508f29f9483ef3220b8ee9cf5b4bbb93161a442fa244ee7281",
+  "sourceImageBytes": 75371,
+  "chosen": {
+    "name": "Dragapult",
+    "evolveFrom": "Drakloak",
+    "description": "Dragapult can make its whole body transparent by clearing its mind and focusing. Even the Dreepy in Dragapult's horns become invisible.",
+    "attacks": [
+      {
+        "name": "Dragon Darts",
+        "effect": "This attack does 60 damage to 2 of your opponent's Pokémon."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Dragapult",
+        "illustrator": "Teeziro",
+        "hp": 150,
+        "evolvesFrom": "Drakloak",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Dragon Darts",
+            "damage": null,
+            "effect": "This attack does 60 damage to 2 of your opponent's Pokémon."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Dragapult can make its whole body transparent by clearing its mind and focusing. Even the Dreepy in Dragapult's horns become invisible.",
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-039",
+  "locale": "it",
+  "sourceImageSha256": "1e42b8ac7615f2f2144a5169c33185176e3348b8369089f608a820debe6de3b5",
+  "sourceImageBytes": 59944,
+  "chosen": {
+    "name": "Togepi",
+    "description": "Sembra che il suo guscio sia ricolmo di felicità. Si dice che porti fortuna se lo si tratta bene.",
+    "attacks": [
+      {
+        "name": "Vento di Fata"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Togepi",
+        "illustrator": "Natsumi Yoshida",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Vento di Fata",
+            "damage": "10",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Sembra che il suo guscio sia ricolmo di felicità. Si dice che porti fortuna se lo si tratta bene.",
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Vento di Fata",
+        "flavor": "Sembra che il suo guscio sia ricolmo di felicità. Si dice che porti fortuna se lo si tratta bene."
+      }
+    }
+  ]
+}

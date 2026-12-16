@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-063",
+  "locale": "fr",
+  "sourceImageSha256": "eb7608bbcf7f45c9729af19e1b8bb571b3cc05065eb390f804696a51de88b9ca",
+  "sourceImageBytes": 67546,
+  "chosen": {
+    "name": "Léopardus",
+    "evolveFrom": "Chacripan",
+    "description": "On se laisse facilement éblouir par son pelage magnifique et son allure élégante, mais gare à son caractère imprévisible et agressif.",
+    "attacks": [
+      {
+        "name": "Pique-Pioche",
+        "effect": "Piochez une carte."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Léopardus",
+        "illustrator": "Yoshioka",
+        "hp": 90,
+        "evolvesFrom": "Chacripan",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Pique-Pioche",
+            "damage": "30",
+            "effect": "Piochez une carte."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "On se laisse facilement éblouir par son pelage magnifique et son allure élégante, mais gare à son caractère imprévisible et agressif !",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Pique-Pioche",
+        "effect0": "Piochez une carte.",
+        "flavor": "On se laisse facilement séduire par son pelage magnifique et son allure élégante, mais gare à son caractère imprévisible et agressif."
+      }
+    }
+  ]
+}

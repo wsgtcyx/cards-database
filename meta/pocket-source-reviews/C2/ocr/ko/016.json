@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-016",
+  "locale": "ko",
+  "sourceImageSha256": "c2c085baf8c592545012d99f86dc6c8e8b736102a196865be408bbefd989029a",
+  "sourceImageBytes": 64288,
+  "chosen": {
+    "name": "다태우지네",
+    "evolveFrom": "태우지네",
+    "description": "발열 시의 체온은 약 800도. 몸을 채찍처럼 휘면서 덤벼든다.",
+    "attacks": [
+      {
+        "name": "히트크롤러"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "다태우지네",
+        "illustrator": "Shin Nagasawa",
+        "hp": 120,
+        "evolvesFrom": "마그카르고",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "히트크롤러",
+            "damage": "120",
+            "effect": "약점 [Water] +20 후퇴 [Colorless] [Colorless] [Colorless]"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "발열 시의 체온은 약 800도. 몸을 차리처럼 휘면서 덤벼든다.",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "히트크롤러",
+        "flavor": "발열 시의 체온은 약 800도. 몸을 쇠뭉치처럼 취급하면서 덤빈다."
+      }
+    }
+  ]
+}

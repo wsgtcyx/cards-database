@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-110",
+  "locale": "es",
+  "sourceImageSha256": "ff8d8a3f7576acd8cb119e7dfe18600e44a56ff78ca208ed436008a9cc302954",
+  "sourceImageBytes": 101108,
+  "chosen": {
+    "name": "Mega-Starmie ex",
+    "evolveFrom": "Staryu",
+    "attacks": [
+      {
+        "name": "Nudillo Galáctico",
+        "effect": "Este Pokémon también se hace 20 puntos de daño a sí mismo."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Mega-Starmie ex",
+        "illustrator": "Usa Yuki",
+        "hp": 190,
+        "evolvesFrom": "Staryu",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Nudillo Galáctico",
+            "damage": "150",
+            "effect": "Este Pokémon también se hace 20 puntos de daño a sí mismo."
+          }
+        ],
+        "trainerEffect": "Regla Megaevolución ex\nMegaevolución quita Fuera de Combate, tu rival toma 3 puntos.",
+        "flavor": null,
+        "uncertain": [
+          "illustrator",
+          "trainerEffect"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-128",
+  "locale": "en",
+  "sourceImageSha256": "c054fd17921d3a782776fdd4c4f3bc02734fa56a1dcaeb4d76ce79c5ae76c107",
+  "sourceImageBytes": 81292,
+  "chosen": {
+    "name": "Wailord ex",
+    "evolveFrom": "Wailmer",
+    "attacks": [
+      {
+        "name": "Wondrous Waves",
+        "effect": "This Pokémon recovers from all Special Conditions."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Wailord ex",
+        "illustrator": "PLANETA CG Works",
+        "hp": 250,
+        "evolvesFrom": "Wailmer",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Wondrous Waves",
+            "damage": "100",
+            "effect": "This Pokémon recovers from all Special Conditions."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-006",
+  "locale": "it",
+  "sourceImageSha256": "61fb64e92dfb82ad41df19c80f30086a68120b96609fd6a17e3027b6a6595502",
+  "sourceImageBytes": 48706,
+  "chosen": {
+    "name": "Shuckle",
+    "description": "Nel guscio raccoglie delle bacche. Per evitare gli attacchi, si nasconde sotto le rocce e rimane immobile senza fare alcun rumore.",
+    "attacks": [
+      {
+        "name": "Doppiafrustata",
+        "effect": "Lancia 2 volte una moneta. Questo attacco infligge 30 danni ogni volta che esce testa."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Shuckle",
+        "illustrator": "Kuroto Sa",
+        "hp": 80,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Doppiafrustata",
+            "damage": "30×",
+            "effect": "Lancia 2 volte una moneta. Questo attacco infligge 30 danni ogni volta che esce testa."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Nel guscio raccoglie delle bacche. Per evitare gli attacchi, si nasconde sotto le rocce e rimane immobile senza fare alcun rumore.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Doppiafrustata",
+        "effect0": "Lancia 2 volte una moneta. Questo attacco infligge 30 danni ogni volta che esce testa.",
+        "flavor": "Nel guscio raccoglie delle bacche. Per evitare gli attacchi, si nasconde sotto le rocce e rimane immobile senza fare alcun rumore."
+      }
+    }
+  ]
+}

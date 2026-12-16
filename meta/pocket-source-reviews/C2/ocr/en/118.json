@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-118",
+  "locale": "en",
+  "sourceImageSha256": "d545232508708af58cbabdb5cfbae784aa9fefe70a3da75117fd6950f7745004",
+  "sourceImageBytes": 79378,
+  "chosen": {
+    "name": "Venomoth",
+    "evolveFrom": "Venonat",
+    "description": "The wings are covered with dustlike scales. Every time it flaps its wings, it looses highly toxic dust.",
+    "attacks": [
+      {
+        "name": "Flap"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Stinging Scales",
+        "effect": "Once during your turn, you may use this Ability. Do 10 damage to each of your opponent's Pokémon that has damage on it."
+      }
+    ]
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Venomoth",
+        "illustrator": "Souichirou Gunjima",
+        "hp": 80,
+        "evolvesFrom": "Venonat",
+        "ability": {
+          "name": "Stinging Scales",
+          "effect": "Once during your turn, you may use this Ability. Do 10 damage to each of your opponent's Pokémon that has damage on it."
+        },
+        "attacks": [
+          {
+            "name": "Flap",
+            "damage": "50",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "The wings are covered with dustlike scales. Every time it flaps its wings, it looses highly toxic dust.",
+        "uncertain": []
+      }
+    }
+  ]
+}

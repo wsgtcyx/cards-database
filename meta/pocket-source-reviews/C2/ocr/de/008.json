@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-008",
+  "locale": "de",
+  "sourceImageSha256": "65c58c1033e42923f58bf2450bef0e63051581036953d8fdb92c4a4def2db58d",
+  "sourceImageBytes": 63688,
+  "chosen": {
+    "name": "Tectass",
+    "evolveFrom": "Reißlaus",
+    "description": "Es schreckt vor nichts zurück, um zu gewinnen. Sieht es eine Chance, schlägt es zu und gibt dem Opfer mit seinen Klauen schließlich den Rest.",
+    "attacks": [
+      {
+        "name": "Panzerpresse",
+        "effect": "Während des nächsten Zuges deines Gegners werden diesem Pokémon durch Attacken – 30 Schadenspunkte zugefügt."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Tectass",
+        "illustrator": "Masakazu Fukuda",
+        "hp": 120,
+        "evolvesFrom": "Reißlaus",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Panzerpresse",
+            "damage": "60",
+            "effect": "Während des nächsten Zuges deines Gegners werden diesem Pokémon durch Attacken - 30 Schadenspunkte zugefügt."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Es schreckt vor nichts zurück, um zu gewinnen. Sieht es eine Chance, schlägt es zu und gibt dem Opfer mit seinen Klauen schließlich den Rest.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Panzerpresse",
+        "effect0": "Während des nächsten Zuges deines Gegners werden diesem Pokémon durch Attacken – 30 Schadenspunkte zugefügt.",
+        "flavor": "Es schreckt vor nichts zurück, um zu gewinnen. Sieht es eine Chance, schlägt es zu und gibt dem Opfer mit seinen Klauen schließlich den Rest."
+      }
+    }
+  ]
+}

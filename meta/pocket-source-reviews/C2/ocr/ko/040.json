@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-040",
+  "locale": "ko",
+  "sourceImageSha256": "630ee2e954f295b5dc99aa83ecb5cb2a5fb125cf83605d7812eef87996ae0cab",
+  "sourceImageBytes": 57622,
+  "chosen": {
+    "name": "토게틱",
+    "evolveFrom": "토게피",
+    "description": "마음 착한 사람에게 행복을 가져다주기 위해 모습을 드러낸다고 전해진다.",
+    "attacks": [
+      {
+        "name": "홰치기"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "토게틱",
+        "illustrator": "Norumi Sato",
+        "hp": 90,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "휙치기",
+            "damage": "20",
+            "effect": "약점 [Psychic] +20"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "마음 착한 사람에게 행복을 가져다주기 위해 모습을 드러낸다고 전해진다.",
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "훼치기",
+        "flavor": "마음 착한 사람에게 행복을 가져다주기 위해 모습을 드러낸다고 전해진다."
+      }
+    }
+  ]
+}

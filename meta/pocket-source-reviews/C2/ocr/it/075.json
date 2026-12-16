@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-075",
+  "locale": "it",
+  "sourceImageSha256": "5dd91554f44f2fad05566b240362629ba72a2fcde278784fd51175f16b0ec988",
+  "sourceImageBytes": 62336,
+  "chosen": {
+    "name": "Dragapult",
+    "evolveFrom": "Drakloak",
+    "description": "Con la sola forza della concentrazione può rendere completamente invisibile se stesso e i Dreepy all’interno delle sue corna.",
+    "attacks": [
+      {
+        "name": "Dragofrecce",
+        "effect": "Questo attacco infligge 60 danni a 2 dei Pokémon del tuo avversario."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Dragapult",
+        "illustrator": "Tezoro",
+        "hp": 150,
+        "evolvesFrom": "Drakloak",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Dragofreccie",
+            "damage": null,
+            "effect": "Questo attacco infligge 60 danni a 2 dei Pokémon del tuo avversario."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Con la sola forza della concentrazione può rendere completamente invisibile se stesso e i Dreepy all'interno delle sue corna.",
+        "uncertain": [
+          "ability",
+          "attacks"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Dragofrecce",
+        "effect0": "Questo attacco infligge 60 danni a 2 dei Pokémon del tuo avversario.",
+        "flavor": "Con la sola forza della concentrazione può rendere completamente invisibile se stesso e i Dreepy all'interno delle sue corna."
+      }
+    }
+  ]
+}

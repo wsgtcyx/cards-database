@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-101",
+  "locale": "pt-br",
+  "sourceImageSha256": "26da7b8c46fe7d402858b4e0afeba917c0e1bb3604748fc3ae36d1c62e0f9e75",
+  "sourceImageBytes": 79052,
+  "chosen": {
+    "name": "Mega Starmie ex",
+    "evolveFrom": "Staryu",
+    "attacks": [
+      {
+        "name": "Punho Galáctico",
+        "effect": "Este Pokémon também causa 20 pontos de dano a si mesmo."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Mega Starmie ex",
+        "illustrator": "Sanosuke Sakuma",
+        "hp": 190,
+        "evolvesFrom": "Evolui de Staryu",
+        "ability": {
+          "name": null,
+          "effect": null
+        },
+        "attacks": [
+          {
+            "name": "Punho Galáctico",
+            "damage": "150",
+            "effect": "Este Pokémon também causa 20 pontos de dano a si mesmo."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [],
+        "cardText": [
+          "A forma Megaevoluída de Starmie",
+          "Regra de Megaevolução ex: Enquanto seu Pokémon ex de Megaevolução estiver no Ativo, seu oponente não pode causar dano a ele por ataques.",
+          "Megaevoluir: Nocauteado, seu oponente prende 3 pontos."
+        ]
+      }
+    }
+  ]
+}

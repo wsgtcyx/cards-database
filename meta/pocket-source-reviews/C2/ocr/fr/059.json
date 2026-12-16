@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-059",
+  "locale": "fr",
+  "sourceImageSha256": "9401c26a5032bc4cfc051db1b873cf664d2757b559df5ccc3c648f34b049db41",
+  "sourceImageBytes": 55372,
+  "chosen": {
+    "name": "Trépassable",
+    "evolveFrom": "Bacabouh",
+    "description": "Trépassable est terrifiant. Il attire de petits Pokémon à l’intérieur de son corps de sable afin d’aspirer leur énergie vitale à sa guise.",
+    "attacks": [
+      {
+        "name": "Sable Effrayant"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Trépassable",
+        "illustrator": "Kouki Saitou",
+        "hp": 140,
+        "evolvesFrom": "Bacabouh",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Sable Effrayant",
+            "damage": "100",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Trépassable est terrifiant. Il attire de petits Pokémon à l'intérieur de son corps de sable afin d'aspirer leur énergie vitale à sa guise.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Sable Effrayant",
+        "flavor": "Trépassable est terrifiant. Il attire de petits Pokémon à l'intérieur de son corps de sable afin d'aspirer leur énergie vitale à sa guise."
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-053",
+  "locale": "de",
+  "sourceImageSha256": "0157a242c1226cf26346611f9d97e834de5777fd195f4a14f85ffa5c35934786",
+  "sourceImageBytes": 65212,
+  "chosen": {
+    "name": "Schmerbe",
+    "description": "Seine zwei Barteln dienen ihm als empfindliches Radarsystem. Selbst in schlammigem Wasser kann es so die Position seiner Beute ausmachen.",
+    "attacks": [
+      {
+        "name": "Vorwagen",
+        "effect": "Dieses Pokémon fügt auch sich selbst 10 Schadenspunkte zu."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Schmerbe",
+        "illustrator": "Scav",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Vorwagen",
+            "damage": "30",
+            "effect": "Dieses Pokémon fügt auch sich selbst 10 Schadenspunkte zu."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Seine zwei Barteln dienen ihm als empfindliches Radarsystem. Selbst in schlammigem Wasser kann es so die Position seiner Beute ausmachen.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Vorwagen",
+        "effect0": "Dieses Pokémon fügt auch sich selbst 10 Schadenspunkte zu.",
+        "flavor": "Seine zwei Barteln dienen ihm als empfindliches Radarsystem. Selbst in schlammigem Wasser kann es so die Position seiner Beute ausmachen."
+      }
+    }
+  ]
+}

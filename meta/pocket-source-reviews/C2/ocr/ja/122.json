@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-122",
+  "locale": "ja",
+  "sourceImageSha256": "f41cdf1d1f4e5d0322f706178716800e25f0c792255e4b750962674e4dbd204f",
+  "sourceImageBytes": 68290,
+  "chosen": {
+    "name": "ホエルコ",
+    "description": "飲みこんだ 海水を 目の 上の 鼻の 穴から 噴き出し アピール。 毎日 １トンの ヨワシを 食う。",
+    "attacks": [
+      {
+        "name": "じっとする",
+        "effect": "このポケモンのHPを30回復。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "ホエルコ",
+        "illustrator": "MAHOU",
+        "hp": 100,
+        "evolvesFrom": null,
+        "ability": {
+          "name": null,
+          "effect": null
+        },
+        "attacks": [
+          {
+            "name": "じっとする",
+            "damage": null,
+            "effect": "このポケモンのHPを30回復。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "飲みこんだ 海水を 目の 上の\n鼻の 穴から 吹き出し アピール。\n毎日 1トンの ヨワシを 食う。",
+        "uncertain": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-077",
+  "locale": "zh-tw",
+  "sourceImageSha256": "8cbe4d11b4066dd6ed01f9fe35c5dca2403d8dc9c4b022c96ecd3f46ea9d2c3f",
+  "sourceImageBytes": 55772,
+  "chosen": {
+    "name": "比比鳥",
+    "evolveFrom": "波波",
+    "description": "腳爪非常發達。會一把抓住獵物蛋蛋，帶回１００公里外的巢穴。",
+    "attacks": [
+      {
+        "name": "啄蟲",
+        "effect": "若對手的戰鬥寶可夢為{G}寶可夢，則增加40點傷害。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "比比鳥",
+        "illustrator": "Koriya",
+        "hp": 80,
+        "evolvesFrom": "波波",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "啄蟲",
+            "damage": "30+",
+            "effect": "若對手的戰鬥寶可夢為[Lightning]寶可夢，則增加40點傷害。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "腳爪非常銳利。曾一把抓住榴槤果，帶回100公里外的巢穴。",
+        "uncertain": [
+          "evolvesFrom",
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "啄蟲",
+        "effect0": "若對手的戟鬥寶可夢為{L}寶可夢，則增加40點傷害。",
+        "flavor": "腳爪非常發達。 會一把抓住獵物狠狠， 帶回１００公里外的巢穴。"
+      }
+    }
+  ]
+}

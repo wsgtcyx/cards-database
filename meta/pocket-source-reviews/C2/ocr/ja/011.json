@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-011",
+  "locale": "ja",
+  "sourceImageSha256": "4cde6aee431ad57f543ec2e20928369fa0bc09f066c87389a47aa16eef436b07",
+  "sourceImageBytes": 61532,
+  "chosen": {
+    "name": "ウルガモス",
+    "evolveFrom": "メラルバ",
+    "description": "暑い 土地では 燃える 体は嫌がられるが 寒い 土地では太陽の化身 と 崇められる。",
+    "attacks": [
+      {
+        "name": "ねっぷう",
+        "effect": "相手のバトルポケモンをやけどにする。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "ウルガモス",
+        "illustrator": "nogimiso",
+        "hp": 120,
+        "evolvesFrom": "メラルバ",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "ねっぷう",
+            "damage": "30",
+            "effect": "相手のバトルポケモンをやけどにする。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "暑い 土地では 燃える 体は\n壊されるが 寒い 土地では\n太陽の化身 と 崇められる。",
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "ねっぷう",
+        "effect0": "相手のバトルポケモンをやけどにする。",
+        "flavor": "暑い 土地では 燃える 体は 嫌がられるが 寒い 土地では 太陽の化身 と 崇められる。"
+      }
+    }
+  ]
+}

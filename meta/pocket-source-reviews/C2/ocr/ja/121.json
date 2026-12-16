@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-121",
+  "locale": "ja",
+  "sourceImageSha256": "8d0e7a8e99fd4c3be951d8c7a1a5b9084c3d5f92fa5ef0ed278e4e051c359332",
+  "sourceImageBytes": 70682,
+  "chosen": {
+    "name": "キングドラ",
+    "evolveFrom": "シードラ",
+    "description": "力を 蓄えるため 深い海底で 眠っているらしい。目覚めると 竜巻に なるという。",
+    "attacks": [
+      {
+        "name": "アクアバースト",
+        "effect": "このポケモンの{W}エネルギーの数×30ダメージ。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "キングドラ",
+        "illustrator": "Taiga Kasai",
+        "hp": 150,
+        "evolvesFrom": "シードラ",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "アクアバースト",
+            "damage": "30×",
+            "effect": "このポケモンの[Water]エネルギーの数×30ダメージ。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "力を蓄えるため、深い海底で眠っているらしい。目覚めると　竜巻に　なるという。",
+        "uncertain": []
+      }
+    }
+  ]
+}

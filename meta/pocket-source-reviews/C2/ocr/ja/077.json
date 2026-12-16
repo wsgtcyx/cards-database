@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-077",
+  "locale": "ja",
+  "sourceImageSha256": "63ae6f1d6ac3bb3e8a928052d335b7832a7481217b4df5895ab315c448074a85",
+  "sourceImageBytes": 57306,
+  "chosen": {
+    "name": "ピジョン",
+    "evolveFrom": "ポッポ",
+    "description": "足の ツメが 発達している。 エサの タマタマを つかんで １００キロ先の 巣まで 運ぶ。",
+    "attacks": [
+      {
+        "name": "むしをついばむ",
+        "effect": "相手のバトルポケモンが{G}ポケモンなら、40ダメージ追加。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "ピジョン",
+        "illustrator": "Kariya",
+        "hp": 80,
+        "evolvesFrom": "ポッポ",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "むしをついばむ",
+            "damage": "30+",
+            "effect": "相手のバトルポケモンが[Grass]ポケモンなら、40ダメージ追加。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "足のツメが発達している。エサの タマタマを つかんで１００キロ先の 巣まで 運ぶ。",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "むしをついばむ",
+        "effect0": "相手のバトルポケモンが{G}ポケモンなら、40ダメージ追加。",
+        "flavor": "足の ツメが 発達している。 エサの タマタマを つかんで 100キロ先の 巣まで 運ぶ。"
+      }
+    }
+  ]
+}

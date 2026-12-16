@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-015",
+  "locale": "ja",
+  "sourceImageSha256": "f777185dcfabbc2e1c8850b6dfa560b0d528b6b718ea919f28fc740510c3249b",
+  "sourceImageBytes": 58796,
+  "chosen": {
+    "name": "ヤクデ",
+    "description": "体に 溜めた 可燃ガスで 発熱。 とくに お腹の 黄色い 部分が 熱いのだ。",
+    "attacks": [
+      {
+        "name": "ほのお"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "ヤクデ",
+        "illustrator": "Yuka Morii",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "ほのお",
+            "damage": "40",
+            "effect": null
+          },
+          {
+            "name": "弱点",
+            "damage": "+20",
+            "effect": null
+          },
+          {
+            "name": "にげる",
+            "damage": "∞∞",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "体に　溜めた　可燃ガスで\n発熱。　とくに　お腹の\n黄色い　部分が　熱いのだ。",
+        "uncertain": [
+          "attacks"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "ほのお",
+        "flavor": "体に 溜めた 可燃ガスで 発熱。とくに お腹の 黒色い 部分が 熱いのだ。"
+      }
+    }
+  ]
+}

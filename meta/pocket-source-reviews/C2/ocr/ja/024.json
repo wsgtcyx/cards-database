@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-024",
+  "locale": "ja",
+  "sourceImageSha256": "b3b2650e221294422e067ab767df75d0c7ec07fc4af04237dca1e384d3573d12",
+  "sourceImageBytes": 72012,
+  "chosen": {
+    "name": "ホエルオー",
+    "evolveFrom": "ホエルコ",
+    "description": "大きな 体を 波の上で ジャンプさせ 衝撃を 生みだし 相手を 気絶 させることがある。",
+    "attacks": [
+      {
+        "name": "ヘビーインパクト"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "ホエルオー",
+        "illustrator": "OOYAMA",
+        "hp": 200,
+        "evolvesFrom": "ホエルコ",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "ヘビーインパクト",
+            "damage": "100",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "大きな  体を  波の上で\nジャンプさせ  衝撃を  生みだし\n相手を  気絶  させることがある。",
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "ヘビーインパクト",
+        "flavor": "大きな 体を 波の上で ジャンプさせ 衝撃を 生みだし 相手を 気絶 させることがある。"
+      }
+    }
+  ]
+}

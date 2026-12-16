@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-040",
+  "locale": "ja",
+  "sourceImageSha256": "a29c58aa10c1eca1fe177473329b83ef7e42850d5071ed70ff104ddd25eb26af",
+  "sourceImageBytes": 58276,
+  "chosen": {
+    "name": "トゲチック",
+    "evolveFrom": "トゲピー",
+    "description": "心優しい 人の 前に 幸せを もたらすため 姿を 現すと 言われている。",
+    "attacks": [
+      {
+        "name": "はばたく"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "トゲチック",
+        "illustrator": "Norumi Sato",
+        "hp": 90,
+        "evolvesFrom": "トゲピー",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "はばたく",
+            "damage": "20",
+            "effect": "弱点 [Psychic] +20 にげる [Colorless]"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "心優しい 人の 前に\n幸せを もたらすため\n翼を 現すと 言われている。",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "はばたく",
+        "flavor": "心優しい 人の 側に 幸せを もたらすため 姿を 現すと 言われている。"
+      }
+    }
+  ]
+}

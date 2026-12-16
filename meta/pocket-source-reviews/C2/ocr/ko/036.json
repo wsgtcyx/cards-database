@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-036",
+  "locale": "ko",
+  "sourceImageSha256": "01418efff230291727365939f86c56aad977ecdf0d09854d1b311bee235d1439",
+  "sourceImageBytes": 62552,
+  "chosen": {
+    "name": "메가저리더프 ex",
+    "evolveFrom": "저리릴",
+    "attacks": [
+      {
+        "name": "뇌전캐논",
+        "effect": "{L}에너지 2개가 추가로 붙어 있다면 80데미지를 추가한다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "메가자리더프 ex",
+        "illustrator": "PLANETA Mamiya",
+        "hp": 220,
+        "evolvesFrom": "자리벨리데 친화",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "뇌전캐논",
+            "damage": "120+",
+            "effect": "⚡에너지 2개가 추가로 붙어 있다면 80데미지를 추가한다."
+          }
+        ],
+        "trainerEffect": "메가진화 ex 룰\n메가진화 ex가 기절한 경우 상대는 3점을 가져간다.",
+        "flavor": null,
+        "uncertain": [
+          "evolvesFrom"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "뇌전캐논",
+        "effect0": "{L}에너지 2개가 추가로 붙어 있다면 80데미지를 추가한다."
+      }
+    }
+  ]
+}

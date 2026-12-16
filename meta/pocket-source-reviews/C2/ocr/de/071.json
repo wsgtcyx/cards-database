@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-071",
+  "locale": "de",
+  "sourceImageSha256": "628b8b4f940904242b4385e4d504acb6364aa9250da3d6ad9abb129033489f6e",
+  "sourceImageBytes": 68548,
+  "chosen": {
+    "name": "Flunkifer",
+    "description": "Mit seinem friedlichen Gesicht wiegt es Gegner in Sicherheit und beißt dann mit seinem riesigen Kiefer zu. Danach gibt es kein Entkommen mehr.",
+    "attacks": [
+      {
+        "name": "Überraschungsangriff",
+        "effect": "Wirf 1 Münze. Bei Zahl hat diese Attacke keine Auswirkungen."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Flunkifer",
+        "illustrator": "sowsow",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Überraschungsangriff",
+            "damage": "60",
+            "effect": "Wirf 1 Münze. Bei Zahl hat diese Attacke keine Auswirkungen."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Mit seinem friedlichen Gesicht wiegt es Gegner in Sicherheit und beißt dann mit seinem riesigen Kiefer zu. Danach gebe es kein Entkommen mehr.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Überraschungsangriff",
+        "effect0": "Wirf 1 Münze. Bei Zahl hat diese Attacke keine Auswirkungen.",
+        "flavor": "Mit seinem friedlichen Gesicht wiegt es Gegner in Sicherheit und beißt dann mit seinem riesigen Kiefer zu. Danach gibt es kein Entkommen mehr."
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-013",
+  "locale": "en",
+  "sourceImageSha256": "250d6f43efd3efad490eca1da6c9280b082aafef801ed180f3023fcc9c16cdca",
+  "sourceImageBytes": 80755,
+  "chosen": {
+    "name": "Braixen",
+    "evolveFrom": "Fennekin",
+    "description": "It ignites the twig from its tail and waves the twig around to signal its allies. To indicate danger, it draws circles in the air with the twig's flame.",
+    "attacks": [
+      {
+        "name": "Alluring Fireball",
+        "effect": "Switch in 1 of your opponent's Benched Pokémon to the Active Spot. If you do, this attack does 40 damage to the new Active Pokémon."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Braixen",
+        "illustrator": "Ligon",
+        "hp": 90,
+        "evolvesFrom": "Fennekin",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Alluring Fireball",
+            "damage": null,
+            "effect": "[Fire][Fire] Switch in 1 of your opponent's Benched Pokémon to the Active Spot. If you do, this attack does 40 damage to the new Active Pokémon."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "It ignites the twig from its tail and waves the twig around to signal its allies. To indicate danger, it draws circles in the air with the twig's flame.",
+        "uncertain": [
+          "damage"
+        ]
+      }
+    }
+  ]
+}

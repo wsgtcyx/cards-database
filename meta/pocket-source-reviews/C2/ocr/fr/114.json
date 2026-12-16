@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-114",
+  "locale": "fr",
+  "sourceImageSha256": "bf229b495d209327b127ff597abdf2d70848ad1234052babc6a1538ee3b35a8d",
+  "sourceImageBytes": 95228,
+  "chosen": {
+    "name": "Lugia-ex",
+    "attacks": [
+      {
+        "name": "Vent Glacial"
+      },
+      {
+        "name": "Tempête du Gardien des Mers",
+        "effect": "Défaussez toutes les Énergies de ce Pokémon."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Lugia ex",
+        "illustrator": "Morio",
+        "hp": 150,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Vent Glacial",
+            "damage": "50",
+            "effect": null
+          },
+          {
+            "name": "Tempête du Gardien des Mers",
+            "damage": "200",
+            "effect": "Défaussez toutes les Énergies de ce Pokémon."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [
+          "ability",
+          "trainerEffect",
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

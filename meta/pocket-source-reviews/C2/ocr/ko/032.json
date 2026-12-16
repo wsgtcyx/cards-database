@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-032",
+  "locale": "ko",
+  "sourceImageSha256": "72773531f49d4a4ffc060844f6c533fa4551e5785dfdc3ef442c5e5786e8c609",
+  "sourceImageBytes": 54730,
+  "chosen": {
+    "name": "랜턴",
+    "evolveFrom": "초라기",
+    "description": "먹이를 유인하기 위해 눈부시게 빛나는 부분은 등지느러미의 일부가 변화한 것이다.",
+    "attacks": [
+      {
+        "name": "아쿠아스파크",
+        "effect": "이 포켓몬에게 {W}에너지가 붙어 있다면 60데미지를 추가한다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "랜턴",
+        "illustrator": "Gemi",
+        "hp": 120,
+        "evolvesFrom": "초라기에서 진화",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "아쿠아스파크",
+            "damage": "60+",
+            "effect": "이 포켓몬에게 [Water]에너지가 붙어 있다면 60데미지를 추가한다."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "먹이를 유인하기 위해 눈부시게 빛나는 부분은 동지느러미의 간부가 변화한 것이다.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "아쿠아스파크",
+        "effect0": "이 포켓몬에게 {W}에너지가 붙어 있다면 60데미지를 추가한다.",
+        "flavor": "먹이를 유인하기 위해 눈부시게 빛나는 부분은 둥지느러미의 일부가 변형한 것이다."
+      }
+    }
+  ]
+}

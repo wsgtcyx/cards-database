@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-093",
+  "locale": "fr",
+  "sourceImageSha256": "c6e607eb7d425b980db8f4b31b270f2b61eea2aaad85edfa241261d99455c998",
+  "sourceImageBytes": 78726,
+  "chosen": {
+    "name": "Togekiss",
+    "evolveFrom": "Togetic",
+    "description": "Il ne se montre jamais en temps de guerre ou de conflit. Ces derniers temps, il est rare de le croiser.",
+    "attacks": [
+      {
+        "name": "Ailes Vives"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Vent Encourageant",
+        "effect": "Tant que ce Pokémon est en jeu, les attaques utilisées par vos Pokémon de base infligent + 30 dégâts au Pokémon Actif de votre adversaire."
+      }
+    ]
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Togekiss",
+        "illustrator": "Krgstroke",
+        "hp": 140,
+        "evolvesFrom": "Togetic",
+        "ability": {
+          "name": "Vent Encourageant",
+          "effect": "Tant que ce Pokémon est en jeu, les attaques utilisées par vos Pokémon de base infligent +30 dégâts au Pokémon Actif de votre adversaire."
+        },
+        "attacks": [
+          {
+            "name": "Ailes Vives",
+            "damage": "60",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-132",
+  "locale": "de",
+  "sourceImageSha256": "a5c4f4deb2fb902bd80ebb1b2d67bdd6a212278036f4e32c0db0d61173d6c1cd",
+  "sourceImageBytes": 69420,
+  "chosen": {
+    "name": "Jirachi",
+    "description": "Durch den Klang einer reinen Singstimme kann es ein Mal alle 1 000 Jahre für genau sieben Tage aus seinem Schlaf erwachen.",
+    "attacks": [
+      {
+        "name": "Kismetwunsch",
+        "effect": "Lege alle Energien von diesem Pokémon ab. Mache das Verteidigende Pokémon am Ende des nächsten Zuges deines Gegners kampfunfähig."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Jirachi",
+        "illustrator": "PLANETA Igarashi",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Kismetwunsch",
+            "damage": null,
+            "effect": "Lege alle Energien von diesem Pokémon ab. Mache das Verteidigende Pokémon am Ende des nächsten Zuges deines Gegners kampfunfähig."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Durch den Klang einer reinen Stimme erwacht es ein Mal alle 1000 Jahre für genau sieben Tage.",
+        "uncertain": []
+      }
+    }
+  ]
+}

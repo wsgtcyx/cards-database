@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-106",
+  "locale": "ja",
+  "sourceImageSha256": "28e366f55d1a93cc8e1429bcf83831e2c3144a7b52ec1dde221c362dee2e0b93",
+  "sourceImageBytes": 70734,
+  "chosen": {
+    "name": "カナリィ",
+    "effect": "自分の山札から{L}タイプのたねポケモンをランダムに2枚、手札に加える。"
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "カナリィ",
+        "illustrator": "saino misawa",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "自分の山札から[Lightning]タイプのたねポケモンをランダムに2枚、手札に加える。",
+        "flavor": "サポートは、自分の番に1枚しか使えない。",
+        "uncertain": []
+      }
+    }
+  ]
+}

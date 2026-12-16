@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-057",
+  "locale": "ko",
+  "sourceImageSha256": "767f2664fd641e82afdddc74ad13555e9fa2afbc7dc5dfcd910c1d422b86c02c",
+  "sourceImageBytes": 58758,
+  "chosen": {
+    "name": "시라칸",
+    "description": "바위처럼 단단한 비늘과 기름으로 가득 찬 부레로 심해의 수압을 견딘다.",
+    "attacks": [
+      {
+        "name": "다이빙",
+        "effect": "동전을 1번 던져서 앞면이 나오면 상대의 다음 차례에 이 포켓몬은 기술의 데미지나 효과를 받지 않는다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "시라칸",
+        "illustrator": "Toiga Kosai",
+        "hp": 90,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "다이빙",
+            "damage": "50",
+            "effect": "동전을 1번 던져서 앞면이 나오면 상대의 다음 차례에 이 포켓몬은 기술의 데미지나 효과를 받지 않는다."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "바위처럼 단단한 비늘과 기둥으로 가득 찬 부리로 심해의 수압을 견딘다.",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "다이빙",
+        "effect0": "동전을 1번 던져서 앞면이 나오면 상대의 다음 차례에 이 포켓몬은 기술의 데미지나 효과를 받지 않는다.",
+        "flavor": "바위처럼 단단한 비늘과 기름으로 가득 찬 부레로 심해의 수압을 견딘다."
+      }
+    }
+  ]
+}

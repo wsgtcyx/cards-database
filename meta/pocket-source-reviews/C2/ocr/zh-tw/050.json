@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-050",
+  "locale": "zh-tw",
+  "sourceImageSha256": "1b954d8881669ebce039b7deda8605bbd60cd7b77300461b66e467af60000cbe",
+  "sourceImageBytes": 55994,
+  "chosen": {
+    "name": "腕力",
+    "description": "全身都是肌肉，雖然體型只有小孩那麼大，卻可以扔飛１００個大人。",
+    "attacks": [
+      {
+        "name": "鍛鍊",
+        "effect": "從自己的能量區抽出1個{F}能量，附於這隻寶可夢身上。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "腕力",
+        "illustrator": "HYOGONOSUKE",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": {
+          "name": null,
+          "effect": null
+        },
+        "attacks": [
+          {
+            "name": "鍛鍊",
+            "damage": null,
+            "effect": "從自己的能量區抽出1個[拳]能量，附於這隻寶可夢身上。"
+          },
+          {
+            "name": "弱點",
+            "damage": "+20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "全身都是肌肉。當它剛長只有小孩那麼大，也可以打飛100個大人。",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "鍛鍊",
+        "effect0": "從自己的能量區抽出1個{F}能量，附於這隻寶可夢身上。",
+        "flavor": "全身都是肌肉！雖然體型只有小孩那麼大，卻可以扔飛100個大人。"
+      }
+    }
+  ]
+}

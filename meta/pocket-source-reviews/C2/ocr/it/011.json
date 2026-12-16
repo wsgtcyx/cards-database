@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-011",
+  "locale": "it",
+  "sourceImageSha256": "ec9c822ad84c64019aea21720f158d1c3a6e72f64bd127048f56610de999b623",
+  "sourceImageBytes": 62972,
+  "chosen": {
+    "name": "Volcarona",
+    "evolveFrom": "Larvesta",
+    "description": "Chi vive in regioni calde odia il suo corpo infuocato, ma nelle terre più fredde viene venerato come l’incarnazione stessa del sole.",
+    "attacks": [
+      {
+        "name": "Ondacalda",
+        "effect": "Il Pokémon attivo del tuo avversario viene bruciato."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Volcarona",
+        "illustrator": "nagimiso",
+        "hp": 120,
+        "evolvesFrom": "Larvesta",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Ondacalda",
+            "damage": "30",
+            "effect": "Il Pokémon attivo del tuo avversario viene bruciato."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Chi vive in regioni calde odia il suo corpo infuocato, ma nelle terre più fredde viene venerato come l'incarnazione stessa del sole.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Ondacalda",
+        "effect0": "Il Pokémon attivo del tuo avversario viene bruciato.",
+        "flavor": "Chi vive in regioni calde odia il suo corpo infuocato, ma nelle terre più fredde viene venerato come l'incarnazione stessa del sole."
+      }
+    }
+  ]
+}

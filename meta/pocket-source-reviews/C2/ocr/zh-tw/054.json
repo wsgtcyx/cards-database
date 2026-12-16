@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-054",
+  "locale": "zh-tw",
+  "sourceImageSha256": "018ab762b68394218113a1b87df5200124a5e8798e187609d56e88b898f71ae3",
+  "sourceImageBytes": 60978,
+  "chosen": {
+    "name": "鯰魚王",
+    "evolveFrom": "泥泥鰍",
+    "description": "地盤意識非常強烈，如果有外敵靠近，就會劇烈搖晃地面發動襲擊。",
+    "attacks": [
+      {
+        "name": "還擊",
+        "effect": "若這隻寶可夢有受到傷害，則增加60點傷害。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "鯰魚王",
+        "illustrator": "kawayoo",
+        "hp": 120,
+        "evolvesFrom": "泥鰍魚",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "遏擊",
+            "damage": "40+",
+            "effect": "若這隻寶可夢有受到傷害，則增加60點傷害。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "地盤意識非常強烈！如果有外敵靠近，就會劇烈地晃動地面發出威嚇。",
+        "uncertain": [
+          "ability.effect",
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "還擊",
+        "effect0": "若這隻寶可夢有受到傷害，則增加60點傷害。",
+        "flavor": "拍擊地面的非常強烈， 如果有外敵靠近， 牠會讓劇烈搖晃地面發動攻擊。"
+      }
+    }
+  ]
+}

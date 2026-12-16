@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-098",
+  "locale": "pt-br",
+  "sourceImageSha256": "72e74397fd8e8559b7b2053b30c64a4876183549972d02938d2c001f92bc7533",
+  "sourceImageBytes": 103770,
+  "chosen": {
+    "name": "Shroodle",
+    "description": "Apesar de normalmente ser manso, este Pokémon finca seus dentes frontais afiados e venenosos em qualquer um que o irritar, causando paralisia.",
+    "attacks": [
+      {
+        "name": "Fluido Spray"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Shroodle",
+        "illustrator": "Saya Tsuruta",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Fluido Spray",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Nos pântanos, Shroodle se alimenta de venenos que produzem musgos, que o Pokémon também pode transformar em antídotos. Para se manter saudável, ele precisa comer bastante.",
+        "uncertain": [
+          "illustrator",
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-033",
+  "locale": "ja",
+  "sourceImageSha256": "37369f633d9355376f9e4d63070640f32e159d176639682ef9356e5b8a7f1418",
+  "sourceImageBytes": 49590,
+  "chosen": {
+    "name": "ロトム",
+    "description": "電気のような 体は 一部の機械に 入り込むことが できる。そして その体で いたずらする。",
+    "attacks": [
+      {
+        "name": "ジャンクスパーク",
+        "effect": "自分のトラッシュにあるグッズの枚数×10ダメージ追加。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "ロトム",
+        "illustrator": "Fujimoto Gold",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "ジャンクスパーク",
+            "damage": "10+",
+            "effect": "自分のトラッシュにあるグッズの枚数×10ダメージ追加。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "電気のような　体は　一部の機械に　入り込むことが　できる。そして　その体で　いたずらする。",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "ジャンクスパーク",
+        "effect0": "自分のトラッシュにあるグッズの枚数×10ダメージ追加。",
+        "flavor": "電気のような 体は 一部の 機械に 入り込むことが できる。 そして その体で いたずらする。"
+      }
+    }
+  ]
+}

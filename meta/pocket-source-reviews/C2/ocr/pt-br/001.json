@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-001",
+  "locale": "pt-br",
+  "sourceImageSha256": "e165d25dbbccab4ec91f7cce18b479b66c3c578a60aa1bdbe26c55d20199e49f",
+  "sourceImageBytes": 46916,
+  "chosen": {
+    "name": "Oddish",
+    "description": "O seu nome científico é “Oddium wanderus”. Dizem que, durante a noite, caminha quase 300 m sobre as suas duas raízes.",
+    "attacks": [
+      {
+        "name": "Estouro"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Oddish",
+        "illustrator": "Midori Harada",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Estouro",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "O seu nome científico é \"Oddium wanderus\". Dizem que, durante a noite, caminha quase 300 m sobre as suas duas raízes.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Estouro",
+        "flavor": "O seu nome científico é “Oddium wanderus”. Dizem que, durante a noite, caminha quase 300 m sobre as suas duas raízes."
+      }
+    }
+  ]
+}

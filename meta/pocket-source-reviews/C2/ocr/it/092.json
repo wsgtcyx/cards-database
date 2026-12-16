@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-092",
+  "locale": "it",
+  "sourceImageSha256": "497556bb750a7cef5efcc63abc5dea958dd9bb019a00f6067045c5f1a112abaa",
+  "sourceImageBytes": 82256,
+  "chosen": {
+    "name": "Wishiwashi",
+    "description": "Presi singolarmente sono estremamente deboli. Ciò li ha portati ad acquisire l’abilità di formare un banco quando affrontano il nemico.",
+    "attacks": [
+      {
+        "name": "Sub",
+        "effect": "Lancia una moneta. Se esce testa, durante il prossimo turno del tuo avversario, previeni sia i danni che gli effetti degli attacchi inflitti a questo Pokémon."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Wishiwashi",
+        "illustrator": "Miki Tanaka",
+        "hp": 30,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Sub",
+            "damage": "40",
+            "effect": "Lancia una moneta. Se esce testa, durante il prossimo turno del tuo avversario, previeni sia i danni che gli effetti degli attacchi inflitti a questo Pokémon."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Purti acquatici sono estremamente abili. Se li porti ad immergersi in mare appena salgono a 1 metro.",
+        "uncertain": [
+          "illustrator",
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

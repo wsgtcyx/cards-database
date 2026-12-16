@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-003",
+  "locale": "ko",
+  "sourceImageSha256": "5923fa25bb993a121f5c0344c24c97581f6512006a0c91e0b8ba843c1fb4073c",
+  "sourceImageBytes": 51742,
+  "chosen": {
+    "name": "아르코",
+    "evolveFrom": "냄새꼬",
+    "description": "태양의돌의 영향으로 낮에 활동하게 되었다. 양지에서 춤추는 것을 좋아한다.",
+    "attacks": [
+      {
+        "name": "꽃보라",
+        "effect": "상대의 포켓몬 전원에게 40데미지를 준다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "아르코",
+        "illustrator": "Kouki Saitou",
+        "hp": 130,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "꽃보라",
+            "damage": null,
+            "effect": "상대의 포켓몬 전원에게 40데미지를 준다."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "태양의 축복의 영향으로\n낮에 활동하게 되었다.\n왕지에서 춤추는 것을 좋아한다.",
+        "uncertain": [
+          "damage"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "꽃보라",
+        "effect0": "상대의 포켓몬 전원에게 40데미지를 준다.",
+        "flavor": "태양의돌의 영향으로 낮에 활동하게 되었다. 양지에서 잠자는 것을 좋아한다."
+      }
+    }
+  ]
+}

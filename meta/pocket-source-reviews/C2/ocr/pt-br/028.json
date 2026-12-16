@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-028",
+  "locale": "pt-br",
+  "sourceImageSha256": "3e45331a1294ab99bf86b8de32517e1c34b4f3908cc1aaa6592a396b120bf6fd",
+  "sourceImageBytes": 73692,
+  "chosen": {
+    "name": "Toxapex",
+    "evolveFrom": "Mareanie",
+    "description": "Este Pokémon vive em uma cúpula que forma com suas pernas. Toxapex monitora os arredores ao sentir o fluxo da maré por meio dos seus espinhos.",
+    "attacks": [
+      {
+        "name": "Míssil de Espinhos",
+        "effect": "Jogue 4 moedas. Este ataque causa 40 pontos de dano para cada cara."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Toxapex",
+        "illustrator": "Masakazu Fukuda",
+        "hp": 110,
+        "evolvesFrom": "Envai de Mareanie",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Míssil de Espinhos",
+            "damage": "40×",
+            "effect": "Jogue 4 moedas. Este ataque causa 40 pontos de dano para cada cara."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Este Pokémon vive em uma cúpula que forma com suas pernas. Toxapex monitora os arredores ao sentir o fluxo da maré por meio dos seus espinhos.",
+        "uncertain": [
+          "evolvesFrom"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Míssil de Espinhos",
+        "effect0": "Jogue 4 moedas. Este ataque causa 40 pontos de dano para cada cara.",
+        "flavor": "Este Pokémon vive em uma cúpula que forma com suas pernas. Toxapex monitora os arredores ao sentir o fluxo da maré por meio dos seus espinhos."
+      }
+    }
+  ]
+}

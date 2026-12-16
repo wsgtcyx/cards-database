@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-128",
+  "locale": "it",
+  "sourceImageSha256": "321c47f05548fad794690da5d58c0ddee14b7cf437bfa93d0586ccfc07feeb98",
+  "sourceImageBytes": 58484,
+  "chosen": {
+    "name": "Wailord-ex",
+    "evolveFrom": "Wailmer",
+    "attacks": [
+      {
+        "name": "Onde Prodigiose",
+        "effect": "Questo Pokémon guarisce da tutte le condizioni speciali."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Wailord ex",
+        "illustrator": "Mina Nakai",
+        "hp": 250,
+        "evolvesFrom": "Si evolve da Wailmer",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Onde Prodigiose",
+            "damage": "100",
+            "effect": "Questo Pokémon guarisce da tutte le condizioni speciali."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [
+          "illustrator",
+          "evolvesFrom"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Onde Prodigiose",
+        "effect0": "Questo Pokémon guarisce da tutte le condizioni speciali."
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-009",
+  "locale": "de",
+  "sourceImageSha256": "83a96e2e843ede51f01f1bf5a8175250c379f6b03758e1efa22b6ba045943130",
+  "sourceImageBytes": 59018,
+  "chosen": {
+    "name": "Moruda",
+    "description": "Dieses Geister-Pokémon entstand, als sich vom Meeresgrund stammendes Seegras auf Bruchstücken eines Schiffswracks ablagerte.",
+    "attacks": [
+      {
+        "name": "Runterdrücken",
+        "effect": "Wechsle das Aktive Pokémon deines Gegners auf seine Bank aus. (Dein Gegner wählt das neue Aktive Pokémon.)"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Moruda",
+        "illustrator": "Midori Harada",
+        "hp": 100,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Runterdrücken",
+            "damage": "50",
+            "effect": "Wechsle das Aktive Pokémon deines Gegners auf seine Bank aus. (Dein Gegner wählt das neue Aktive Pokémon.)"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Dieses Geister-Pokémon entstand, als sich vom Meeresgrund stammendes Seegra auf Bruchstücken eines Schiffswracks ablagerte.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Runterdrücken",
+        "effect0": "Wechsle das Aktive Pokémon deines Gegners auf seine Bank aus. (Dein Gegner wählt das neue Aktive Pokémon.)",
+        "flavor": "Dieses Geister-Pokémon entstand, als sich vom Meeresgrund stammendes Seegras auf Bruchstücken eines Schiffswracks ablagerte."
+      }
+    }
+  ]
+}

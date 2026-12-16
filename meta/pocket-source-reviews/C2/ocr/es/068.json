@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-068",
+  "locale": "es",
+  "sourceImageSha256": "126f953b77c5fc22fe9746eab24d36e7e71c9921894c367553a473757becc7a9",
+  "sourceImageBytes": 73096,
+  "chosen": {
+    "name": "Dragalge",
+    "evolveFrom": "Skrelp",
+    "description": "Ataca indiscriminadamente a quien ose invadir su territorio escupiéndole un veneno tan cáustico que es capaz de corroer el casco de un barco.",
+    "attacks": [
+      {
+        "name": "Pantalla de Humo",
+        "effect": "Durante el próximo turno de tu rival, si el Pokémon Defensor intenta usar un ataque, tu rival lanza 1 moneda. Si sale cruz, ese ataque no se lleva a cabo."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Dragalge",
+        "illustrator": "NC Empire",
+        "hp": 90,
+        "evolvesFrom": "Skrelp",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Pantalla de Humo",
+            "damage": "40",
+            "effect": "Durante el próximo turno de tu rival, si el Pokémon Defensor intenta usar un ataque, tu rival lanza 1 moneda. Si sale cruz, ese ataque no se lleva a cabo."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Ataca indiscriminadamente a quien ose invadir su territorio escupiendo un veneno tan cáustico que es capaz de corroer el casco de un barco.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Pantalla de Humo",
+        "effect0": "Durante el próximo turno de tu rival, si el Pokémon Defensor intenta usar un ataque, tu rival lanza 1 moneda. Si sale cruz, ese ataque no se lleva a cabo.",
+        "flavor": "Ataca indiscriminadamente a quien ose invadir su territorio escupiéndole un veneno tan cáustico que es capaz de corroer el casco de un barco."
+      }
+    }
+  ]
+}

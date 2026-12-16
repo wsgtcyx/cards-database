@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-027",
+  "locale": "en",
+  "sourceImageSha256": "e04a9a71af2f78efb54df4e4e8f84ea3c4dd41296dd3d9791a39dfffa69dca65",
+  "sourceImageBytes": 80070,
+  "chosen": {
+    "name": "Mareanie",
+    "description": "This Pokémon wanders the seaside looking for food. It often gets electric shocks from broken Pincurchin spines that it tries to eat.",
+    "attacks": [
+      {
+        "name": "Peck"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Mareanie",
+        "illustrator": "Sanosuke Sakuma",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Peck",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "This Pokémon wanders the seaside looking for food. It often gets electric shocks from broken Pincurchin spines that it tries to eat.",
+        "uncertain": []
+      }
+    }
+  ]
+}

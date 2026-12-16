@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-067",
+  "locale": "ko",
+  "sourceImageSha256": "6019a013742ceb5a4d365f01a7766e85be6c0e5d409c281bb5abcbbce0747dda",
+  "sourceImageBytes": 80184,
+  "chosen": {
+    "name": "수레기",
+    "description": "바다에 떠 있는 해초에 섞여서 적의 눈을 속인다. 썩은 해초를 먹어서 독을 만든다.",
+    "attacks": [
+      {
+        "name": "독액",
+        "effect": "상대의 배틀 포켓몬을 독으로 만든다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "수레기",
+        "illustrator": "Tomokazu Komiya",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": {
+          "name": "독액",
+          "effect": "상대의 배틀 포켓몬은 독으로 만든다."
+        },
+        "attacks": [
+          {
+            "name": "약점",
+            "damage": "+20",
+            "effect": "후퇴 [Colorless]"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "바다에 떠 있는 해초에 서식하며, 부드러운 해조를 먹어 자란다.",
+        "uncertain": [
+          "attack name",
+          "attack effect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "독액",
+        "effect0": "상대의 배틀 포켓몬을 독으로 만든다.",
+        "flavor": "바다에 떠 있는 해초에 섞여서 적의 눈을 속인다. 썩은 해초를 먹어서 독을 만든다."
+      }
+    }
+  ]
+}

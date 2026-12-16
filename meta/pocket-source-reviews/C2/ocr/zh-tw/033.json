@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-033",
+  "locale": "zh-tw",
+  "sourceImageSha256": "884f3a467aec673d8879bb8c991dbff7f87d2ad2a5d3847626e67322cea7340b",
+  "sourceImageBytes": 47916,
+  "chosen": {
+    "name": "洛托姆",
+    "description": "如同電一般的身體能進到一部分的機器裡，並用其作為身體來惡作劇。",
+    "attacks": [
+      {
+        "name": "廢品電光",
+        "effect": "增加自己的棄牌區的物品卡張數×10點傷害。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "洛托姆",
+        "illustrator": "Fujimoto Gold",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "廢品電光",
+            "damage": "10+",
+            "effect": "增加自己的棄牌區的物品卡張數 × 10點傷害。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "如同電一般的身體\n能達到一部分的機器裡，\n並用其作為身體來活動。",
+        "uncertain": [
+          "trainerEffect",
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "廢品電光",
+        "effect0": "增加自己的棄牌區的物品卡張數×10點傷害。",
+        "flavor": "如同電一般的身體能造型一部分的機器樣，並用來作為身體來發作劇。"
+      }
+    }
+  ]
+}

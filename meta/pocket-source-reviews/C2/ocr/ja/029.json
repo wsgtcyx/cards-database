@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-029",
+  "locale": "ja",
+  "sourceImageSha256": "2c51a7caff4ec2cfd004268f7eb41bd042b20afe47f3f8cf40cc640d50f738b3",
+  "sourceImageBytes": 50718,
+  "chosen": {
+    "name": "ピカチュウ",
+    "description": "両頬には 電気を 溜めこむ袋がある。 怒ると 溜めこんだ電気を 一気に 放ってくる。",
+    "attacks": [
+      {
+        "name": "ボルトチェンジ",
+        "effect": "このポケモンをベンチの{L}ポケモンと入れ替える。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "ピカチュウ",
+        "illustrator": "Sanosuke Sakuma",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "ボルトチェンジ",
+            "damage": "20",
+            "effect": "このポケモンをベンチの4ボケモンと入れ替える。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "両頬には 電気を 溜めこむ袋がある。怒ると 溜めこんだ電気を 一気に 放ってくる。",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "ボルトチェンジ",
+        "effect0": "このポケモンをベンチのポケモンと入れ替える。",
+        "flavor": "両頬には 電気を 溜めこむ 袋がある。 怒ると 溜めこんだ 電気を 一気に 放ってくる。"
+      }
+    }
+  ]
+}

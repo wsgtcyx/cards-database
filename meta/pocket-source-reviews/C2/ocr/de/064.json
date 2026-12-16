@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-064",
+  "locale": "de",
+  "sourceImageSha256": "53244b1ca745838818e85b8c3699de242e103b9bd990318ea06cb9cf166b0ef9",
+  "sourceImageBytes": 66518,
+  "chosen": {
+    "name": "Gladiantri",
+    "description": "Furchtlos stellt es sich selbst starken Gegnern. Im Ernstfall hält es sich an ihnen fest und sticht mit den vielen Klingen an seinem Körper zu.",
+    "attacks": [
+      {
+        "name": "Zerschneider"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Gladiantri",
+        "illustrator": "HYOGONOSUKE",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Zerschneider",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Furchtlos stellt es sich selbst starken Gegnern. Im Ernstfall hat es sich an ihnen fest und sticht mit den vielen Klingen an seinem Körper zu.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Zerschneider",
+        "flavor": "Furchtlos stellt es sich selbst starken Gegnern. Im Ernstfall hält es sich an ihnen fest und sticht mit den vielen Klingen an seinem Körper zu."
+      }
+    }
+  ]
+}

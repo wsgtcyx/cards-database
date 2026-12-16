@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-121",
+  "locale": "pt-br",
+  "sourceImageSha256": "b2d54c2e97a7f7a86a7d3a3a829d14766d8febfe3d9c249928998ca72e5123e7",
+  "sourceImageBytes": 71836,
+  "chosen": {
+    "name": "Kingdra",
+    "evolveFrom": "Seadra",
+    "description": "Descansa profundamente no leito do oceano para acumular energia. Segundo dizem, causa tornados ao acordar.",
+    "attacks": [
+      {
+        "name": "Explosão Aquática",
+        "effect": "Este ataque causa 30 pontos de dano para cada Energia {W} ligada a este Pokémon."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Kingdra",
+        "illustrator": "Taiga Kasai",
+        "hp": 150,
+        "evolvesFrom": "Evolui de Seadra",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Explosão Aquática",
+            "damage": "30×",
+            "effect": "Este ataque causa 30 pontos de dano para cada Energia [Water] ligada a este Pokémon."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Descansa profundamente no leito do oceano para acumular energia. Segundo dizem, causa tornados ao acordar.",
+        "uncertain": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-028",
+  "locale": "ja",
+  "sourceImageSha256": "3dbaf046bab05c70230eecb6aef3becd1a502b89904176c0a564fe97fdfaf4fc",
+  "sourceImageBytes": 73496,
+  "chosen": {
+    "name": "ドヒドイデ",
+    "evolveFrom": "ヒドイデ",
+    "description": "自分の 脚で 作った ドームが棲み処。 潮の 流れを ツノで察知して 周囲を 探る。",
+    "attacks": [
+      {
+        "name": "ミサイルばり",
+        "effect": "コインを4回投げ、オモテの数×40ダメージ。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "ドヒドイデ",
+        "illustrator": "Masakazu Fukuda",
+        "hp": 110,
+        "evolvesFrom": "ヒドイデ",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "ミサイルばり",
+            "damage": "40×",
+            "effect": "コインを4回投げ、オモテの数×40ダメージ。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "自分の　周りで　作った　ドームが\n優雅に、潮の　流れを　ツノで\n察知して　周囲を　探る。",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "ミサイルばり",
+        "effect0": "コインを4回投げ、オモテの数×40ダメージ。",
+        "flavor": "自分の 脚で 作った ドームが 棲み処。潮の 流れを ツノで 察知して 周囲を 探る。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-011",
+  "locale": "fr",
+  "sourceImageSha256": "2f4f9546f93275c863f3abbdd53d2396ea25662e00ccc5075f6dd8f9a65e6094",
+  "sourceImageBytes": 62740,
+  "chosen": {
+    "name": "Pyrax",
+    "evolveFrom": "Pyronille",
+    "description": "Son corps brûlant le rend impopulaire dans les régions chaudes. Toutefois, on le vénère comme l’incarnation du soleil dans les régions froides.",
+    "attacks": [
+      {
+        "name": "Canicule",
+        "effect": "Le Pokémon Actif de votre adversaire est maintenant Brûlé."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Pyrax",
+        "illustrator": "nogimiso",
+        "hp": 120,
+        "evolvesFrom": "Pyronille",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Canicule",
+            "damage": "30",
+            "effect": "Le Pokémon Actif de votre adversaire est maintenant Brûlé."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Son corps brûlant le rend impopulaire dans les régions chaudes. Toutefois, on le vénère comme l'incarnation du soleil dans les régions froides.",
+        "uncertain": [
+          "evolvesFrom"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Canicule",
+        "effect0": "Le Pokémon Actif de votre adversaire est maintenant Brûlé.",
+        "flavor": "Son corps brûlant le rend impopulaire dans les régions chaudes. Toutefois, on le vénère comme l'incarnation du soleil dans les régions froides."
+      }
+    }
+  ]
+}

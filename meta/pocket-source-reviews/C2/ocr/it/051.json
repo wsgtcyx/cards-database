@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-051",
+  "locale": "it",
+  "sourceImageSha256": "1d84197145ba4b272f3e022b6784ce13b98ee6dfbb6ee95f128e975d8c924cbb",
+  "sourceImageBytes": 65462,
+  "chosen": {
+    "name": "Machoke",
+    "evolveFrom": "Machop",
+    "description": "Il suo corpo muscoloso è così forte che usa una cintura per contenere la sua potenza.",
+    "attacks": [
+      {
+        "name": "Batosta"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Machoke",
+        "illustrator": "Shin Nagasawa",
+        "hp": 100,
+        "evolvesFrom": "Machop",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "debolezza",
+            "damage": "+20",
+            "effect": null
+          },
+          {
+            "name": "ritirata",
+            "damage": null,
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Il suo corpo muscoloso è così forte che usa una cintura per contenere la sua potenza.",
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Batosta",
+        "flavor": "Il suo corpo muscoloso è così forte che usa una cintura per contenere la sua potenza."
+      }
+    }
+  ]
+}

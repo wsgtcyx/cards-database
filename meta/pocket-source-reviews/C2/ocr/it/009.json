@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-009",
+  "locale": "it",
+  "sourceImageSha256": "8acc87226f161963035b7229d2dcabd51c3801876bed18d4653fe22122d5f54a",
+  "sourceImageBytes": 55818,
+  "chosen": {
+    "name": "Dhelmise",
+    "description": "Alcune alghe, impigliandosi a dei pezzi di relitti sul fondo del mare, si sono tramutate in questo Pokémon di tipo Spettro.",
+    "attacks": [
+      {
+        "name": "Spintonare",
+        "effect": "Sposta il Pokémon attivo del tuo avversario nella sua panchina. Il tuo avversario sceglie il nuovo Pokémon attivo."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Dhelmise",
+        "illustrator": "Midori Harada",
+        "hp": 100,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Spintonare",
+            "damage": "50",
+            "effect": "Sposta il Pokémon attivo del tuo avversario nella sua panchina. Il tuo avversario sceglie il nuovo Pokémon attivo."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Alcune alghe, impigliandosi a dei pezzi di relitti sul fondo del mare, si sono tramutate in questo Pokémon di tipo Spettro.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Spintonare",
+        "effect0": "Sposta il Pokémon attivo del tuo avversario nella sua panchina. Il tuo avversario sceglie il nuovo Pokémon attivo.",
+        "flavor": "Alcune alghe, impigliandosi a dei pezzi di relitti sul fondo del mare, si sono tramutate in questo Pokémon di tipo Spettro."
+      }
+    }
+  ]
+}

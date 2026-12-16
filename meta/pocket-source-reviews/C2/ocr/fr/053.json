@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-053",
+  "locale": "fr",
+  "sourceImageSha256": "f96ee5fff9698bbdf9182d951d617a4103b4062b545c29ef4d3fd37df1687f50",
+  "sourceImageBytes": 64416,
+  "chosen": {
+    "name": "Barloche",
+    "description": "Il se sert de ses barbillons comme d’un radar ultrasophistiqué. Ils lui permettent de détecter ses proies même dans l’eau boueuse.",
+    "attacks": [
+      {
+        "name": "Légère Intrusion",
+        "effect": "Ce Pokémon s'inflige aussi 10 dégâts."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Barloche",
+        "illustrator": "Scov",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Légère Intrusion",
+            "damage": "30",
+            "effect": "Ce Pokémon s'inflige aussi 10 dégâts."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Il se sert de ses barbillons comme d'un radar ultrasophistiqué. Ils lui permettent de détecter ses proies même dans l'eau boueuse.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Légère Intrusion",
+        "effect0": "Ce Pokémon s'inflige aussi 10 dégâts.",
+        "flavor": "Il se sert de ses barbillons comme d'un radar ultrasophistiqué. Ils lui permettent de détecter ses proies même dans l'eau boueuse."
+      }
+    }
+  ]
+}

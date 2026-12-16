@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-082",
+  "locale": "zh-tw",
+  "sourceImageSha256": "73168136f68184036b4c29341fc30bb77201c069de7f2a52be9af4168324307b",
+  "sourceImageBytes": 56134,
+  "chosen": {
+    "name": "塗標客",
+    "evolveFrom": "滋汁鼴",
+    "description": "會將能隨著吃下的食物而變色的毒唾液塗在指頭上，在森林的樹木描繪上圖案。",
+    "attacks": [
+      {
+        "name": "毒液一擊",
+        "effect": "將對手的戰鬥寶可夢中毒。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "塗標客",
+        "illustrator": "Natsumi Miyano se",
+        "hp": 90,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "毒液一擊",
+            "damage": "50",
+            "effect": "將對手的戰鬥寶可夢中毒。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "會將能閒著吃下的食物而變色的毒屬液塗在指爪上，在柔軟的樹木捲起上畫案。",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "毒液一擊",
+        "effect0": "將對手的戰鬥寶可夢中毒。",
+        "flavor": "會將能隨平吃下的食物而變色的毒唾液塗在指頭上，在森林的樹木錯亂上圖案。"
+      }
+    }
+  ]
+}

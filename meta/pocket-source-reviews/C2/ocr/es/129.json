@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-129",
+  "locale": "es",
+  "sourceImageSha256": "32828ec0e6c34f288e59cdc624b18e5a8db6c908855f20db499fab28e63914ac",
+  "sourceImageBytes": 60650,
+  "chosen": {
+    "name": "Rotom ex",
+    "attacks": [
+      {
+        "name": "Chispazo Chatarrero",
+        "effect": "Este ataque hace 10 puntos de daño más por cada carta de Objeto en tu pila de descartes."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Rotom ex",
+        "illustrator": "PIANI-KG Works",
+        "hp": 120,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Chispazo Chatarrrero",
+            "damage": "30+",
+            "effect": "Este ataque hace 10 puntos de daño más por cada carta de Objeto en tu pila de descartes."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [
+          "illustrator",
+          "attack name"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Chispazo Chatarrero",
+        "effect0": "Este ataque hace 10 puntos de daño más por cada carta de Objeto en tu pila de descartes."
+      }
+    }
+  ]
+}

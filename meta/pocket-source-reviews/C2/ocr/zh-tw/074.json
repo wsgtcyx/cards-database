@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-074",
+  "locale": "zh-tw",
+  "sourceImageSha256": "77765dcc58af878778511869fcfc5d9cdfb9a946eafd62304387ad18c18b16ee",
+  "sourceImageBytes": 56396,
+  "chosen": {
+    "name": "多龍奇",
+    "evolveFrom": "多龍梅西亞",
+    "description": "能以時速２００公里四處飛行。一旦輸了對戰，多龍梅西亞就會二話不說地消失無蹤。",
+    "attacks": [
+      {
+        "name": "龍之頭擊"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "多龍奇",
+        "illustrator": "kawaymitso",
+        "hp": 90,
+        "evolvesFrom": "多龍梅西亞",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "龍之頭擊",
+            "damage": "60",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "能以時速２００公里四處飛行。一旦箭了衝突，多龍梅西亞就會在二倍中不被地消失無蹤。",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "龍之頭擊",
+        "flavor": "能以時速２００公里四處飛行。 一旦捕了獵， 多龍梅西亞 就會三話不說地消失無蹤。"
+      }
+    }
+  ]
+}

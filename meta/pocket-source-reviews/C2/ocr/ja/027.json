@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-027",
+  "locale": "ja",
+  "sourceImageSha256": "22b93468c2b6fb41b655ea5b7e8a8389c56844be5069d994bb239fa2b7fdd6cd",
+  "sourceImageBytes": 69752,
+  "chosen": {
+    "name": "ヒドイデ",
+    "description": "エサを 探し 海辺を うろつく。折れた バチンウニの トゲを食べようとして よく 痺れている。",
+    "attacks": [
+      {
+        "name": "つつく"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "ヒドイデ",
+        "illustrator": "Sanosuke Sakuma",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "つつく",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "エサを 探し 海辺を うろつく。折れた バチンウニの トゲを 食べようとして よく 刺されている。",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "つつく",
+        "flavor": "エサを 探し 海辺を うろつく。折れた ハギシリの トゲを 食べようとして よく 噛れている。"
+      }
+    }
+  ]
+}

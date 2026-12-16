@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-052",
+  "locale": "es",
+  "sourceImageSha256": "c68c207a2c2edbb49ced65421e89bd462180fe382fb4ccfef9d79f34f1d888a2",
+  "sourceImageBytes": 71050,
+  "chosen": {
+    "name": "Machamp",
+    "evolveFrom": "Machoke",
+    "description": "Mueve rápidamente sus cuatro brazos para asestar incesantes golpes y puñetazos desde todos los ángulos.",
+    "attacks": [
+      {
+        "name": "Golpe Paradón",
+        "effect": "Durante el próximo turno de tu rival, este no puede obtener ningún punto."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Machamp",
+        "illustrator": "Nisota Niso",
+        "hp": 150,
+        "evolvesFrom": "Machoke",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Golpe Paradón",
+            "damage": "100",
+            "effect": "Durante el próximo turno de tu rival, este no puede obtener ningún punto."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Mueve rápidamente sus cuatro brazos para asestar incesantes golpes y puñetazos desde todos los ángulos.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Golpe Paradón",
+        "effect0": "Durante el próximo turno de tu rival, este no puede obtener ningún punto.",
+        "flavor": "Mueve rápidamente sus cuatro brazos para asestar incesantes golpes y puñetazos desde todos los ángulos."
+      }
+    }
+  ]
+}

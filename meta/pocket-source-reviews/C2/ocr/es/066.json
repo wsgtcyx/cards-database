@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-066",
+  "locale": "es",
+  "sourceImageSha256": "19d031c2f939f21dba7ebe6ed9477262296617045a53675b337b1e026d5439fa",
+  "sourceImageBytes": 77184,
+  "chosen": {
+    "name": "Kingambit",
+    "evolveFrom": "Bisharp",
+    "description": "Solo el Bisharp más destacado entre las filas de cada gran ejército tiene el honor de evolucionar a Kingambit.",
+    "attacks": [
+      {
+        "name": "Golpe Cuchillazo",
+        "effect": "Durante tu próximo turno, este Pokémon no puede usar Golpe Cuchillazo."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Kingambit",
+        "illustrator": "Ryota Murayama",
+        "hp": 150,
+        "evolvesFrom": "Bisharp",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Golpe Cuchillazo",
+            "damage": "130",
+            "effect": "Durante tu próximo turno, este Pokémon no puede usar Golpe Cuchillazo."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Solo el Bisharp más destacado entre las filas de cada gran ejército tiene el honor de evolucionar a Kingambit.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Golpe Cuchillazo",
+        "effect0": "Durante tu próximo turno, este Pokémon no puede usar Golpe Cuchillazo.",
+        "flavor": "Solo el Bisharp más destacado entre las filas de cada gran ejército tiene el honor de evolucionar a Kingambit."
+      }
+    }
+  ]
+}

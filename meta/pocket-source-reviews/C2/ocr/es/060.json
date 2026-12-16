@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-060",
+  "locale": "es",
+  "sourceImageSha256": "7132704656a06f9f7ffb6100084ae031c45d7692bb32389c40989b9c60bb6a20",
+  "sourceImageBytes": 69086,
+  "chosen": {
+    "name": "Carvanha",
+    "description": "Nunca aborda a su presa en solitario, sino que espera a que lleguen sus semejantes para atacar en grupo.",
+    "attacks": [
+      {
+        "name": "Colmillo de Oscuridad"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Carvanha",
+        "illustrator": "Kyoko Umemoto",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Colmillo de Oscuridad",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Nunca aborda a su presa en solitario, sino que espera a que lleguen sus semejantes para atacar en grupo.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Colmillo de Oscuridad",
+        "flavor": "Nunca aborda a su presa en solitario, sino que espera a que lleguen sus semejantes para atacar en grupo."
+      }
+    }
+  ]
+}

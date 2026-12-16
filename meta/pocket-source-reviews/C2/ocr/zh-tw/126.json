@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-126",
+  "locale": "zh-tw",
+  "sourceImageSha256": "7624ce2e97302b8832b132da1a8fe7bb2cec87f8468f36d08375232fd74f62b7",
+  "sourceImageBytes": 60452,
+  "chosen": {
+    "name": "象徵鳥",
+    "description": "利用精神力量在空中飛翔，被稱為古代都市的守護神。也有人認為牠是守護神的使者。",
+    "attacks": [
+      {
+        "name": "力量劫持",
+        "effect": "若對手的戰鬥寶可夢擁有特性，則增加40點傷害。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "象徵鳥",
+        "illustrator": "Toigo Kosai",
+        "hp": 80,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "カ力量劫持",
+            "damage": "10+",
+            "effect": "若對手的戰鬥寶可夢擁有特性，則增加40點傷害。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "利用精神力量在空中飛用，堪稱為古代都市的守護神，也有人認為牠是守護神的使者。",
+        "uncertain": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-118",
+  "locale": "it",
+  "sourceImageSha256": "ba3dd325fb5f22f44b8dbf9a7d1cd3b41d5b01803c3f494c075c2e9429bd5fa9",
+  "sourceImageBytes": 59092,
+  "chosen": {
+    "name": "Venomoth",
+    "evolveFrom": "Venonat",
+    "description": "Le ali sono ricoperte di scaglie. Ogni volta che le batte, viene liberata nell’aria una polvere velenosa.",
+    "attacks": [
+      {
+        "name": "Alabattito"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Scaglie Irritanti",
+        "effect": "Una sola volta durante il tuo turno, puoi usare questa abilità. Infliggi 10 danni a ciascuno dei Pokémon danneggiati del tuo avversario."
+      }
+    ]
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Venomoth",
+        "illustrator": "Souichiro Gunjima",
+        "hp": 80,
+        "evolvesFrom": "Venonat",
+        "ability": {
+          "name": "Scaglie Irritanti",
+          "effect": "Una sola volta durante il tuo turno, puoi usare questa abilità. Infliggi 10 danni a ciascuno dei Pokémon danneggiati del tuo avversario."
+        },
+        "attacks": [
+          {
+            "name": "Alabattito",
+            "damage": "50",
+            "effect": ""
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Le ali sono ricoperte di scaglie. Ogni volta che le batte, viene liberata nell'aria una polvere velenosa.",
+        "uncertain": []
+      }
+    }
+  ]
+}

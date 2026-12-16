@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-050",
+  "locale": "fr",
+  "sourceImageSha256": "aac600d7a51ae3dd424a02db7b7b19736b2b38a81a4e901221ef249dfecc3cf8",
+  "sourceImageBytes": 58060,
+  "chosen": {
+    "name": "Machoc",
+    "description": "Son corps est essentiellement composé de muscles. Même s'il fait la taille d'un petit enfant, il peut soulever 100 adultes avec ses bras.",
+    "attacks": [
+      {
+        "name": "Entraînement",
+        "effect": "Prenez une Énergie {F} de votre zone Énergie et attachez-la à ce Pokémon."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Machoc",
+        "illustrator": "HYOGONOSUKE",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": {
+          "name": "Entraînement",
+          "effect": "Prenez une Énergie [Fighting] de votre zone Énergie et attachez-la à ce Pokémon."
+        },
+        "attacks": [],
+        "trainerEffect": null,
+        "flavor": "Son corps est essentiellement composé de muscles. Même s’il fait la taille d’un petit enfant, il peut soulever 100 adultes avec ses bras.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Entraînement",
+        "effect0": "Prenez une Énergie {F} de votre zone Énergie et attachez-la à ce Pokémon.",
+        "flavor": "Son corps est essentiellement composé de muscles. Même s'il fait la taille d'un petit enfant, il peut soulever 100 adultes avec ses bras."
+      }
+    }
+  ]
+}

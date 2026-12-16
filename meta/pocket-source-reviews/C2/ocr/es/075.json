@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-075",
+  "locale": "es",
+  "sourceImageSha256": "351858db482da54130478b1d666d4b8a812e2eceb8c88351b98bb8cd3e1426dd",
+  "sourceImageBytes": 62650,
+  "chosen": {
+    "name": "Dragapult",
+    "evolveFrom": "Drakloak",
+    "description": "Es capaz de volver todo su cuerpo transparente al agudizar la mente. Los Dreepy que residen en sus cuernos también se vuelven invisibles.",
+    "attacks": [
+      {
+        "name": "Dracoflechas",
+        "effect": "Este ataque hace 60 puntos de daño a 2 de los Pokémon de tu rival."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Dragapult",
+        "illustrator": "Teeziro",
+        "hp": 150,
+        "evolvesFrom": "Drakloak",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Dracoflechas",
+            "damage": null,
+            "effect": "Este ataque hace 60 puntos de daño a 2 de los Pokémon de tu rival."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Es capaz de volver todo su cuerpo transparente al agudizar la mente. Los Dreepy que residen en sus cuernos también se vuelven invisibles.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Dracoflechas",
+        "effect0": "Este ataque hace 60 puntos de daño a 2 de los Pokémon de tu rival.",
+        "flavor": "Es capaz de volver todo su cuerpo transparente al agudizar la mente. Los Dreepy que residen en sus cuernos también se vuelven invisibles."
+      }
+    }
+  ]
+}

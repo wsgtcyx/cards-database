@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-078",
+  "locale": "ja",
+  "sourceImageSha256": "09ac42b333a63e5fce88f007cb3fac44d31fb7cde663893e6614cc8e7352a394",
+  "sourceImageBytes": 65642,
+  "chosen": {
+    "name": "ピジョット",
+    "evolveFrom": "ピジョン",
+    "description": "エサを 探すとき 水面 すれすれを 滑るように 飛んで コイキングなどを わしづかみにする。",
+    "attacks": [
+      {
+        "name": "つばさでうつ"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "マッハドロー",
+        "effect": "自分の番に1回使える。自分の山札を1枚引く。"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "ピジョット",
+        "illustrator": "Tomokazu Komiya",
+        "hp": 130,
+        "evolvesFrom": "ピジョン",
+        "ability": {
+          "name": "マッハドロー",
+          "effect": "自分の番に1回使える。自分の山札を1枚引く。"
+        },
+        "attacks": [
+          {
+            "name": "つばさでうつ",
+            "damage": "70",
+            "effect": "弱点 [Lightning] +20 にげる [Colorless] エサを 探すとき 水面 すれすれを 滑るように 飛んで コイキングなどを わしづかみにする。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [
+          "trainerEffect",
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "ability0": "マッハドロー",
+        "abilityText0": "自分の番に1回使える。自分の山札を1枚引く。",
+        "attack0": "つばさでうつ",
+        "flavor": "エサを 探すとき 水面 すれすれを 滑るように 飛んで コイキングなどを わしづかみにする。"
+      }
+    }
+  ]
+}

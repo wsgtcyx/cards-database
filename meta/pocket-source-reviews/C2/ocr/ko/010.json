@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-010",
+  "locale": "ko",
+  "sourceImageSha256": "8d1d25b85c8418b930f780b1c379721d6546af7b47f5f756ffbcf3124900bd23",
+  "sourceImageBytes": 55200,
+  "chosen": {
+    "name": "활화르바",
+    "description": "태양을 훔친 유충이라 불렸었다. 뿔을 통해 분출하는 불꽃은 철판도 끊어 버릴 수 있다.",
+    "attacks": [
+      {
+        "name": "부딪치기"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "활화르바",
+        "illustrator": "Kagemaru Himeno",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "부딪치기",
+            "damage": "10",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "태양을 좇던 유충이라 불린었다. 햇볕 아래 분홍하는 불꽃은 철판도 끊어 버릴 수 있다.",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "부딪치기",
+        "flavor": "태양을 훔친 유충이라 불렸었다. 빛을 등에 분출하는 불꽃은 철판도 끊어 버릴 수 있다."
+      }
+    }
+  ]
+}

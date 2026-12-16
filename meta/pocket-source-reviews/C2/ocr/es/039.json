@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-039",
+  "locale": "es",
+  "sourceImageSha256": "5c0fd2395a4d8282e3299b880cf1f7b775bf97c70ae4f25ac3db055289100df8",
+  "sourceImageBytes": 60254,
+  "chosen": {
+    "name": "Togepi",
+    "description": "El cascarón parece estar lleno de alegría. Dicen que trae buena suerte si se le trata con cariño.",
+    "attacks": [
+      {
+        "name": "Viento Feérico"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Togepi",
+        "illustrator": "Natsumi Yoshida",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Viento Feérico",
+            "damage": "10",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "El cascarón parece estar lleno de alegría. Dicen que trae buena suerte si se le trata con cariño.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Viento Feérico",
+        "flavor": "El cascarón parece estar lleno de alegría. Dicen que trae buena suerte si se le trata con cariño."
+      }
+    }
+  ]
+}

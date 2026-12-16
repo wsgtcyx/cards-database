@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-095",
+  "locale": "ja",
+  "sourceImageSha256": "896878e16e71536879c128b089fcf268b9231698686b21ffbdb062775818d3c7",
+  "sourceImageBytes": 88970,
+  "chosen": {
+    "name": "カイリキー",
+    "evolveFrom": "ゴーリキー",
+    "description": "４本の腕を すばやく 動かし あらゆる 角度から 休むことなく パンチや チョップを 叩きこむ。",
+    "attacks": [
+      {
+        "name": "スーパーセーブチョップ",
+        "effect": "次の相手の番、相手はポイントをとれない。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "カイリキー",
+        "illustrator": "Yoshi Takahashi",
+        "hp": 150,
+        "evolvesFrom": "ゴーリキーから進化",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "スーパーセーブチョップ",
+            "damage": "100",
+            "effect": "次の相手の番、相手はポケモンをとれない。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "4本の腕を　すばやく　動かし\nからだを　捌きながら　相手を\n撃ちまくる。すごい　ボクシングを　叩きこむ。",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

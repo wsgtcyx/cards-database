@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-043",
+  "locale": "de",
+  "sourceImageSha256": "efc09bfea9fa475d2a8889ae3f2be05b29ca78e6c46fd6ddd04d506699191291",
+  "sourceImageBytes": 58804,
+  "chosen": {
+    "name": "Xatu",
+    "evolveFrom": "Natu",
+    "description": "Man sagt, es sei so still und in sich gekehrt, weil es die Zukunft und die Vergangenheit parallel sieht.",
+    "attacks": [
+      {
+        "name": "Psychokinese",
+        "effect": "Diese Attacke fügt für jede an das Aktive Pokémon deines Gegners angelegte Energie 40 Schadenspunkte mehr zu."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Xatu",
+        "illustrator": "sui",
+        "hp": 80,
+        "evolvesFrom": "Natu",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Psychokinese",
+            "damage": "10+",
+            "effect": "Diese Attacke fügt für jede an das Aktive Pokémon deines Gegners angelegte Energie 40 Schadenspunkte mehr zu."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Man sagt, es sei so still und in sich gekehrt, weil es die Zukunft und die Vergangenheit parallel sieht.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Psychokinese",
+        "effect0": "Diese Attacke fügt für jede an das Aktive Pokémon deines Gegners angelegte Energie 40 Schadenspunkte mehr zu.",
+        "flavor": "Man sagt, es sei so still und in sich gekehrt, weil es die Zukunft und die Vergangenheit parallel sieht."
+      }
+    }
+  ]
+}

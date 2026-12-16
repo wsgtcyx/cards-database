@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-007",
+  "locale": "zh-tw",
+  "sourceImageSha256": "c1250ea79eb8b5826afacce7b1bffd45fe1dbaba72fc80dfbd755d97787c4d6a",
+  "sourceImageBytes": 45928,
+  "chosen": {
+    "name": "膽小蟲",
+    "description": "無論是腐爛的東西還是垃圾都能吃光光，是大自然的清道夫。巢穴附近總是保持乾淨。",
+    "attacks": [
+      {
+        "name": "衝撞"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "膽小蟲",
+        "illustrator": "sowsow",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "衝撞",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "無論是陰間的東西還是垃圾\n都能吃光光，是大自然的清道夫。",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "衝撞",
+        "flavor": "無論是腐爛的東西還是垃圾都能吃光光，是大自然的清道夫。巢穴附近總是保持乾淨。"
+      }
+    }
+  ]
+}

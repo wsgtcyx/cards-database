@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-098",
+  "locale": "it",
+  "sourceImageSha256": "b118adfa432d21ab541fa702139ee881ddc15b137bd189d6d5b63a1cefe07669",
+  "sourceImageBytes": 103614,
+  "chosen": {
+    "name": "Shroodle",
+    "description": "È di natura mite, ma se qualcuno lo fa arrabbiare lo morde con gli incisivi impregnati di un veleno paralizzante.",
+    "attacks": [
+      {
+        "name": "Fluidospray"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Shroodle",
+        "illustrator": null,
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Fluid Spray",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Si riposa vicino alle pozze più grandi e può rimanere immerso per più di un mese.",
+        "uncertain": [
+          "illustrator",
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

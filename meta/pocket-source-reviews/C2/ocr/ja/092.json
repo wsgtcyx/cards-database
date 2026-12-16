@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-092",
+  "locale": "ja",
+  "sourceImageSha256": "cc53b98704972da76bdf6b5ed9b5bfcb534fe45a020b6873812b2959c2985b8f",
+  "sourceImageBytes": 80876,
+  "chosen": {
+    "name": "ヨワシ",
+    "description": "１匹では とても ひ弱なため 群れることで 敵に 立ち向かう 能力を 獲得した。",
+    "attacks": [
+      {
+        "name": "ダイビング",
+        "effect": "コインを1回投げオモテなら、次の相手の番、このポケモンはワザのダメージや効果を受けない。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "ヨワシ",
+        "illustrator": "Oooz",
+        "hp": 30,
+        "evolvesFrom": null,
+        "ability": {
+          "name": null,
+          "effect": null
+        },
+        "attacks": [
+          {
+            "name": "ダイビング",
+            "damage": "40",
+            "effect": "コインを1回投げオモテなら、次の相手の番、このポケモンはワザのダメージや効果を受けない。"
+          },
+          {
+            "name": "にげる",
+            "damage": "[Colorless]",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "1匹でいると　弱いが、仲間とともに　群れをつくると、たくましくなる。",
+        "uncertain": [
+          "illustrator",
+          "attacks",
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

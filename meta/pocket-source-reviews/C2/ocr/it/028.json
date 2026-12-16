@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-028",
+  "locale": "it",
+  "sourceImageSha256": "378ce2b3651d7829c316c9d5a8a29b64e05fbee2eccdded075c473311c5439c6",
+  "sourceImageBytes": 73946,
+  "chosen": {
+    "name": "Toxapex",
+    "evolveFrom": "Mareanie",
+    "description": "Vive in una cupola creata coi suoi stessi tentacoli. Usa gli artigli per scandagliare i dintorni e percepire i movimenti della marea.",
+    "attacks": [
+      {
+        "name": "Missilspillo",
+        "effect": "Lancia 4 volte una moneta. Questo attacco infligge 40 danni ogni volta che esce testa."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Toxapex",
+        "illustrator": "Masakazu Fukuda",
+        "hp": 110,
+        "evolvesFrom": "Mareanie",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Missilspillo",
+            "damage": "40×",
+            "effect": "Lancia 4 volte una moneta. Questo attacco infligge 40 danni ogni volta che esce testa."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Vive in una cupola creata coi suoi stessi tentacoli. Usa gli artigli per scandagliare i dintorni e percepire i movimenti della marea.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Missilspillo",
+        "effect0": "Lancia 4 volte una moneta. Questo attacco infligge 40 danni ogni volta che esce testa.",
+        "flavor": "Vive in una cupola creata coi suoi stessi tentacoli. Usa gli artigli per scandagliare i dintorni e percepire i movimenti della marea."
+      }
+    }
+  ]
+}

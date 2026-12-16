@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-069",
+  "locale": "pt-br",
+  "sourceImageSha256": "689ea792a475adb171f2f5aea35c24975cb7c77842fc16725f4a5a24872259c7",
+  "sourceImageBytes": 65144,
+  "chosen": {
+    "name": "Meowth de Galar",
+    "description": "A vivência com marinheiros bárbaros endureceu tanto o corpo deste Pokémon que partes dele se transformaram em ferro.",
+    "attacks": [
+      {
+        "name": "Garra de Metal"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Meowth de Galar",
+        "illustrator": "kirisAki",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Garra de Metal",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "A vivência com marinheiros bárbaros endureceu tanto o corpo deste Pokémon que partes dele se transformaram em ferro.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Garra de Metal",
+        "flavor": "A vivência com marinheiros bárbaros endureceu tanto o corpo deste Pokémon que partes dele se transformaram em ferro."
+      }
+    }
+  ]
+}

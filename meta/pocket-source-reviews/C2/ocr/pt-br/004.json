@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-004",
+  "locale": "pt-br",
+  "sourceImageSha256": "146a839b7317ba698ff098e4a423d7de2217e0693ed9157e05b9b71491fd0e5f",
+  "sourceImageBytes": 48572,
+  "chosen": {
+    "name": "Venonat",
+    "description": "Veneno escorre de todo o seu corpo. Durante a noite, captura pequenos Pokémon inseto que são atraídos pela luz.",
+    "attacks": [
+      {
+        "name": "Feixe"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Venonat",
+        "illustrator": "Kagemaru Himeno",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Feixe",
+            "damage": "30",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Veneno escorre de todo o seu corpo. Durante a noite, captura pequenos Pokémon inseto que são atraídos pela luz.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Feixe",
+        "flavor": "Veneno escorre de todo o seu corpo. Durante a noite, captura pequenos Pokémon inseto que são atraídos pela luz."
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-084",
+  "locale": "en",
+  "sourceImageSha256": "eb7ffcdb0bbc0b2251bf4adbb8b4468c2b15e9cffeca7f6ef54094acc7417857",
+  "sourceImageBytes": 65802,
+  "chosen": {
+    "name": "Giant Bomb",
+    "effect": "If this card is attached to a Pokémon, discard it at the end of your opponent's turn. If the Pokémon this card is attached to is in the Active Spot and takes 120 or more damage from an attack from your opponent's Pokémon, do 80 damage to the Attacking Pokémon."
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Giant Bomb",
+        "illustrator": "Studio Bora Inc.",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "If this card is attached to a Pokémon, discard it at the end of your opponent's turn.\nIf the Pokémon this card is attached to is in the Active Spot and takes 120 or more damage from an attack from your opponent's Pokémon, do 80 damage to the Attacking Pokémon.",
+        "flavor": null,
+        "uncertain": []
+      }
+    }
+  ]
+}

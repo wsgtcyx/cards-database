@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-100",
+  "locale": "de",
+  "sourceImageSha256": "fa2c9094b3d78f57a4adf4d5bd8fa477a6eeb08d44bb5df9804bc09d88590e98",
+  "sourceImageBytes": 75408,
+  "chosen": {
+    "name": "Mega-Fennexis-ex",
+    "evolveFrom": "Rutena",
+    "attacks": [
+      {
+        "name": "Mystische Flamme",
+        "effect": "Das Aktive Pokémon deines Gegners ist jetzt verbrannt und ist verwirrt."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Mega-Fennexis ex",
+        "illustrator": "Masaaki Sato",
+        "hp": 210,
+        "evolvesFrom": "Rutena",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Mystische Flamme",
+            "damage": "110",
+            "effect": "Das Aktive Pokémon deines Gegners ist jetzt verbrannt und ist verwirrt."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    }
+  ]
+}

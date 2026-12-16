@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-082",
+  "locale": "ja",
+  "sourceImageSha256": "a7ef6c243a615e1f7593dc57b7bf339d98e20712ea281e93ba1bf9ab4a280df8",
+  "sourceImageBytes": 57306,
+  "chosen": {
+    "name": "タギングル",
+    "evolveFrom": "シルシュルー",
+    "description": "エサによって 色が 変化する毒の 唾液を 指に 塗して森の 木々に 模様を 描く。",
+    "attacks": [
+      {
+        "name": "ベノムヒット",
+        "effect": "相手のバトルポケモンをどくにする。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "タギングル",
+        "illustrator": "Natsumi Miyanoese",
+        "hp": 90,
+        "evolvesFrom": "シルシュルー",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "ベノムヒット",
+            "damage": "50",
+            "effect": "相手のバトルポケモンをどくにする。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "エサによって　色が　変化する　毒の　唾液を　指に　塗して　敵の　木々に　模様を　描く。",
+        "uncertain": [
+          "illustrator",
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "ベノムヒット",
+        "effect0": "相手のバトルポケモンをどくにする。",
+        "flavor": "エサによって 色が 変化する 毒の 粘液を 指に 隠して 森の 木々に 模様を 描く。"
+      }
+    }
+  ]
+}

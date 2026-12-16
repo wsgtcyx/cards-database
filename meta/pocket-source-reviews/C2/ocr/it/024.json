@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-024",
+  "locale": "it",
+  "sourceImageSha256": "225215f7c0d9105b3d55f64882bd9026e4735512ec9cafd4a08be6c8446798d1",
+  "sourceImageBytes": 71408,
+  "chosen": {
+    "name": "Wailord",
+    "evolveFrom": "Wailmer",
+    "description": "Con l’impatto creato dal suo enorme corpo quando salta sulle onde è perfino in grado di far perdere i sensi all’avversario.",
+    "attacks": [
+      {
+        "name": "Impatto Pesante"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Wailord",
+        "illustrator": "Ooyama",
+        "hp": 200,
+        "evolvesFrom": "Wailmer",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Impatto Pesante",
+            "damage": "100",
+            "effect": "debolezza [Lightning] +20 ritirata [Colorless][Colorless][Colorless][Colorless]"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Con l'impatto creato dal suo enorme corpo quando salta sulle onde è perfino in grado di far perdere i sensi all'avversario.",
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Impatto Pesante",
+        "flavor": "Con l'impatto creato dal suo enorme corpo quando salta sulle onde è perfino in grado di far perdere i sensi all'avversario."
+      }
+    }
+  ]
+}

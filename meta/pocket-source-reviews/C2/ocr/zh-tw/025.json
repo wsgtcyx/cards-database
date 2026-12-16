@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-025",
+  "locale": "zh-tw",
+  "sourceImageSha256": "54208956b9fb98bb6973828b926f323a58191b7ba1fea971d4f7321760c7ffa9",
+  "sourceImageBytes": 73054,
+  "chosen": {
+    "name": "波加曼ex",
+    "attacks": [
+      {
+        "name": "淘氣泡沫",
+        "effect": "從自己的能量區抽出1個{W}能量，附於備戰寶可夢身上。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "波加曼 ex",
+        "illustrator": "PLANETA CG Works",
+        "hp": 120,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "淘氣泡沫",
+            "damage": "40",
+            "effect": "從自己的能量區抽出1個[Water]能量，附於備戰寶可夢身上。"
+          }
+        ],
+        "trainerEffect": "ex規則 寶可夢ex被擊倒時，對手將得獎賞牌2分。",
+        "flavor": null,
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "淘氣泡沫",
+        "effect0": "從自己的能量區抽出1個{W}能量，附於備戰寶可夢身上。"
+      }
+    }
+  ]
+}

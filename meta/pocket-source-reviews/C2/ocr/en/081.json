@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-081",
+  "locale": "en",
+  "sourceImageSha256": "885e01e79b7ed25d87ebfdb3b9fc4c9687e34b4c16d54f7841da14da93ab0ea6",
+  "sourceImageBytes": 60773,
+  "chosen": {
+    "name": "Shroodle",
+    "description": "Though usually a mellow Pokémon, it will sink its sharp, poison-soaked front teeth into any that anger it, causing paralysis in the object of its ire.",
+    "attacks": [
+      {
+        "name": "Spray Fluid"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Shroodle",
+        "illustrator": "Anesaki Dynamic",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Spray Fluid",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Though usually a mellow Pokémon, it will sink its sharp, poison-soaked front teeth into any that anger it, causing paralysis in the object of its ire.",
+        "uncertain": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-111",
+  "locale": "ja",
+  "sourceImageSha256": "cec211bad6a10c3b935d4d006858385dabea960f72bf8c99320342a7b48503ee",
+  "sourceImageBytes": 62800,
+  "chosen": {
+    "name": "ポッチャマex",
+    "attacks": [
+      {
+        "name": "わんぱくバブル",
+        "effect": "自分のエネルギーゾーンから{W}エネルギーを1個出し、ベンチポケモンにつける。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "ポッチャマex",
+        "illustrator": "Yokoshi Nakamura",
+        "hp": 120,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "わんぱくバブル",
+            "damage": "40",
+            "effect": "自分のエネルギーゾーンから[Water]エネルギーを1個出し、ベンチポケモンにつける。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    }
+  ]
+}

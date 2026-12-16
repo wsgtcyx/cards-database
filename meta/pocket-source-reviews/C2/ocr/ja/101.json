@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-101",
+  "locale": "ja",
+  "sourceImageSha256": "c1bd42681abb0c2bfb1954e29e1c2942a99bc99d513e8aa80cd3310eff368edd",
+  "sourceImageBytes": 77242,
+  "chosen": {
+    "name": "メガスターミーex",
+    "evolveFrom": "ヒトデマン",
+    "attacks": [
+      {
+        "name": "ギャラクシーナックル",
+        "effect": "このポケモンにも20ダメージ。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "メガスターミーex",
+        "illustrator": "5ban Graphics",
+        "hp": 190,
+        "evolvesFrom": "ヒトデマン",
+        "ability": {
+          "name": "スターリーかくせいシステム",
+          "effect": "このポケモンは、ワザのダメージを受けない。"
+        },
+        "attacks": [
+          {
+            "name": "ギャラクシーナックル",
+            "damage": "150",
+            "effect": "このポケモンにも20ダメージ。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [
+          "ability effect"
+        ]
+      }
+    }
+  ]
+}

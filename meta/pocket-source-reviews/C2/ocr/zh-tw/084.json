@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-084",
+  "locale": "zh-tw",
+  "sourceImageSha256": "1b08d3829602dc8e1873370783d0a019aff1937034d0df0365d8a076f43f2091",
+  "sourceImageBytes": 43336,
+  "chosen": {
+    "name": "巨型炸彈",
+    "effect": "將寶可夢身上所附有的這張卡，在對手的回合結束時丟棄。附有這張卡的寶可夢在戰鬥場上受到對手的寶可夢的120點以上的招式的傷害時，使用招式的寶可夢受到80點傷害。"
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "巨型炸彈",
+        "illustrator": "Studio Bora Inc.",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "將寶可夢身上所附有的這張卡，在對手的回合結束時丟棄。 附有這張卡的寶可夢在戰鬥場上受到對手的寶可夢的120點以上的招式的傷害時，使用招式的寶可夢受到80點傷害。",
+        "flavor": null,
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "trainerEffect": "將寶可夢身上所附有的這張卡，在對手的回合結束時丟棄。 附有這張卡的寶可夢在戰鬥場上受到對手的寶可夢的120點以上的招式的傷害時，使用招式的寶可夢受到80點傷害。"
+      }
+    }
+  ]
+}

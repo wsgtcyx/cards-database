@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-061",
+  "locale": "zh-tw",
+  "sourceImageSha256": "94ebfc2789052a70fc9858dd54345ce0e38e111edb465a1ca91b32a22fbddba2",
+  "sourceImageBytes": 71032,
+  "chosen": {
+    "name": "巨牙鯊",
+    "evolveFrom": "利牙魚",
+    "description": "當牠嗅到獵物的氣味，就會從臀部噴射出海水，發動時速１２０公里的襲擊。",
+    "attacks": [
+      {
+        "name": "咬碎",
+        "effect": "將對手的戰鬥寶可夢身上的隨機1個能量丟棄。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "巨牙鯊",
+        "illustrator": "Toni Matsuno",
+        "hp": 100,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "咬碎",
+            "damage": "70",
+            "effect": "將對手的戰鬥寶可夢身上附著1個能量丟棄。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "全長超過NO.0319 圖鑑資料 身高：1.8m 體重：88.8kg",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "咬碎",
+        "effect0": "將對手的「鐵甲貝可夢」上的隨機1個能量丟棄。",
+        "flavor": "會把吸到體內的海水，發聲音噴到獵物身上。帶有時速１２７公里的衝擊"
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-100",
+  "locale": "zh-tw",
+  "sourceImageSha256": "3b7708ce5ef3b9997dd63f44de6d1e595f3c010d1fa8db84d30cd24c1e54d727",
+  "sourceImageBytes": 71124,
+  "chosen": {
+    "name": "超級妖火紅狐ex",
+    "evolveFrom": "長尾火狐",
+    "attacks": [
+      {
+        "name": "神秘閃焰",
+        "effect": "將對手的戰鬥寶可夢灼傷與混亂。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "超級妖火紅狐ex",
+        "illustrator": "Kensuke Okamura",
+        "hp": 210,
+        "evolvesFrom": "狐大盜",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "神秘閃焰",
+            "damage": "110",
+            "effect": "燒對手的戰鬥寶可夢，並使其陷入混亂。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": []
+      }
+    }
+  ]
+}

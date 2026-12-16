@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-003",
+  "locale": "ja",
+  "sourceImageSha256": "b3fe5d4b3b2bc7f54092a71f88fd786710eb46073026066cb99fe1e5d2313983",
+  "sourceImageBytes": 53052,
+  "chosen": {
+    "name": "キレイハナ",
+    "evolveFrom": "クサイハナ",
+    "description": "たいようのいしの 影響で昼に 活動するように なった。陽だまりのなかで 踊るのが 好き。",
+    "attacks": [
+      {
+        "name": "はなふぶき",
+        "effect": "相手のポケモン全員に40ダメージ。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "キレイハナ",
+        "illustrator": "Kouki Saitou",
+        "hp": 130,
+        "evolvesFrom": "クサイハナ",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "はなふぶき",
+            "damage": null,
+            "effect": "相手のポケモン全員に40ダメージ。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "たいようのいしの　影響で\n昼に　活動するように　なった。\n閉じたままの花で　踊るのが　好き。",
+        "uncertain": [
+          "attack damage"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "はなふぶき",
+        "effect0": "相手のポケモン全員に40ダメージ。",
+        "flavor": "たいようのいしの 影響で 昼に 活動するように なった。陽だまりのなかで 眠るのが 好き。"
+      }
+    }
+  ]
+}

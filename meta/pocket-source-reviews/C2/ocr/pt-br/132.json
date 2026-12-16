@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-132",
+  "locale": "pt-br",
+  "sourceImageSha256": "a4ee386a25dd3c3f31983e5c287941e65fd60478fbe3e8495bad6b26ca838b33",
+  "sourceImageBytes": 68808,
+  "chosen": {
+    "name": "Jirachi",
+    "description": "Uma vez a cada 1.000 anos, este Pokémon acorda de seu sono quase eterno com a cantoria de uma voz pura. Permanece acordado por apenas sete dias.",
+    "attacks": [
+      {
+        "name": "Desejo Cruel",
+        "effect": "Descarte todas as Energias deste Pokémon. No final do próximo turno do seu oponente, Nocauteie o Pokémon Defensor."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Jirachi",
+        "illustrator": "PLANETA ICG Works",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Desejo Cruel",
+            "damage": null,
+            "effect": "Descarte todas as Energias deste Pokémon. No final do próximo turno do seu oponente, Nocauteie o Pokémon Defensor."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Uma vez a cada 1.000 anos, este Pokémon serenará seu sono quase eterno com a centelha de uma voz pura. Permanece desacordado por séculos, mas é.",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

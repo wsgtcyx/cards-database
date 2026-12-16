@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-063",
+  "locale": "en",
+  "sourceImageSha256": "aaff6607ed7f8f39bb63adc5ff02a59ec04942e8c5012c38e5f3b85fdf4248ad",
+  "sourceImageBytes": 72184,
+  "chosen": {
+    "name": "Liepard",
+    "evolveFrom": "Purrloin",
+    "description": "Don't be fooled by its gorgeous fur and elegant figure. This is a moody and vicious Pokémon.",
+    "attacks": [
+      {
+        "name": "Spike Draw",
+        "effect": "Draw a card."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Liepard",
+        "illustrator": "Yoshioka",
+        "hp": 90,
+        "evolvesFrom": "Purrloin",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Spike Draw",
+            "damage": "30",
+            "effect": "Draw a card."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Don’t be fooled by its gorgeous fur and elegant figure. This is a moody and vicious Pokémon.",
+        "uncertain": []
+      }
+    }
+  ]
+}

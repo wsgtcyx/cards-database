@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-028",
+  "locale": "de",
+  "sourceImageSha256": "b45b793fda3fbc0b5505f22a458c05d079287c8a8e5af5799bf5f3b5cb697214",
+  "sourceImageBytes": 74296,
+  "chosen": {
+    "name": "Aggrostella",
+    "evolveFrom": "Garstella",
+    "description": "Seine Beine bilden eine Kuppel, in der es lebt. Mit seinen Hörnern erkennt es den Strom der Gezeiten und erkundet seine Umgebung.",
+    "attacks": [
+      {
+        "name": "Nadelrakete",
+        "effect": "Wirf 4 Münzen. Diese Attacke fügt 40 Schadenspunkte pro Kopf zu."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Aggrostella",
+        "illustrator": "Masakazu Fukuda",
+        "hp": 110,
+        "evolvesFrom": "Garstella",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Nadelrakete",
+            "damage": "40×",
+            "effect": "Wirf 4 Münzen. Diese Attacke fügt 40 Schadenspunkte pro Kopf zu."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Seine Beine bilden eine Kuppel, in der es lebt. Mit seinen Hörnern erkennt es den Strom der Gezeiten und erkundet seine Umgebung.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Nadelrakete",
+        "effect0": "Wirf 4 Münzen. Diese Attacke fügt 40 Schadenspunkte pro Kopf zu.",
+        "flavor": "Seine Beine bilden eine Kuppel, in der es lebt. Mit seinen Hörnern erkennt es den Strom der Gezeiten und erkundet seine Umgebung."
+      }
+    }
+  ]
+}

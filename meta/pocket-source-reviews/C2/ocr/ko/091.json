@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-091",
+  "locale": "ko",
+  "sourceImageSha256": "3844dbf729bd5463ee3541ef752a0e35043eb56d8d7c74f96ff249cd9cc31981",
+  "sourceImageBytes": 85492,
+  "chosen": {
+    "name": "테르나",
+    "evolveFrom": "푸호꼬",
+    "description": "꼬리의 나뭇가지에 붙인 불꽃을 휘둘러서 동료에게 신호를 보낸다. 위험한 순간에는 빙글빙글 돌린다.",
+    "attacks": [
+      {
+        "name": "유인불구슬",
+        "effect": "상대의 벤치 포켓몬을 1마리 선택해서 배틀 포켓몬과 교체한다. 그 뒤, 새로 나온 포켓몬에게 40데미지를 준다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "테르나",
+        "illustrator": "Yoko Matsuno",
+        "hp": 90,
+        "evolvesFrom": "퀘사파리 진화",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "유연불누술",
+            "damage": null,
+            "effect": "상대의 벤치 포켓몬을 1마리 선택해서 배틀 포켓몬과 교체한다. 그 뒤, 새로 나온 포켓몬에게 40데미지를 준다."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "꼬리의 나뭇가지에 몸이 흘러들어가 뭉둥어린 듯한 무늬를 보인다. 무심한 움직임은 탐정의 족자다.",
+        "uncertain": [
+          "evolvesFrom",
+          "attack name",
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

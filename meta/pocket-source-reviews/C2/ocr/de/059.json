@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-059",
+  "locale": "de",
+  "sourceImageSha256": "0ce7bcc706f4e53192929e92800a76bf803a0383cf2ff1b037bfc8f54e72da2e",
+  "sourceImageBytes": 56230,
+  "chosen": {
+    "name": "Colossand",
+    "evolveFrom": "Sankabuh",
+    "description": "Das furchterregende Colossand zieht kleinere Pokémon in seinen Körper aus Sand und saugt ihnen nach Belieben die Lebenskraft aus.",
+    "attacks": [
+      {
+        "name": "Spuksand"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Colossand",
+        "illustrator": "Kouki Saitou",
+        "hp": 140,
+        "evolvesFrom": "Sandanstrauch",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Spuksand",
+            "damage": "100",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Das furchterregende Colossand zieht kleinere Pokémon in seinen Körper aus Sand und saugt ihnen nach Belieben die Lebenskraft aus.",
+        "uncertain": [
+          "evolvesFrom"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Spuksand",
+        "flavor": "Das furchterregende Colossand zieht kleinere Pokémon in seinen Körper aus Sand und saugt ihnen nach Belieben die Lebenskraft aus."
+      }
+    }
+  ]
+}

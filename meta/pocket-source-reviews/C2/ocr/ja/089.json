@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-089",
+  "locale": "ja",
+  "sourceImageSha256": "efa3eef6b6f089dd7442982791a58b849e0a9f44f74f7f3147b84c1e80c71189",
+  "sourceImageBytes": 87286,
+  "chosen": {
+    "name": "キレイハナ",
+    "evolveFrom": "クサイハナ",
+    "description": "たいようのいしの 影響で昼に 活動するように なった。陽だまりのなかで 踊るのが 好き。",
+    "attacks": [
+      {
+        "name": "はなふぶき",
+        "effect": "相手のポケモン全員に40ダメージ。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "キレイハナ",
+        "illustrator": "たねがわ",
+        "hp": 130,
+        "evolvesFrom": "クサイハナ",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "はなふぶき",
+            "damage": null,
+            "effect": "相手のポケモン全員に40ダメージ。"
+          },
+          {
+            "name": "弱点",
+            "damage": "+20",
+            "effect": null
+          },
+          {
+            "name": "にげる",
+            "damage": "[Colorless]",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [
+          "illustrator",
+          "attacks"
+        ]
+      }
+    }
+  ]
+}

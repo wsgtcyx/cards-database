@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-110",
+  "locale": "it",
+  "sourceImageSha256": "278e66d6b013c07cf066d178f7fe3ce132cb0c8ee437cc25fe737ffa0b1212b6",
+  "sourceImageBytes": 100782,
+  "chosen": {
+    "name": "Mega Starmie-ex",
+    "evolveFrom": "Staryu",
+    "attacks": [
+      {
+        "name": "Pugno Galattico",
+        "effect": "Questo Pokémon infligge anche 20 danni a se stesso."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Mega Starmie ex",
+        "illustrator": "Mina Nakai",
+        "hp": 190,
+        "evolvesFrom": "Staryu",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Pugno Galattico",
+            "damage": "150",
+            "effect": "Questo Pokémon infligge anche 20 danni a se stesso."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-061",
+  "locale": "fr",
+  "sourceImageSha256": "2e786d4608b31779ad22b7ba3b67d1f2bc3ad90b12c38b0f23cdbf44fa297826",
+  "sourceImageBytes": 71968,
+  "chosen": {
+    "name": "Sharpedo",
+    "evolveFrom": "Carvanha",
+    "description": "Dès qu’il détecte l’odeur d’une proie, il fonce sur elle à une vitesse de 120 km/h en propulsant de l’eau de mer par son postérieur.",
+    "attacks": [
+      {
+        "name": "Mâchouille",
+        "effect": "Défaussez au hasard une Énergie du Pokémon Actif de votre adversaire."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Sharpedo",
+        "illustrator": "Tomokazu Komiya",
+        "hp": 100,
+        "evolvesFrom": "Carvanha",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Mâchouille",
+            "damage": "70",
+            "effect": "Défaussez au hasard une Énergie du Pokémon Actif de votre adversaire."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Dès qu'il décèle l'odeur d'une proie, il fonce sur elle à une vitesse de 120 km/h en propulsant de l'eau de mer par son posterior.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Mâchouille",
+        "effect0": "Défaussez au hasard une Énergie du Pokémon Actif de votre adversaire.",
+        "flavor": "Dès qu'il détecte l'odeur d'une proie, il fonce sur elle à une vitesse de 120 km/h en propulsant de l'eau de mer par son postérieur."
+      }
+    }
+  ]
+}

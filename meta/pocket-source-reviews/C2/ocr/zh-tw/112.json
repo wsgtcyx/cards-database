@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-112",
+  "locale": "zh-tw",
+  "sourceImageSha256": "8000181b813d0b80980d8d3e6c967e7aea83543187488496f54c651830fe555f",
+  "sourceImageBytes": 98708,
+  "chosen": {
+    "name": "超級麻麻鰻魚王ex",
+    "evolveFrom": "麻麻鰻",
+    "attacks": [
+      {
+        "name": "雷電加農炮",
+        "effect": "若額外附有2個{L}能量，則增加80點傷害。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "超級麻麻鰻魚王ex",
+        "illustrator": "Mizue",
+        "hp": 220,
+        "evolvesFrom": "麻麻鰻魚王",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "雷電加農炮",
+            "damage": "120+",
+            "effect": "若額外附有2個[Lightning]能量。則增加80點傷害。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [
+          "evolvesFrom"
+        ]
+      }
+    }
+  ]
+}

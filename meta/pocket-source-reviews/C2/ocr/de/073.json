@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-073",
+  "locale": "de",
+  "sourceImageSha256": "3b52deebf65bfbc90eba2ba578662ce58576547e1fa399be2272d899405fb294",
+  "sourceImageBytes": 64306,
+  "chosen": {
+    "name": "Grolldra",
+    "description": "Gruppen von ihnen fliegen abends in hohem Tempo übers Meer und machen sich einen Spaß daraus, nach Pokémon im Wasser zu schnappen.",
+    "attacks": [
+      {
+        "name": "Biss"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Golldra",
+        "illustrator": "Akiro Komayama",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Biss",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Gruppen von ihnen fliegen abends in hohem Tempo übers Meer und machen sich einen Spaß daraus, nach Pokémon im Wasser zu schnappen.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Biss",
+        "flavor": "Gruppen von ihnen fliegen abends in hohem Tempo übers Meer und machen sich einen Spaß daraus, nach Pokémon im Wasser zu schnappen."
+      }
+    }
+  ]
+}

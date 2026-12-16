@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-002",
+  "locale": "zh-tw",
+  "sourceImageSha256": "70bbfae1990e39848fb22ea4e8c213035d78aa2427b174899c714d5f574a6fb9",
+  "sourceImageBytes": 60128,
+  "chosen": {
+    "name": "臭臭花",
+    "evolveFrom": "走路草",
+    "description": "從口中緩緩滲出的不是口水，而是類似花蜜的汁液，被牠用來引誘獵物接近。",
+    "attacks": [
+      {
+        "name": "巴掌"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "真真花",
+        "illustrator": "Haru Akasaka",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "巴掌",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "從口中緩緩流出的不是口水，而是朝氣花蜜的汁液，被招來用來引誘蟲物接近。",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "巴掌",
+        "flavor": "從口中緩緩湧出的不是口水， 而是銅綠花蜜的汁液， 被捲用來吸引獵物接近。"
+      }
+    }
+  ]
+}

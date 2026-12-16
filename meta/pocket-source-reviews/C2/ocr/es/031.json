@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-031",
+  "locale": "es",
+  "sourceImageSha256": "ca84ee25f0a8c712c4497cf900cc02ddeddc52b77034fe5908225812e8dee5a2",
+  "sourceImageBytes": 40912,
+  "chosen": {
+    "name": "Chinchou",
+    "description": "Vive en lo más profundo del océano, donde ya no alcanza la luz. Se comunica con los de su especie emitiendo luces con las antenas.",
+    "attacks": [
+      {
+        "name": "Bofetada Gentil"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Chinchou",
+        "illustrator": "Yoko Morii",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Bofetada Gentil",
+            "damage": "30",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Vive en lo más profundo del océano, donde ya no alcanza la luz. Se comunica con los de su especie emitiendo luces con las antenas.",
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Bofetada Gentil",
+        "flavor": "Vive en lo más profundo del océano, donde ya no alcanza la luz. Se comunica con los de su especie emitiendo luces con las antenas."
+      }
+    }
+  ]
+}

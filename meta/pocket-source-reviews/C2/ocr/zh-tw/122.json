@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-122",
+  "locale": "zh-tw",
+  "sourceImageSha256": "fac12468949997087d2f143bbf608e707c010914c3540a68d14eed36a42442d0",
+  "sourceImageBytes": 67308,
+  "chosen": {
+    "name": "吼吼鯨",
+    "description": "把喝入的海水從眼睛上方的鼻孔中噴出來吸引他人。每天要吃１噸弱丁魚。",
+    "attacks": [
+      {
+        "name": "紋絲不動",
+        "effect": "將這隻寶可夢恢復30HP。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "吼吼鯨",
+        "illustrator": "MAHOU",
+        "hp": 100,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "紋絲不動",
+            "damage": null,
+            "effect": "將這隻寶可夢恢復30HP。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "把喝入的海水從眼睛上方的鼻孔中噴出來吸引獵人。每天要吃1噸弱丁魚。",
+        "uncertain": []
+      }
+    }
+  ]
+}

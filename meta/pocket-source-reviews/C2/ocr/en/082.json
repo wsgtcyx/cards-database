@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-082",
+  "locale": "en",
+  "sourceImageSha256": "e82ecfca26575d6e476e3a5c50ddaff03d389cce7d229212d86870ae947ef492",
+  "sourceImageBytes": 66820,
+  "chosen": {
+    "name": "Grafaiai",
+    "evolveFrom": "Shroodle",
+    "description": "The color of the poisonous saliva depends on what the Pokémon eats. Grafaiai covers its fingers in its saliva and draws patterns on trees in forests.",
+    "attacks": [
+      {
+        "name": "Venomous Hit",
+        "effect": "Your opponent's Active Pokémon is now Poisoned."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Grafaiiai",
+        "illustrator": "Natsumi Miyanose",
+        "hp": 90,
+        "evolvesFrom": "Grafaiai",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Venomous Hit",
+            "damage": "50",
+            "effect": "Your opponent's Active Pokémon is now Poisoned."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "The color of the poisonous saliva depends on what the Pokémon eats. Grafaiai covers its fingers in its saliva and draws patterns on trees in forests.",
+        "uncertain": [
+          "name"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-022",
+  "locale": "de",
+  "sourceImageSha256": "18a29fbbae54562091055126b4a8072b579faedf958cca71a3744f4bc636c3da",
+  "sourceImageBytes": 71582,
+  "chosen": {
+    "name": "Lapras",
+    "description": "Es trägt Menschen auf seinem Rücken übers Meer. Wenn es gut gelaunt ist, stimmt es anscheinend manchmal ein entzückendes Lied an.",
+    "attacks": [
+      {
+        "name": "Tornadoschuss",
+        "effect": "Lege 1 {W}-Energie von diesem Pokémon auf deinen Ablagestapel, und diese Attacke fügt auch 1 Pokémon auf der Bank deines Gegners 30 Schadenspunkte zu."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Lapras",
+        "illustrator": "kodama",
+        "hp": 100,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Tornadoschuss",
+            "damage": "40",
+            "effect": "Lege 1 [Water]-Energie von diesem Pokémon auf deinen Ablagestapel, und diese Attacke fügt auch 1 Pokémon auf der Bank deines Gegners 30 Schadenspunkte zu."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Es trägt Menschen auf seinem Rücken übers Meer. Wenn es gut gelaunt ist, stimmt es anscheinend manchmal ein entzückendes Lied an.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Tornadoschuss",
+        "effect0": "Lege 1 {W}-Energie von diesem Pokémon auf deinen Ablagestapel, und diese Attacke fügt auch 1 Pokémon auf der Bank deines Gegners 30 Schadenspunkte zu.",
+        "flavor": "Es trägt Menschen auf seinem Rücken übers Meer. Wenn es gut gelaunt ist, stimmt es anscheinend manchmal ein entzückendes Lied an."
+      }
+    }
+  ]
+}

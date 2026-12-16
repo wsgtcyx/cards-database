@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-055",
+  "locale": "it",
+  "sourceImageSha256": "070b245a6f72602164ea9d9e6b401e014ab2d0b09465c490f786ad53091961dd",
+  "sourceImageBytes": 56448,
+  "chosen": {
+    "name": "Baltoy",
+    "description": "Si sposta piroettando sull’estremità inferiore del proprio corpo. Alcuni Baltoy sono stati visti piroettare a testa in giù.",
+    "attacks": [
+      {
+        "name": "Silicospruzzo"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Baltoy",
+        "illustrator": "Kyoko Umemoto",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Silicospruzzo",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Si sposta piroettando sull’estremità inferiore del proprio corpo. Alcuni Baltoy sono stati visti piroettare a testa in giù.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Silicospruzzo",
+        "flavor": "Si sposta piroettando sull'estremità inferiore del proprio corpo. Alcuni Baltoy sono stati visti piroettare a testa in giù."
+      }
+    }
+  ]
+}

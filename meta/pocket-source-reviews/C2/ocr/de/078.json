@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-078",
+  "locale": "de",
+  "sourceImageSha256": "f508632dd38403df01810ab85519e9fadb1637df5c29d8084848ff2c83ec8524",
+  "sourceImageBytes": 66696,
+  "chosen": {
+    "name": "Tauboss",
+    "evolveFrom": "Tauboga",
+    "description": "Dieses Pokémon schnellt bei der Jagd blitzschnell unter Wasser, um seine ahnungslose Beute zu fangen.",
+    "attacks": [
+      {
+        "name": "Flügelschlag"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Tempoziehen",
+        "effect": "Einmal während deines Zuges kannst du diese Fähigkeit einsetzen. Ziehe 1 Karte."
+      }
+    ]
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Tauboss",
+        "illustrator": "Tomokazu Komiya",
+        "hp": 130,
+        "evolvesFrom": "Tauboga",
+        "ability": {
+          "name": "Tempoziehen",
+          "effect": "Einmal während deines Zuges kannst du diese Fähigkeit einsetzen. Ziehe 1 Karte."
+        },
+        "attacks": [
+          {
+            "name": "Flügelschlag",
+            "damage": "70",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Dieses Pokémon schießt bei der Jagd blitzschnell unter Wasser, um seine ahnungslose Beute zu fangen.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "ability0": "Tempozjehen",
+        "abilityText0": "Einmal während deines Zuges kannst du diese Fähigkeit einsetzen. Ziehe 1 Karte.",
+        "attack0": "Flügelschlag",
+        "flavor": "Dieses Pokémon schnellt bei der Jagd blitzschnell unter Wasser, um seine ahnungslose Beute zu fangen."
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-070",
+  "locale": "ja",
+  "sourceImageSha256": "15e8bcd3a8d860169f932d6de6403fd0c8f8929a4954c36bfe33a19b44216a9d",
+  "sourceImageBytes": 80028,
+  "chosen": {
+    "name": "ガラルニャイキングex",
+    "evolveFrom": "ガラルニャース",
+    "attacks": [
+      {
+        "name": "ザクザクネイル",
+        "effect": "コインを2回投げ、オモテの数ぶん、相手のバトルポケモンからエネルギーをランダムにトラッシュ。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "ガラル ニャイキング ex",
+        "illustrator": "Nisota Niso",
+        "hp": 150,
+        "evolvesFrom": "ガラル ニャース",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "ザクザクネイル",
+            "damage": "70",
+            "effect": "コインを2回投げ、オモテの数ぶん、相手のバトルポケモンからエネルギーをランダムにトラッシュ。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [
+          "name",
+          "illustrator"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "ザクザクネイル",
+        "effect0": "コインを2回投げ、オモテの数ぶん、相手のバトルポケモンからエネルギーをランダムにトラッシュ。"
+      }
+    }
+  ]
+}

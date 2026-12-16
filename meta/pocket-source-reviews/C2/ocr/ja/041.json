@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-041",
+  "locale": "ja",
+  "sourceImageSha256": "dcefe968eb2f038f71cbdf5eb4b5b12996642f42d946d40f95d130fa0935787f",
+  "sourceImageBytes": 59406,
+  "chosen": {
+    "name": "トゲキッス",
+    "evolveFrom": "トゲチック",
+    "description": "争い事や もめ事が 起こる 場所には 姿を 見せない。 近ごろは ほとんど 見かけない。",
+    "attacks": [
+      {
+        "name": "スピードウイング"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "おいかぜエール",
+        "effect": "このポケモンがいるかぎり、自分のたねポケモンが使うワザの、相手のバトルポケモンへのダメージを+30する。"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "トゲキッス",
+        "illustrator": "Melu",
+        "hp": 140,
+        "evolvesFrom": "トゲチック",
+        "ability": {
+          "name": "おいかぜエール",
+          "effect": "このポケモンがいるかぎり、自分のたねポケモンが使うワザの、相手のバトルポケモンへのダメージを+30する。"
+        },
+        "attacks": [
+          {
+            "name": "スピードウィング",
+            "damage": "60",
+            "effect": ""
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "争い事や もめ事が 起こる\n場所には 夢を 見せない。\n近ごろは ほとんど 見かけない。",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "ability0": "おいかぜエール",
+        "abilityText0": "このポケモンがいるかぎり、自分のたねポケモンが使うワザの、相手のバトルポケモンへのダメージを+30する。",
+        "attack0": "スピードウイング",
+        "flavor": "争い事や もめ事が 起こる 場所には 姿を 見せない。 近ごろは ほとんど 見かけない。"
+      }
+    }
+  ]
+}

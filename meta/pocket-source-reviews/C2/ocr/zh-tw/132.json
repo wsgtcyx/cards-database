@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-132",
+  "locale": "zh-tw",
+  "sourceImageSha256": "43668bf120e5798c8caa714822710d90886b570d190539edd57cb3dbd0e7389f",
+  "sourceImageBytes": 64690,
+  "chosen": {
+    "name": "基拉祈",
+    "description": "每１０００年讓牠聽一次清澈的歌聲，就能讓牠維持７天的清醒。",
+    "attacks": [
+      {
+        "name": "破滅之願",
+        "effect": "將這隻寶可夢身上的能量全部丟棄。在下個對手的回合結束時，將受到這個招式的寶可夢昏厥。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "基拉祈",
+        "illustrator": "PLANETA CG Works",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "破滅之願",
+            "damage": null,
+            "effect": "將這隻寶可夢身上的能量全部丟棄。在下個對手的回合結束時，將受到這個招式的寶可夢擊倒。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": []
+      }
+    }
+  ]
+}

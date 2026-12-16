@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-128",
+  "locale": "de",
+  "sourceImageSha256": "2d5192f9e7a5bc752dd608755752746ae770586511bd575464077854ed760365",
+  "sourceImageBytes": 58464,
+  "chosen": {
+    "name": "Wailord-ex",
+    "evolveFrom": "Wailmer",
+    "attacks": [
+      {
+        "name": "Wunderwellen",
+        "effect": "Dieses Pokémon erholt sich von allen Speziellen Zuständen."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Wailord ex",
+        "illustrator": "PLANETA CG Works",
+        "hp": 250,
+        "evolvesFrom": "Wailmer",
+        "ability": {
+          "name": null,
+          "effect": null
+        },
+        "attacks": [
+          {
+            "name": "Wunderwellen",
+            "damage": "100",
+            "effect": "Dieses Pokémon erholt sich von allen Speziellen Zuständen."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Wunderwellen",
+        "effect0": "Dieses Pokémon erholt sich von allen Speziellen Zuständen."
+      }
+    }
+  ]
+}

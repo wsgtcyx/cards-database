@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-058",
+  "locale": "zh-tw",
+  "sourceImageSha256": "fffb168653b3b7b3d7c00f41b82af4138166f66d0d667d4160ec63fdee18857c",
+  "sourceImageBytes": 59730,
+  "chosen": {
+    "name": "沙丘娃",
+    "description": "萬一鏟子弄丟了，就會用樹枝等東西插著代替，好讓牠在找到新鏟子前能分散注意力。",
+    "attacks": [
+      {
+        "name": "鉤住"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "沙丘娃",
+        "illustrator": "Masakazu Fukuda",
+        "hp": 80,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "鉤住",
+            "damage": "50",
+            "effect": "[Fighting] +20"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "第一顆子彈丟了，然會用裝技奇東西拉著它們，好讓牠在找別的機會能分散注意力。",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "鉤住",
+        "flavor": "萬一鏟子弄丟了，就會用樹枝等東西來替代。好像得在找到新鏟子前都分散注意力。"
+      }
+    }
+  ]
+}

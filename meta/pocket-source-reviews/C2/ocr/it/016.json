@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-016",
+  "locale": "it",
+  "sourceImageSha256": "5448054d9d2e5a27860f3f44e16ca4bbf96dc49a8af0717cd94abeae9de61879",
+  "sourceImageBytes": 65136,
+  "chosen": {
+    "name": "Centiskorch",
+    "evolveFrom": "Sizzlipede",
+    "description": "Quando genera calore, la temperatura del suo corpo raggiunge gli 800 ºC. Si lancia all’attacco usando il corpo come una frusta.",
+    "attacks": [
+      {
+        "name": "Arrampicalore"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Centiskorch",
+        "illustrator": "Shin Nagasawa",
+        "hp": 120,
+        "evolvesFrom": "Sizzlipede",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Arrampicalore",
+            "damage": "120",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Quando genera calore, la temperatura del suo corpo raggiunge gli 800 °C. Si lancia all'attacco usando il corpo come una frusta.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Arrampicalore",
+        "flavor": "Quando genera calore, la temperatura del suo corpo raggiunge gli 800 °C. Si lancia all'attacco usando il corpo come una frusta."
+      }
+    }
+  ]
+}

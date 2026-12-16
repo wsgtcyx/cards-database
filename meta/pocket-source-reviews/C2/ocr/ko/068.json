@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-068",
+  "locale": "ko",
+  "sourceImageSha256": "128603a51aed0b77a22d2e2fe7fb6e651114cec0060022c0a4aaaec712818c18",
+  "sourceImageBytes": 72148,
+  "chosen": {
+    "name": "드래캄",
+    "evolveFrom": "수레기",
+    "description": "영역에 들어온 상대를 다짜고짜 독액으로 공격한다. 배의 밑바닥을 썩게 만드는 맹독을 지녔다.",
+    "attacks": [
+      {
+        "name": "연막",
+        "effect": "상대의 다음 차례에 이 기술을 받은 포켓몬이 기술을 사용할 때 상대는 동전을 1번 던진다. 뒷면이 나오면 그 기술은 실패한다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "드래캄",
+        "illustrator": "NC Empire",
+        "hp": 90,
+        "evolvesFrom": "수레기에서 진화",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "연막",
+            "damage": "40",
+            "effect": "상대의 다음 차례에 이 기술을 받은 포켓몬이 기술을 사용할 때 상대는 동전을 1번 던진다. 뒷면이 나오면 그 기술은 실패한다."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "전국도감No. 0691 풍모병포켓몬 키 : 1.8m 몸무게 : 81.5kg",
+        "uncertain": [
+          "evolvesFrom",
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "연막",
+        "effect0": "상대의 다음 차례에 이 기술을 받은 포켓몬이 기술을 사용할 때 상대는 동전을 1번 던진다. 뒷면이 나오면 그 기술은 실패한다.",
+        "flavor": "악인에 돌아온 심해를 다부지고 녹색으로 숨겨한다. 배의 밑바닥을 쏘게 만드는 악독을 지닌다."
+      }
+    }
+  ]
+}

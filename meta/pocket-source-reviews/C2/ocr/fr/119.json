@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-119",
+  "locale": "fr",
+  "sourceImageSha256": "05d563cca39f45aa0ec41a751a453466c3ac507429b361ec6b6ad8b0a18c1a6f",
+  "sourceImageBytes": 50928,
+  "chosen": {
+    "name": "Sovkipou",
+    "description": "Ce véritable nettoyeur de la nature mange tout, même la nourriture avariée et les déchets. Les environs de son nid sont toujours impeccables.",
+    "attacks": [
+      {
+        "name": "Collision"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Sovkipou",
+        "illustrator": "Sowichirou Gunjima",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Collision",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Ce véritable nettoyeur de la nature mange tout, même la nourriture avariée et les déchets. Les environs de son nid sont toujours impeccables.",
+        "uncertain": []
+      }
+    }
+  ]
+}

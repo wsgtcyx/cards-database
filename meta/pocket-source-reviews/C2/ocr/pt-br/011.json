@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-011",
+  "locale": "pt-br",
+  "sourceImageSha256": "9b0ca04cf5684f140f31aac9746c5cd910b3a377855fc337a2dbdd5a7ccb22b7",
+  "sourceImageBytes": 62824,
+  "chosen": {
+    "name": "Volcarona",
+    "evolveFrom": "Larvesta",
+    "description": "Seu corpo em chamas faz com que seja impopular em partes quentes do mundo. Mas, em lugares frios, Volcarona é reverenciado como uma personificação do sol.",
+    "attacks": [
+      {
+        "name": "Onda de Calor",
+        "effect": "O Pokémon Ativo do seu oponente agora está Queimado."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Volcarona",
+        "illustrator": "Naganimo",
+        "hp": 120,
+        "evolvesFrom": "Larvesta",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Onda de Calor",
+            "damage": "30",
+            "effect": "O Pokémon Ativo do seu oponente agora está Queimado."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Seu corpo em chamas faz com que seja impopular em partes quentes do mundo. Mas, em lugares frios, Volcarona é reverenciado como uma personificação do sol.",
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Onda de Calor",
+        "effect0": "O Pokémon Ativo do seu oponente agora está Queimado.",
+        "flavor": "Seu corpo em chamas faz com que seja impopular em partes quentes do mundo. Mas, em lugares frios, Volcarona é reverenciado como uma personificação do sol."
+      }
+    }
+  ]
+}

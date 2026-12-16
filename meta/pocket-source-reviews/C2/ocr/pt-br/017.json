@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-017",
+  "locale": "pt-br",
+  "sourceImageSha256": "38df5452c2f66617792b900fa0fea56f8737f72def88640e168603e278b895d3",
+  "sourceImageBytes": 82594,
+  "chosen": {
+    "name": "Horsea",
+    "description": "Quando é atacado, mesmo por oponentes enormes, Horsea consegue se salvar facilmente ao nadar usando sua robusta barbatana dorsal.",
+    "attacks": [
+      {
+        "name": "Barbatana Cortante"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Horsea",
+        "illustrator": "Yuriko Akase",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Barbatana Cortante",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Quando é atacado, mesmo por oponentes enormes, Horsea consegue se salvar facilmente ao nadar usando sua robusta barbatana dorsal.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Barbatana Cortante",
+        "flavor": "Quando é atacado, mesmo por oponentes enormes, Horsea consegue se salvar facilmente ao nadar usando sua robusta barbatana dorsal."
+      }
+    }
+  ]
+}

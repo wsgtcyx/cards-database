@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-122",
+  "locale": "ko",
+  "sourceImageSha256": "ccbb2670c3b18e56b1e592ea9eebc7211c3dcca2e5dcb0c5a17877f60eaaf772",
+  "sourceImageBytes": 68046,
+  "chosen": {
+    "name": "고래왕자",
+    "description": "들이마신 바닷물을 눈 위의 콧구멍으로 뿜어내어 어필한다. 매일 1톤의 약어리를 먹는다.",
+    "attacks": [
+      {
+        "name": "가만히있기",
+        "effect": "이 포켓몬의 HP를 30회복."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "고래왕자",
+        "illustrator": "MAHOU",
+        "hp": 100,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "가만히있기",
+            "damage": null,
+            "effect": "이 포켓몬의 HP를 30회복."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "돌이마신 바닷물을 눈 위의 콧구멍으로 뿜어내어 어렴다. 매일 1톤의 먹이를 먹는다.",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

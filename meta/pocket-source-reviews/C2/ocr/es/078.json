@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-078",
+  "locale": "es",
+  "sourceImageSha256": "fbc82ce0f9888133c930ce705fa7d0d9505f2d93e3fe9b0167861dc37c98904d",
+  "sourceImageBytes": 65882,
+  "chosen": {
+    "name": "Pidgeot",
+    "evolveFrom": "Pidgeotto",
+    "description": "Cuando caza, vuela muy deprisa a ras del agua y sorprende a inocentes presas como Magikarp.",
+    "attacks": [
+      {
+        "name": "Ataque Ala"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Robo Mach",
+        "effect": "Una vez durante tu turno, puedes usar esta habilidad. Roba 1 carta."
+      }
+    ]
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Pidgeot",
+        "illustrator": "Tomokazu Komiya",
+        "hp": 130,
+        "evolvesFrom": "Pidgeotto",
+        "ability": {
+          "name": "Robo Mach",
+          "effect": "Una vez durante tu turno, puedes usar esta habilidad. Roba 1 carta."
+        },
+        "attacks": [
+          {
+            "name": "Ataque Ala",
+            "damage": "70",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Cuando caza, vuela muy deprisa a ras del agua y sorprende a inocentes presas como Magikarp.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "ability0": "Robo Mach",
+        "abilityText0": "Una vez durante tu turno, puedes usar esta habilidad. Roba 1 carta.",
+        "attack0": "Ataque Ala",
+        "flavor": "Cuando caza, vuela muy deprisa a ras del agua y sorprende a inocentes presas como Magikarp."
+      }
+    }
+  ]
+}

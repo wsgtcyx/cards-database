@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-078",
+  "locale": "pt-br",
+  "sourceImageSha256": "2ef52d3a2ce70e6a59f02cbc0536fbf723fd589eadc3f920fac82c51614f748b",
+  "sourceImageBytes": 66876,
+  "chosen": {
+    "name": "Pidgeot",
+    "evolveFrom": "Pidgeotto",
+    "description": "Quando caça, bate na superfície da água em alta velocidade para capturar presas desavisadas, como Magikarp.",
+    "attacks": [
+      {
+        "name": "Ataque de Asa"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Compra Supersônica",
+        "effect": "Uma vez durante o seu turno, você poderá usar esta Habilidade. Compre 1 carta."
+      }
+    ]
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Pidgeot",
+        "illustrator": "Tomokazu Komiya",
+        "hp": 130,
+        "evolvesFrom": "Pidgeotto",
+        "ability": {
+          "name": "Compra Supersônica",
+          "effect": "Uma vez durante o seu turno, você poderá usar esta Habilidade. Compre 1 carta."
+        },
+        "attacks": [
+          {
+            "name": "Ataque de Asa",
+            "damage": "70",
+            "effect": ""
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Quando caça, bate na superfície da água em alta velocidade para capturar presas desavisadas, como Magikarp.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "ability0": "Compra Supersônica",
+        "abilityText0": "Uma vez durante o seu turno, você poderá usar esta Habilidade. Compre 1 carta.",
+        "attack0": "Ataque de Asa",
+        "flavor": "Quando caça, bate na superfície da água em alta velocidade para capturar presas desavisadas, como Magikarp."
+      }
+    }
+  ]
+}

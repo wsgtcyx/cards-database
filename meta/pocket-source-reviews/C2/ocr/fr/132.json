@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-132",
+  "locale": "fr",
+  "sourceImageSha256": "9076c5f77f7a8775cc597d330a36bae69f9894053885e37525d98388774ef1e7",
+  "sourceImageBytes": 68640,
+  "chosen": {
+    "name": "Jirachi",
+    "description": "Une fois tous les mille ans, le chant d’une voix pure le tire de son sommeil pour sept jours seulement.",
+    "attacks": [
+      {
+        "name": "Vœu Destructeur",
+        "effect": "Défaussez toutes les Énergies de ce Pokémon. À la fin du prochain tour de votre adversaire, mettez K.O. le Pokémon Défenseur."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Jirachi",
+        "illustrator": "PIKANEKO",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Vœu Destructeur",
+            "damage": null,
+            "effect": "Défaussez toutes les Énergies de ce Pokémon. À la fin du prochain tour de votre adversaire, mettez K.O. le Pokémon Défenseur."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Une fois tous les mille ans, le chant d'une voix pure le tire de son sommeil pour sept jours seulement.",
+        "uncertain": []
+      }
+    }
+  ]
+}

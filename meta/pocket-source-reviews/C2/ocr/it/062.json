@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-062",
+  "locale": "it",
+  "sourceImageSha256": "587e074368f9021e91629fc641d28e1f04f20012c367d0ae32f45131f7e0955e",
+  "sourceImageBytes": 65550,
+  "chosen": {
+    "name": "Purrloin",
+    "description": "Ruba le cose alle persone per vederle in difficoltà. Nickit è il suo rivale.",
+    "attacks": [
+      {
+        "name": "Calciogatto"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Purrloin",
+        "illustrator": null,
+        "hp": 50,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Calciogatto",
+            "damage": "30",
+            "effect": "debolezza [Grass] +20 ritirata [Colorless]"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Ruba le cose alle persone per vederle in difficoltà. Nickit è il suo rivale.",
+        "uncertain": [
+          "illustrator",
+          "effect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Calciogatto",
+        "flavor": "Ruba le cose alle persone per vederle in difficoltà. Nickit è il suo rivale."
+      }
+    }
+  ]
+}

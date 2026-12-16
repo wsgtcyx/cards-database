@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-100",
+  "locale": "fr",
+  "sourceImageSha256": "d6fbe1f80e5125761425a4029d33c1dbfe95732e5a38e8b6e749ce7c4c3c44eb",
+  "sourceImageBytes": 74592,
+  "chosen": {
+    "name": "Méga-Goupelin-ex",
+    "evolveFrom": "Roussil",
+    "attacks": [
+      {
+        "name": "Flamboiement Mystique",
+        "effect": "Le Pokémon Actif de votre adversaire est maintenant Brûlé et Confus."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Méga-Goupelin ex",
+        "illustrator": "Katsunori Sato",
+        "hp": 210,
+        "evolvesFrom": "Roussil",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Flamboiement Mystique",
+            "damage": "110",
+            "effect": "Le Pokémon Actif de votre adversaire est maintenant Brûlé et Confus."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": []
+      }
+    }
+  ]
+}

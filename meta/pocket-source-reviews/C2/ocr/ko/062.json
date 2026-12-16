@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-062",
+  "locale": "ko",
+  "sourceImageSha256": "ae8bef6973f898ed02b8d75972f636ed5703efe687bcf039764e6349dbc67d20",
+  "sourceImageBytes": 65606,
+  "chosen": {
+    "name": "쌔비냥",
+    "description": "곤란해하는 모습을 보기 위해 사람의 물건을 훔친다. 훔처우와는 라이벌 관계다.",
+    "attacks": [
+      {
+        "name": "고양이킥"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "새비냥",
+        "illustrator": "0313",
+        "hp": 50,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "고양이킥",
+            "damage": "30",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "공기처럼 부드러운 몸이 되어 사냥할 움직임을 노린다. 몽충무양은 리바벌 관계이다.",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "고양이킥",
+        "flavor": "곤란하다는 모습을 보기 위해 사람의 물건을 훔친다. 못치우면 리어 냉기다."
+      }
+    }
+  ]
+}

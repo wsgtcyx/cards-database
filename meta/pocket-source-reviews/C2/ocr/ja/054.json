@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-054",
+  "locale": "ja",
+  "sourceImageSha256": "cd8af3f7029000d5b916b4d47e35283da2ffbb849c77ca8d4adf3cb7adb3d0fa",
+  "sourceImageBytes": 62364,
+  "chosen": {
+    "name": "ナマズン",
+    "evolveFrom": "ドジョッチ",
+    "description": "縄張り意識が とても 強く外敵が 近づくと 激しく地面を 揺らして 襲いかかる。",
+    "attacks": [
+      {
+        "name": "やりかえす",
+        "effect": "このポケモンがダメージを受けているなら、60ダメージ追加。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "ナマズン",
+        "illustrator": "kawayoo",
+        "hp": 120,
+        "evolvesFrom": "ドジョッチ",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "やりかえす",
+            "damage": "40+",
+            "effect": "このポケモンがダメージを受けているなら、60ダメージ追加。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "縄張り意識が とても 強く\n外敵が 近づくと 激しく\n地面を 揺らして 威嚇かかる。",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "やりかえす",
+        "effect0": "このポケモンがダメージを受けているなら、60ダメージ追加。",
+        "flavor": "縄張り意識が とても 強く 外敵が 近づくと 激しく 地面を 揺らして 威いかかる。"
+      }
+    }
+  ]
+}

@@ -5,6 +5,17 @@ import express from 'express'
 import jsonEndpoints from '../endpoints/jsonEndpoints'
 
 describe('card relations', () => {
+	test('C2 includes all 132 prints but only 130 appear in its booster', () => {
+		const ids = Array.from({ length: 132 }, (_, index) => `C2-${String(index + 1).padStart(3, '0')}`)
+		const packIds = ids.filter(id => !['C2-099', 'C2-116'].includes(id))
+		for (const lang of ['en', 'fr', 'es', 'it', 'de', 'pt-br', 'zh-tw', 'ja', 'ko'] as const) {
+			for (const [query, expected] of [[{ set: 'C2' }, ids], [{ booster: 'boo_C2-legend-of-the-silver-ocean' }, packIds]] as const) {
+				const pages = ['1', '2'].map(page => searchCatalogCards(lang, { ...query, page, pageSize: '100' }))
+				expect(pages[0].pagination.total).toBe(expected.length)
+				expect(pages.flatMap(result => result.items.map(card => card.id)).sort()).toEqual(expected)
+			}
+		}
+	})
 	test('explicit non-pack Promo rewards never inherit the set’s single booster', () => {
 		for (const lang of ['en', 'fr', 'es', 'it', 'de', 'pt-br', 'zh-tw', 'ja', 'ko'] as const) {
 			const cards = searchCatalogCards(lang, { set: 'P-C', pageSize: '100' }).items
@@ -125,9 +136,9 @@ describe('card relations', () => {
 	})
 	test('Korean labels, filters, relations and every validation path stay localized', () => {
 		const ko = getCatalogSearchOptions('ko'), en = getCatalogSearchOptions('en')
-		expect(ko.total).toBe(4577)
-		expect(ko.sets).toHaveLength(27)
-		expect(ko.boosters).toHaveLength(59)
+		expect(ko.total).toBe(4709)
+		expect(ko.sets).toHaveLength(28)
+		expect(ko.boosters).toHaveLength(60)
 		expect(ko.boosters.map(item => item.value).sort()).toEqual(en.boosters.map(item => item.value).sort())
 		const otherSetBooster = ko.boosters.find(item => !item.value.startsWith('boo_P-C-'))!
 		expect(otherSetBooster).toBeDefined()

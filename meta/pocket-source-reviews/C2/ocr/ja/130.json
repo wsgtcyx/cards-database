@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-130",
+  "locale": "ja",
+  "sourceImageSha256": "e209c19c4db48eb02ac1fe995b2e296a2b9b201250da8835ba90190eaec4c7b4",
+  "sourceImageBytes": 74558,
+  "chosen": {
+    "name": "メガシビルドンex",
+    "evolveFrom": "シビビール",
+    "attacks": [
+      {
+        "name": "ライデンキャノン",
+        "effect": "追加で{L}エネルギーが2個ついているなら、80ダメージ追加。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "メガシンビルドンex",
+        "illustrator": "Mikya",
+        "hp": 220,
+        "evolvesFrom": "シビビール",
+        "ability": {
+          "name": "メガシンカルール",
+          "effect": "メガシンカexがきぜつしたとき、相手は3ポイントとる。"
+        },
+        "attacks": [
+          {
+            "name": "ライデンキャノン",
+            "damage": "120+",
+            "effect": "追加で[Lightning]エネルギーが2個ついているなら、80ダメージ追加。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": []
+      }
+    }
+  ]
+}

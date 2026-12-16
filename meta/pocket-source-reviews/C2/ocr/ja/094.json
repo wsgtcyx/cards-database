@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-094",
+  "locale": "ja",
+  "sourceImageSha256": "464ceb381fc90aa6f0e6d49473880a99befd43149a3203a837eac3fd413eac94",
+  "sourceImageBytes": 94352,
+  "chosen": {
+    "name": "ポットデス",
+    "evolveFrom": "ヤバチャ",
+    "description": "紅茶で できた 体はクセは あるものの 美味しいが飲みすぎると 死んでしまうことも。",
+    "attacks": [
+      {
+        "name": "ポルターガイスト",
+        "effect": "相手の手札のオモテをすべて見て、その中にあるトレーナーズの枚数×40ダメージ。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "ポットデス",
+        "illustrator": null,
+        "hp": 80,
+        "evolvesFrom": "ヤバチャから進化",
+        "ability": {
+          "name": null,
+          "effect": null
+        },
+        "attacks": [
+          {
+            "name": "ボルターガイスト",
+            "damage": "40×",
+            "effect": "相手の手札のオモテをすべて見て、その中にあるトレーナーズの枚数×40ダメージ。"
+          },
+          {
+            "name": "弱点",
+            "damage": "+20",
+            "effect": "にげる"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [
+          "illustrator",
+          "attacks"
+        ]
+      }
+    }
+  ]
+}

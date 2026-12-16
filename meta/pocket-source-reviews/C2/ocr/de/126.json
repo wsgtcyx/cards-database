@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-126",
+  "locale": "de",
+  "sourceImageSha256": "70d75440f419513f2655377d72a3745464d16dab44f1a50d25ce5f6b7826818b",
+  "sourceImageBytes": 64224,
+  "chosen": {
+    "name": "Symvolara",
+    "description": "Es fliegt mithilfe seiner Psycho-Kräfte. Einige sagen, es war einst der Wächter einer Stadt aus uralten Zeiten. Andere sagen, es war sein Bote.",
+    "attacks": [
+      {
+        "name": "Kraftumleitung",
+        "effect": "Wenn das Aktive Pokémon deines Gegners eine Fähigkeit hat, fügt diese Attacke 40 Schadenspunkte mehr zu."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Symvolara",
+        "illustrator": "Toigo Kasai",
+        "hp": 80,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Kraftumleitung",
+            "damage": "10+",
+            "effect": "Wenn das Aktive Pokémon deines Gegners eine Fähigkeit hat, fügt diese Attacke 40 Schadenspunkte mehr zu."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Es fliegt mithilfe seiner Psycho-Kräfte. Einige sagen, es war einst der Wächter einer Stadt aus uralten Zeiten. Andere sagen, es war sein Bote.",
+        "uncertain": []
+      }
+    }
+  ]
+}

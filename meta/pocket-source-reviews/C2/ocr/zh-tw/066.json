@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-066",
+  "locale": "zh-tw",
+  "sourceImageSha256": "18270060bae04f09901c01757d1bc76c50d6f003127f2d14fc144edfe51360d7",
+  "sourceImageBytes": 77072,
+  "chosen": {
+    "name": "仆斬將軍",
+    "evolveFrom": "劈斬司令",
+    "description": "在勢力浩大的軍團中，唯有站上頂點的那１隻劈斬司令，才能進化成仆斬將軍。",
+    "attacks": [
+      {
+        "name": "猛擊在地",
+        "effect": "在下個自己的回合，這隻寶可夢無法使用「猛擊在地」。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "仆斬將軍",
+        "illustrator": "Ryota Murayama",
+        "hp": 150,
+        "evolvesFrom": "狙射樹梟",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "猛擊在地",
+            "damage": "130",
+            "effect": "在下個自己的回合，這隻寶可夢無法使用「猛擊在地」。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "全國圖鑑NO.0983 大刀盔可學 身高：2.0m 體重：120.0kg",
+        "uncertain": [
+          "evolvesFrom"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "猛擊在地",
+        "effect0": "在下個自己的回合，這隻寶可夢無法使用「猛擊在地」",
+        "flavor": "在多人聚集的場所中，躲力 幼上增強的眼1○裝話可令 才能立化其什付將事"
+      }
+    }
+  ]
+}

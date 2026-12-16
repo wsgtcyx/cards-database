@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-054",
+  "locale": "it",
+  "sourceImageSha256": "07b37399431a1715f30b4ec68942b66dc36dead5347bf10bb5455c44bb0809a2",
+  "sourceImageBytes": 63136,
+  "chosen": {
+    "name": "Whiscash",
+    "evolveFrom": "Barboach",
+    "description": "È molto protettivo del suo territorio e, se un nemico si avvicina, reagisce facendo tremare violentemente la terra.",
+    "attacks": [
+      {
+        "name": "Lottadifesa",
+        "effect": "Se questo Pokémon è danneggiato, questo attacco infligge 60 danni in più."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Whiscash",
+        "illustrator": "kawayoo",
+        "hp": 120,
+        "evolvesFrom": "Barboach",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Lottadifesa",
+            "damage": "40+",
+            "effect": "Se questo Pokémon è danneggiato, questo attacco infligge 60 danni in più."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "È molto protettivo del suo territorio e, se un nemico si avvicina, reagisce facendo tremare violentemente la terra.",
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Lottadifesa",
+        "effect0": "Se questo Pokémon è danneggiato, questo attacco infligge 60 danni in più.",
+        "flavor": "È molto protettivo del suo territorio e, se un nemico si avvicina, reagisce facendo tremare violentemente la terra."
+      }
+    }
+  ]
+}

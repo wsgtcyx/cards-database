@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-062",
+  "locale": "de",
+  "sourceImageSha256": "994f2ddd3e4cb1dd2ec2aafb94b64b0de26e5d68cfd32b16754c4df9cc3c15b7",
+  "sourceImageBytes": 67500,
+  "chosen": {
+    "name": "Felilou",
+    "description": "Es bestiehlt liebend gerne Leute, um sich an ihrer Frustration zu erfreuen. Mit Kleptifux verbindet es eine tiefe Rivalität.",
+    "attacks": [
+      {
+        "name": "Katzenkick"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Felilou",
+        "illustrator": "0313",
+        "hp": 50,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Katzenkick",
+            "damage": "30",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Es besticht liebend gerne Leute, um sich an ihrer Frustration zu erfreuen. Mit Klapfisu verbindet es eine tiefe Rivalität.",
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Katzenkick",
+        "flavor": "Es bisselt liebend gerne Leute, um sich an ihrer Frustration zu erfreuen. Mit Kleptifux verbindet es eine tiefe Rivalität."
+      }
+    }
+  ]
+}

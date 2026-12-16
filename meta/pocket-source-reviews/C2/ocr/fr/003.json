@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-003",
+  "locale": "fr",
+  "sourceImageSha256": "521d830223fba2b2332fb6fe542b47115364c0e8a477c95ef1069cf733652f5c",
+  "sourceImageBytes": 54510,
+  "chosen": {
+    "name": "Joliflor",
+    "evolveFrom": "Ortide",
+    "description": "Influencé par la Pierre Soleil, il est devenu diurne. Il aime particulièrement danser à la lumière du jour.",
+    "attacks": [
+      {
+        "name": "Tempête Florale",
+        "effect": "Cette attaque inflige 40 dégâts à chacun des Pokémon de votre adversaire."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Joliflor",
+        "illustrator": "Kooki Saitou",
+        "hp": 130,
+        "evolvesFrom": "Ortide",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Tempête Florale",
+            "damage": null,
+            "effect": "Cette attaque inflige 40 dégâts à chacun des Pokémon de votre adversaire."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Influencé par la Pierre Soleil, il est devenu diurne. Il aime particulièrement danser à la lumière du jour.",
+        "uncertain": [
+          "damage"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Tempête Florale",
+        "effect0": "Cette attaque inflige 40 dégâts à chacun des Pokémon de votre adversaire.",
+        "flavor": "Influencé par la Pierre Soleil, il est devenu diurne. Il aime particulièrement danser à la lumière du jour."
+      }
+    }
+  ]
+}

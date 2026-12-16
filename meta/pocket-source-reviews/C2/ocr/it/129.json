@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-129",
+  "locale": "it",
+  "sourceImageSha256": "ab04864be33998a3afc52246c2928703f6f4db2e095d83665c2182115726341c",
+  "sourceImageBytes": 60354,
+  "chosen": {
+    "name": "Rotom-ex",
+    "attacks": [
+      {
+        "name": "Rottami Scintillanti",
+        "effect": "Questo attacco infligge 10 danni in più per ogni carta Strumento nella tua pila degli scarti."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Rotom ex",
+        "illustrator": "DIANA CG Works",
+        "hp": 120,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Rottami Scintillanti",
+            "damage": "30+",
+            "effect": "Questo attacco infligge 10 danni in più per ogni carta Strumento nella tua pila degli scarti."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Rottami Scintillanti",
+        "effect0": "Questo attacco infligge 10 danni in più per ogni carta Strumento nella tua pila degli scarti."
+      }
+    }
+  ]
+}

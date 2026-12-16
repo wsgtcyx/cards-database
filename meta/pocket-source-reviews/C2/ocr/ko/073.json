@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-073",
+  "locale": "ko",
+  "sourceImageSha256": "836060376da7cd111341cc47e6912712876decbf5c97f62381befc09bff20a06",
+  "sourceImageBytes": 62190,
+  "chosen": {
+    "name": "드라꼰",
+    "description": "해 질 녘에 무리 지어 바다 위를 고속으로 돌아다니며 물속의 포켓몬을 쪼면서 논다.",
+    "attacks": [
+      {
+        "name": "물기"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "드라꼰",
+        "illustrator": "Akira Komayama",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "물기",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "해 질 녘에 무리 지어 바다 위를 고속으로 돌아다니며 물수의 포켓몬을 쫓아다닌다.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "물기",
+        "flavor": "해 질 녘에 무리 지어 바다 위를 고속으로 돌아다니며 물속의 포켓몬을 쫓면서 논다."
+      }
+    }
+  ]
+}

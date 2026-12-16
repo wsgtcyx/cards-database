@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-122",
+  "locale": "fr",
+  "sourceImageSha256": "c5d36b73b2cb29f51279fc4c9ddaba079962d9767ca059a1838f5dc1c47b36af",
+  "sourceImageBytes": 68162,
+  "chosen": {
+    "name": "Wailmer",
+    "description": "Il aime faire le beau en recrachant par son évent l’eau qu’il a avalée. Il gobe une tonne de Froussardine chaque jour.",
+    "attacks": [
+      {
+        "name": "Ne Bougez Pas",
+        "effect": "Soignez 30 dégâts de ce Pokémon."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Wailmer",
+        "illustrator": "MAHOU",
+        "hp": 100,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Ne Bougez Pas",
+            "damage": null,
+            "effect": "Soignez 30 dégâts de ce Pokémon."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Il aime faire le beau en recrachant par son évent l’eau qu’il a avalée. Il pèse une tonne de Froussardine chaque jour.",
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    }
+  ]
+}

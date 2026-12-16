@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-096",
+  "locale": "es",
+  "sourceImageSha256": "453ce1545f6d5057aec381f21b68575ccbe5db369e8fd850fcb12769f9920861",
+  "sourceImageBytes": 84040,
+  "chosen": {
+    "name": "Liepard",
+    "evolveFrom": "Purrloin",
+    "description": "Bajo su hermoso pelaje y cautivador estilo, que puede llevar fácilmente a engaño, se oculta un carácter imprevisible y agresivo.",
+    "attacks": [
+      {
+        "name": "Robo Pico",
+        "effect": "Roba 1 carta."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Liepard",
+        "illustrator": "ryoko ikeda",
+        "hp": 90,
+        "evolvesFrom": "Purrloin",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Robo Pico",
+            "damage": "30",
+            "effect": "Roba 1 carta."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Bajo su impresionante bajo su suave pelaje, que puede llevar fácilmente a engaño, se oculta un carácter impetuoso y agresivo.",
+        "uncertain": [
+          "evolvesFrom",
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

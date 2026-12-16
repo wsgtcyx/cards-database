@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-128",
+  "locale": "es",
+  "sourceImageSha256": "6faf3ea9998c7984ef5756d702e23cfac6af77eafd82432bba1266bbcc7e4f24",
+  "sourceImageBytes": 58790,
+  "chosen": {
+    "name": "Wailord ex",
+    "evolveFrom": "Wailmer",
+    "attacks": [
+      {
+        "name": "Olas Milagrosas",
+        "effect": "Este Pokémon se recupera de todas las Condiciones Especiales."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Wailord ex",
+        "illustrator": "PLANETA CG Works",
+        "hp": 250,
+        "evolvesFrom": "Evoluciona de Wailmer",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Olas Milagrosas",
+            "damage": "100",
+            "effect": "Este Pokémon se recupera de todas las Condiciones Especiales."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Olas Milagrosas",
+        "effect0": "Este Pokémon se recupera de todas las Condiciones Especiales."
+      }
+    }
+  ]
+}

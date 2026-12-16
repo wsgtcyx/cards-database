@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-074",
+  "locale": "es",
+  "sourceImageSha256": "ab22fa84efcb06fb721e2c6e278569b01d81e76372a1ed71f7fea796b4166922",
+  "sourceImageBytes": 58782,
+  "chosen": {
+    "name": "Drakloak",
+    "evolveFrom": "Dreepy",
+    "description": "Vuela a 200 km/h. Si pierde un combate, el Dreepy que lo acompaña no dudará un segundo en emprender la huida.",
+    "attacks": [
+      {
+        "name": "Cabezazo Dragón"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Drakloak",
+        "illustrator": "kurumitsu",
+        "hp": 90,
+        "evolvesFrom": "Dreepy",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Cabezazo Dragón",
+            "damage": "60",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Vuela a 200 km/h. Si pierde un combate, el Dreepy que lo acompaña no dudará un segundo en emprender la huida.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Cabezazo Dragón",
+        "flavor": "Vuela a 200 km/h. Si pierde un combate, el Dreepy que lo acompaña no dudará un segundo en emprender la huida."
+      }
+    }
+  ]
+}

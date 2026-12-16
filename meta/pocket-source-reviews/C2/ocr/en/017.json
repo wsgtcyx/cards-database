@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-017",
+  "locale": "en",
+  "sourceImageSha256": "037ac321d3f41f09a4ef478a0aa713d18fb3144b094239bfa8f156099d775fa4",
+  "sourceImageBytes": 88918,
+  "chosen": {
+    "name": "Horsea",
+    "description": "If attacked—even by a large enemy—Horsea effortlessly swims to safety by utilizing its well-developed dorsal fin.",
+    "attacks": [
+      {
+        "name": "Razor Fin"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Horsea",
+        "illustrator": "Yuriko Akase",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Razor Fin",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "If attacked—even by a large enemy—Horsea effortlessly swims to safety by utilizing its well-developed dorsal fin.",
+        "uncertain": []
+      }
+    }
+  ]
+}

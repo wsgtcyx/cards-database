@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-076",
+  "locale": "pt-br",
+  "sourceImageSha256": "c2a352530101e23b5d3b78ae5e0e44f51eab53a2d7df9d2448ab68adf9a28ce3",
+  "sourceImageBytes": 53900,
+  "chosen": {
+    "name": "Pidgey",
+    "description": "Uma visão comum nas florestas. Ele agita suas asas no chão para levantar uma areia cegante.",
+    "attacks": [
+      {
+        "name": "Ataque Rápido",
+        "effect": "Jogue uma moeda. Se sair cara, este ataque causará 20 pontos de dano a mais."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Pidgey",
+        "illustrator": "Sumiyoshi Kizuki",
+        "hp": 50,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Ataque Rápido",
+            "damage": "10+",
+            "effect": "Jogue uma moeda. Se sair cara, este ataque causará 20 pontos de dano a mais."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Uma visão comum nas florestas. Ele agita suas asas no chão para levantar uma areia cegante.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Ataque Rápido",
+        "effect0": "Jogue uma moeda. Se sair cara, este ataque causará 20 pontos de dano a mais.",
+        "flavor": "Uma visão comum nas florestas. Ele agita suas asas no chão para levantar uma areia cegante."
+      }
+    }
+  ]
+}

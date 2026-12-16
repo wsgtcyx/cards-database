@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-030",
+  "locale": "ja",
+  "sourceImageSha256": "ae9c6a85348ffc75d3944d5cc145a4b1082c402560845905788f6394098ee9f7",
+  "sourceImageBytes": 50048,
+  "chosen": {
+    "name": "アローラライチュウ",
+    "evolveFrom": "ピカチュウ",
+    "description": "アローラ地方の 気候と 風土と エサが 原因で この 姿に 進化すると 考えられている。",
+    "attacks": [
+      {
+        "name": "ビリビリサーフ",
+        "effect": "この番、このポケモンがベンチからバトル場に出ていたなら、相手のバトルポケモンをマヒにする。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "ライチュウ",
+        "illustrator": "Kouki Saitou",
+        "hp": 110,
+        "evolvesFrom": "ピカチュウ",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "ビリビリサーフ",
+            "damage": "80",
+            "effect": "この番、このポケモンがベンチからバトル場に出ていたなら、相手のバトルポケモンをマヒにする。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "アローラ地方の　気候と　風土と\nエサが　関係で　この　姿に\n進化すると　考えられている。",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "ビリビリサーフ",
+        "effect0": "この番、このポケモンがベンチからバトル場に出ていたなら、相手のバトルポケモンをマヒにする。",
+        "flavor": "アローラ地方の 気候と 風土と エサが 原因で この 姿に 進化すると 考えられている。"
+      }
+    }
+  ]
+}

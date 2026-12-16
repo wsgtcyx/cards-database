@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-111",
+  "locale": "zh-tw",
+  "sourceImageSha256": "358934bc374969c1f21b1c438e28597895149a18398accf210ec2025dd8b5485",
+  "sourceImageBytes": 60930,
+  "chosen": {
+    "name": "波加曼ex",
+    "attacks": [
+      {
+        "name": "淘氣泡沫",
+        "effect": "從自己的能量區抽出1個{W}能量，附於備戰寶可夢身上。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "波加曼 ex",
+        "illustrator": "Yukihito Tsukamoto",
+        "hp": 120,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "淘氣泡沫",
+            "damage": "40",
+            "effect": "從自己的能量區抽出1個[Water]能量，附於這隻寶可夢身上。"
+          }
+        ],
+        "trainerEffect": "弱點 [Lightning] +20\n撤退 [Colorless]\nex規則：當可夢ex寶可夢被擊倒時，對手將獲得2分。",
+        "flavor": null,
+        "uncertain": [
+          "ability",
+          "trainerEffect"
+        ]
+      }
+    }
+  ]
+}

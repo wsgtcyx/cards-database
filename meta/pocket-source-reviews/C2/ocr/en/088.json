@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-088",
+  "locale": "en",
+  "sourceImageSha256": "b365b239a16bd4c6c1ceb55b413ee2ecb65b01ea144dde73b24e3ff49f1f4dd6",
+  "sourceImageBytes": 65875,
+  "chosen": {
+    "name": "Sunken Temple",
+    "effect": "Prevent all damage done to Benched Pokémon (both yours and your opponent's) by the opponent's attacks and Abilities."
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Sunken Temple",
+        "illustrator": "AYUMI ODASHIMA",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "Prevent all damage done to Benched Pokémon (both yours and your opponent's) by the opponent's attacks and Abilities.",
+        "flavor": null,
+        "uncertain": []
+      }
+    }
+  ]
+}

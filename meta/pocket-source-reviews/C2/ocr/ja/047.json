@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-047",
+  "locale": "ja",
+  "sourceImageSha256": "f172d4647007c12e923db09a72ceda51bf7cbf20aa8cf362e49798a5bc722a01",
+  "sourceImageBytes": 68352,
+  "chosen": {
+    "name": "フーパ",
+    "description": "空間を ゆがめる リングで あらゆる ものを 離れた 場所へ 飛ばしてしまう トラブルメーカー。",
+    "attacks": [
+      {
+        "name": "デビルハンド",
+        "effect": "相手のポケモンがランダムに6回選ばれ、選ばれたポケモン全員に、選ばれた回数×20ダメージ。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "フーパ",
+        "illustrator": "Souichirou Gunjima",
+        "hp": 120,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "デビルハンド",
+            "damage": "×20",
+            "effect": "相手のポケモンがランダムに6回選ばれ、選ばれたポケモン全員に、選ばれた回数×20ダメージ。"
+          },
+          {
+            "name": "にげる",
+            "damage": null,
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "空間を　ゆがめる　リングで あらゆる　ものを　離れた　場所へ 飛ばしてしまう　トラブルメーカー。",
+        "uncertain": [
+          "attacks"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "デビルハンド",
+        "effect0": "相手のポケモンがランダムに6回選ばれ、選ばれたポケモン全員に、選ばれた回数×20ダメージ。",
+        "flavor": "空間を ゆがめる リングで あらゆる ものを 離れた 場所へ 飛ばしてしまう トラブルメーカー。"
+      }
+    }
+  ]
+}

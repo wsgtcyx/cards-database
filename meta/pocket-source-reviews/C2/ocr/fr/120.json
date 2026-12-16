@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-120",
+  "locale": "fr",
+  "sourceImageSha256": "78c0082fda6c38c83b36075940218414380856047b4340523f790a209866cd62",
+  "sourceImageBytes": 59410,
+  "chosen": {
+    "name": "Sarmuraï",
+    "evolveFrom": "Sovkipou",
+    "description": "Il ne recule devant rien pour gagner. Il profite de l’inattention de son adversaire pour lui administrer un coup décisif de ses petites griffes antérieures.",
+    "attacks": [
+      {
+        "name": "Pression Cuirassée",
+        "effect": "Pendant le prochain tour de votre adversaire, ce Pokémon subit -30 dégâts provenant des attaques."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Sarmurai",
+        "illustrator": "Souichirou Gunjima",
+        "hp": 120,
+        "evolvesFrom": "Sovkipou",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Pression Cuirassée",
+            "damage": "60",
+            "effect": "Pendant le prochain tour de votre adversaire, ce Pokémon subit -30 dégâts provenant des attaques."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Il ne recule devant rien pour gagner. Il profite de l'inattention de son adversaire pour lui administrer un coup décisif de ses petites griffes antérieures.",
+        "uncertain": []
+      }
+    }
+  ]
+}

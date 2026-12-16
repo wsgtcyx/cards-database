@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-095",
+  "locale": "de",
+  "sourceImageSha256": "7ee05380d2cb0e321df1fe2087cb1911823def8e5c245d390f38340734f91ecc",
+  "sourceImageBytes": 89400,
+  "chosen": {
+    "name": "Machomei",
+    "evolveFrom": "Maschock",
+    "description": "Es verwendet seine vier Arme, um seine Gegner unermüdlich mit schnellen Schlägen aus allen Winkeln einzudecken.",
+    "attacks": [
+      {
+        "name": "Rettungshieb",
+        "effect": "Während des nächsten Zuges deines Gegners kann dieser keine Punkte erhalten."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Machomei",
+        "illustrator": "Yoshinori Takahashi",
+        "hp": 150,
+        "evolvesFrom": "Machoke",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Rettungshieb",
+            "damage": "100",
+            "effect": "Während des nächsten Zuges deines Gegners kann dieser keine Punkte erhalten."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Es gewöhnte sich an seine vier Arme, um seine Gegner unermüdlich mit schnellen Schlägen aus allen Winkeln niederzustrecken.",
+        "uncertain": [
+          "illustrator",
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

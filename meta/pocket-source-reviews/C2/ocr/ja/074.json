@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-074",
+  "locale": "ja",
+  "sourceImageSha256": "de015ce520e3b05a9af702169a3824e546e15ee5eae100a5a9acade6ff5068f8",
+  "sourceImageBytes": 57558,
+  "chosen": {
+    "name": "ドロンチ",
+    "evolveFrom": "ドラメシヤ",
+    "description": "時速 ２００キロで 飛びまわる。戦いに 負けると ドラメシヤはあっさり どこかへ 行ってしまう。",
+    "attacks": [
+      {
+        "name": "リューズヘッド"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "ドラメシヤ",
+        "illustrator": "kurumitsu",
+        "hp": 90,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "リューズヘッド",
+            "damage": "60",
+            "effect": "[Fire][Psychic] 弱点 にげる [Colorless]"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "時速 ２００キロで 飛びまわる。 寒いに 弱いため ドラメシヤは あっさり どこかへ 行ってしまう。",
+        "uncertain": [
+          "trainerEffect",
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "リユースヘッド",
+        "flavor": "時速 200キロで 飛びまわる。 戦いに 負けると ドラメシヤは あっさり どこかへ 行ってしまう。"
+      }
+    }
+  ]
+}

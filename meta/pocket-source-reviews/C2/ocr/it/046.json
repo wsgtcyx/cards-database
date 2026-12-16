@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-046",
+  "locale": "it",
+  "sourceImageSha256": "dfd7445c4e24e71fe0e20a3374e8b3236ab4a5552ccaef81975dbc0fe2bb6743",
+  "sourceImageBytes": 49846,
+  "chosen": {
+    "name": "Jellicent",
+    "evolveFrom": "Frillish",
+    "description": "Il suo corpo è costituito per la maggior parte dagli stessi elementi che compongono l’acqua marina. Si serve dei relitti delle navi come tana.",
+    "attacks": [
+      {
+        "name": "Schizzi d'Onda"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Jellicent",
+        "illustrator": "Takeshi Nakamura",
+        "hp": 120,
+        "evolvesFrom": "Frillish",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Schizzi d'Onda",
+            "damage": "70",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Il suo corpo è costituito per la maggior parte dagli stessi elementi che compongono l'acqua marina. Si serve dei relitti delle navi come tana.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Schizzi d'Onda",
+        "flavor": "Il suo corpo è costituito per la maggior parte dagli stessi elementi che compongono l'acqua marina. Si serve dei relitti delle navi come tana."
+      }
+    }
+  ]
+}

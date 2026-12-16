@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-020",
+  "locale": "it",
+  "sourceImageSha256": "4552b3b5fa0fbaa399656cc09c2f18c81bcf9855cd2d57ca8ddab83cf7d9d8cd",
+  "sourceImageBytes": 71046,
+  "chosen": {
+    "name": "Staryu",
+    "description": "Alla fine dell’estate, sui litorali è possibile osservare gruppi di Staryu che emettono luce a un ritmo regolare.",
+    "attacks": [
+      {
+        "name": "Attacco Rotante"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Staryu",
+        "illustrator": "Sumiyoshi Kizuki",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Attacco Rotante",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Alla fine dell'estate, sui litorali è possibile osservare gruppi di Staryu che emettono luce a un ritmo regolare.",
+        "uncertain": [
+          "attack effect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Attacco Rotante",
+        "flavor": "Alla fine dell'estate, sui litorali è possibile osservare gruppi di Staryu che emettono luce a un ritmo regolare."
+      }
+    }
+  ]
+}

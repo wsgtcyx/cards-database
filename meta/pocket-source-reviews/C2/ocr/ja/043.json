@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-043",
+  "locale": "ja",
+  "sourceImageSha256": "91db8d7276b15cec9f6bc0bc953747692fb7914be440ca0d95f5080a9e104b6f",
+  "sourceImageBytes": 58934,
+  "chosen": {
+    "name": "ネイティオ",
+    "evolveFrom": "ネイティ",
+    "description": "ほとんど 動かず 鳴きもせず じっとするのは 過去と 未来を 見ているからだと 信じられている。",
+    "attacks": [
+      {
+        "name": "サイコキネシス",
+        "effect": "相手のバトルポケモンのエネルギーの数×40ダメージ追加。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "ネイティオ",
+        "illustrator": "sui",
+        "hp": 80,
+        "evolvesFrom": "ネイティ",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "サイコキネシス",
+            "damage": "10+",
+            "effect": "相手のバトルポケモンのエネルギーの数×40ダメージ追加。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "ほとんど 動かず 聞きもせず じっとするのは 過去と 未来を 見ているからだと 信じられている。",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "サイコキネシス",
+        "effect0": "相手のバトルポケモンのエネルギーの数×40ダメージ追加。",
+        "flavor": "ほとんど 動かず 鳴きもせず じっとするのは 過去と 未来を 見ているからだと 信じられている。"
+      }
+    }
+  ]
+}

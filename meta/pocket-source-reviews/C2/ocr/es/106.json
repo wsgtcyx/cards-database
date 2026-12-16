@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-106",
+  "locale": "es",
+  "sourceImageSha256": "e64a350c49c11277b6e07f188b29311dfe3d4255af19fbe165bc16f33ef6d94a",
+  "sourceImageBytes": 72232,
+  "chosen": {
+    "name": "Naria",
+    "effect": "Pon 2 Pokémon {L} Básicos aleatorios de tu baraja en tu mano."
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Naria",
+        "illustrator": "GOSAN NAKATA",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "Pon 2 Pokémon Básicos aleatorios de tu baraja en tu mano.",
+        "flavor": null,
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    }
+  ]
+}

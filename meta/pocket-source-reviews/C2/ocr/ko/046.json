@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-046",
+  "locale": "ko",
+  "sourceImageSha256": "42185e297c67dd1c54228ff34825142715d764d209f685679021278cbd83f7de",
+  "sourceImageBytes": 48960,
+  "chosen": {
+    "name": "탱탱겔",
+    "evolveFrom": "탱그릴",
+    "description": "몸의 대부분이 바닷물과 같은 성분으로 이루어져 있다. 침몰선을 거처로 삼는다.",
+    "attacks": [
+      {
+        "name": "스플래시"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "탱탱겔",
+        "illustrator": "Takeshi Nakamura",
+        "hp": 120,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "스플래시",
+            "damage": "70",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "몸의 대부분이 바닷물과 같은 성분으로 이루어져 있다. 청혼선을 거처로 삼는다.",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "스플래시",
+        "flavor": "몸의 대부분이 바닷물과 같은 성분으로 이루어져 있다. 청류선을 거처로 삼는다."
+      }
+    }
+  ]
+}

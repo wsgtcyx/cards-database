@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-026",
+  "locale": "it",
+  "sourceImageSha256": "55e625c7e1811208cf6c12cb29db2dee1577a2fb8e650a94576dbd297dd7fb0d",
+  "sourceImageBytes": 64224,
+  "chosen": {
+    "name": "Wishiwashi",
+    "description": "Presi singolarmente sono estremamente deboli. Ciò li ha portati ad acquisire l’abilità di formare un banco quando affrontano il nemico.",
+    "attacks": [
+      {
+        "name": "Sub",
+        "effect": "Lancia una moneta. Se esce testa, durante il prossimo turno del tuo avversario, previeni sia i danni che gli effetti degli attacchi inflitti a questo Pokémon."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Wishiwashi",
+        "illustrator": null,
+        "hp": 30,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Sub",
+            "damage": "40",
+            "effect": "Lancia una moneta. Se esce testa, durante il prossimo turno del tuo avversario, previeni sia i danni che gli effetti degli attacchi inflitti a questo Pokémon."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Presi singolarmente sono estremamente deboli. Ciò li ha portati ad acquisire l’abilità di formare un banco quando affrontano il nemico.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Sub",
+        "effect0": "Lancia una moneta. Se esce testa, durante il prossimo turno del tuo avversario, previeni sia i danni che gli effetti degli attacchi inflitti a questo Pokémon.",
+        "flavor": "Presi singolarmente sono estremamente deboli. Ciò li ha portati ad acquisire l'abilità di formare un branco quando affrontano il nemico."
+      }
+    }
+  ]
+}

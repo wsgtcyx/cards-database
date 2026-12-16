@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-030",
+  "locale": "en",
+  "sourceImageSha256": "07314aa35f3da5f5d5f53c368081cddb2301c6607659ad66ec4d4a8f92ba83cd",
+  "sourceImageBytes": 79529,
+  "chosen": {
+    "name": "Alolan Raichu",
+    "evolveFrom": "Pikachu",
+    "description": "It's believed that the weather, climate, and food of the Alola region all play a part in causing Pikachu to evolve into this form of Raichu.",
+    "attacks": [
+      {
+        "name": "Zip-Zap Surfing",
+        "effect": "During this turn, if this Pokémon moved from your Bench to the Active Spot, your opponent's Active Pokémon is now Paralyzed."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Alolan Raichu",
+        "illustrator": "Kouki Saitou",
+        "hp": 110,
+        "evolvesFrom": "Pikachu",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Zip-Zap Surfing",
+            "damage": "80",
+            "effect": "During this turn, if this Pokémon moved from your Bench to the Active Spot, your opponent's Active Pokémon is now Paralyzed."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "It's believed that the weather, climate, and food of the Alola region all play a part in causing Pikachu to evolve into this form of Raichu.",
+        "uncertain": []
+      }
+    }
+  ]
+}

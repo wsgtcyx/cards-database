@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-069",
+  "locale": "de",
+  "sourceImageSha256": "7aab4e7ef5fb5327f218182a8a3d428dcb4add8b76b22f6f1ff9812aa1c8e8e9",
+  "sourceImageBytes": 65046,
+  "chosen": {
+    "name": "Galar-Mauzi",
+    "description": "Das Leben bei einem kriegerischen Seefahrervolk hat es stärker gemacht. Manche Stellen an seinem Körper wandelten sich dabei zu Eisen.",
+    "attacks": [
+      {
+        "name": "Metallklaue"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Galar-Mauzi",
+        "illustrator": "kirisAki",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Metallklaue",
+            "damage": "20",
+            "effect": ""
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Das Leben bei einem kriegerischen Seefahrervolk hat es stärker gemacht. Manche Stellen an seinem Körper wandelten sich dabei zu Eisen.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Metallklaue",
+        "flavor": "Das Leben bei einem kriegerischen Seefahrervolk hat es stärker gemacht. Manche Stellen an seinem Körper wandelten sich dabei zu Eisen."
+      }
+    }
+  ]
+}

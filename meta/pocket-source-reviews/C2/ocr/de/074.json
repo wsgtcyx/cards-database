@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-074",
+  "locale": "de",
+  "sourceImageSha256": "762e56c5fe52f303199614aa250c43a3502af38476ab4c30676c4b45a7966feb",
+  "sourceImageBytes": 59052,
+  "chosen": {
+    "name": "Phandra",
+    "evolveFrom": "Grolldra",
+    "description": "Beim Fliegen ist es bis zu 200 km/h schnell. Verliert es im Kampf, macht sich sein Grolldra ohne zu zögern aus dem Staub.",
+    "attacks": [
+      {
+        "name": "Drachen-Kopfnuss"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Phandra",
+        "illustrator": "kawayoo",
+        "hp": 90,
+        "evolvesFrom": "Grolldra",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Drachen-Kopfnuss",
+            "damage": "60",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Beim Fliegen ist es bis zu 200 km/h schnell. Verliert es im Kampf, macht sich sein Grolldra ohne zu zögern aus dem Staub.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Drachen-Kopfnuss",
+        "flavor": "Beim Fliegen ist es bis zu 200 km/h schnell. Verliert es im Kampf, macht sich sein Grolldra ohne zu zögern aus dem Staub."
+      }
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-050",
+  "locale": "de",
+  "sourceImageSha256": "b2635e006263b497652adfba4f9866d335a9831d9912d00b694eb6acbd6f242f",
+  "sourceImageBytes": 57946,
+  "chosen": {
+    "name": "Machollo",
+    "description": "Sein ganzer Körper besteht aus Muskeln. Auch wenn es nur so groß wie ein Menschenkind ist, kann es 100 Erwachsene durch die Luft werfen.",
+    "attacks": [
+      {
+        "name": "Training",
+        "effect": "Lege 1 {F}-Energie aus deinem Energiebereich an dieses Pokémon an."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Machollo",
+        "illustrator": "HYOGONOSUKE",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "Lege 1 [Fighting]-Energie aus deinem Energiebereich an dieses Pokémon an.",
+        "flavor": "Sein ganzer Körper besteht aus Muskeln. Auch wenn es nur so groß wie ein Menschenkind ist, kann es 100 Erwachsene jonglieren.",
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Training",
+        "effect0": "Lege 1 {F}-Energie aus deinem Energiebereich an dieses Pokémon an.",
+        "flavor": "Sein ganzer Körper besteht aus Muskeln. Auch wenn es nur so groß wie ein Menschenkind ist, kann es 100 Erwachsene jonglieren."
+      }
+    }
+  ]
+}

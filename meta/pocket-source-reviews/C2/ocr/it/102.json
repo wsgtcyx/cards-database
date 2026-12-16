@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-102",
+  "locale": "it",
+  "sourceImageSha256": "3bed09521d26c053bfbe0014508031d274e1baa15f2b7709b5506d261e1bdc82",
+  "sourceImageBytes": 74980,
+  "chosen": {
+    "name": "Piplup-ex",
+    "attacks": [
+      {
+        "name": "Bolla Birichina",
+        "effect": "Prendi un'Energia {W} dalla tua Zona Energia e assegnala a uno dei tuoi Pokémon in panchina."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Piplup ex",
+        "illustrator": "Dianjana CG Works",
+        "hp": 120,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Bolla Birichina",
+            "damage": "40",
+            "effect": "Prendi un'Energia [Water] dalla tua Zona Energia e assegnala a uno dei tuoi Pokémon in panchina."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [
+          "trainerEffect",
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

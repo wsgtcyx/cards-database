@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-090",
+  "locale": "zh-tw",
+  "sourceImageSha256": "21df1634b4271717b53f06e23002e7090224d86ab64ff19e935a049dfd030e6a",
+  "sourceImageBytes": 93182,
+  "chosen": {
+    "name": "火狐狸",
+    "description": "擁有容易亢奮的性情。由於體溫也容易變得過高，因此會從耳朵散熱來冷靜下來。",
+    "attacks": [
+      {
+        "name": "抓"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "火狐狸",
+        "illustrator": "Yiko Matsumoto",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "抓",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "牠有靈敏的嗅覺，能敏銳地判斷周遭的狀況。",
+        "uncertain": []
+      }
+    }
+  ]
+}

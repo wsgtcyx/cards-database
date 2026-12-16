@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-125",
+  "locale": "zh-tw",
+  "sourceImageSha256": "8580ea207d06b27ec50f40b9a3fa62d1b28a53b2dfee7bbfc776b39b5842593d",
+  "sourceImageBytes": 44916,
+  "chosen": {
+    "name": "莫魯貝可",
+    "description": "總是靠吃種子來抑制飢餓感。但若是餓肚子餓過了頭，就會心煩意亂，變得粗暴。",
+    "attacks": [
+      {
+        "name": "電球"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "莫魯貝可",
+        "illustrator": "MAHOU",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "電球",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "總是靠吃電來抑制飢餓。 但若是體內子氣崩了羽， 就會心情變壞，變得粗暴。",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

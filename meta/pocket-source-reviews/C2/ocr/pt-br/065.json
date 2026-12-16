@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-065",
+  "locale": "pt-br",
+  "sourceImageSha256": "1900342b537fa2461aeb8cb5dd79fdf561d9cc20128976d514be7a95917f4fba",
+  "sourceImageBytes": 73350,
+  "chosen": {
+    "name": "Bisharp",
+    "evolveFrom": "Pawniard",
+    "description": "Este Pokémon lidera um grupo de Pawniard. Os grupos que são derrotados em disputas territoriais são incorporados ao lado vencedor.",
+    "attacks": [
+      {
+        "name": "Ataque Cortante",
+        "effect": "Durante o seu próximo turno, este Pokémon não poderá usar Ataque Cortante."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Bisharp",
+        "illustrator": "Mitsuhiro Arita",
+        "hp": 90,
+        "evolvesFrom": "Evolui de Pawniard",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Ataque Cortante",
+            "damage": "90",
+            "effect": "Durante o seu próximo turno, este Pokémon não poderá usar Ataque Cortante."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Este Pokémon lidera um grupo de Pawniard. Os grupos que são derrotados em disputas territoriais são incorporados ao já vencedor.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Ataque Cortante",
+        "effect0": "Durante o seu próximo turno, este Pokémon não poderá usar Ataque Cortante.",
+        "flavor": "Este Pokémon lidera um grupo de Pawniard. Os grupos que são derrotados em disputas territoriais são incorporados ao lado vencedor."
+      }
+    }
+  ]
+}

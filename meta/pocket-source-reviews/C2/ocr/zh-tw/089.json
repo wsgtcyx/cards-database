@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-089",
+  "locale": "zh-tw",
+  "sourceImageSha256": "cc9d08c9d58e893d046940c993b4bb183ffde031da783d73fdbf8bed1db28792",
+  "sourceImageBytes": 86568,
+  "chosen": {
+    "name": "美麗花",
+    "evolveFrom": "臭臭花",
+    "description": "在日之石的影響下，變成了會在白天活動。喜歡在暖暖的陽光下跳舞。",
+    "attacks": [
+      {
+        "name": "落英繽紛",
+        "effect": "對手的所有寶可夢受到40點傷害。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "美麗花",
+        "illustrator": "aky CG Works",
+        "hp": 130,
+        "evolvesFrom": "臭臭花",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "落英繽紛",
+            "damage": null,
+            "effect": "對手的所有寶可夢受到40點傷害。"
+          },
+          {
+            "name": "弱點",
+            "damage": "+20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "蓮葉寶可夢",
+        "uncertain": [
+          "attacks[1].name",
+          "attacks[1].damage"
+        ]
+      }
+    }
+  ]
+}

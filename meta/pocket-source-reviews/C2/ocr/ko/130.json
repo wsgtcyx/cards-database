@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-130",
+  "locale": "ko",
+  "sourceImageSha256": "35d56c8e40090b1bf0c6bbe4b1557f4a25456725f124a0eea0768366e83c2c88",
+  "sourceImageBytes": 73188,
+  "chosen": {
+    "name": "메가저리더프 ex",
+    "evolveFrom": "저리릴",
+    "attacks": [
+      {
+        "name": "뇌전캐논",
+        "effect": "{L}에너지 2개가 추가로 붙어 있다면 80데미지를 추가한다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "메가자리더프 ex",
+        "illustrator": "Kariya",
+        "hp": 220,
+        "evolvesFrom": "자리더프",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "뇌전캐는",
+            "damage": "120+",
+            "effect": "① 너너 2개가 추가로 붙어 있으면 80데미지를 추가한다."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "메가지화 ex 홈\n메가지화 ex가 기절된 경우 상대는 3포켓을 가져간다.",
+        "uncertain": [
+          "ability.effect",
+          "trainerEffect",
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

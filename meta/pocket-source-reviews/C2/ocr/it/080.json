@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-080",
+  "locale": "it",
+  "sourceImageSha256": "51d45d33d554129db6c1e41d1656d0e1331a165fddc1623831f1857bb7a3bbe3",
+  "sourceImageBytes": 57950,
+  "chosen": {
+    "name": "Oranguru",
+    "description": "Vedendolo dare ordini agli altri Pokémon nella foresta, in passato la gente lo scambiava spesso per un essere umano.",
+    "attacks": [
+      {
+        "name": "Bastonata"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Oranguru",
+        "illustrator": "Toshinobu Aoki",
+        "hp": 100,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "debolezza",
+            "damage": "+20",
+            "effect": "ritirata [Colorless][Colorless]"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Vedendolo dare ordini agli altri Pokémon nella foresta, in passato la gente lo scambiava spesso per un essere umano.",
+        "uncertain": [
+          "attack effect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Bastonata",
+        "flavor": "Vedendolo dare ordini agli altri Pokémon nella foresta, in passato la gente lo scambiava spesso per un essere umano."
+      }
+    }
+  ]
+}

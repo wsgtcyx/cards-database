@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-053",
+  "locale": "en",
+  "sourceImageSha256": "ca538585bba6f4849c6c1753b98a2771e2422664a9f3f9d041e6bca6d7d5cad3",
+  "sourceImageBytes": 77475,
+  "chosen": {
+    "name": "Barboach",
+    "description": "Its two whiskers provide a sensitive radar. Even in muddy waters, it can detect its prey's location.",
+    "attacks": [
+      {
+        "name": "Slight Intrusion",
+        "effect": "This Pokémon also does 10 damage to itself."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Barboach",
+        "illustrator": "Scov",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Slight Intrusion",
+            "damage": "30",
+            "effect": "This Pokémon also does 10 damage to itself."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Its two whiskers provide a sensitive radar. Even in muddy waters, it can detect its prey's location.",
+        "uncertain": []
+      }
+    }
+  ]
+}

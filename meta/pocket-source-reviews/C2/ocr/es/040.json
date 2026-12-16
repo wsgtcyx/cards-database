@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-040",
+  "locale": "es",
+  "sourceImageSha256": "ab16ad256b478b9eac2083c4fc42c59549ce05d6094b18ff33b4022a99db0d53",
+  "sourceImageBytes": 57618,
+  "chosen": {
+    "name": "Togetic",
+    "evolveFrom": "Togepi",
+    "description": "Dicen que se le aparece a la gente de buen corazón y la inunda de felicidad.",
+    "attacks": [
+      {
+        "name": "Aleteo"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Togetic",
+        "illustrator": "Noriyuki Sato",
+        "hp": 90,
+        "evolvesFrom": "Evoluciona de Togepi",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Aleteo",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Dicen que se le aparece a la gente de buen corazón y la inunda de felicidad.",
+        "uncertain": [
+          "evolvesFrom"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Aleteo",
+        "flavor": "Dicen que se le aparece a la gente de buen corazón y la inunda de felicidad."
+      }
+    }
+  ]
+}

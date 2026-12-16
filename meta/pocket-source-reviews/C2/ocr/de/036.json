@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-036",
+  "locale": "de",
+  "sourceImageSha256": "77d6fc64f99d6acf1a66d40c014ea21349aee2e0732399dfe21f47835168d563",
+  "sourceImageBytes": 69778,
+  "chosen": {
+    "name": "Mega-Zapplarang-ex",
+    "evolveFrom": "Zapplalek",
+    "attacks": [
+      {
+        "name": "Donnerkanone",
+        "effect": "Wenn an dieses Pokémon mindestens 2 extra {L}-Energien angelegt sind, fügt diese Attacke 80 Schadenspunkte mehr zu."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Mega-Zapplarang ex",
+        "illustrator": "PLANETA Momiya",
+        "hp": 220,
+        "evolvesFrom": "Zapplalek",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Donnerkanone",
+            "damage": "120+",
+            "effect": "Wenn an dieses Pokémon mindestens 2 extra [Lightning]-Energien angelegt sind, fügt diese Attacke 80 Schadenspunkte mehr zu."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Donnerkanone",
+        "effect0": "Wenn an dieses Pokémon mindestens 2 extra {L}-Energien angelegt sind, fügt diese Attacke 80 Schadenspunkte mehr zu."
+      }
+    }
+  ]
+}

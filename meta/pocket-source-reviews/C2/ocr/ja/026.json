@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-026",
+  "locale": "ja",
+  "sourceImageSha256": "d4cf511cab58476387cb667c849e5f739e28d1a34c8ccb7e30b644c8bf093385",
+  "sourceImageBytes": 60000,
+  "chosen": {
+    "name": "ヨワシ",
+    "description": "１匹では とても ひ弱なため 群れることで 敵に 立ち向かう 能力を 獲得した。",
+    "attacks": [
+      {
+        "name": "ダイビング",
+        "effect": "コインを1回投げオモテなら、次の相手の番、このポケモンはワザのダメージや効果を受けない。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "ヨワシ",
+        "illustrator": "sui",
+        "hp": 30,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "ダイビング",
+            "damage": "40",
+            "effect": "コインを1回投げオモテなら、次の相手の番、このポケモンはワザのダメージや効果を受けない。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "1匹では とても ひ弱なため 群れることで 敵に 立ち向かう能力を 獲得した。",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "ダイビング",
+        "effect0": "コインを1回投げオモテなら、次の相手の番、このポケモンはワザのダメージや効果を受けない。",
+        "flavor": "1匹では とても 弱情なため 群れることで 敵に 立ち向かう 能力を 獲得した。"
+      }
+    }
+  ]
+}

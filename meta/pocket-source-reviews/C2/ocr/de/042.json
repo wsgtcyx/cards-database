@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-042",
+  "locale": "de",
+  "sourceImageSha256": "b99f8b560d282c7b1d3e4328003fd8b55ad96e3040a2883d6db1ac309435c389",
+  "sourceImageBytes": 53116,
+  "chosen": {
+    "name": "Natu",
+    "description": "Es ist ein hervorragender Kletterer. Besonders gern steigt es auf Bäume und frisst die jungen Triebe ab.",
+    "attacks": [
+      {
+        "name": "Dreifachstoß",
+        "effect": "Wirf 3 Münzen. Diese Attacke fügt 10 Schadenspunkte pro Kopf zu."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Natu",
+        "illustrator": "ryoma uratsuka",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Dreifachstoß",
+            "damage": "10×",
+            "effect": "Wirf 3 Münzen. Diese Attacke fügt 10 Schadenspunkte pro Kopf zu."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Es ist ein hervorragender Kletterer. Besonders gern steigt es auf Bäume und frisst die jungen Triebe ab.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Dreifachstoß",
+        "effect0": "Wirf 3 Münzen. Diese Attacke fügt 10 Schadenspunkte pro Kopf zu.",
+        "flavor": "Es ist ein hervorragender Kletterer. Besonders gern steigt es auf Bäume und frisst die jungen Triebe ab."
+      }
+    }
+  ]
+}

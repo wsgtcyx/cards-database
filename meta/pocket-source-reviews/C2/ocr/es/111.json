@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-111",
+  "locale": "es",
+  "sourceImageSha256": "138744f626156e271ef294490d14dcc346682ce602452cbf9b893b5cf9e8c1d9",
+  "sourceImageBytes": 62780,
+  "chosen": {
+    "name": "Piplup ex",
+    "attacks": [
+      {
+        "name": "Burbuja Revoltosa",
+        "effect": "Une 1 Energía {W} de tu área de Energía a 1 de tus Pokémon en Banca."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Piplup ex",
+        "illustrator": "Yukiko Baba",
+        "hp": 120,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Burbuja Revoltosa",
+            "damage": "40",
+            "effect": "Une 1 Energía [Water] de tu área de Energía a 1 de tus Pokémon en Banca."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    }
+  ]
+}

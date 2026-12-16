@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-081",
+  "locale": "pt-br",
+  "sourceImageSha256": "bbd18999c972c798becf0b166c89d03e9f598060054074d7852916cdec469510",
+  "sourceImageBytes": 56728,
+  "chosen": {
+    "name": "Shroodle",
+    "description": "Apesar de normalmente ser manso, este Pokémon finca seus dentes frontais afiados e venenosos em qualquer um que o irritar, causando paralisia.",
+    "attacks": [
+      {
+        "name": "Fluido Spray"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Shroodle",
+        "illustrator": "Anesaki Dynamic",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Fluido Spray",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Apesar de normalmente ser manso, esse Pokémon finca seus dentes frontais afiados e venenosos em qualquer um que o irritar, causando paralisia.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Fluido Spray",
+        "flavor": "Apesar de normalmente ser manso, este Pokémon finca seus dentes frontais afiados e venenosos em qualquer um que o irritar, causando paralisia."
+      }
+    }
+  ]
+}

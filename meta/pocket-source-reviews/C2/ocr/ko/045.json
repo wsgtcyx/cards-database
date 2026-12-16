@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-045",
+  "locale": "ko",
+  "sourceImageSha256": "5e8625b6becb55dfc9dd7d52ec9a222075fb18bb4d69d048675de4580b6f17b2",
+  "sourceImageBytes": 47898,
+  "chosen": {
+    "name": "탱그릴",
+    "description": "베일과도 같은 손발로 먹이를 끌어안아 8000m 아래의 심해로 끌고 들어간다.",
+    "attacks": [
+      {
+        "name": "물뿌리기"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "탱그릴",
+        "illustrator": "miki kudo",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "물뿌리기",
+            "damage": "30",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "베릴과도 같은 손발로 먹이를 끌어안아 8000m 아래의 심해로 끌고 돌아간다.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "물뿌리기",
+        "flavor": "베일라도 같은 손발로 먹이를 끌어안아 8000m 아래의 심해로 끌고 들어간다."
+      }
+    }
+  ]
+}

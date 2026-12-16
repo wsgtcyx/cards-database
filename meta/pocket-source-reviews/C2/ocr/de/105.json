@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-105",
+  "locale": "de",
+  "sourceImageSha256": "7c58f543a74b9e28aeb83358917ee5f3df2c4f216f7d2a497c97366dfe0c1974",
+  "sourceImageBytes": 76976,
+  "chosen": {
+    "name": "Lugia-ex",
+    "attacks": [
+      {
+        "name": "Schneidender Wind"
+      },
+      {
+        "name": "Sturm des Meereswächters",
+        "effect": "Lege alle Energien von diesem Pokémon ab."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Lugia ex",
+        "illustrator": "PLANETA Igarashi",
+        "hp": 150,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Schneidender Wind",
+            "damage": "50",
+            "effect": null
+          },
+          {
+            "name": "Sturm des Meereswächters",
+            "damage": "200",
+            "effect": "Lege alle Energien von diesem Pokémon ab."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-037",
+  "locale": "de",
+  "sourceImageSha256": "405fc0881783a7185452f17e566acd82d295c23413907e11c0ec4c5928b0d753",
+  "sourceImageBytes": 55318,
+  "chosen": {
+    "name": "Flunschlik",
+    "description": "Dieses Pokémon lebt im Morast. Dank der dortigen Bakterien hat es ein Organ entwickelt, mit dem es Strom erzeugen kann.",
+    "attacks": [
+      {
+        "name": "Plumps"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Fallenkörper",
+        "effect": "Wenn dieses Pokémon in der Aktiven Position ist und durch eine Attacke von Pokémon deines Gegners Schaden erhält, füge dem Angreifenden Pokémon 20 Schadenspunkte zu."
+      }
+    ]
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Flunschlik",
+        "illustrator": "Shin Nagasawa",
+        "hp": 90,
+        "evolvesFrom": null,
+        "ability": {
+          "name": "Fallenkörper",
+          "effect": "Wenn dieses Pokémon in der Aktiven Position ist und durch eine Attacke von Pokémon deines Gegners Schaden erhält, füge dem angreifenden Pokémon 20 Schadenspunkte zu."
+        },
+        "attacks": [
+          {
+            "name": "Plumps",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Dieses Pokémon lebt im Morast. Dank der dortigen Bakterien hat es ein Organ entwickelt, mit dem es Strom erzeugen kann.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "ability0": "Fallenkörper",
+        "abilityText0": "Wenn dieses Pokémon in der Aktiven Position ist und durch eine Attacke von Pokémon deines Gegners Schaden erhält, füge dem Angreifenden Pokémon 20 Schadenspunkte zu.",
+        "attack0": "Plumps",
+        "flavor": "Dieses Pokémon lebte im Morast. Dank der dortigen Bakterien hat es ein Organ entwickelt, mit dem es Strom erzeugen kann."
+      }
+    }
+  ]
+}

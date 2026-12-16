@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-044",
+  "locale": "fr",
+  "sourceImageSha256": "558273b626f8a994acb1298dabef6a36c0590af5611e38325504351fe41976ed",
+  "sourceImageBytes": 59098,
+  "chosen": {
+    "name": "Cryptéro",
+    "description": "Il vole grâce à ses pouvoirs psychiques. Certains disent qu’il était le dieu protecteur d’une ville antique, d’autres, son messager.",
+    "attacks": [
+      {
+        "name": "Emprise Puissante",
+        "effect": "Si le Pokémon Actif de votre adversaire a un talent, cette attaque inflige 40 dégâts supplémentaires."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Cryptéro",
+        "illustrator": "Yuya Oka",
+        "hp": 80,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Emprise Puissante",
+            "damage": "10+",
+            "effect": "Si le Pokémon Actif de votre adversaire a un talent, cette attaque inflige 40 dégâts supplémentaires."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Il vole grâce à ses pouvoirs psychiques. Certains disent qu'il était le dieu protecteur d'une ville antique, d'autres, son messager.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Emprise Puissante",
+        "effect0": "Si le Pokémon Actif de votre adversaire a un talent, cette attaque inflige 40 dégâts supplémentaires.",
+        "flavor": "Il vole grâce à ses pouvoirs psychiques. Certains disent qu'il était le dieu protecteur d'une ville antique, d'autres, son messager."
+      }
+    }
+  ]
+}

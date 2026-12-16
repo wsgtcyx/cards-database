@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-052",
+  "locale": "it",
+  "sourceImageSha256": "2363f075d286776cea9798d71a969f798a4c2a570c61c263b19574326d7a7bdd",
+  "sourceImageBytes": 71168,
+  "chosen": {
+    "name": "Machamp",
+    "evolveFrom": "Machoke",
+    "description": "Agita velocemente le quattro braccia tempestando gli avversari di pugni e colpi da ogni direzione.",
+    "attacks": [
+      {
+        "name": "Salvataggio in Extremis",
+        "effect": "Durante il suo prossimo turno, il tuo avversario non può ottenere punti."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Machamp",
+        "illustrator": "Nisota Niso",
+        "hp": 150,
+        "evolvesFrom": "Machoke",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Salvataggio in Extremis",
+            "damage": "100",
+            "effect": "Durante il suo prossimo turno, il tuo avversario non può ottenere punti."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Agita velocemente le quattro braccia tempestandogli avversari di pugni e colpi da ogni direzione.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Salvataggio in Extremis",
+        "effect0": "Durante il suo prossimo turno, il tuo avversario non può ottenere punti.",
+        "flavor": "Agita velocemente le quattro braccia tempestando gli avversari di pugni e colpi da ogni direzione."
+      }
+    }
+  ]
+}

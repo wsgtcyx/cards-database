@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-011",
+  "locale": "es",
+  "sourceImageSha256": "d98bc0ef69958c7b32b6a416df4a5f7711faa09c4e77a543900d65c3dc12af48",
+  "sourceImageBytes": 63222,
+  "chosen": {
+    "name": "Volcarona",
+    "evolveFrom": "Larvesta",
+    "description": "El calor que irradia le granjea pocas simpatías en tierras cálidas. Por el contrario, en las regiones más frías lo veneran como encarnación del sol.",
+    "attacks": [
+      {
+        "name": "Onda Ígnea",
+        "effect": "El Pokémon Activo de tu rival pasa a estar Quemado."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Volcarona",
+        "illustrator": "nagimiso",
+        "hp": 120,
+        "evolvesFrom": "Larvesta",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Onda Ígnea",
+            "damage": "30",
+            "effect": "El Pokémon Activo de tu rival pasa a estar Quemado."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "El calor que irradia le granjea pocas simpatías en tierras cálidas. Por el contrario, en las regiones más frías lo veneran como encarnación del sol.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Onda Ígnea",
+        "effect0": "El Pokémon Activo de tu rival pasa a estar Quemado.",
+        "flavor": "El calor que irradia le granjea pocas simpatías en tierras cálidas. Por el contrario, en las regiones más frías lo veneran como encarnación del sol."
+      }
+    }
+  ]
+}

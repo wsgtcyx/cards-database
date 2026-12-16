@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-005",
+  "locale": "it",
+  "sourceImageSha256": "7809563d97904b39e63b610618c0494072adad2e13077fa2c8de39c51d76f44c",
+  "sourceImageBytes": 61876,
+  "chosen": {
+    "name": "Venomoth",
+    "evolveFrom": "Venonat",
+    "description": "Le ali sono ricoperte di scaglie. Ogni volta che le batte, viene liberata nell’aria una polvere velenosa.",
+    "attacks": [
+      {
+        "name": "Alabattito"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Scaglie Irritanti",
+        "effect": "Una sola volta durante il tuo turno, puoi usare questa abilità. Infliggi 10 danni a ciascuno dei Pokémon danneggiati del tuo avversario."
+      }
+    ]
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Venomoth",
+        "illustrator": "Kagemaru Himeno",
+        "hp": 80,
+        "evolvesFrom": "Venonat",
+        "ability": {
+          "name": "Scaglie Irritanti",
+          "effect": "Una sola volta durante il tuo turno, puoi usare questa abilità. Infliggi 10 danni a ciascuno dei Pokémon danneggiati del tuo avversario."
+        },
+        "attacks": [
+          {
+            "name": "Alabattito",
+            "damage": "50",
+            "effect": "debolezza [Fire] +20 ritirata [Colorless]"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Le ali sono ricoperte di scaglie. Ogni volta che le batte, viene liberata nell'aria una polvere velenosa.",
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "ability0": "Scaglie Irritanti",
+        "abilityText0": "Una sola volta durante il tuo turno, puoi usare questa abilità. Infliggi 10 danni a ciascuno dei Pokémon danneggiati del tuo avversario.",
+        "attack0": "Alabattito",
+        "flavor": "Le ali sono ricoperte di scaglie. Ogni volta che le batte, viene liberata nell'aria una polvere velenosa."
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-042",
+  "locale": "zh-tw",
+  "sourceImageSha256": "47e45e46fe2df0cd88fdd782a73268cfb753f825190a18a73444fe54036edc45",
+  "sourceImageBytes": 51834,
+  "chosen": {
+    "name": "天然雀",
+    "description": "能夠靈巧地跳上樹幹。喜歡在枝頭上啄食新長出來的嫩芽。",
+    "attacks": [
+      {
+        "name": "三連撞",
+        "effect": "擲3次硬幣，造成正面出現的次數×10點傷害。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "天然雀",
+        "illustrator": "ryoma uratsuka",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "三連撞",
+            "damage": "10×",
+            "effect": "擲3次硬幣，造成正面出現的次數×10點傷害。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "全國圖鑑NO.0177 小鳥寶可夢 身高：0.2m 體重：2.0kg",
+        "uncertain": [
+          "ability",
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "三連撞",
+        "effect0": "擲3次硬幣，造成正面出現的次數×10點傷害。",
+        "flavor": "能夠靈巧地跳上樹幹，喜歡在枝頭上啄食新長出來的嫩芽。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-060",
+  "locale": "en",
+  "sourceImageSha256": "6f5506efe74b6a627eeff748f23093272544703ff0b976ced281af3e30fe8f30",
+  "sourceImageBytes": 77514,
+  "chosen": {
+    "name": "Carvanha",
+    "description": "It won't attack while it's alone—not even if it spots prey. Instead, it waits for other Carvanha to join it, and then the Pokémon attack as a group.",
+    "attacks": [
+      {
+        "name": "Darkness Fang"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Carvanha",
+        "illustrator": "Kyoko Umemoto",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Darkness Fang",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "It won't attack while it's alone. But even if it spots prey, instead, it waits for other Carvanha to see it and then the Pokémon attack as a group.",
+        "uncertain": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-038",
+  "locale": "de",
+  "sourceImageSha256": "64a46849885ceed77abb3abd2585bba7def896a9cac29922482c1b4fa92a2a46",
+  "sourceImageBytes": 47904,
+  "chosen": {
+    "name": "Morpeko",
+    "description": "Es frisst immerzu Samen, um seinen Hunger zu stillen. Wird dieser jedoch zu groß, verliert es die Nerven und verfällt in rasende Wut.",
+    "attacks": [
+      {
+        "name": "Elektroball"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Mopeko",
+        "illustrator": "Sanosuke Sakuma",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Elektroball",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Es frisst immerzu Samen, um seinen Hunger zu stillen. Wird dieser jedoch zu groß, verliert es die Nerven und verfällt in rasende Wut.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Elektroball",
+        "flavor": "Es frisst immerzu Samen, um seinen Hunger zu stillen. Wird dieser jedoch zu groß, verliert es die Nerven und verfällt in rasende Wut."
+      }
+    }
+  ]
+}

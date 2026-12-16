@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-107",
+  "locale": "ja",
+  "sourceImageSha256": "085067226257fc6758d11e3b58793507d04008b985605a8f0826d8816862508d",
+  "sourceImageBytes": 67736,
+  "chosen": {
+    "name": "ギーマ",
+    "effect": "コインを1回投げオモテなら、この番、自分の「レパルダス」「キリキザン」が使うワザの、相手のバトルポケモンへのダメージを+100する。"
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "ギーマ",
+        "illustrator": "home",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "コインを1回投げオモテなら、この番、自分の「レパルダス」「キリキザン」が使うワザの、相手のバトルポケモンへのダメージを+100する。",
+        "flavor": "サポートは、自分の番に1枚しか使えない。",
+        "uncertain": []
+      }
+    }
+  ]
+}

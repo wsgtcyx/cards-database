@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-047",
+  "locale": "de",
+  "sourceImageSha256": "5ddb614d0bdfe1e113297fb26c1375b110417178a7b3d05952e15b90c12eab48",
+  "sourceImageBytes": 69990,
+  "chosen": {
+    "name": "Hoopa",
+    "description": "Mittels seiner Ringe, die Raumkrümmungen verursachen, verfrachtet dieser Unruhestifter alles und jeden an die entlegensten Orte.",
+    "attacks": [
+      {
+        "name": "Teufelshände",
+        "effect": "6 Mal wird zufällig 1 Pokémon des Gegners ausgewählt. Füge jedes Mal, wenn ein Pokémon ausgewählt wird, diesem Pokémon 20 Schadenspunkte zu."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Hoopa",
+        "illustrator": "Souchirou Gunjima",
+        "hp": 120,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Teufelshände",
+            "damage": null,
+            "effect": "6 Mal wird zufällig 1 Pokémon des Gegners ausgewählt. Füge jedes Mal, wenn ein Pokémon ausgewählt wird, diesem Pokémon 20 Schadenspunkte zu."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Mittels seiner Ringe, die Raumkrümmungen verursachen, verfrachtet dieser Unruhestifter alles und jeden an die entlegensten Orte.",
+        "uncertain": [
+          "attack damage"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Teufelshände",
+        "effect0": "6 Mal wird zufällig 1 Pokémon des Gegners ausgewählt. Füge jedes Mal, wenn ein Pokémon ausgewählt wird, diesem Pokémon 20 Schadenspunkte zu.",
+        "flavor": "Mittels seiner Ringe, die Raumkrümmungen verursachen, verfrachtet dieser Unruhestifter alles und jeden an die entlegensten Orte."
+      }
+    }
+  ]
+}

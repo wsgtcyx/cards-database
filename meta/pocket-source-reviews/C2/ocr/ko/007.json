@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-007",
+  "locale": "ko",
+  "sourceImageSha256": "e5a1c875617fa97cb880e0f3820ca01b6c4d3fd6f1b6a9b5287c0c14b764e827",
+  "sourceImageBytes": 46276,
+  "chosen": {
+    "name": "꼬시레",
+    "description": "상한 것이든 쓰레기든 닥치는 대로 먹어 치우는 자연의 청소부. 둥지 주변은 언제나 깨끗하다.",
+    "attacks": [
+      {
+        "name": "부딪치기"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "꼬시레",
+        "illustrator": "sowsow",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "부딪치기",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "상한 것에도 쓰러기든 다치는 대로 먹어 치우는 자연의 청소부. 둥지 주변은 언제나 깨끗하다.",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "부딪치기",
+        "flavor": "상한 것에는 쓰레기를 닥치는 대로 먹어 치우는 자연의 청소부. 둥지 주변은 언제나 깨끗하다."
+      }
+    }
+  ]
+}

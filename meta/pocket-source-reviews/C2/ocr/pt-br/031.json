@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-031",
+  "locale": "pt-br",
+  "sourceImageSha256": "ee2ab5afaaddf1755987538e9d227ba3a7db2f21f07ddf28019636f0c2a8df05",
+  "sourceImageBytes": 40794,
+  "chosen": {
+    "name": "Chinchou",
+    "description": "Vive nas profundezas do oceano que não são atingidas pela luz do sol. Luzes piscam em suas antenas para se comunicar com outros de seu tipo.",
+    "attacks": [
+      {
+        "name": "Tapinha"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Chinchou",
+        "illustrator": "Yuko Morii",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Tapinha",
+            "damage": "30",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Vive nas profundezas do oceano que não são atingidas pela luz do sol. Luzes piscam em suas antenas para se comunicar com outros de seu tipo.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Tapinha",
+        "flavor": "Vive nas profundezas do oceano que não são atingidas pela luz do sol. Luzes piscam em suas antenas para se comunicar com outros de seu tipo."
+      }
+    }
+  ]
+}

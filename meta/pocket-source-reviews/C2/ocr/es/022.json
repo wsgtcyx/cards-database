@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-022",
+  "locale": "es",
+  "sourceImageSha256": "7773cbdc27d4d8e4215a003cb7ea71879a3bb08f5eece8838088e552b554b4b9",
+  "sourceImageBytes": 70378,
+  "chosen": {
+    "name": "Lapras",
+    "description": "Surca los mares transportando gente sobre el lomo. Al parecer, a veces entona un melodioso canto si está de buen humor.",
+    "attacks": [
+      {
+        "name": "Disparo Tornado",
+        "effect": "Descarta 1 Energía {W} de este Pokémon, y este ataque también hace 30 puntos de daño a 1 de los Pokémon en Banca de tu rival."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Lapras",
+        "illustrator": "kodomario",
+        "hp": 100,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Disparo Tornado",
+            "damage": "40",
+            "effect": "Descarta 1 Energía [Water] de este Pokémon, y este ataque también hace 30 puntos de daño a 1 de los Pokémon en Banca de tu rival."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Surca los mares transportando gente sobre el lomo. Al parecer, a veces entona un melodioso canto si está de buen humor.",
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Disparo Tornado",
+        "effect0": "Descarta 1 Energía {W} de este Pokémon, y este ataque también hace 30 puntos de daño a 1 de los Pokémon en Banca de tu rival.",
+        "flavor": "Surca los mares transportando gente sobre el lomo. Al parecer, a veces entona un melodioso canto si está de buen humor."
+      }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-081",
+  "locale": "es",
+  "sourceImageSha256": "dc35b7e15aab454c8a7816ffd5a332259e815f6db029ea48de31ad277a520985",
+  "sourceImageBytes": 56654,
+  "chosen": {
+    "name": "Shroodle",
+    "description": "Es manso, pero muerde y paraliza a quien lo enfada con sus afilados incisivos impregnados de toxinas.",
+    "attacks": [
+      {
+        "name": "Fluido Rociado"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Shroodle",
+        "illustrator": "Anesaki Dynamic",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Fluido Rociado",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Es manso, pero muerde y paraliza a quien lo enfada con sus afilados incisivos impregnados de toxinas.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Fluido Rociado",
+        "flavor": "Es manso, pero muerde y paraliza a quien lo enfada con sus afilados incisivos impregnados de toxinas."
+      }
+    }
+  ]
+}

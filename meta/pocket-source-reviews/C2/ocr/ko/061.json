@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-061",
+  "locale": "ko",
+  "sourceImageSha256": "d9129dddb68d229399d83f691f846fdaf4a05f693658cb4255ed0a8a64a557cb",
+  "sourceImageBytes": 71718,
+  "chosen": {
+    "name": "샤크니아",
+    "evolveFrom": "샤프니아",
+    "description": "먹이의 냄새를 맡으면 엉덩이로 바닷물을 내뿜어서 시속 120km의 속도로 습격한다.",
+    "attacks": [
+      {
+        "name": "깨물어부수기",
+        "effect": "상대의 배틀 포켓몬에서 에너지를 랜덤으로 1개 트래쉬한다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "샤크니아",
+        "illustrator": "Toni Matsuno",
+        "hp": 100,
+        "evolvesFrom": "샤프니아에서 진화",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "깨물어부수기",
+            "damage": "70",
+            "effect": "상대의 배틀 포켓몬에 에너지를 랜덤으로 1개 트래쉬한다."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "미이의 냄새를 맡으면 냄면면이 바닷물을 내뿜으며 시속 120km의 속도로 습격한다.",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "깨물어부수기",
+        "effect0": "상대의 배틀 포켓몬에서 에너지를 랜덤으로 1개 트래쉬한다.",
+        "flavor": "미미의 벽서를 만들어 냉랭해진 바닷물을 내뿜어서 시속 120km의 속도로 습격한다."
+      }
+    }
+  ]
+}

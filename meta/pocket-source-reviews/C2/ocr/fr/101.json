@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-101",
+  "locale": "fr",
+  "sourceImageSha256": "aaca79f13b586cf2007bb1565c6d56ac79d7504e9c45990edb345b07d306e77b",
+  "sourceImageBytes": 77652,
+  "chosen": {
+    "name": "Méga-Staross-ex",
+    "evolveFrom": "Stari",
+    "attacks": [
+      {
+        "name": "Poing Galaxie",
+        "effect": "Ce Pokémon s'inflige aussi 20 dégâts."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Méga-Staross ex",
+        "illustrator": "Shimaris",
+        "hp": 190,
+        "evolvesFrom": "Stari",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Poing Galaxie",
+            "damage": "150",
+            "effect": "Ce Pokémon s’inflige aussi 20 dégâts."
+          }
+        ],
+        "trainerEffect": "Faiblesse [Lightning] +20\nRetraite [Colorless]\nRègle des Méga-Évolutions ex\nLorsque votre Pokémon-ex Méga-Évolution est mis K.O., votre adversaire gagne 3 cartes.",
+        "flavor": null,
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-090",
+  "locale": "ja",
+  "sourceImageSha256": "e5ce1164f9a0341f897624bb57cd37456c60af40ad2552c300b344c791484d60",
+  "sourceImageBytes": 93658,
+  "chosen": {
+    "name": "フォッコ",
+    "description": "気持ちが 昂りやすい 性格。体温も 上がり過ぎるので 耳で放熱して 冷静になるのだ。",
+    "attacks": [
+      {
+        "name": "ひっかく"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "フォッコ",
+        "illustrator": "Yoko Matsuda",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "ひっかく",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "気温が 低いと 体毛を ふさふさと するとか。耳で 敵の 位置を しっかりと つかむ。",
+        "uncertain": []
+      }
+    }
+  ]
+}

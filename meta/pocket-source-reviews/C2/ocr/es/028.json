@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-028",
+  "locale": "es",
+  "sourceImageSha256": "ef4483d50d6d5e88bc81d957a7b14ccb178f9bdfa359ba577a54c9fc4a24c10a",
+  "sourceImageBytes": 73422,
+  "chosen": {
+    "name": "Toxapex",
+    "evolveFrom": "Mareanie",
+    "description": "Vive dentro de la cúpula que forma con las extremidades. Usa sus pinchos para sentir el flujo de las mareas y analizar sus alrededores.",
+    "attacks": [
+      {
+        "name": "Pin Misil",
+        "effect": "Lanza 4 monedas. Este ataque hace 40 puntos de daño por cada cara."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Toxapex",
+        "illustrator": "Masaki (?), Fukuda",
+        "hp": 110,
+        "evolvesFrom": "Evoluciona de Mareanie",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Pin Misil",
+            "damage": "40×",
+            "effect": "Lanza 4 monedas. Este ataque hace 40 puntos de daño por cada cara."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Vive dentro de la cúpula que forma con las extremidades. Usa sus pinchos para sentir el flujo de las mareas y analizar su alrededores.",
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Pin Misil",
+        "effect0": "Lanza 4 monedas. Este ataque hace 40 puntos de daño por cada cara.",
+        "flavor": "Vive dentro de la cúpula que forma con las extremidades. Usa sus pinchos para sentir el flujo de las mareas y analizar sus alrededores."
+      }
+    }
+  ]
+}

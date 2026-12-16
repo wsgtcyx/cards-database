@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-064",
+  "locale": "zh-tw",
+  "sourceImageSha256": "d89c60cea3d70cb5de328c7b82c879f8264b78e5928cf145a6cd1b93198028be",
+  "sourceImageBytes": 64244,
+  "chosen": {
+    "name": "駒刀小兵",
+    "description": "遇上強敵也是不畏挑戰。在緊要關頭時會緊緊抓住對手，以身上的刀刃將其刺穿。",
+    "attacks": [
+      {
+        "name": "居合斬"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "駒刀小兵",
+        "illustrator": "HYOGONOSUKE",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "居合斬",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "全國圖鑑NO.0624　利刃寶可夢　身高：0.5m　體重：10.2kg",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "居合斬",
+        "flavor": "這上進化出果下根部長，在笑著時的時會用來斬主手十睿旁上的刀刃將草刈收"
+      }
+    }
+  ]
+}

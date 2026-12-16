@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-119",
+  "locale": "es",
+  "sourceImageSha256": "ea712d3bfd43ec5d3060a47fe65a53f5aa80c9829c6533fda8f35dbe1c1d3da5",
+  "sourceImageBytes": 49692,
+  "chosen": {
+    "name": "Wimpod",
+    "description": "Hace de barrendero natural al ir devorándolo todo, basura y podredumbre incluidas. Alrededor de su nido reina siempre la mayor pulcritud.",
+    "attacks": [
+      {
+        "name": "Apisonar"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Wimpod",
+        "illustrator": "Souchirou Gunjima",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Apisonar",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Hace de barrendero natural al ir devorándolo todo, basura y podredumbre incluidas. Alrededor de su nido reina siempre la mayor pulcritud.",
+        "uncertain": []
+      }
+    }
+  ]
+}

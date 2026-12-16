@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-060",
+  "locale": "it",
+  "sourceImageSha256": "7c1b53ac6ffc0ef817d40669bd3fff5a8401962197bbfb927a48e34380508abc",
+  "sourceImageBytes": 67614,
+  "chosen": {
+    "name": "Carvanha",
+    "description": "Se è da solo, non assale la preda. Preferisce aspettare i suoi compagni per attaccare in gruppo.",
+    "attacks": [
+      {
+        "name": "Oscurizanna"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Carvanha",
+        "illustrator": "Kyoko Umemoto",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Oscurizanna",
+            "damage": "40",
+            "effect": "debolezza [Grass] +20 ritirata [Colorless]"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Se è da solo, non assale la preda. Preferisce aspettare i suoi compagni per attaccare in gruppo.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Oscurizanna",
+        "flavor": "Se è da solo, non assale la preda. Preferisce aspettare i suo compagni per attaccare in gruppo."
+      }
+    }
+  ]
+}

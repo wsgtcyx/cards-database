@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-065",
+  "locale": "zh-tw",
+  "sourceImageSha256": "aec75930abd012c6f3519262c7255ab42d512f6115ba0ac549a6df8c69d2f25c",
+  "sourceImageBytes": 71486,
+  "chosen": {
+    "name": "劈斬司令",
+    "evolveFrom": "駒刀小兵",
+    "description": "率領駒刀小兵成群結隊。輸掉賭上地盤之爭的群體，會一個接一個地遭到吸收。",
+    "attacks": [
+      {
+        "name": "猛擊在地",
+        "effect": "在下個自己的回合，這隻寶可夢無法使用「猛擊在地」。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "劈斬司令",
+        "illustrator": "Akonovee",
+        "hp": 90,
+        "evolvesFrom": "鐵臂膀小磁怪化",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "猛擊在地",
+            "damage": "90",
+            "effect": "在下個自己的回合，這隻寶可夢無法使用「猛擊在地」。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "全國圖鑑NO.0625　刀刃寶可夢　身高：1.6m　體重：70.0kg",
+        "uncertain": [
+          "evolvesFrom",
+          "illustrator"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "猛擊在地",
+        "effect0": "在下個自己的回合，這隻寶可夢無法使用「猛擊在地」",
+        "flavor": "手焊物乃小心安裝好裝 於捧吸上增強之外的中場響 音一問接一問地讓其切除"
+      }
+    }
+  ]
+}

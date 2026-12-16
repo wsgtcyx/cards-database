@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-075",
+  "locale": "ja",
+  "sourceImageSha256": "3bcdadff5529895d7ef17c0a094bb1fc4942bd8a4fc75872e9167ac5b13838b0",
+  "sourceImageBytes": 60150,
+  "chosen": {
+    "name": "ドラパルト",
+    "evolveFrom": "ドロンチ",
+    "description": "意識を 研ぎ澄ますと 全身を透明に できる。 ツノの 中のドラメシヤも 見えなくなるのだ。",
+    "attacks": [
+      {
+        "name": "ドラゴンアロー",
+        "effect": "相手のポケモン2匹に60ダメージ。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "ドラパルト",
+        "illustrator": "Teeziro",
+        "hp": 150,
+        "evolvesFrom": "ドロンチ",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "ドラゴンアロー",
+            "damage": null,
+            "effect": "相手のポケモン2匹に60ダメージ。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "苦悶を 研ぎ澄ますと 全身を 透明に できる。ツノの 中の ドラメシヤも 見えなくなるのだ。",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "ドラゴンアロー",
+        "effect0": "相手のポケモン2匹に60ダメージ。",
+        "flavor": "敵意を 感じとりますと 全身を 透明に できる。 ツノの 中の ドラメシヤも 見えなくなるのだ。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-058",
+  "locale": "en",
+  "sourceImageSha256": "d0f99be8a6408c7526027f9881dbca9c8482817b510bcbbada96b6532f4d5dc0",
+  "sourceImageBytes": 71482,
+  "chosen": {
+    "name": "Sandygast",
+    "description": "If it loses its shovel, it will stick something else— like a branch—in its head to make do until it finds another shovel.",
+    "attacks": [
+      {
+        "name": "Hook"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Sandygast",
+        "illustrator": "Masakazu Fukuda",
+        "hp": 80,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Hook",
+            "damage": "50",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "If it loses its shovel, it will stick something else—like a branch—in its head to make do until it finds another shovel.",
+        "uncertain": []
+      }
+    }
+  ]
+}

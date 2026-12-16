@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-085",
+  "locale": "it",
+  "sourceImageSha256": "ee7eca3cfec6190299b80e9adad1ae65883d36f39cde3e7b07d5b7a73e3c4ef5",
+  "sourceImageBytes": 41028,
+  "chosen": {
+    "name": "Canary",
+    "effect": "Prendi 2 Pokémon Base {L} a caso dal tuo mazzo e aggiungili alle carte che hai in mano."
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Canary",
+        "illustrator": "Cona Nitanda",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "Prendi 2 Pokémon Base ⚡ a caso dal tuo mazzo e aggiungili alle carte che hai in mano.",
+        "flavor": null,
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "trainerEffect": "Prendi 2 Pokémon Base {L} a caso dal tuo mazzo e aggiungili alle carte che hai in mano."
+      }
+    }
+  ]
+}

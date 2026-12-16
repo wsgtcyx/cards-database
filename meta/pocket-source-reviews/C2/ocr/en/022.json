@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-022",
+  "locale": "en",
+  "sourceImageSha256": "f92f32869ba80ed1f946fad0a2a1e8e1b19e1a2e1f8d84e627a611ade10b5028",
+  "sourceImageBytes": 79597,
+  "chosen": {
+    "name": "Lapras",
+    "description": "It ferries people across the sea on its back. It may sing an enchanting cry if it is in a good mood.",
+    "attacks": [
+      {
+        "name": "Tornado Shot",
+        "effect": "Discard a {W} Energy from this Pokémon, and this attack also does 30 damage to 1 of your opponent's Benched Pokémon."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Lapras",
+        "illustrator": "kodomo",
+        "hp": 100,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Tornado Shot",
+            "damage": "40",
+            "effect": "Discard a [Water] Energy from this Pokémon, and this attack also does 30 damage to 1 of your opponent's Benched Pokémon."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "It ferries people across the sea on its back. It may sing an enchanting cry if it is in a good mood.",
+        "uncertain": []
+      }
+    }
+  ]
+}

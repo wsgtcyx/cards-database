@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-040",
+  "locale": "pt-br",
+  "sourceImageSha256": "42be7415b08ac488e992b5a66cbbaca9c6c6ef28d5cdb808a2a034931482e4f0",
+  "sourceImageBytes": 57940,
+  "chosen": {
+    "name": "Togetic",
+    "evolveFrom": "Togepi",
+    "description": "Diz-se que ele surgirá perante pessoas afetuosas e de bom coração para inundá-las de felicidade.",
+    "attacks": [
+      {
+        "name": "Asa"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Togetic",
+        "illustrator": "Naruhimi Sato",
+        "hp": 90,
+        "evolvesFrom": "Evolui de Togepi",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Asa",
+            "damage": "20",
+            "effect": null
+          },
+          {
+            "name": "Fraqueza",
+            "damage": "+20",
+            "effect": null
+          },
+          {
+            "name": "Recuo",
+            "damage": null,
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Diz-se que ele surgirá perante pessoas afetuosas e de bom coração para inundá-las de felicidade.",
+        "uncertain": [
+          "evolvesFrom",
+          "attacks"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Asa",
+        "flavor": "Diz-se que ele surgirá perante pessoas afetuosas e de bom coração para inundá-las de felicidade."
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-066",
+  "locale": "pt-br",
+  "sourceImageSha256": "744a59e81c72c1c7ba13d4b12c9980a57d7cc49fedb01272b55cc43f4fdabf7f",
+  "sourceImageBytes": 77750,
+  "chosen": {
+    "name": "Kingambit",
+    "evolveFrom": "Bisharp",
+    "description": "Apenas um Bisharp que se destaque dentre um exército vasto conseguirá evoluir para Kingambit.",
+    "attacks": [
+      {
+        "name": "Ataque Cortante",
+        "effect": "Durante o seu próximo turno, este Pokémon não poderá usar Ataque Cortante."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Kingambit",
+        "illustrator": "Ryota Murayama",
+        "hp": 150,
+        "evolvesFrom": "Bisharp",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Ataque Cortante",
+            "damage": "130",
+            "effect": "Durante o seu próximo turno, este Pokémon não poderá usar Ataque Cortante."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Apenas um Bisharp que se destaque dentre um exército vasto conseguirá evoluir para Kingambit.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Ataque Cortante",
+        "effect0": "Durante o seu próximo turno, este Pokémon não poderá usar Ataque Cortante.",
+        "flavor": "Apenas um Bisharp que se destaque dentre um exército vasto conseguirá evoluir para Kingambit."
+      }
+    }
+  ]
+}

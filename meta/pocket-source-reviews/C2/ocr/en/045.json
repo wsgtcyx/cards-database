@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-045",
+  "locale": "en",
+  "sourceImageSha256": "cb6c6e7fce8eca5711928dcd7db3af3335a7856bdc82fbf9634cdb60199c68ae",
+  "sourceImageBytes": 59330,
+  "chosen": {
+    "name": "Frillish",
+    "description": "It envelops its prey in its veillike arms and draws it down to the deeps, five miles below the ocean's surface.",
+    "attacks": [
+      {
+        "name": "Rain Splash"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Frillish",
+        "illustrator": "miki kudo",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Rain Splash",
+            "damage": "30",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "It envelops its prey in its vellike arms and draws it down to the deeps, five miles below the ocean's surface.",
+        "uncertain": []
+      }
+    }
+  ]
+}

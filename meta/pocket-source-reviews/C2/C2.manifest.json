@@ -1,0 +1,598 @@
+{
+  "schemaVersion": 1,
+  "status": "ready",
+  "set": {
+    "id": "C2",
+    "file": "Legend of the Silver Ocean",
+    "total": 132,
+    "official": 88,
+    "releaseDate": "2026-12-16",
+    "names": {
+      "en": "Legend of the Silver Ocean",
+      "fr": "Légende des Océans d’Argent",
+      "es": "La Leyenda del Mar Plateado",
+      "it": "La Leggenda del Mare Argentato",
+      "de": "Legende des Silbernen Meeres",
+      "pt-br": "Lenda do Oceano Prateado",
+      "zh-tw": "銀海傳說",
+      "ja": "銀海の伝説",
+      "ko": "은빛 바다의 전설"
+    },
+    "boosters": [
+      {
+        "id": "legend-of-the-silver-ocean",
+        "sku": "C2_1",
+        "gameId": "CN002_0010_00_000",
+        "names": {
+          "en": "Legend of the Silver Ocean",
+          "fr": "Légende des Océans d’Argent",
+          "es": "La Leyenda del Mar Plateado",
+          "it": "La Leggenda del Mare Argentato",
+          "de": "Legende des Silbernen Meeres",
+          "pt-br": "Lenda do Oceano Prateado",
+          "zh-tw": "銀海傳說",
+          "ja": "銀海の伝説",
+          "ko": "은빛 바다의 전설"
+        }
+      }
+    ],
+    "nonPackIds": [
+      "C2-099",
+      "C2-116"
+    ]
+  },
+  "metadata": {
+    "nameLocales": [
+      "en",
+      "fr",
+      "es",
+      "it",
+      "de",
+      "pt-br",
+      "zh-tw",
+      "ja",
+      "ko"
+    ],
+    "ruleLocales": [
+      "en",
+      "fr",
+      "es",
+      "it",
+      "de",
+      "pt-br",
+      "zh-tw",
+      "ja",
+      "ko"
+    ],
+    "detailsSetId": "C2",
+    "detailsFile": "meta/pocket-source-reviews/C2/C2.mechanics-details.json",
+    "detailsSource": {
+      "repo": "https://github.com/bcollazo/deckgym-core",
+      "commit": "4ca6a864610b5defec1eaeee55ce7f5700f0fbc6",
+      "url": "https://raw.githubusercontent.com/bcollazo/deckgym-core/4ca6a864610b5defec1eaeee55ce7f5700f0fbc6/database.json",
+      "license": "AGPL-3.0",
+      "licenseSha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef",
+      "role": "Independent mechanics cross-check"
+    },
+    "canonicalSha256": "57ffee79ac7037a6a19fd9f01211725f447436279cf5f67aed71efa7f185d6b8"
+  },
+  "images": {
+    "cardLanguages": {
+      "en-US": "en",
+      "fr-FR": "fr",
+      "es-ES": "es",
+      "it-IT": "it",
+      "de-DE": "de",
+      "pt-BR": "pt-br",
+      "zh-TW": "zh-tw",
+      "ja-JP": "ja",
+      "ko-KR": "ko"
+    },
+    "packLanguages": {
+      "en-US": "en",
+      "fr-FR": "fr",
+      "es-ES": "es",
+      "it-IT": "it",
+      "de-DE": "de",
+      "pt-BR": "pt-br",
+      "zh-TW": "zh-tw",
+      "ja-JP": "ja",
+      "ko-KR": "ko"
+    },
+    "cardSourceFormats": {
+      "en-US": "webp",
+      "fr-FR": "webp",
+      "es-ES": "webp",
+      "it-IT": "webp",
+      "de-DE": "webp",
+      "pt-BR": "webp",
+      "zh-TW": "webp",
+      "ja-JP": "webp",
+      "ko-KR": "webp"
+    },
+    "expectedObjects": {
+      "cards": 2376,
+      "boosters": 18,
+      "total": 2394
+    }
+  },
+  "r2": {
+    "bucket": "game",
+    "origin": "https://game.pokemontcgpocket.app"
+  },
+  "research": {
+    "required": [
+      "set.releaseDate",
+      "set.official",
+      "set.boosters",
+      "metadata.detailsFile",
+      "metadata.detailsSource.repo",
+      "metadata.detailsSource.commit",
+      "metadata.detailsSource.url",
+      "metadata.detailsSource.license",
+      "images.cardLanguages.en",
+      "metadata.ruleLocales.en",
+      "images.logo.en",
+      "images.artwork_front.en",
+      "images.cardLanguages.fr",
+      "metadata.ruleLocales.fr",
+      "images.logo.fr",
+      "images.artwork_front.fr",
+      "images.cardLanguages.es",
+      "metadata.ruleLocales.es",
+      "images.logo.es",
+      "images.artwork_front.es",
+      "images.cardLanguages.it",
+      "metadata.ruleLocales.it",
+      "images.logo.it",
+      "images.artwork_front.it",
+      "images.cardLanguages.de",
+      "metadata.ruleLocales.de",
+      "images.logo.de",
+      "images.artwork_front.de",
+      "images.cardLanguages.pt-br",
+      "metadata.ruleLocales.pt-br",
+      "images.logo.pt-br",
+      "images.artwork_front.pt-br",
+      "images.cardLanguages.zh-tw",
+      "metadata.ruleLocales.zh-tw",
+      "images.logo.zh-tw",
+      "images.artwork_front.zh-tw",
+      "images.cardLanguages.ja",
+      "metadata.ruleLocales.ja",
+      "images.logo.ja",
+      "images.artwork_front.ja",
+      "images.cardLanguages.ko",
+      "metadata.ruleLocales.ko",
+      "images.logo.ko",
+      "images.artwork_front.ko"
+    ],
+    "evidence": [
+      {
+        "field": "set.releaseDate",
+        "url": "https://www.pokemontcgpocket.com/api/tc/news/89/",
+        "note": "The official announcement lists December 16 at 09:00 UTC+8."
+      },
+      {
+        "field": "set.official",
+        "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+        "note": "The denominator is 88 on the numbered card faces, 132 prints total."
+      },
+      {
+        "field": "set.boosters",
+        "url": "https://pokemonkorea.co.kr/pokemon_tcg_pocket_pby/docs/list.html",
+        "note": "Korean offering table lists 130 unique game IDs. C2-099 and C2-116 are absent."
+      },
+      {
+        "field": "metadata.detailsFile",
+        "url": "https://tcgpockettrades.com/en/previews/c2/",
+        "note": "Composite review. The release canonical file binds the final card text to the index and OCR evidence."
+      },
+      {
+        "field": "metadata.detailsSource.repo",
+        "url": "https://raw.githubusercontent.com/bcollazo/deckgym-core/4ca6a864610b5defec1eaeee55ce7f5700f0fbc6/database.json",
+        "note": "Independent mechanics validation at the recorded revision."
+      },
+      {
+        "field": "metadata.detailsSource.commit",
+        "url": "https://raw.githubusercontent.com/bcollazo/deckgym-core/4ca6a864610b5defec1eaeee55ce7f5700f0fbc6/database.json",
+        "note": "Independent mechanics validation at the recorded revision."
+      },
+      {
+        "field": "metadata.detailsSource.url",
+        "url": "https://raw.githubusercontent.com/bcollazo/deckgym-core/4ca6a864610b5defec1eaeee55ce7f5700f0fbc6/database.json",
+        "note": "Independent mechanics validation at the recorded revision."
+      },
+      {
+        "field": "metadata.detailsSource.license",
+        "url": "https://raw.githubusercontent.com/bcollazo/deckgym-core/4ca6a864610b5defec1eaeee55ce7f5700f0fbc6/LICENSE.txt",
+        "note": "Independent mechanics validation at the recorded revision."
+      },
+      {
+        "field": "images.cardLanguages.en",
+        "url": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023090_00/en.5eda43253d863d85.webp",
+        "note": "Full list of source hashes and high/low outputs in C2.native-images.json."
+      },
+      {
+        "field": "metadata.ruleLocales.en",
+        "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/1.jpg",
+        "note": "Localized text read from printed faces and cross-checked against the reviewed rules."
+      },
+      {
+        "field": "images.logo.en",
+        "url": "https://pokemon.gamespress.com/New-Pokemon-TCG-Pocket-Themed-Booster-Pack-Legend-of-the-Silver-Ocean-",
+        "note": "Extraction provenance in C2.boosters.json."
+      },
+      {
+        "field": "images.artwork_front.en",
+        "url": "https://pokemon.gamespress.com/New-Pokemon-TCG-Pocket-Themed-Booster-Pack-Legend-of-the-Silver-Ocean-",
+        "note": "Extraction provenance in C2.boosters.json."
+      },
+      {
+        "field": "images.cardLanguages.fr",
+        "url": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023090_00/fr.24eeb98a1a181c36.webp",
+        "note": "Full list of source hashes and high/low outputs in C2.native-images.json."
+      },
+      {
+        "field": "metadata.ruleLocales.fr",
+        "url": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023090_00/fr.24eeb98a1a181c36.webp",
+        "note": "Localized text read from printed faces and cross-checked against the reviewed rules."
+      },
+      {
+        "field": "images.logo.fr",
+        "url": "https://pokemon.gamespress.com/fr/Nouveau-Booster-a-theme-du-JCC-Pokemon-Pocket-Legende-des-Oceans-dArge",
+        "note": "Extraction provenance in C2.boosters.json."
+      },
+      {
+        "field": "images.artwork_front.fr",
+        "url": "https://pokemon.gamespress.com/fr/Nouveau-Booster-a-theme-du-JCC-Pokemon-Pocket-Legende-des-Oceans-dArge",
+        "note": "Extraction provenance in C2.boosters.json."
+      },
+      {
+        "field": "images.cardLanguages.es",
+        "url": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023090_00/es.00a14e7d14979f93.webp",
+        "note": "Full list of source hashes and high/low outputs in C2.native-images.json."
+      },
+      {
+        "field": "metadata.ruleLocales.es",
+        "url": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023090_00/es.00a14e7d14979f93.webp",
+        "note": "Localized text read from printed faces and cross-checked against the reviewed rules."
+      },
+      {
+        "field": "images.logo.es",
+        "url": "https://pokemon.gamespress.com/es/Los-nuevos-sobres-de-mejora-tematicos-de-JCC-Pokemon-Pocket-La-Leyenda",
+        "note": "Extraction provenance in C2.boosters.json."
+      },
+      {
+        "field": "images.artwork_front.es",
+        "url": "https://pokemon.gamespress.com/es/Los-nuevos-sobres-de-mejora-tematicos-de-JCC-Pokemon-Pocket-La-Leyenda",
+        "note": "Extraction provenance in C2.boosters.json."
+      },
+      {
+        "field": "images.cardLanguages.it",
+        "url": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023090_00/it.9ce6d0b1ca6cc216.webp",
+        "note": "Full list of source hashes and high/low outputs in C2.native-images.json."
+      },
+      {
+        "field": "metadata.ruleLocales.it",
+        "url": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023090_00/it.9ce6d0b1ca6cc216.webp",
+        "note": "Localized text read from printed faces and cross-checked against the reviewed rules."
+      },
+      {
+        "field": "images.logo.it",
+        "url": "https://pokemon.gamespress.com/it/La-nuova-busta-di-espansione-a-tema-del-GCC-Pokemon-Pocket-La-Leggenda",
+        "note": "Extraction provenance in C2.boosters.json."
+      },
+      {
+        "field": "images.artwork_front.it",
+        "url": "https://pokemon.gamespress.com/it/La-nuova-busta-di-espansione-a-tema-del-GCC-Pokemon-Pocket-La-Leggenda",
+        "note": "Extraction provenance in C2.boosters.json."
+      },
+      {
+        "field": "images.cardLanguages.de",
+        "url": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023090_00/de.797f3e858f5abbb2.webp",
+        "note": "Full list of source hashes and high/low outputs in C2.native-images.json."
+      },
+      {
+        "field": "metadata.ruleLocales.de",
+        "url": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023090_00/de.797f3e858f5abbb2.webp",
+        "note": "Localized text read from printed faces and cross-checked against the reviewed rules."
+      },
+      {
+        "field": "images.logo.de",
+        "url": "https://pokemon.gamespress.com/de/Das-neue-Erlebnis-Boosterpack-Legende-des-Silbernen-Meeres-fur-Pokemon",
+        "note": "Extraction provenance in C2.boosters.json."
+      },
+      {
+        "field": "images.artwork_front.de",
+        "url": "https://pokemon.gamespress.com/de/Das-neue-Erlebnis-Boosterpack-Legende-des-Silbernen-Meeres-fur-Pokemon",
+        "note": "Extraction provenance in C2.boosters.json."
+      },
+      {
+        "field": "images.cardLanguages.pt-br",
+        "url": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023090_00/pt.e165d25dbbccab4e.webp",
+        "note": "Full list of source hashes and high/low outputs in C2.native-images.json."
+      },
+      {
+        "field": "metadata.ruleLocales.pt-br",
+        "url": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023090_00/pt.e165d25dbbccab4e.webp",
+        "note": "Localized text read from printed faces and cross-checked against the reviewed rules."
+      },
+      {
+        "field": "images.logo.pt-br",
+        "url": "https://press.pokemon.com/pt-BR/Items/Details/Pokemon-Trading-Card-Game-Pocket",
+        "note": "Extraction provenance in C2.boosters.json."
+      },
+      {
+        "field": "images.artwork_front.pt-br",
+        "url": "https://press.pokemon.com/pt-BR/Items/Details/Pokemon-Trading-Card-Game-Pocket",
+        "note": "Extraction provenance in C2.boosters.json."
+      },
+      {
+        "field": "images.cardLanguages.zh-tw",
+        "url": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023090_00/zh-Hant.3e257e8f1c283123.webp",
+        "note": "Full list of source hashes and high/low outputs in C2.native-images.json."
+      },
+      {
+        "field": "metadata.ruleLocales.zh-tw",
+        "url": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023090_00/zh-Hant.3e257e8f1c283123.webp",
+        "note": "Localized text read from printed faces and cross-checked against the reviewed rules."
+      },
+      {
+        "field": "images.logo.zh-tw",
+        "url": "https://www.pokemontcgpocket.com/api/up/images/index/dc1a229c741b05e66a353d78bac97e0d07d4ba9e.png",
+        "note": "Extraction provenance in C2.boosters.json."
+      },
+      {
+        "field": "images.artwork_front.zh-tw",
+        "url": "https://news-cdn.para-daily.com/wp-content/uploads/2026/12/1796262454-acnr9ijqpt5nk00ecvae.webp",
+        "note": "Extraction provenance in C2.boosters.json."
+      },
+      {
+        "field": "images.cardLanguages.ja",
+        "url": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023090_00/ja.1ebc2896f2e3dbe8.webp",
+        "note": "Full list of source hashes and high/low outputs in C2.native-images.json."
+      },
+      {
+        "field": "metadata.ruleLocales.ja",
+        "url": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023090_00/ja.1ebc2896f2e3dbe8.webp",
+        "note": "Localized text read from printed faces and cross-checked against the reviewed rules."
+      },
+      {
+        "field": "images.logo.ja",
+        "url": "https://www.pokemontcgpocket.com/api/up/images/index/d26da1c80284cd13ac0016d7bc57fd7d33bd3e94.png",
+        "note": "Extraction provenance in C2.boosters.json."
+      },
+      {
+        "field": "images.artwork_front.ja",
+        "url": "https://www.appbank.net/wp-content/uploads/2026/12/press-1a236a3c57f0-img001-image-01-fc609c93a0.webp",
+        "note": "Extraction provenance in C2.boosters.json."
+      },
+      {
+        "field": "images.cardLanguages.ko",
+        "url": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023090_00/ko.f295712402b12176.webp",
+        "note": "Full list of source hashes and high/low outputs in C2.native-images.json."
+      },
+      {
+        "field": "metadata.ruleLocales.ko",
+        "url": "https://tcgpockettrades.com/images/game-cards/20261216/PK_10_023090_00/ko.f295712402b12176.webp",
+        "note": "Localized text read from printed faces and cross-checked against the reviewed rules."
+      },
+      {
+        "field": "images.logo.ko",
+        "url": "https://pokemonkorea.co.kr/pokemon_tcg_pocket",
+        "note": "Extraction provenance in C2.boosters.json."
+      },
+      {
+        "field": "images.artwork_front.ko",
+        "url": "https://www.youtube.com/watch?v=LRtxQ68Rtbk",
+        "note": "Extraction provenance in C2.boosters.json."
+      }
+    ],
+    "verifiedAt": "2026-12-16T03:03:09.332Z",
+    "sources": {
+      "tc.news.json": {
+        "role": "Set title and launch time",
+        "url": "https://www.pokemontcgpocket.com/api/tc/news/89/",
+        "retrievedAt": "2026-12-16T01:20:19.103Z",
+        "status": 200,
+        "bytes": 6275,
+        "sha256": "8b91582d2fcba27417f6aa6a29b4591f2c965790233af13482ee6745c53e36d4",
+        "headers": {
+          "content-type": "application/json",
+          "date": "Wed, 16 Dec 2026 01:20:19 GMT"
+        },
+        "license": "Original rights retained, no data license asserted"
+      },
+      "ja.news.json": {
+        "role": "Set title and launch time",
+        "url": "https://www.pokemontcgpocket.com/api/ja/news/88/",
+        "retrievedAt": "2026-12-16T01:20:18.623Z",
+        "status": 200,
+        "bytes": 7643,
+        "sha256": "25633bdcdeaa20963b9ca04b791233e5d965846e7db38572d7ba9408f19cc0ba",
+        "headers": {
+          "content-type": "application/json",
+          "date": "Wed, 16 Dec 2026 00:53:02 GMT"
+        },
+        "license": "Original rights retained, no data license asserted"
+      },
+      "ko.news.html": {
+        "role": "Korean title and launch time",
+        "url": "https://pokemonkorea.co.kr/pokemon_tcg_pocket/menu492?number=4406&mode=view",
+        "retrievedAt": "2026-12-16T01:20:19.370Z",
+        "status": 200,
+        "bytes": 19971,
+        "sha256": "0fe066a1439f213ada42c2c96638c361b6f189cdc27e5fe6981b74751addbd57",
+        "headers": {
+          "content-type": "text/html; charset=UTF-8",
+          "date": "Wed, 16 Dec 2026 01:20:19 GMT"
+        },
+        "license": "Original rights retained, no data license asserted"
+      },
+      "en.press.html": {
+        "role": "English set and booster",
+        "url": "https://pokemon.gamespress.com/New-Pokemon-TCG-Pocket-Themed-Booster-Pack-Legend-of-the-Silver-Ocean-",
+        "retrievedAt": "2026-12-16T01:20:20.043Z",
+        "status": 200,
+        "bytes": 39114,
+        "sha256": "92bb1110474969f87b69c9e6849e572590d075cb4e7e18418ff53672dd97c5ce",
+        "headers": {
+          "content-type": "text/html; charset=utf-8",
+          "date": "Wed, 16 Dec 2026 01:20:19 GMT",
+          "content-length": "39114"
+        },
+        "license": "Original rights retained, no data license asserted"
+      },
+      "ko.probability.html": {
+        "role": "Official pack membership, Korean names and game IDs",
+        "url": "https://pokemonkorea.co.kr/pokemon_tcg_pocket_pby/docs/list.html",
+        "retrievedAt": "2026-12-16T01:20:19.297Z",
+        "status": 200,
+        "bytes": 159244,
+        "sha256": "9a64d44fb5efbae0aa5ec8c50e6bc4b72e748671d28ab93e575a3bbbe82ff8a1",
+        "headers": {
+          "content-type": "text/html; charset=UTF-8",
+          "date": "Wed, 16 Dec 2026 01:20:18 GMT",
+          "content-encoding": "gzip"
+        },
+        "asset": "Localized_pack_probability_CN002_0010_00_000.html",
+        "license": "Original rights retained, no data license asserted"
+      },
+      "serebii.html": {
+        "role": "English checklist, numbering, rarity cross-check",
+        "url": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+        "retrievedAt": "2026-12-16T01:20:19.696Z",
+        "status": 200,
+        "bytes": 204348,
+        "sha256": "0e89edc5e91e1b726bfee876b66af3a549cc987a2113b1377928e39cf990e31c",
+        "headers": {
+          "content-type": "text/html; charset=ISO-8859-1",
+          "date": "Wed, 16 Dec 2026 01:20:19 GMT",
+          "content-encoding": "gzip"
+        },
+        "license": "Original rights retained, no data license asserted"
+      },
+      "deckgym.json": {
+        "role": "Independent rule and rarity validation only",
+        "url": "https://raw.githubusercontent.com/bcollazo/deckgym-core/4ca6a864610b5defec1eaeee55ce7f5700f0fbc6/database.json",
+        "retrievedAt": "2026-12-16T01:20:20.360Z",
+        "status": 200,
+        "bytes": 2747531,
+        "sha256": "a8a8787ca144eebc8f37c528c753e026a8c48db95e9c25daf35552fc2abef9f8",
+        "headers": {
+          "content-type": "text/plain; charset=utf-8",
+          "etag": "W/\"9d4bdeaa1dadcc2d6135278f8498bb630db318ed766ba565252aeb7b4b18768d\"",
+          "date": "Wed, 16 Dec 2026 01:20:20 GMT",
+          "content-length": "204093",
+          "content-encoding": "gzip"
+        },
+        "repo": "https://github.com/bcollazo/deckgym-core",
+        "commit": "4ca6a864610b5defec1eaeee55ce7f5700f0fbc6",
+        "license": "AGPL-3.0",
+        "licenseSha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef"
+      },
+      "pokeos.set.json": {
+        "role": "Localized set names, booster identity only",
+        "url": "https://api.pokeos.com/api/tcg/setInfo?id=1319",
+        "retrievedAt": "2026-12-16T01:20:20.370Z",
+        "status": 200,
+        "bytes": 1485,
+        "sha256": "08a988c997b09157af611bb993d43468023ec38d4b6d2d3ca81ded6f511c3a1a",
+        "headers": {
+          "content-type": "application/json; charset=utf-8",
+          "etag": "W/\"08a988c997b09157af611bb993d43468023ec38d4b6d2d3ca81ded6f511c3a1a\"",
+          "date": "Wed, 16 Dec 2026 01:20:20 GMT",
+          "content-encoding": "br"
+        },
+        "license": "Original rights retained, no data license asserted"
+      },
+      "1028/meta.json": {
+        "url": "https://www.pokemonmeta.com/api/v1/cards?obtain.source=6b21d24a71d16bce25df4998&limit=200",
+        "retrievedAt": "2026-12-16T02:28:05.182Z",
+        "status": 200,
+        "bytes": 135089,
+        "sha256": "3b80d0b54486b57cd129d228ccca2cb90260ef2873af2117c0841da47d3bf2ba",
+        "headers": {
+          "content-type": "application/json; charset=utf-8",
+          "date": "Wed, 16 Dec 2026 02:28:05 GMT",
+          "content-encoding": "gzip"
+        },
+        "role": "Independent rule and mechanism comparison. Set-level obtain is not individual booster membership.",
+        "license": "Original rights retained. Public snapshot used for verification."
+      },
+      "way/assets_cardsData-4Vo86hwr.js": {
+        "url": "https://tcgpockettrades.com/assets/cardsData-4Vo86hwr.js",
+        "retrievedAt": "2026-12-16T02:08:20.928Z",
+        "status": 200,
+        "bytes": 1939425,
+        "sha256": "7bb7c80c6b2266b4db0e19e039e2396d0479fdfb1c9619e9f54873eba931ac72",
+        "headers": {
+          "content-type": "application/javascript",
+          "etag": "W/\"327b1950d6592198dbf9892acda2f6e8\"",
+          "date": "Wed, 16 Dec 2026 02:08:19 GMT",
+          "content-encoding": "br"
+        },
+        "role": "Printing identifiers, native names, costs, damage, types and stages. Not authoritative for booster eligibility.",
+        "license": "Original rights retained. Public snapshot used for verification."
+      },
+      "way/assets_i18n-DgRbFwFn.js": {
+        "url": "https://tcgpockettrades.com/assets/i18n-DgRbFwFn.js",
+        "retrievedAt": "2026-12-16T02:09:10.408Z",
+        "status": 200,
+        "bytes": 1055347,
+        "sha256": "e9f84c567f56bce89e754a4845925d09fe4817242978d8742cd50fefe1ea0c80",
+        "headers": {
+          "content-type": "application/javascript",
+          "etag": "W/\"ff62e853ab0f5019d8d3f35317c24991\"",
+          "date": "Wed, 16 Dec 2026 02:09:07 GMT",
+          "content-encoding": "br"
+        },
+        "role": "Localized game image paths and hash prefixes.",
+        "license": "Original rights retained. Public snapshot used for verification."
+      },
+      "way/en_previews_c2_": {
+        "url": "https://tcgpockettrades.com/en/previews/c2/",
+        "retrievedAt": "2026-12-16T02:07:49.311Z",
+        "status": 200,
+        "bytes": 73167,
+        "sha256": "45ff415315470709c29dfddd53ba3eb34a58dbb7b646c07e5c0cab168e02b73e",
+        "headers": {
+          "content-type": "text/html; charset=utf-8",
+          "date": "Wed, 16 Dec 2026 02:07:48 GMT",
+          "content-encoding": "br"
+        },
+        "role": "Numbered English images and distinction between pack cards and mission rewards.",
+        "license": "Original rights retained. Public snapshot used for verification."
+      },
+      "way/ja_previews_c2_": {
+        "url": "https://tcgpockettrades.com/ja/previews/c2/",
+        "retrievedAt": "2026-12-16T02:07:49.272Z",
+        "status": 200,
+        "bytes": 75972,
+        "sha256": "a8a1a01a5939e0edf55139745cb7385254a0c6935db3525516b7b4bd15be23ba",
+        "headers": {
+          "content-type": "text/html; charset=utf-8",
+          "date": "Wed, 16 Dec 2026 02:07:49 GMT",
+          "content-encoding": "br"
+        },
+        "role": "Numbered Japanese card faces and localized names.",
+        "license": "Original rights retained. Public snapshot used for verification."
+      },
+      "way/zh-Hant_previews_c2_": {
+        "url": "https://tcgpockettrades.com/zh-Hant/previews/c2/",
+        "retrievedAt": "2026-12-16T02:08:21.180Z",
+        "status": 200,
+        "bytes": 74960,
+        "sha256": "b2b409c62a4c0e32f71dad8a82dacb43adbbd18d96144671a3249485fac91677",
+        "headers": {
+          "content-type": "text/html; charset=utf-8",
+          "date": "Wed, 16 Dec 2026 02:08:20 GMT",
+          "content-encoding": "br"
+        },
+        "role": "Numbered Traditional Chinese card faces and localized names.",
+        "license": "Original rights retained. Public snapshot used for verification."
+      }
+    }
+  }
+}

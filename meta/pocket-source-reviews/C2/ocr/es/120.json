@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-120",
+  "locale": "es",
+  "sourceImageSha256": "646119c1a410e0a8d0d1dd74010e7faa7e681ffc9a3e473fe2f9c73fb2927f42",
+  "sourceImageBytes": 59078,
+  "chosen": {
+    "name": "Golisopod",
+    "evolveFrom": "Wimpod",
+    "description": "Hace lo que sea por conseguir la victoria. Si el rival se descuida, aprovecha para asestarle un golpe letal con sus pequeñas garras frontales.",
+    "attacks": [
+      {
+        "name": "Presión Armadura",
+        "effect": "Durante el próximo turno de tu rival, los ataques hacen -30 puntos de daño a este Pokémon."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Golisopod",
+        "illustrator": "Souichirou Gunjima",
+        "hp": 120,
+        "evolvesFrom": "Wimpod",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Presión Armadura",
+            "damage": "60",
+            "effect": "Durante el próximo turno de tu rival, los ataques hacen -30 puntos de daño a este Pokémon."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Hace lo que sea por conseguir la victoria. Si el rival se descuida, aprovecha para asestarle un golpe letal con sus pequeñas garras frontales.",
+        "uncertain": [
+          "illustrator",
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

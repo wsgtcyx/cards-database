@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-082",
+  "locale": "it",
+  "sourceImageSha256": "4c2b36a5cf1a8076baa78d4f66a97053478f9d48f7e50da39e078dbc0de15c99",
+  "sourceImageBytes": 57496,
+  "chosen": {
+    "name": "Grafaiai",
+    "evolveFrom": "Shroodle",
+    "description": "Traccia dei motivi sugli alberi della foresta con le dita imbrattate di saliva velenosa, il cui colore cambia in base all’alimentazione.",
+    "attacks": [
+      {
+        "name": "Colpo Velenoso",
+        "effect": "Il Pokémon attivo del tuo avversario viene avvelenato."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Grafiai",
+        "illustrator": "Natsumi Miyanoe",
+        "hp": 90,
+        "evolvesFrom": "Shroodle",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Colpo Velenoso",
+            "damage": "50",
+            "effect": "Il Pokémon attivo del tuo avversario viene avvelenato."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Traccia del moti sugli alberi della foresta con le dita imbrattate di saliva velenosa, il cui colore cambia in base all’alimentazione.",
+        "uncertain": [
+          "illustrator",
+          "evolvesFrom"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Colpo Velenoso",
+        "effect0": "Il Pokémon attivo del tuo avversario viene avvelenato.",
+        "flavor": "Traccia dei motivi sugli alberi della foresta con le dita imbrattate di saliva velenosa, il cui colore cambia in base all'alimentazione."
+      }
+    }
+  ]
+}

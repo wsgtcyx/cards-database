@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-047",
+  "locale": "fr",
+  "sourceImageSha256": "dd266741bd2aac977025ff977dba453f3d662b1a394e4e893c8ce7073ac35c76",
+  "sourceImageBytes": 69254,
+  "chosen": {
+    "name": "Hoopa",
+    "description": "Ce fauteur de troubles est doté d’anneaux qui déforment l’espace et lui permettent d’expédier au loin n’importe quel objet.",
+    "attacks": [
+      {
+        "name": "Mains Diaboliques",
+        "effect": "Un des Pokémon de votre adversaire est choisi au hasard 6 fois. Pour chaque fois où un Pokémon est choisi, il subit 20 dégâts."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Hoopa",
+        "illustrator": "Souichirou Gunjima",
+        "hp": 120,
+        "evolvesFrom": null,
+        "ability": {
+          "name": null,
+          "effect": null
+        },
+        "attacks": [
+          {
+            "name": "Mains Diaboliques",
+            "damage": null,
+            "effect": "Un des Pokémon de votre adversaire est choisi au hasard 6 fois. Pour chaque fois où un Pokémon est choisi, il subit 20 dégâts."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Ce fauteur de troubles est doté d'anneaux qui déforment l'espace et lui permettent d'expédier au loin n'importe quel objet.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Mains Diaboliques",
+        "effect0": "Un des Pokémon de votre adversaire est choisi au hasard 6 fois. Pour chaque fois où un Pokémon est choisi, il subit 20 dégâts.",
+        "flavor": "Ce fauteur de troubles est doté d'anneaux qui déforment l'espace et lui permettent d'expédier au loin n'importe quel objet."
+      }
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-109",
+  "locale": "ja",
+  "sourceImageSha256": "47b3c315ee161e4a78fd422e029f9eca431d3b234b401d3e764a052fbf8d6132",
+  "sourceImageBytes": 82762,
+  "chosen": {
+    "name": "メガマフォクシーex",
+    "evolveFrom": "テールナー",
+    "attacks": [
+      {
+        "name": "ミスティックフレア",
+        "effect": "相手のバトルポケモンをやけどとこんらんにする。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "メガマフォクシーex",
+        "illustrator": "Yoko Matsuno",
+        "hp": 210,
+        "evolvesFrom": "テールナー",
+        "ability": {
+          "name": "マフォクシーシェーマジシャンかじょうがえき",
+          "effect": "[Water]"
+        },
+        "attacks": [
+          {
+            "name": "ミスティックフレア",
+            "damage": "110",
+            "effect": "相手のバトルポケモンをやけどとこんらんにする。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [
+          "ability"
+        ]
+      }
+    }
+  ]
+}

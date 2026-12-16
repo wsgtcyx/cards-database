@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-080",
+  "locale": "en",
+  "sourceImageSha256": "425ea920fdb5f95247721651c9ea14456456b303c9248361c747f46f46107567",
+  "sourceImageBytes": 64796,
+  "chosen": {
+    "name": "Oranguru",
+    "description": "People used to mistake Oranguru for a human when they saw it issue command after command to the other Pokémon of the forest.",
+    "attacks": [
+      {
+        "name": "Whap Down"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Oranguru",
+        "illustrator": "Toshinobu Aoki",
+        "hp": 100,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Whap Down",
+            "damage": "50",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "People used to mistake Oranguru for a human when they saw it issue command after command to the other Pokémon of the forest.",
+        "uncertain": []
+      }
+    }
+  ]
+}

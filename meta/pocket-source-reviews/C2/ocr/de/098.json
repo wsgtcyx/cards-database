@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-098",
+  "locale": "de",
+  "sourceImageSha256": "3b106de107b6b0480de97c06079929597afc2a0e335a3823335970ef45848e45",
+  "sourceImageBytes": 103688,
+  "chosen": {
+    "name": "Sproxi",
+    "description": "Wer dieses friedfertige Pokémon verärgert, wird durch einen Biss mit seinen scharfen, giftgetränkten Schneidezähnen gelähmt.",
+    "attacks": [
+      {
+        "name": "Sprühwasser"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Sproxi",
+        "illustrator": null,
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Sprühwasser",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Jung und lebhaft, jungtiere von Pokémon verstecken sich oft in einem Meer aus Moos, Pilzen und Farnen.",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

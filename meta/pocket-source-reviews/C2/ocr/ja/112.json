@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-112",
+  "locale": "ja",
+  "sourceImageSha256": "3bf6860e3933ad21fea733a024d5187957f01d69359ec4cc4ae9b601caabcaf9",
+  "sourceImageBytes": 99630,
+  "chosen": {
+    "name": "メガシビルドンex",
+    "evolveFrom": "シビビール",
+    "attacks": [
+      {
+        "name": "ライデンキャノン",
+        "effect": "追加で{L}エネルギーが2個ついているなら、80ダメージ追加。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "メガシビルドンex",
+        "illustrator": "Kzuki, Mitsuhiro Arita",
+        "hp": 220,
+        "evolvesFrom": "シビビール",
+        "ability": {
+          "name": null,
+          "effect": null
+        },
+        "attacks": [
+          {
+            "name": "ライデンキャノン",
+            "damage": "120+",
+            "effect": "追加で[Lightning]エネルギーが2個ついているなら、80ダメージ追加。"
+          },
+          {
+            "name": "にげる",
+            "damage": null,
+            "effect": null
+          }
+        ],
+        "trainerEffect": "メガシンカexルール メガシンカexがきぜつしたとき、相手は3ポイントとる。",
+        "flavor": null,
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    }
+  ]
+}

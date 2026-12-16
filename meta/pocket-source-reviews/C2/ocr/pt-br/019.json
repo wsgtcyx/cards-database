@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-019",
+  "locale": "pt-br",
+  "sourceImageSha256": "d6024a7a50d875b5e030eb2803c4b5afa02287e48461ae550d3d2baee6547745",
+  "sourceImageBytes": 77500,
+  "chosen": {
+    "name": "Kingdra",
+    "evolveFrom": "Seadra",
+    "description": "Descansa profundamente no leito do oceano para acumular energia. Segundo dizem, causa tornados ao acordar.",
+    "attacks": [
+      {
+        "name": "Explosão Aquática",
+        "effect": "Este ataque causa 30 pontos de dano para cada Energia {W} ligada a este Pokémon."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Kingdra",
+        "illustrator": "Kozumosa Yasukuni",
+        "hp": 150,
+        "evolvesFrom": "Seadra",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Explosão Aquática",
+            "damage": "30×",
+            "effect": "Este ataque causa 30 pontos de dano para cada Energia [Water] ligada a este Pokémon."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Descansa profundamente no leito do oceano para acumular energia. Segundo dizem, causa tornados ao acordar.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Explosão Aquática",
+        "effect0": "Este ataque causa 30 pontos de dano para cada Energia {W} ligada a este Pokémon.",
+        "flavor": "Descansa profundamente no leito do oceano para acumular energia. Segundo dizem, causa tornados ao acordar."
+      }
+    }
+  ]
+}

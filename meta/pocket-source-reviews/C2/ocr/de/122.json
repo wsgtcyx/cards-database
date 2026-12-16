@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-122",
+  "locale": "de",
+  "sourceImageSha256": "2b9d0a15b1086a5fe8fd612f2a25e4bb8fd73381a1bc001f7e7b796e7b08bdca",
+  "sourceImageBytes": 68646,
+  "chosen": {
+    "name": "Wailmer",
+    "description": "Es prustet Meerwasser aus den Nasenlöchern, die über seinen Augen liegen. Außerdem frisst es täglich eine Tonne Lusardin.",
+    "attacks": [
+      {
+        "name": "Stillhalten",
+        "effect": "Heile 30 Schadenspunkte bei diesem Pokémon."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Wailmer",
+        "illustrator": "MAHOU",
+        "hp": 100,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Stillhalten",
+            "damage": null,
+            "effect": "Heile 30 Schadenspunkte bei diesem Pokémon."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Es sprüht Meerwasser aus den Nasenlöchern, die über seinen Augen liegen. Außerdem frisst es täglich eine Tonne Lusardin.",
+        "uncertain": [
+          "attack damage"
+        ]
+      }
+    }
+  ]
+}

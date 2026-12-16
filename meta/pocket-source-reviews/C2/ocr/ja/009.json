@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-009",
+  "locale": "ja",
+  "sourceImageSha256": "21885d2f9ada8010770e7249a9527804d5766ac3245b2d9bd491a77097973b5a",
+  "sourceImageBytes": 57954,
+  "chosen": {
+    "name": "ダダリン",
+    "description": "海底を 漂う 藻屑が 沈没船の 部品を 取りこんで ゴーストポケモンに 生まれ変わった。",
+    "attacks": [
+      {
+        "name": "つきとばす",
+        "effect": "相手のバトルポケモンをベンチポケモンと入れ替える。［バトル場に出すポケモンは相手が選ぶ。］"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "ダダリン",
+        "illustrator": "Midori Harada",
+        "hp": 100,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "つきとばす",
+            "damage": "50",
+            "effect": "相手のバトルポケモンをベンチポケモンと入れ替える。［バトル場に出すポケモンは相手が選ぶ。］"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "海底を　漂う　漂着が\n沈没船の　部品を　取りこんで\nゴーストポケモンに　生まれ変わった。",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "つきとばす",
+        "effect0": "相手のバトルポケモンをベンチポケモンと入れ替える。［バトル場に出すポケモンは相手が選ぶ。］",
+        "flavor": "海底を 漂う 藻屑が 沈没船の 部品を 取りこんで ゴーストポケモンに 生まれ変わった。"
+      }
+    }
+  ]
+}

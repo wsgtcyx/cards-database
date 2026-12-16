@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-100",
+  "locale": "ja",
+  "sourceImageSha256": "7da15297ee3fe8e83f1ed350394802e3e2b4c29ae957f84ff900bd70d4c08cb2",
+  "sourceImageBytes": 73550,
+  "chosen": {
+    "name": "メガマフォクシーex",
+    "evolveFrom": "テールナー",
+    "attacks": [
+      {
+        "name": "ミスティックフレア",
+        "effect": "相手のバトルポケモンをやけどとこんらんにする。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "メガシンカフレアex",
+        "illustrator": "Kensuke Saito",
+        "hp": 210,
+        "evolvesFrom": "テールナー",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "ミステイックワレア",
+            "damage": "110",
+            "effect": "相手のバトルポケモンをやけどとこんらんにする。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "メガシンカexをきぜつさせると、相手は3ポイントとる。",
+        "uncertain": [
+          "name",
+          "ability",
+          "trainerEffect"
+        ]
+      }
+    }
+  ]
+}

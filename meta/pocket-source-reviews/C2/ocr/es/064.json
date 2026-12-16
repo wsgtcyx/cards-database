@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-064",
+  "locale": "es",
+  "sourceImageSha256": "cac90ea87496c66ef4373a5bd5795553298dc055ae78918bf2f81482f4c16baf",
+  "sourceImageBytes": 65566,
+  "chosen": {
+    "name": "Pawniard",
+    "description": "Desafía sin temor a enemigos poderosos. Si es necesario, se aferra al rival y le clava las cuchillas que le recubren el cuerpo.",
+    "attacks": [
+      {
+        "name": "Corte"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Pawniard",
+        "illustrator": "HYOGONOSUKE",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Corte",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Desafía sin temor a enemigos poderosos. Si es necesario, se aferra al rival y clava las cuchillas que le recubren el cuerpo.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Corte",
+        "flavor": "Desafía sin temor a enemigos poderosos. Si es necesario, se aferra al rival y le clava las cuchillas que le recubren el cuerpo."
+      }
+    }
+  ]
+}

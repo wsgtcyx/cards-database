@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-006",
+  "locale": "fr",
+  "sourceImageSha256": "13efdcc778c233764e37fcb7137b6e970cce61498f04a4146589ea06a2667dd1",
+  "sourceImageBytes": 47438,
+  "chosen": {
+    "name": "Caratroc",
+    "description": "Il garde des Baies dans sa carapace. Pour éviter de se faire attaquer, il s’immobilise sous un rocher.",
+    "attacks": [
+      {
+        "name": "Double Fouet",
+        "effect": "Lancez 2 pièces. Cette attaque inflige 30 dégâts pour chaque côté face."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Caratroc",
+        "illustrator": "Kurato So",
+        "hp": 80,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Double Fouet",
+            "damage": "30×",
+            "effect": "Lancez 2 pièces. Cette attaque inflige 30 dégâts pour chaque côté face."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Il garde des Baies dans sa carapace. Pour éviter de se faire attaquer, il s’immobilise sous un rocher.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Double Fouet",
+        "effect0": "Lancez 2 pièces. Cette attaque inflige 30 dégâts pour chaque côté face.",
+        "flavor": "Il garde des Baies dans sa carapace. Pour éviter de se faire attaquer, il s’immobilise sous un rocher."
+      }
+    }
+  ]
+}

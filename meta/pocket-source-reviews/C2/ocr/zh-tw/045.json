@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-045",
+  "locale": "zh-tw",
+  "sourceImageSha256": "2e2fcb11a143f0e41ce034055cc5b893a7b42d89f51962aaef6fbde3f49bfe4f",
+  "sourceImageBytes": 47108,
+  "chosen": {
+    "name": "輕飄飄",
+    "description": "會用薄紗般的手腳纏住獵物，將對手拖進８０００公尺深的海中。",
+    "attacks": [
+      {
+        "name": "潑水"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "輕飄飄",
+        "illustrator": "miki kudo",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "溺水",
+            "damage": "30",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "會用薄紗般的手腳 捕住獵物，常待于拘速 ８０００公尺深的海中。",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "潑水",
+        "flavor": "會用深的蛻的手腳 捕住獵物，將對手拖進 8000公尺深的海中。"
+      }
+    }
+  ]
+}

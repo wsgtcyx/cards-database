@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-020",
+  "locale": "en",
+  "sourceImageSha256": "b4193748f66f555ce51c4f82f5311b0982adb6048b842650e3881b5144b9a0ac",
+  "sourceImageBytes": 79991,
+  "chosen": {
+    "name": "Staryu",
+    "description": "If you visit a beach at the end of summer, you'll be able to see groups of Staryu lighting up in a steady rhythm.",
+    "attacks": [
+      {
+        "name": "Spinning Attack"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Staryu",
+        "illustrator": "Suwyoshi Kizuki",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Spinning Attack",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "If you visit a beach at the end of summer, you'll be able to see groups of Staryu lighting up in a steady rhythm.",
+        "uncertain": []
+      }
+    }
+  ]
+}

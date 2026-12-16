@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-127",
+  "locale": "pt-br",
+  "sourceImageSha256": "0d487d575729b8a50cb08111388fc0c62287010aed5b6ca473be54b4f5c67ce9",
+  "sourceImageBytes": 71170,
+  "chosen": {
+    "name": "Exeggutor de Alola ex",
+    "evolveFrom": "Exeggcute",
+    "attacks": [
+      {
+        "name": "Martelada Pescoçuda",
+        "effect": "Um dos Pokémon no Banco do seu oponente é escolhido aleatoriamente. Este ataque também causa 50 pontos de dano a ele."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Exeggutor de Alola ex",
+        "illustrator": "PLANETA Igarashi",
+        "hp": 180,
+        "evolvesFrom": "Exeggcute",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Martelada Pescocuda",
+            "damage": "100",
+            "effect": "Um dos Pokémon no Banco do seu oponente é escolhido aleatoriamente. Este ataque também causa 50 pontos de dano a ele."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Martelada Pescoçuda",
+        "effect0": "Um dos Pokémon no Banco do seu oponente é escolhido aleatoriamente. Este ataque também causa 50 pontos de dano a ele."
+      }
+    }
+  ]
+}

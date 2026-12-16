@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-017",
+  "locale": "es",
+  "sourceImageSha256": "40a981ba8a8926603fc1aaf1098963458d04af5aada2de52de94453ed6864c4e",
+  "sourceImageBytes": 82286,
+  "chosen": {
+    "name": "Horsea",
+    "description": "Si es atacado por un enemigo, por muy grande que sea, nada veloz a un lugar seguro gracias a su fornida aleta dorsal.",
+    "attacks": [
+      {
+        "name": "Aleta Afilada"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Horsea",
+        "illustrator": "Yuriko Akase",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Aleta Afilada",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Si es atacado por un enemigo, por muy grande que sea, nada veloz a un lugar seguro gracias a su fornida aleta dorsal.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Aleta Afilada",
+        "flavor": "Si es atacado por un enemigo, por muy grande que sea, nada veloz a un lugar seguro gracias a su fornida aleta dorsal."
+      }
+    }
+  ]
+}

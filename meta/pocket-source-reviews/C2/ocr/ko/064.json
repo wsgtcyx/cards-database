@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-064",
+  "locale": "ko",
+  "sourceImageSha256": "adca3ed2bb63e4175733138bd8dbcd3d4b456da414c7a0527d927bdd788e6825",
+  "sourceImageBytes": 65892,
+  "chosen": {
+    "name": "자망칼",
+    "description": "강한 상대에게도 겁먹지 않고 덤빈다. 여차하면 상대에게 달라붙어서 몸에 달린 칼날로 찌른다.",
+    "attacks": [
+      {
+        "name": "풀베기"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "자망칼",
+        "illustrator": "MYOGONOSUKE",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "풀베기",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "강한 상대에겐도 겁먹지 않고 덤빈다. 여자힘껏 상대에게 날라면서 몸이 돌칼 같은 날로 새롭다.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "풀베기",
+        "flavor": "강한 상대에게도 겁먹지 않고 덤빈다. 여자시면 상대에게 올라타면서 등이 닿고 간발로 찢는다."
+      }
+    }
+  ]
+}

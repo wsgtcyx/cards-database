@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-002",
+  "locale": "es",
+  "sourceImageSha256": "2892b1761cf057b9acf28a53821741eb6e083ca65dff5df0e594b4265d3aaa65",
+  "sourceImageBytes": 60562,
+  "chosen": {
+    "name": "Gloom",
+    "evolveFrom": "Oddish",
+    "description": "El fluido que le cae lentamente de la boca no es saliva, sino una especie de néctar que utiliza para atraer a sus presas.",
+    "attacks": [
+      {
+        "name": "Bofetón"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Gloom",
+        "illustrator": "Haru Akasaka",
+        "hp": 70,
+        "evolvesFrom": "Oddish",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Bofetón",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "El fluido que le cae lentamente de la boca no es saliva, sino una especie de néctar que utiliza para atraer a sus presas.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Bofetón",
+        "flavor": "El fluido que le cae lentamente de la boca no es saliva, sino una especie de néctar que utiliza para atraer a sus presas."
+      }
+    }
+  ]
+}

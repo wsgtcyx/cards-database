@@ -68,7 +68,7 @@ Set API 将其编译为：
 }
 ```
 
-`Card.boosters` 只用于区分多 booster set 中的掉落来源：
+`Card.boosters` 区分可抽取来源，也可标明集合中没有普通卡包来源的印次。
 
 ```ts
 boosters: ["mewtwo"]
@@ -78,10 +78,12 @@ boosters: [] // 不从该 set 的普通 booster 掉落
 
 仓库既有规则：
 
-- 单包：Mythical Island、Triumphant Light、Shining Revelry、Eevee Grove、Crimson Blaze、Fantastical Parade 等卡牌不写 `boosters`；
+- 单包中可抽取的卡片省略 `boosters`。未列入该包的卡片显式写 `boosters: []`，例如 C2-099 和 C2-116。
 - 多包：Genetic Apex、Space-Time Smackdown、Celestial Guardians 等每张卡显式写 `boosters`，但不从普通包掉落的奖励卡可以为空数组。
 
 因此 `Card.boosters === undefined` 在单包集合中表示“属于该 set 的唯一 booster”，不是数据缺失。
+
+在审定配置的 `nonPackIds` 和发布清单的 `set.nonPackIds` 列出全部无普通卡包来源的印次，填写本集合内不重复的完整卡号。审计可单独读取任一名单，两个来源都声明时必须一致。`imagesPolicy.boosterImageLocales` 列出已验证的原生包装语言，Set 标志和 booster 图址应与对应语言的 R2 对象一致。
 
 ## 下游 gacha rarity
 

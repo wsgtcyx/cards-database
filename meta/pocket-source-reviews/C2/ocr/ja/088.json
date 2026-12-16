@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-088",
+  "locale": "ja",
+  "sourceImageSha256": "9055b6287d395d3c41e4035bb6c51be52ca6f966040193eefaa5d2aaa2c984f1",
+  "sourceImageBytes": 46576,
+  "chosen": {
+    "name": "しずんだ神殿",
+    "effect": "おたがいのベンチポケモン全員は、相手のワザや特性のダメージを受けない。"
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "しずんだ神殿",
+        "illustrator": "AYUMI ODASHIMA",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "おたがいのベンチポケモン全員は、相手のワザや特性のダメージを受けない。",
+        "flavor": null,
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "trainerEffect": "おたがいのベンチポケモン全員は、相手のワザや特性のダメージを受けない。"
+      }
+    }
+  ]
+}

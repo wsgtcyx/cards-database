@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-085",
+  "locale": "de",
+  "sourceImageSha256": "b2ba5c121f01f2e1a140c3de8e853b8a3f63b646e9ae094e58fa02c7d40e59fa",
+  "sourceImageBytes": 41078,
+  "chosen": {
+    "name": "Canary",
+    "effect": "Nimm 2 zufällige Basis-{L}-Pokémon aus deinem Deck auf deine Hand."
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Canary",
+        "illustrator": "Cona Nitanda",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "Nimm 2 zufällige Basis-[Colorless]-Pokémon aus deinem Deck auf deine Hand.",
+        "flavor": null,
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "trainerEffect": "Nimm 2 zufällige Basis-{L}-Pokémon aus deinem Deck auf deine Hand."
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-096",
+  "locale": "zh-tw",
+  "sourceImageSha256": "79f2455fef743a91e6c71f7d647b675a3282270dbb9e8df930d223ca6f9b1d4a",
+  "sourceImageBytes": 83694,
+  "chosen": {
+    "name": "酷豹",
+    "evolveFrom": "扒手貓",
+    "description": "雖然人們容易被牠美麗的毛皮和姿態所迷惑，但牠其實是一種善變而凶暴的寶可夢。",
+    "attacks": [
+      {
+        "name": "扣殺抽出",
+        "effect": "從自己的牌庫抽出1張卡。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "諾狃",
+        "illustrator": "MPC",
+        "hp": 90,
+        "evolvesFrom": "鈴鐺響進化",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "扣殺抽出",
+            "damage": "30",
+            "effect": "從自己的牌庫抽出1張卡"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [
+          "illustrator",
+          "evolvesFrom"
+        ]
+      }
+    }
+  ]
+}

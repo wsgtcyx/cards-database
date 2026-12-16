@@ -3,6 +3,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { pathToFileURL } from 'node:url'
 import { createHash } from 'node:crypto'
+import { nonPackCardIds } from './utils/pocket-pack-membership.mjs'
 
 const objectSource = value => JSON.stringify(value, null, 4).replace(/^(\s*)"([A-Za-z_$][\w$]*)":/gm, '$1$2:')
 
@@ -22,6 +23,7 @@ export function renderReviewedSet(config, cards, audit) {
 	assert.equal(audit.passed, true, 'Localization audit must pass before metadata is written')
 	assert(Number.isSafeInteger(config.total) && config.total > 0, 'total must be a positive integer')
 	assert.equal(Object.keys(cards).length, config.total)
+	const nonPackIds = nonPackCardIds(config.nonPackIds, new Set(Object.keys(cards)))
 	const strictLocales = ['ja', 'ko'].filter(locale => config.nameLocales.includes(locale) || config.ruleLocales.includes(locale))
  for (const locale of strictLocales) {
   const language = locale === 'ja' ? 'Japanese' : 'Korean'
@@ -32,6 +34,12 @@ export function renderReviewedSet(config, cards, audit) {
  }
 
 	const image = (number) => Object.fromEntries(config.ruleLocales.map(locale => [locale, `${config.r2Origin}/${locale}/tcgp/${config.setId}/${number}`]))
+	const boosterLocales = config.imagesPolicy?.boosterImageLocales ?? ['en', ...strictLocales]
+	assert(Array.isArray(boosterLocales) && ['en', ...strictLocales].every(locale => boosterLocales.includes(locale))
+		&& boosterLocales.every(locale => config.nameLocales.includes(locale)), 'Invalid booster image locales')
+	const boosterImages = (slug, file) => Object.fromEntries(config.nameLocales.map(locale => [
+		locale, `${config.r2Origin}/${boosterLocales.includes(locale) ? locale : 'en'}/tcgp/${config.setId}/boosters/${slug}/${file}.webp`,
+	]))
 	const files = {}
 	for (let number = 1; number <= config.total; number++) {
 		const localId = String(number).padStart(3, '0')
@@ -61,6 +69,7 @@ export function renderReviewedSet(config, cards, audit) {
 			if (item.effect) assert(item.effect[locale], `${id}.${group}: missing ${locale} effect`)
 		}
 		assert(Array.isArray(card.boosters) && card.boosters.every(id => config.boosters.some(b => b.slug === id)), `${id}: invalid pack membership`)
+		if (nonPackIds) assert.equal(card.boosters.length === 0, nonPackIds.has(id), `${id}: pack membership disagrees with configuration`)
 		const renderedCard = structuredClone(card)
 		if (config.boosters.length === 1 && renderedCard.boosters.length === 1) delete renderedCard.boosters
 		const fallbackText = text => ({ ...text, ...Object.fromEntries(config.nameLocales.filter(locale => !config.ruleLocales.includes(locale)).map(locale => [locale, text.en])) })
@@ -71,12 +80,12 @@ export function renderReviewedSet(config, cards, audit) {
 	}
 	const set = {
 		id: config.setId, name: config.setNames,
-		logo: Object.fromEntries(['en', ...strictLocales].map(locale => [locale, `${config.r2Origin}/${locale}/tcgp/${config.setId}/boosters/${config.boosters[0].slug}/logo`])),
+		logo: Object.fromEntries(boosterLocales.map(locale => [locale, `${config.r2Origin}/${locale}/tcgp/${config.setId}/boosters/${config.boosters[0].slug}/logo`])),
 		cardCount: { official: config.officialCount },
 		boosters: Object.fromEntries(config.boosters.map(booster => [booster.slug, {
 			name: booster.names,
-			logo: Object.fromEntries(config.nameLocales.map(locale => [locale, `${config.r2Origin}/${strictLocales.includes(locale) ? locale : 'en'}/tcgp/${config.setId}/boosters/${booster.slug}/logo.webp`])),
-			artwork_front: Object.fromEntries(config.nameLocales.map(locale => [locale, `${config.r2Origin}/${strictLocales.includes(locale) ? locale : 'en'}/tcgp/${config.setId}/boosters/${booster.slug}/artwork_front.webp`])),
+			logo: boosterImages(booster.slug, 'logo'),
+			artwork_front: boosterImages(booster.slug, 'artwork_front'),
 		}])),
 		releaseDate: config.releaseDate,
 	}

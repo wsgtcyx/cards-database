@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-099",
+  "locale": "zh-tw",
+  "sourceImageSha256": "9adb35b077eff7ec1cfb7d8c0d66ea076f97449df7ce6498a548f3f66831338e",
+  "sourceImageBytes": 66094,
+  "chosen": {
+    "name": "銀色之羽",
+    "effect": "從自己的棄牌區將2個{W}能量附於戰鬥場的「洛奇亞ex」身上。"
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "銀色之羽",
+        "illustrator": "Yuu Nishida",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "從自己的棄牌區將2個[Colorless]能量附於戰鬥場的「洛奇亞ex」身上。",
+        "flavor": "在自己的回合時，物品卡可不限張數使用。",
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    }
+  ]
+}

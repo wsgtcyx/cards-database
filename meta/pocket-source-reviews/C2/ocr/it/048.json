@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-048",
+  "locale": "it",
+  "sourceImageSha256": "efa39ed95efc44fc2476de2a306a6f79b0fae2c96b33f8ff9cfa474dcfce9088",
+  "sourceImageBytes": 54688,
+  "chosen": {
+    "name": "Sinistea",
+    "description": "Nasce quando l’anima di una persona morta in solitudine prende possesso di una tazza di tè lasciata a metà. Si palesa spesso in case e hotel.",
+    "attacks": [
+      {
+        "name": "Doppiapesca",
+        "effect": "Ciascun giocatore pesca una carta."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Sinistea",
+        "illustrator": "Kouki Saitou",
+        "hp": 30,
+        "evolvesFrom": null,
+        "ability": {
+          "name": "Doppiapesca",
+          "effect": "Ciascun giocatore pesca una carta."
+        },
+        "attacks": [
+          {
+            "name": "debolezza",
+            "damage": "+20",
+            "effect": null
+          },
+          {
+            "name": "ritirata",
+            "damage": null,
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Nasce quando l'anima di una persona morta in solitudine prende possesso di una tazza di tè lasciata a metà. Si palesa spesso in case e hotel.",
+        "uncertain": [
+          "attacks"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Doppiapesca",
+        "effect0": "Ciascun giocatore pesca una carta.",
+        "flavor": "Nasce quando l'anima di una persona morta in solitudine prende possesso di una tazza di tè lasciata a metà. Si palesa spesso in case e hotel."
+      }
+    }
+  ]
+}

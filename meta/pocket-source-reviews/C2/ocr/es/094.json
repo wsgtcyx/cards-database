@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-094",
+  "locale": "es",
+  "sourceImageSha256": "e85fb88851d187480e11b067cb7119a431d94362a2b68e65b7cefeff66a4ff56",
+  "sourceImageBytes": 97022,
+  "chosen": {
+    "name": "Polteageist",
+    "evolveFrom": "Sinistea",
+    "description": "Su cuerpo, hecho de té, tiene un sabor particular pero agradable. Sin embargo, beber demasiado puede resultar mortal.",
+    "attacks": [
+      {
+        "name": "Poltergeist",
+        "effect": "Mira las cartas de la mano de tu rival. Este ataque hace 40 puntos de daño por cada carta de Entrenador que encuentres entre ellas."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Polteageist",
+        "illustrator": "Kuroimori",
+        "hp": 80,
+        "evolvesFrom": "Sinistea",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Poltergeist",
+            "damage": "40×",
+            "effect": "Mira las cartas de la mano de tu rival. Este ataque hace 40 puntos de daño por cada carta de Entrenador que encuentres entre ellas."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Si alguien pierde de él, tiene un sabor peculiar, pero apreciable. Sin embargo, beber demasiado puede resultar mortal.",
+        "uncertain": [
+          "illustrator",
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

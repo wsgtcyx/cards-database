@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-067",
+  "locale": "ja",
+  "sourceImageSha256": "215cae4987ca0e9e35581ab82e271483e14ec446e4cf921c811433b712e9d891",
+  "sourceImageBytes": 81764,
+  "chosen": {
+    "name": "クズモー",
+    "description": "海に 漂う 藻屑に 紛れて敵の 目を ごまかす。 腐った海藻を 食べて 毒を 作る。",
+    "attacks": [
+      {
+        "name": "どくえき",
+        "effect": "相手のバトルポケモンをどくにする。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "クズモー",
+        "illustrator": "Tomokazu Komiya",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "どくえき",
+            "damage": null,
+            "effect": "相手のバトルポケモンをどくにする。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "海に　漂う　海雨に　紛れて\n敵の　目を　ごまかす　技を\n海藻を　食べて　身を　作る。",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "どくえき",
+        "effect0": "相手のバトルポケモンをどくにする。",
+        "flavor": "海に　漂う　海藻に　紛れて 敵の　目を　ごまかす。腐った 海藻を　食べて　身を　作る。"
+      }
+    }
+  ]
+}

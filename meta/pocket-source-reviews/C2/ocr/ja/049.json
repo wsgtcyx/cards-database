@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-049",
+  "locale": "ja",
+  "sourceImageSha256": "35773eb8d36351c4af1dc31211ab78d7559b9c5b89c66ae3e5f98bdb6efd4564",
+  "sourceImageBytes": 62420,
+  "chosen": {
+    "name": "ポットデス",
+    "evolveFrom": "ヤバチャ",
+    "description": "紅茶で できた 体はクセは あるものの 美味しいが飲みすぎると 死んでしまうことも。",
+    "attacks": [
+      {
+        "name": "ポルターガイスト",
+        "effect": "相手の手札のオモテをすべて見て、その中にあるトレーナーズの枚数×40ダメージ。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "ポットデス",
+        "illustrator": "Apios",
+        "hp": 80,
+        "evolvesFrom": "ヤバチャ",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "ポルターガイスト",
+            "damage": "40×",
+            "effect": "相手の手札のオモテをすべて見て、その中にあるトレーナーズの枚数×40ダメージ。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "紅茶で できた 体は\nクセは あるものの 美味しいが\n飲みすぎると 死んでしまうことも。",
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "ポルターガイスト",
+        "effect0": "相手の手札のオモテをすべて見て、その中にあるトレーナーズの枚数×40ダメージ。",
+        "flavor": "紅茶で できた 体は クセは あるものの 美味しいが 飲みすぎると 死んでしまうことも。"
+      }
+    }
+  ]
+}

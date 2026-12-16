@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-089",
+  "locale": "de",
+  "sourceImageSha256": "c4504929b8b1637248119455e6eebbfb0a4e770f2fb4e1edeeb305e49dcc0b68",
+  "sourceImageBytes": 88538,
+  "chosen": {
+    "name": "Blubella",
+    "evolveFrom": "Duflor",
+    "description": "Durch den Einfluss des Sonnensteins ist es nun tagaktiv. Es tanzt gern in der Sonne.",
+    "attacks": [
+      {
+        "name": "Blütenwirbel",
+        "effect": "Diese Attacke fügt jedem Pokémon deines Gegners 40 Schadenspunkte zu."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Blubella",
+        "illustrator": "Mina Nakai",
+        "hp": 130,
+        "evolvesFrom": "Dusclops",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Blütenwirbel",
+            "damage": "",
+            "effect": "Diese Attacke fügt jedem Pokémon deines Gegners 40 Schadenspunkte zu."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Bringt den Frühling des Anführers. Es ist so, ein gutes Ding, Brrrr.",
+        "uncertain": [
+          "illustrator",
+          "evolvesFrom",
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

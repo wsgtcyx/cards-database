@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-083",
+  "locale": "fr",
+  "sourceImageSha256": "b7101b59e1099d8dbee71dc222bb0f9f81c046182f29675a60c715ed58a56c6d",
+  "sourceImageBytes": 39986,
+  "chosen": {
+    "name": "Argent'Aile",
+    "effect": "Attachez 2 Énergies {W} de votre pile de défausse à votre Lugia-ex sur le Poste Actif."
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Argent'Aile",
+        "illustrator": "Toyste Beach",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "Attachez 2 Énergies [Psychic] de votre pile de défausse à votre Lugia-ex sur le Poste Actif.",
+        "flavor": null,
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "trainerEffect": "Attachez 2 Énergies {W} de votre pile de défausse à votre Lugia-ex sur le Poste Actif."
+      }
+    }
+  ]
+}

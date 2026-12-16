@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-130",
+  "locale": "it",
+  "sourceImageSha256": "0bd1f67ec904c8d3ed827c3377aff9a059f2d517c60cac150f2ad02ea6b525b1",
+  "sourceImageBytes": 75386,
+  "chosen": {
+    "name": "Mega Eelektross-ex",
+    "evolveFrom": "Eelektrik",
+    "attacks": [
+      {
+        "name": "Cannone Fulminante",
+        "effect": "Se questo Pokémon ha almeno 2 Energie {L} extra assegnate, questo attacco infligge 80 danni in più."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Mega Eelektross ex",
+        "illustrator": "N-DESIGN Inc.",
+        "hp": 220,
+        "evolvesFrom": "Eelektrik",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Cannone Fulminante",
+            "damage": "120+",
+            "effect": "Se questo Pokémon ha almeno 2 Energie [Lightning] extra assegnate, questo attacco infligge 80 danni in più."
+          }
+        ],
+        "trainerEffect": "Regola ex Megaevoluzione: Il tuo avversario prende 3 punti ogni volta che uno dei tuoi Pokémon ex Megaevoluzione va KO.",
+        "flavor": null,
+        "uncertain": [
+          "trainerEffect",
+          "illustrator"
+        ]
+      }
+    }
+  ]
+}

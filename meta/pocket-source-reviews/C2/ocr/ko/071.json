@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-071",
+  "locale": "ko",
+  "sourceImageSha256": "a582de74d56c971dc7d6531525e5406677670be8e2aa49bfa4352bc8a01ce8a5",
+  "sourceImageBytes": 66650,
+  "chosen": {
+    "name": "입치트",
+    "description": "얌전한 얼굴로 상대를 방심하게 만들고 큰 턱으로 덥석 문다. 한번 물면 절대로 놓지 않는다.",
+    "attacks": [
+      {
+        "name": "허찌르기",
+        "effect": "동전을 1번 던져서 뒷면이 나오면 이 기술은 실패한다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "입치트",
+        "illustrator": "sowsow",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "허찌르기",
+            "damage": "60",
+            "effect": "동전을 1번 던져서 뒷면이 나오면 이 기술은 실패한다."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "암철한 얼굴로 상대를 방심하게 만들고 큰 덩어리로 덮친다. 한번 물면 절대로 놓지 않는다.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "허찌르기",
+        "effect0": "동전을 1번 던져서 뒷면이 나오면 이 기술은 실패한다.",
+        "flavor": "얌전한 얼굴로 상대를 방심하게 만들고 큰 턱으로 덥석 문다. 한번 물면 절대로 놓지 않는다."
+      }
+    }
+  ]
+}

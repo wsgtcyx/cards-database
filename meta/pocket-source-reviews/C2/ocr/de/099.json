@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-099",
+  "locale": "de",
+  "sourceImageSha256": "bc01f82fdd5f6f8c27db431b07e7aced46cf2d13c8a8a5f22740f679175996ce",
+  "sourceImageBytes": 68928,
+  "chosen": {
+    "name": "Silberflügel",
+    "effect": "Lege 2 {W}-Energien aus deinem Ablagestapel an dein Lugia-ex in der Aktiven Position an."
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Silberflügel",
+        "illustrator": "Misa Tsutome",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "Lege 2 [Colorless]-Energien aus deinem Ablagestapel an dein Lugia-EX in der Aktiven Position an. Du kannst während deines Zuges beliebig viele Itemkarten spielen.",
+        "flavor": null,
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    }
+  ]
+}

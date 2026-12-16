@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-016",
+  "locale": "pt-br",
+  "sourceImageSha256": "ce9e701adc041c0c855bb990243562b6be0346ffde47fc57cc005ee52b61f531",
+  "sourceImageBytes": 64952,
+  "chosen": {
+    "name": "Centiskorch",
+    "evolveFrom": "Sizzlipede",
+    "description": "Ao se aquecer, seu corpo atinge temperaturas de cerca de 800 °C. Usa seu corpo como um chicote, lançando-se contra seus inimigos.",
+    "attacks": [
+      {
+        "name": "Calor Rastejante"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Centiskorch",
+        "illustrator": "Hitoshi Shin Nogasawa",
+        "hp": 120,
+        "evolvesFrom": "Sizzlipede",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Calor Rastejante",
+            "damage": "120",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Ao se aquecer, seu corpo atinge temperaturas de cerca de 800 °C. Usa seu corpo como um chicote, lançando-se contra seus inimigos.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Calor Rastejante",
+        "flavor": "Ao se aquecer, seu corpo atinge temperaturas de cerca de 800 °C. Usa seu corpo como um chicote, lançando-se contra seus inimigos."
+      }
+    }
+  ]
+}

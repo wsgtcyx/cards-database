@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-059",
+  "locale": "ja",
+  "sourceImageSha256": "a7071563693613da412c6faed0960fffe263a00dc8f32a188c4e2741ee666828",
+  "sourceImageBytes": 55296,
+  "chosen": {
+    "name": "シロデスナ",
+    "evolveFrom": "スナバァ",
+    "description": "小さな ポケモンを 砂の体に引きずり込み 好きなときに 生気を吸い取る 恐ろしい ポケモン。",
+    "attacks": [
+      {
+        "name": "サンドホロウ"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "シロデスナ",
+        "illustrator": "Koichi Saitou",
+        "hp": 140,
+        "evolvesFrom": "スナバァから進化",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "サンドホロウ",
+            "damage": "100",
+            "effect": "弱点 [Grass] +20"
+          },
+          {
+            "name": "にげる",
+            "damage": null,
+            "effect": "[Colorless][Colorless][Colorless][Colorless]"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "小さな　ポケモンを　砂の体に\n引きずり込み　好きなときに　生気を\n吸い取る　恐ろしい　ポケモン。",
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "サンドホロウ",
+        "flavor": "小さな ポケモンを 砂の体に 引きずり込み 好きなときに 生気を 吸い取る 恐ろしい ポケモン。"
+      }
+    }
+  ]
+}

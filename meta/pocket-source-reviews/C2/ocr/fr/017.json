@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-017",
+  "locale": "fr",
+  "sourceImageSha256": "206956f0337b93d214619b156cb593b463d1653649d5be1c9f94938b286d94ac",
+  "sourceImageBytes": 82670,
+  "chosen": {
+    "name": "Hypotrempe",
+    "description": "S’il est attaqué par des adversaires de grande taille, il s’enfuit en nageant agilement grâce à sa nageoire dorsale développée.",
+    "attacks": [
+      {
+        "name": "Aileron-Rasoir"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Hypotrempe",
+        "illustrator": "Yuriko Akase",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Aileron-Rasoir",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "S'il est attaqué par des adversaires de grande taille, il s'enfuit en nageant vivement grâce à sa nageoire dorsale développée.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Aileron-Rasoir",
+        "flavor": "S'il est attaqué par des adversaires de grande taille, il s'enfuit en nageant agilement grâce à sa nageoire dorsale développée."
+      }
+    }
+  ]
+}

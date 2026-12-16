@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-010",
+  "locale": "it",
+  "sourceImageSha256": "e67711bb28a5173d06f00462b8225d66dc1b92ec27c1cdec68ee3fb35ea25a4f",
+  "sourceImageBytes": 54756,
+  "chosen": {
+    "name": "Larvesta",
+    "description": "Veniva chiamato la \"larva che ha rubato il sole\". Con le fiamme che lancia dalle corna può tagliare anche lastre di ferro.",
+    "attacks": [
+      {
+        "name": "Carica"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Larvesta",
+        "illustrator": "Kagemaru Himeno",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Carica",
+            "damage": "10",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Veniva chiamato la \"larva che ha rubato il sole\". Con le fiamme che lancia dalle corna può tagliare anche lastre di ferro.",
+        "uncertain": [
+          "damage"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Carica",
+        "flavor": "Veniva chiamato la \"larva che ha rubato il sole\". Con le fiamme che lancia dalle corna può tagliare anche lastre di ferro."
+      }
+    }
+  ]
+}

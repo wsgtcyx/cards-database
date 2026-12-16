@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-001",
+  "locale": "zh-tw",
+  "sourceImageSha256": "3e257e8f1c28312344c2256f9faa3cca2ebcf8188c37ae687bca9d35fafe41b3",
+  "sourceImageBytes": 46144,
+  "chosen": {
+    "name": "走路草",
+    "description": "別名謎行草。據說每到夜裡，牠會用２條根走上長達３００公尺的距離。",
+    "attacks": [
+      {
+        "name": "踩"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "走路草",
+        "illustrator": "Midori Harada",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "踢擊",
+            "damage": "+20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "別名惡行草。",
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "踩",
+        "flavor": "別名旅行草。 據說每到夜裡，牠會用2條根 走上長達300公尺的距離。"
+      }
+    }
+  ]
+}

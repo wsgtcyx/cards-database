@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-033",
+  "locale": "it",
+  "sourceImageSha256": "c11d5f6ab7023ab42739a193339ba97f60c41e1fb5d6fac0d5e28955ddff5d45",
+  "sourceImageBytes": 50878,
+  "chosen": {
+    "name": "Rotom",
+    "description": "Il suo corpo simile all’elettricità può introdursi in alcuni apparecchi, di cui prende il controllo per combinare guai.",
+    "attacks": [
+      {
+        "name": "Rottami Scintillanti",
+        "effect": "Questo attacco infligge 10 danni in più per ogni carta Strumento nella tua pila degli scarti."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Rotom",
+        "illustrator": "Fujimoro Gold",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Rottami Scintillanti",
+            "damage": "10+",
+            "effect": "Questo attacco infligge 10 danni in più per ogni carta Strumento nella tua pila degli scarti."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Il suo corpo simile all'elettricità può introdursi in alcuni apparecchi, di cui prende il controllo per combinare guai.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Rottami Scintillanti",
+        "effect0": "Questo attacco infligge 10 danni in più per ogni carta Strumento nella tua pila degli scarti.",
+        "flavor": "Il suo corpo simile all'elettricità può introdursi in alcuni apparecchi, di cui prende il controllo per combinare guai."
+      }
+    }
+  ]
+}

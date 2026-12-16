@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-128",
+  "locale": "pt-br",
+  "sourceImageSha256": "7e1d10c4ec35e778075cd191b989cd51f6946fa7bc4b2529e2682ebf155075ce",
+  "sourceImageBytes": 58754,
+  "chosen": {
+    "name": "Wailord ex",
+    "evolveFrom": "Wailmer",
+    "attacks": [
+      {
+        "name": "Ondas Encantadas",
+        "effect": "Este Pokémon se recupera de todas as Condições Especiais."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Wailord ex",
+        "illustrator": "PLANETA ICG Works",
+        "hp": 250,
+        "evolvesFrom": "Evolui de Wailmer",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Ondas Encantadas",
+            "damage": "100",
+            "effect": "Este Pokémon se recupera de todas as Condições Especiais."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Ondas Encantadas",
+        "effect0": "Este Pokémon se recupera de todas as Condições Especiais."
+      }
+    }
+  ]
+}

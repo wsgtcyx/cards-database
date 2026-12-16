@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-022",
+  "locale": "pt-br",
+  "sourceImageSha256": "cc0ef9fb73ce7805cdc66ab237f3f344827dd863136dfad3858f3a0a509289e2",
+  "sourceImageBytes": 71468,
+  "chosen": {
+    "name": "Lapras",
+    "description": "Cruza os mares transportando pessoas em suas costas. Pode entoar uma melodia encantadora quando está de bom humor.",
+    "attacks": [
+      {
+        "name": "Disparo de Tornado",
+        "effect": "Descarte 1 Energia {W} deste Pokémon, e este ataque também causa 30 pontos de dano a 1 dos Pokémon no Banco do seu oponente."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Lapras",
+        "illustrator": "kodama",
+        "hp": 100,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Disparo de Tornado",
+            "damage": "40",
+            "effect": "Descarte 1 Energia [Water] deste Pokémon, e este ataque também causa 30 pontos de dano a 1 dos Pokémon no Banco do seu oponente."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Cruza os mares transportando pessoas em suas costas. Pode cantar uma melodia encantadora quando está de bom humor.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Disparo de Tornado",
+        "effect0": "Descarte 1 Energia {W} deste Pokémon, e este ataque também causa 30 pontos de dano a 1 dos Pokémon no Banco do seu oponente.",
+        "flavor": "Cruza os mares transportando pessoas em suas costas. Pode entoar uma melodia encantadora quando está de bom humor."
+      }
+    }
+  ]
+}

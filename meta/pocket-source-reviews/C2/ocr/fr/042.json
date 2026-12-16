@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-042",
+  "locale": "fr",
+  "sourceImageSha256": "c96e155f18c12a6efae1e233fe54cf5bd2c669053e41afd68db6762533d48b7f",
+  "sourceImageBytes": 53750,
+  "chosen": {
+    "name": "Natu",
+    "description": "Il est très doué pour grimper aux arbres et ainsi manger les bourgeons dont il raffole.",
+    "attacks": [
+      {
+        "name": "Triple Frappe",
+        "effect": "Lancez 3 pièces. Cette attaque inflige 10 dégâts pour chaque côté face."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Natu",
+        "illustrator": "ryoma uratsuka",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Triple Frappe",
+            "damage": "10×",
+            "effect": "Lancez 3 pièces. Cette attaque inflige 10 dégâts pour chaque côté face."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Il est très doué pour grimper aux arbres et ainsi manger les bourgeons dont il raffole.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Triple Frappe",
+        "effect0": "Lancez 3 pièces. Cette attaque inflige 10 dégâts pour chaque côté face.",
+        "flavor": "Il est très doué pour grimper aux arbres et ainsi manger les bourgeons dont il raffole."
+      }
+    }
+  ]
+}

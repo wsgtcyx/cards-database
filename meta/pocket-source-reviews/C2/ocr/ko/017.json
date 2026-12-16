@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-017",
+  "locale": "ko",
+  "sourceImageSha256": "38148329b114e8d8f7b0fb2fdef2c027ffa6a971570165449d069087f5755b4b",
+  "sourceImageBytes": 82832,
+  "chosen": {
+    "name": "쏘드라",
+    "description": "커다란 상대에게 습격당해도 발달한 등지느러미를 사용해 수중에서 자유롭게 도망친다.",
+    "attacks": [
+      {
+        "name": "지느러미 커터"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "쏘드라",
+        "illustrator": "Yuriko Akose",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "지느러미 커터",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "커다란 상대에게 습격당해도 발달한 등지느러미를 사용해 수중에서 자유롭게 도망친다.",
+        "uncertain": [
+          "ability",
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "지느러미 커터",
+        "flavor": "커다란 상대에게 습격당해도 발달한 등지느러미를 사용해 수중에서 자유롭게 도망친다."
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-115",
+  "locale": "zh-tw",
+  "sourceImageSha256": "df66e49d62ca6a65be38a5f6f29fb310846bba07325e1a8762f48520782597ef",
+  "sourceImageBytes": 60106,
+  "chosen": {
+    "name": "阿羅拉雷丘",
+    "evolveFrom": "皮卡丘",
+    "description": "人們認為，牠會進化成這個樣子，是受到了阿羅拉地區的氣候、風土以及食物的影響。",
+    "attacks": [
+      {
+        "name": "麻麻衝浪",
+        "effect": "在這個回合，若從備戰區將這隻寶可夢放置於戰鬥場，則將對手的戰鬥寶可夢麻痺。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "阿羅拉 雷丘",
+        "illustrator": "Yoshio Yoshida",
+        "hp": 110,
+        "evolvesFrom": "阿羅拉 雷丘",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "麻麻衝浪",
+            "damage": "80",
+            "effect": "在這個回合，若從備戰區將這隻寶可夢放到戰鬥場，即將對手的戰鬥寶可夢震麻痺。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "人氣相當高，也有許多型號的小耳朵。",
+        "uncertain": [
+          "evolvesFrom"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-017",
+  "locale": "ja",
+  "sourceImageSha256": "2c631b30662b34a87564f13ed1a16be41f60afc23036cd5d8b2d4ba68d35a8b5",
+  "sourceImageBytes": 83094,
+  "chosen": {
+    "name": "タッツー",
+    "description": "大きな 相手に 襲われても発達した 背びれを 操り水中を 自由に 逃げる。",
+    "attacks": [
+      {
+        "name": "ひれカッター"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "タッツー",
+        "illustrator": "Yuriko Akase",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "ひれカッター",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "大きな　相手に　喰われても\n発達した　背びれを　操り\n水中を　自由に　進める。",
+        "uncertain": [
+          "ability",
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "ひれカッター",
+        "flavor": "大きな 相手に 襲われても 発達した 背びれを 操り 水中を 自由に 逃げる。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-008",
+  "locale": "it",
+  "sourceImageSha256": "9504a7c21547ef516f8624973141417fb4b05fe1f36bf5bf156bd7662e3940b8",
+  "sourceImageBytes": 62156,
+  "chosen": {
+    "name": "Golisopod",
+    "evolveFrom": "Wimpod",
+    "description": "È disposto a tutto per vincere. Colpisce l’avversario quando abbassa la guardia e lo finisce con i piccoli artigli degli arti anteriori.",
+    "attacks": [
+      {
+        "name": "Pressarmatura",
+        "effect": "Durante il prossimo turno del tuo avversario, questo Pokémon subisce -30 danni dagli attacchi."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Golisopod",
+        "illustrator": "Matsako Fukuda",
+        "hp": 120,
+        "evolvesFrom": "Wimpod",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Pressarmatura",
+            "damage": "60",
+            "effect": "Durante il prossimo turno del tuo avversario, questo Pokémon subisce -30 danni dagli attacchi."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "È disposto a tutto per vincere. Colpisce l'avversario quando abbassa la guardia e lo finisce con i piccoli artigli delle arti anteriori.",
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Pressarmatura",
+        "effect0": "Durante il prossimo turno del tuo avversario, questo Pokémon subisce -30 danni dagli attacchi.",
+        "flavor": "È disposto a tutto per vincere. Colpisce l'avversario quando abbassa la guardia e lo finisce con i piccoli artigli degli arti anteriori."
+      }
+    }
+  ]
+}

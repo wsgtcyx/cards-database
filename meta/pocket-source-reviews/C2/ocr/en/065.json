@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-065",
+  "locale": "en",
+  "sourceImageSha256": "b91c8cb7aba0a430e8786bd495161c42a6ac372958a94f8d7de83ca181c2b46b",
+  "sourceImageBytes": 76550,
+  "chosen": {
+    "name": "Bisharp",
+    "evolveFrom": "Pawniard",
+    "description": "This Pokémon commands a group of several Pawniard. Groups that are defeated in territorial disputes are absorbed by the winning side.",
+    "attacks": [
+      {
+        "name": "Slashing Strike",
+        "effect": "During your next turn, this Pokémon can't use Slashing Strike."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Bisharp",
+        "illustrator": "Kouki Saitou",
+        "hp": 90,
+        "evolvesFrom": "Pawniard",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Slashing Strike",
+            "damage": "90",
+            "effect": "During your next turn, this Pokémon can't use Slashing Strike."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "This Pokémon commands a group of several Pawniard. Groups that are defeated in territorial disputes are absorbed by the winning side.",
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    }
+  ]
+}

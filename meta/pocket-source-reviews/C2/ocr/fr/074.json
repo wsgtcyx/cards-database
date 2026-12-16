@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-074",
+  "locale": "fr",
+  "sourceImageSha256": "7e9614586f106355eaec21fe5bfcc22c88041e9295d8ddc04d4bfbd639a0b20a",
+  "sourceImageBytes": 58870,
+  "chosen": {
+    "name": "Dispareptil",
+    "evolveFrom": "Fantyrm",
+    "description": "Ce Pokémon vole à une vitesse de 200 km/h. S’il perd un combat, son Fantyrm s’en ira sans demander son reste.",
+    "attacks": [
+      {
+        "name": "Dracoud'Boule"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Dispareptil",
+        "illustrator": "kawayoo",
+        "hp": 90,
+        "evolvesFrom": "Fantyrm",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Dracoud'Boule",
+            "damage": "60",
+            "effect": ""
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Ce Pokémon vole à une vitesse de 200 km/h. S'il perd un combat, son Fantyrm s'en ira sans demander son reste.",
+        "uncertain": [
+          "damage"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Dracoud'Boule",
+        "flavor": "Ce Pokémon vole à une vitesse de 200 km/h. S’il perd un combat, son Fantyrm s’en ira sans demander son reste."
+      }
+    }
+  ]
+}

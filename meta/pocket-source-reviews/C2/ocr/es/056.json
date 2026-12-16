@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-056",
+  "locale": "es",
+  "sourceImageSha256": "27667f41d31adc1e4db6aab619d860845db03bc1aefff771eea1be2749ab167b",
+  "sourceImageBytes": 67204,
+  "chosen": {
+    "name": "Claydol",
+    "evolveFrom": "Baltoy",
+    "description": "Al parecer, este misterioso Pokémon nació a partir de una figurilla de barro creada por una civilización de hace más de 20 000 años.",
+    "attacks": [
+      {
+        "name": "Ataque Giratorio"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Sello de Barro",
+        "effect": "Mientras este Pokémon esté en juego, los jugadores no pueden unir ninguna Herramienta Pokémon de su mano."
+      }
+    ]
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Claydol",
+        "illustrator": "Shibuzoh.",
+        "hp": 100,
+        "evolvesFrom": "Baltoy",
+        "ability": {
+          "name": "Sello de Barro",
+          "effect": "Mientras este Pokémon esté en juego, los jugadores no pueden unir ninguna Herramienta Pokémon de su mano."
+        },
+        "attacks": [
+          {
+            "name": "Ataque Giratorio",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Al parecer, ese misterioso Pokémon nació a partir de una figurilla de barro creada por una civilización de hace más de 20 000 años.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "ability0": "Sello de Barro",
+        "abilityText0": "Mientras este Pokémon esté en juego, los jugadores no pueden unir ninguna Herramienta Pokémon de su mano.",
+        "attack0": "Ataque Giratorio",
+        "flavor": "Al parecer, este misterioso Pokémon nació a partir de una figurilla de barro creada por una civilización de hace más de 20 000 años."
+      }
+    }
+  ]
+}

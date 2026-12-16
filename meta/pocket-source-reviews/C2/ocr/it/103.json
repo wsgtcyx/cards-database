@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-103",
+  "locale": "it",
+  "sourceImageSha256": "ca4efccf19ccea1141756d6d89cc5a4bdfec2fb8f8591d813a37bbf5ec90253c",
+  "sourceImageBytes": 80522,
+  "chosen": {
+    "name": "Mega Eelektross-ex",
+    "evolveFrom": "Eelektrik",
+    "attacks": [
+      {
+        "name": "Cannone Fulminante",
+        "effect": "Se questo Pokémon ha almeno 2 Energie {L} extra assegnate, questo attacco infligge 80 danni in più."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Mega Eelektross ex",
+        "illustrator": "Mizutani",
+        "hp": 220,
+        "evolvesFrom": "Eelektrik",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Cannone Fulminante",
+            "damage": "120+",
+            "effect": "Se questo Pokémon ha almeno 2 Energie [Lightning] extra assegnate, questo attacco infligge 80 danni in più."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    }
+  ]
+}

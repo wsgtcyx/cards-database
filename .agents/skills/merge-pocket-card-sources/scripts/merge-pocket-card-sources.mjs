@@ -321,6 +321,9 @@ for (const [offset, id] of expectedIds.entries()) {
 
 	let canonical
 	if (isPokemon) {
+		const deckTypes = deckGym?.energy_type
+			? [deckGym.energy_type, deckGym.secondary_energy_type].filter(Boolean)
+			: undefined
 		const deckAttacks = deckGym ? deckGymAttacks(deckGym) : undefined
 		const metaAttacks = pokemonMeta ? pokemonMetaAttacks(pokemonMeta) : undefined
 		const reconciledAttacks = reconcileAttacks(deckAttacks, metaAttacks)
@@ -333,8 +336,8 @@ for (const [offset, id] of expectedIds.entries()) {
 				{ source: 'deckGym', value: deckGym?.hp },
 				{ source: 'pokemonMeta', value: pokemonMeta?.hp ? Number(pokemonMeta.hp) : undefined },
 			], reviewFields.hp),
-			types: fieldResolution('types', deckGym?.energy_type ? [deckGym.energy_type] : undefined, [
-				{ source: 'deckGym', value: deckGym?.energy_type ? [deckGym.energy_type] : undefined },
+			types: fieldResolution('types', deckTypes, [
+				{ source: 'deckGym', value: deckTypes },
 				{ source: 'pokemonMeta', value: pokemonMeta?.energyType },
 			], reviewFields.types),
 			stage: fieldResolution('stage', stageFromDeckGym[deckGym?.stage], [

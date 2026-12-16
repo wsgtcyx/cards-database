@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-020",
+  "locale": "fr",
+  "sourceImageSha256": "2e8bbd49a6cc348c3bd8ff3ef61f2c52d3d02607f138001ef89ba14b305b8965",
+  "sourceImageBytes": 71014,
+  "chosen": {
+    "name": "Stari",
+    "description": "Lorsqu’on se rend en bord de mer à la fin de l’été, on peut voir des groupes de Stari clignoter à un rythme régulier.",
+    "attacks": [
+      {
+        "name": "Attaque Tournante"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Stari",
+        "illustrator": "Suwyoshi Kizuki",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Attaque Tournante",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Lorsqu’on se rend en bord de mer à la fin de l’été, on peut voir des groupes de Stari clignoter à un rythme régulier.",
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Attaque Tournante",
+        "flavor": "Lorsqu'on se rend en bord de mer à la fin de l'été, on peut voir des groupes de Stari clignoter à un rythme régulier."
+      }
+    }
+  ]
+}

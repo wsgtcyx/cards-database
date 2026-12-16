@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-065",
+  "locale": "fr",
+  "sourceImageSha256": "5f5360f76b116229052bbd60e9e6d0bdf0a41333e1646ee77883a0b865ba335b",
+  "sourceImageBytes": 73246,
+  "chosen": {
+    "name": "Scalproie",
+    "evolveFrom": "Scalpion",
+    "description": "Il dirige des cohortes de Scalpion. Les groupes qui sont vaincus lors de guerres de territoires rejoignent les vainqueurs.",
+    "attacks": [
+      {
+        "name": "Coup Déchirant",
+        "effect": "Pendant votre prochain tour, ce Pokémon ne peut pas utiliser Coup Déchirant."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Scalproie",
+        "illustrator": "Kouyoo",
+        "hp": 90,
+        "evolvesFrom": "Scalpion",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Coup Déchirant",
+            "damage": "90",
+            "effect": "Pendant votre prochain tour, ce Pokémon ne peut pas utiliser Coup Déchirant."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Il dirige des cohortes de Scalpion. Les groupes qui sont vaincus lors de guerres de territoires regagnent les vainqueurs.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Coup Déchirant",
+        "effect0": "Pendant votre prochain tour, ce Pokémon ne peut pas utiliser Coup Déchirant.",
+        "flavor": "Il dirige des cohortes de Scalproie. Les groupes qui sont vaincus lors de guerres de territoire rejoignent les vainqueurs."
+      }
+    }
+  ]
+}

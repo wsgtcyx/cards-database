@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-092",
+  "locale": "de",
+  "sourceImageSha256": "ef328363015d70fb72a0fa6fafa8bf4bc267f4638ae1f864e428b358bef31f80",
+  "sourceImageBytes": 84454,
+  "chosen": {
+    "name": "Lusardin",
+    "description": "Weil es alleine unheimlich schwach ist, hat es die Fähigkeit erworben, einen Schwarm zu formen. So kann es sich seinen Gegnern stellen.",
+    "attacks": [
+      {
+        "name": "Taucher",
+        "effect": "Wirf 1 Münze. Verhindere bei Kopf während des nächsten Zuges deines Gegners allen Schaden durch und alle Effekte von Attacken, die diesem Pokémon zugefügt werden."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Lusardin",
+        "illustrator": "Misa Tsutsui",
+        "hp": 30,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Taucher",
+            "damage": "40",
+            "effect": "Wirf 1 Münze. Verhindere bei Kopf während des nächsten Zuges deines Gegners allen Schaden durch und alle Effekte von Attacken, die diesem Pokémon zugefügt werden."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Weil es so langsam unterwegs ist, hat es alle Feinde erwischt, einen Sekundanz zu bekommen. So kann es sich einzeln bewegen.",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

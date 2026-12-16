@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-055",
+  "locale": "ja",
+  "sourceImageSha256": "fb2470b1beb6ad08876f9d4264c4f0f57b52b79180382d99e7e2380634c1cce7",
+  "sourceImageBytes": 56526,
+  "chosen": {
+    "name": "ヤジロン",
+    "description": "一本足で 回転しながら 移動する。 逆さまに なって 回転する ヤジロンも 見かける。",
+    "attacks": [
+      {
+        "name": "すなしぶき"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "ヤジロン",
+        "illustrator": "Kyoko Umemoto",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "すなじぶき",
+            "damage": "20",
+            "effect": "弱点 [Grass] +20"
+          },
+          {
+            "name": "にげる",
+            "damage": null,
+            "effect": "[Colorless]"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "全国図鑑NO.0343 どくとうポケモン 高さ：0.5m 重さ：21.5kg",
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "すなしぶき",
+        "flavor": "一本足で 回転しながら 移動する。 逆さまに なって 回転する ヤジロンも 見かける。"
+      }
+    }
+  ]
+}

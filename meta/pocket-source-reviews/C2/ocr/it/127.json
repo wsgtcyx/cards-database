@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-127",
+  "locale": "it",
+  "sourceImageSha256": "cce4e1cd0f5812921a2982775eafe913ce2b7257421585735aae033eda206ce6",
+  "sourceImageBytes": 70436,
+  "chosen": {
+    "name": "Exeggutor di Alola-ex",
+    "evolveFrom": "Exeggcute",
+    "attacks": [
+      {
+        "name": "Martellata Collolungo",
+        "effect": "Viene scelto un Pokémon avversario in panchina a caso. Questo attacco infligge anche 50 danni a quel Pokémon."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Exeggutor di Alola ex",
+        "illustrator": "PLANETA CG Works",
+        "hp": 180,
+        "evolvesFrom": "Exeggcute",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Martellata Collolungo",
+            "damage": "100",
+            "effect": "Viene scelto un Pokémon avversario in panchina a caso. Questo attacco infligge anche 50 danni a quel Pokémon."
+          }
+        ],
+        "trainerEffect": "Il tuo avversario guadagna 2 punti ogni volta che uno dei tuoi Pokémon-ex va KO.",
+        "flavor": null,
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Martellata Collolungo",
+        "effect0": "Viene scelto un Pokémon avversario in panchina a caso. Questo attacco infligge anche 50 danni a quel Pokémon."
+      }
+    }
+  ]
+}

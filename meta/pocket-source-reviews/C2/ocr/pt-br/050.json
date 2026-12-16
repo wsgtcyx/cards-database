@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-050",
+  "locale": "pt-br",
+  "sourceImageSha256": "b77660a3b94fb3c8a18670edc146d26d6e85c3c754a9a7895ac69e810fc5a787",
+  "sourceImageBytes": 57984,
+  "chosen": {
+    "name": "Machop",
+    "description": "Seu corpo é inteiramente composto por músculos. Apesar de ter o tamanho de uma criança humana, consegue arremessar 100 adultos.",
+    "attacks": [
+      {
+        "name": "Treinamento",
+        "effect": "Pegue 1 Energia {F} da sua Zona de Energia e ligue-a a este Pokémon."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Machop",
+        "illustrator": "HYOGONOSUKE",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "Pegue 1 Energia [Fighting] da sua Zona de Energia e ligue-a a este Pokémon.",
+        "flavor": "Seu corpo é inteiramente composto por músculos. Apesar de ter o tamanho de uma criança humana, consegue arremessar 100 adultos.",
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Treinamento",
+        "effect0": "Pegue 1 Energia {F} da sua Zona de Energia e ligue-a a este Pokémon.",
+        "flavor": "Seu corpo é inteiramente composto por músculos. Apesar de ter o tamanho de uma criança humana, consegue arremessar 100 adultos."
+      }
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-040",
+  "locale": "en",
+  "sourceImageSha256": "abba97789823df9a0636cfd52fe3f1f7252de3c9b456589c07e6b762f2fe11f9",
+  "sourceImageBytes": 63093,
+  "chosen": {
+    "name": "Togetic",
+    "evolveFrom": "Togepi",
+    "description": "They say that it will appear before kindhearted, caring people and shower them with happiness.",
+    "attacks": [
+      {
+        "name": "Flap"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Togetic",
+        "illustrator": "Norumi Sato",
+        "hp": 90,
+        "evolvesFrom": "Togepi",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Flap",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "They say that it will appear before kindhearted, caring people and shower them with happiness.",
+        "uncertain": []
+      }
+    }
+  ]
+}

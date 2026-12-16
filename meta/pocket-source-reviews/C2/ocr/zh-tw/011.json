@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-011",
+  "locale": "zh-tw",
+  "sourceImageSha256": "e67fce3aaf61b27900834922c29618490edf8082876363221beaab51d56051f1",
+  "sourceImageBytes": 58914,
+  "chosen": {
+    "name": "火神蛾",
+    "evolveFrom": "燃燒蟲",
+    "description": "燃燒的身體在炎熱之地備受嫌棄，但在寒冷之地卻被信奉為太陽的化身。",
+    "attacks": [
+      {
+        "name": "熱風",
+        "effect": "將對手的戰鬥寶可夢灼傷。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "火神蛾",
+        "illustrator": "nogimiso",
+        "hp": 120,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "熱風",
+            "damage": "30",
+            "effect": "將對手的戰鬥寶可夢灼傷。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "燃燒的身體在炎熱之地增姿綻來，但在寒冷之地卻被當為太陽的化身。",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "熱風",
+        "effect0": "將對手的戰鬥寶可夢灼傷。",
+        "flavor": "熊熊的身體在炎熱之地備受崇敬，但在寒冷之地卻被也視為太陽的化身。"
+      }
+    }
+  ]
+}

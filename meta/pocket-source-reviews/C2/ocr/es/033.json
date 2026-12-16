@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-033",
+  "locale": "es",
+  "sourceImageSha256": "40ae823e963e369ad3d2db501c7dffd95715d6ecd323346d86a30472a0da0255",
+  "sourceImageBytes": 50578,
+  "chosen": {
+    "name": "Rotom",
+    "description": "Con su cuerpo eléctrico puede infiltrarse en algunos aparatos para controlarlos y hacer travesuras.",
+    "attacks": [
+      {
+        "name": "Chispazo Chatarrero",
+        "effect": "Este ataque hace 10 puntos de daño más por cada carta de Objeto en tu pila de descartes."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Rotom",
+        "illustrator": "Fujimoto Gold",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Chispazo Chatarreo",
+            "damage": "10+",
+            "effect": "Este ataque hace 10 puntos de daño más por cada carta de Objeto en tu pila de descartes."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Con su cuerpo eléctrico puede infiltrarse en algunos aparatos para controlarlos y hacer travesuras.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Chispazo Chatarrero",
+        "effect0": "Este ataque hace 10 puntos de daño más por cada carta de Objeto en tu pila de descartes.",
+        "flavor": "Con su cuerpo eléctrico puede infiltrarse en algunos aparatos para controlarlos y hacer travesuras."
+      }
+    }
+  ]
+}

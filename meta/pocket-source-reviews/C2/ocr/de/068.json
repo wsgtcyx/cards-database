@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-068",
+  "locale": "de",
+  "sourceImageSha256": "03ceeb0a7718dad07ff1873afea1b1e7f9509883fbe76935b34b20eb456a6f6a",
+  "sourceImageBytes": 72416,
+  "chosen": {
+    "name": "Tandrak",
+    "evolveFrom": "Algitt",
+    "description": "Die giftige Flüssigkeit, mit der es wahllos jeden Eindringling in seinem Revier angreift, ist ätzend genug, um sich durch Schiffsrümpfe zu fressen.",
+    "attacks": [
+      {
+        "name": "Rauchwolke",
+        "effect": "Wenn das Verteidigende Pokémon während des nächsten Zuges deines Gegners versucht, eine Attacke einzusetzen, wirft dein Gegner 1 Münze. Bei Zahl wird jene Attacke nicht ausgeführt."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Tandrak",
+        "illustrator": "NC Empire",
+        "hp": 90,
+        "evolvesFrom": "Enwickelt sich aus Algitt",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Rauchwolke",
+            "damage": "40",
+            "effect": "Wenn das Verteidigende Pokémon während des nächsten Zuges deines Gegners versucht, eine Attacke einzusetzen, wirft dein Gegner 1 Münze. Bei Zahl wird jene Attacke nicht ausgeführt."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Die giftige Flüssigkeit, mit der es wahllos jeden Eindringling in seinem Revier anspritzt, ist zähflüssig genug, um sich durch Schiffrümpfe zu fressen.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Rauchwolke",
+        "effect0": "Wenn das Verteidigende Pokémon während des nächsten Zuges deines Gegners versucht, eine Attacke einzusetzen, wirft dein Gegner 1 Münze. Bei Zahl wird jene Attacke nicht ausgeführt.",
+        "flavor": "Die giftige Flüssigkeit, mit der es wehrlos jeden Eindringling in seinem Revier angreift, ist ätzend genug, um sich durch Schiffsrümpfe zu fressen."
+      }
+    }
+  ]
+}

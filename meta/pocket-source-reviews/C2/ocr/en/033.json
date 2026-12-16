@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-033",
+  "locale": "en",
+  "sourceImageSha256": "8d0ccf5bc2b8e6edfb84ffb0eab09ab32cd4ac9fecf5abedd8249fd038340261",
+  "sourceImageBytes": 70695,
+  "chosen": {
+    "name": "Rotom",
+    "description": "Its electricity-like body can enter some kinds of machines and take control in order to make mischief.",
+    "attacks": [
+      {
+        "name": "Junk Spark",
+        "effect": "This attack does 10 more damage for each Item card in your discard pile."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Rotom",
+        "illustrator": "Fujimoto Gold",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Junk Spark",
+            "damage": "10+",
+            "effect": "This attack does 10 more damage for each Item card in your discard pile."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Its electricity-like body can enter some kinds of machines and take control in order to make mischief.",
+        "uncertain": []
+      }
+    }
+  ]
+}

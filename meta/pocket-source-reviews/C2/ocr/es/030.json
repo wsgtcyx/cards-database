@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-030",
+  "locale": "es",
+  "sourceImageSha256": "3302e5d863913d71ce823969a63eb91403e860e6d5b2e435abee6291512219a9",
+  "sourceImageBytes": 53530,
+  "chosen": {
+    "name": "Raichu de Alola",
+    "evolveFrom": "Pikachu",
+    "description": "Se cree que Raichu adoptó esta forma en Alola debido a las distintas condiciones topográficas, meteorológicas y alimentarias de la región.",
+    "attacks": [
+      {
+        "name": "Surfeo Electrizante",
+        "effect": "Si este Pokémon se ha movido de tu Banca al Puesto Activo en este turno, el Pokémon Activo de tu rival pasa a estar Paralizado."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Raichu de Alola",
+        "illustrator": "Kouki Saitou",
+        "hp": 110,
+        "evolvesFrom": "Pikachu",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Surfeo Electrizante",
+            "damage": "80",
+            "effect": "Si este Pokémon se ha movido de tu Banca al Puesto Activo en este turno, el Pokémon Activo de tu rival pasa a estar Paralizado."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Se cree que Raichu adoptó esta forma en Alola debido a las distintas condiciones topográficas, meteorológicas y alimentarias de la región.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Surfeo Electrizante",
+        "effect0": "Si este Pokémon se ha movido de tu Banca al Puesto Activo en este turno, el Pokémon Activo de tu rival pasa a estar Paralizado.",
+        "flavor": "Se cree que Raichu adoptó esta forma en Alola debido a las distintas condiciones topográficas, meteorológicas y alimentarias de la región."
+      }
+    }
+  ]
+}

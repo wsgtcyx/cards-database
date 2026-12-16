@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-086",
+  "locale": "es",
+  "sourceImageSha256": "dadafa8701e8e113d79dd93df6f6ef06338292cc1e7f7ac2ce843246584c5f25",
+  "sourceImageBytes": 42592,
+  "chosen": {
+    "name": "Aza",
+    "effect": "Lanza 1 moneda. Si sale cara, durante este turno los ataques de tu Liepard o tu Bisharp hacen +100 puntos de daño al Pokémon Activo de tu rival."
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Aza",
+        "illustrator": null,
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "Lanza 1 moneda. Si sale cara, durante este turno los ataques de tu Liepard o tu Bisharp hacen +100 puntos de daño al Pokémon Activo de tu rival.",
+        "flavor": null,
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "trainerEffect": "Lanza 1 moneda. Si sale cara, durante este turno los ataques de tu Liepard o tu Bisharp hacen +100 puntos de daño al Pokémon Activo de tu rival."
+      }
+    }
+  ]
+}

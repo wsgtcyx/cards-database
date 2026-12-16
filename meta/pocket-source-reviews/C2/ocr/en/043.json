@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-043",
+  "locale": "en",
+  "sourceImageSha256": "dc9dab5ec60f1ad0b542e5a5c0fe00ed950732e5b65b736bc5a0c8cea73ca850",
+  "sourceImageBytes": 68140,
+  "chosen": {
+    "name": "Xatu",
+    "evolveFrom": "Natu",
+    "description": "They say that it stays still and quiet because it is seeing both the past and future at the same time.",
+    "attacks": [
+      {
+        "name": "Psychic",
+        "effect": "This attack does 40 more damage for each Energy attached to your opponent's Active Pokémon."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Xatu",
+        "illustrator": "sui",
+        "hp": 80,
+        "evolvesFrom": "Natu",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Psychic",
+            "damage": "10+",
+            "effect": "This attack does 40 more damage for each Energy attached to your opponent's Active Pokémon."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "They say that it stays still and quiet because it is seeing both the past and future at the same time.",
+        "uncertain": []
+      }
+    }
+  ]
+}

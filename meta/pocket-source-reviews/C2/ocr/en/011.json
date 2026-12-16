@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-011",
+  "locale": "en",
+  "sourceImageSha256": "3a5d7942c2ef9668e5dc97e38ed86efd01d5953e8de793a6e474c926ceb06707",
+  "sourceImageBytes": 76840,
+  "chosen": {
+    "name": "Volcarona",
+    "evolveFrom": "Larvesta",
+    "description": "Its burning body causes it to be unpopular in hot parts of the world, but in cold ones, Volcarona is revered as an embodiment of the sun.",
+    "attacks": [
+      {
+        "name": "Heat Wave",
+        "effect": "Your opponent's Active Pokémon is now Burned."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Volcarona",
+        "illustrator": "nagimiso",
+        "hp": 120,
+        "evolvesFrom": "Larvesta",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Heat Wave",
+            "damage": "30",
+            "effect": "Your opponent's Active Pokémon is now Burned."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Its burning body causes it to be unpopular in hot parts of the world, but in cold ones, Volcarona is revered as an embodiment of the sun.",
+        "uncertain": []
+      }
+    }
+  ]
+}

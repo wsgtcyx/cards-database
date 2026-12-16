@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-006",
+  "locale": "zh-tw",
+  "sourceImageSha256": "644c5c69eb8878770c958981e39447f84fea6b0ffa433ccfc957958deaf1b9d4",
+  "sourceImageBytes": 44980,
+  "chosen": {
+    "name": "壺壺",
+    "description": "甲殼裡儲存著樹果。為了避免受到襲擊，會一動不動地躲在岩石下面。",
+    "attacks": [
+      {
+        "name": "雙重鞭打",
+        "effect": "擲2次硬幣，造成正面出現的次數×30點傷害。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "壺壺",
+        "illustrator": "Kuroto So",
+        "hp": 80,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "雙重鞭打",
+            "damage": "30×",
+            "effect": "擲2次硬幣，造成正面出現的次數 × 30點傷害。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "甲殼裡貯存著樹果。\n為了避免受到掠奪，\n會一動不動地趴在岩石下面。",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "雙重輾打",
+        "effect0": "擲2次硬幣，造成正面出現的次數×30點傷害。",
+        "flavor": "甲殼裡儲存著樹果。為了避免受到襲擊，會一動不動地躲在岩石下面。"
+      }
+    }
+  ]
+}

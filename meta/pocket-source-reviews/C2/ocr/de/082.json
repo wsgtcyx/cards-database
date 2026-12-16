@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-082",
+  "locale": "de",
+  "sourceImageSha256": "011fa09da04ce57a296888d5e751c5944e9ed2a86e5b7dcf1c7fc35118c57945",
+  "sourceImageBytes": 57616,
+  "chosen": {
+    "name": "Affiti",
+    "evolveFrom": "Sproxi",
+    "description": "Es beschmiert seine Finger mit giftigem Speichel, der je nach Futter anders gefärbt ist, und malt damit Muster auf die Bäume im Wald.",
+    "attacks": [
+      {
+        "name": "Giftiger Schlag",
+        "effect": "Das Aktive Pokémon deines Gegners ist jetzt vergiftet."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Affiti",
+        "illustrator": "Natsumi Miyanose",
+        "hp": 90,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Giftiger Schlag",
+            "damage": "50",
+            "effect": "Das Aktive Pokémon deines Gegners ist jetzt vergiftet."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Es beschmiert seine Finger mit giftigem Speichel, der je nach Futter anders gefärbt ist, und malt damit Muster auf die Bäume im Wald.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Giftiger Schlag",
+        "effect0": "Das Aktive Pokémon deines Gegners ist jetzt vergiftet.",
+        "flavor": "Es beschmiert seine Finger mit giftigem Speichel, der je nach Futter anders gefärbt ist, und malt damit Muster auf die Bäume im Wald."
+      }
+    }
+  ]
+}

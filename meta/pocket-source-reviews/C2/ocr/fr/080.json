@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-080",
+  "locale": "fr",
+  "sourceImageSha256": "de71e7638dd3ef26dcbc62d24d6c18837a9ad446147817ddbc60589c6c003a68",
+  "sourceImageBytes": 57622,
+  "chosen": {
+    "name": "Gouroutan",
+    "description": "On le prenait autrefois pour un être humain, car on le voyait souvent donner des ordres aux Pokémon de la forêt.",
+    "attacks": [
+      {
+        "name": "Assommer"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Gouroutan",
+        "illustrator": "Toshino Aoki",
+        "hp": 100,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Assommer",
+            "damage": "50",
+            "effect": "Faiblesse [Fighting] +20"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "On le prenait autrefois pour un être humain, car on le voyait souvent donner des ordres aux Pokémon de la forêt.",
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Assommer",
+        "flavor": "On le prenait autrefois pour un être humain, car on le voyait souvent donner des ordres aux Pokémon de la forêt."
+      }
+    }
+  ]
+}

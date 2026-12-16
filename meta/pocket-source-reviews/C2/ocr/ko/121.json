@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-121",
+  "locale": "ko",
+  "sourceImageSha256": "64c17ff84a3d2a6a1a98a69d2e71e1bfb37d01be313606b3cde585faedb5c8aa",
+  "sourceImageBytes": 70244,
+  "chosen": {
+    "name": "킹드라",
+    "evolveFrom": "시드라",
+    "description": "힘을 비축하기 위해 깊은 해저에서 잠들어 있는 듯하다. 눈을 뜨면 회오리를 일으킨다고 전해진다.",
+    "attacks": [
+      {
+        "name": "아쿠아버스트",
+        "effect": "이 포켓몬의 {W}에너지의 개수 × 30데미지를 준다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "킹드라",
+        "illustrator": "Toigo Kosai",
+        "hp": 150,
+        "evolvesFrom": "시드라",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "아쿠아버스트",
+            "damage": "30×",
+            "effect": "이 포켓몬의 [Water]에너지의 개수 × 30데미지를 준다."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "전국도감No. 0230 드래곤포켓몬 키: 1.8m 몸무게: 152.0kg",
+        "uncertain": [],
+        "null": null
+      }
+    }
+  ]
+}

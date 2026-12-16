@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-129",
+  "locale": "de",
+  "sourceImageSha256": "8127ab66e9ecbba0cf3eae23dca7882c29c303fb267e41b56165c9da5427dd39",
+  "sourceImageBytes": 60412,
+  "chosen": {
+    "name": "Rotom-ex",
+    "attacks": [
+      {
+        "name": "Schrottfunken",
+        "effect": "Diese Attacke fügt für jede Itemkarte in deinem Ablagestapel 10 Schadenspunkte mehr zu."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Rotom ex",
+        "illustrator": "PLANETA CG Works",
+        "hp": 120,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Schrottfunken",
+            "damage": "30+",
+            "effect": "Diese Attacke fügt für jede Itemkarte in deinem Ablagestapel 10 Schadenspunkte mehr zu."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Schrottfunken",
+        "effect0": "Diese Attacke fügt für jede Itemkarte in deinem Ablagestapel 10 Schadenspunkte mehr zu."
+      }
+    }
+  ]
+}

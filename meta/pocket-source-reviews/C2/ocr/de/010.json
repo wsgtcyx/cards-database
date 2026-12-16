@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-010",
+  "locale": "de",
+  "sourceImageSha256": "646eccc597538b1ad14a6f72c19613a8c9692541e196578c31f7431355521fc2",
+  "sourceImageBytes": 55150,
+  "chosen": {
+    "name": "Ignivor",
+    "description": "Man nannte es die „Larve, welche die Sonne stahl“. Die Flammen, die es aus seinen Hörnern feuert, können selbst Eisenplatten zerteilen.",
+    "attacks": [
+      {
+        "name": "Ramme"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Ignivor",
+        "illustrator": "Kogemaru Himeno",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Ramme",
+            "damage": "10",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Man nannte es die „Larve, welche die Sonne stahl“. Die Flammen, die es aus seinen Hörnern feuert, können selbst Eisenplatten zerteilen.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Ramme",
+        "flavor": "Man nannte es die „Larve, welche die Sonne stahl“. Die Flammen, die es aus seinen Hörnern feuert, können selbst Eisenplatten zerteilen."
+      }
+    }
+  ]
+}

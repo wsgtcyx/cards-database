@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-005",
+  "locale": "ja",
+  "sourceImageSha256": "f507e38055ac6849223d649b1606470b82a3095af027f5e2c853275f22f406e7",
+  "sourceImageBytes": 59844,
+  "chosen": {
+    "name": "モルフォン",
+    "evolveFrom": "コンパン",
+    "description": "翅に りんぷんが ついていてヒラヒラと 羽ばたくたびに猛毒の粉を ばらまく。",
+    "attacks": [
+      {
+        "name": "はばたく"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "しみるりんぷん",
+        "effect": "自分の番に1回使える。ダメージを受けている相手のポケモン全員に10ダメージ。"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "モルフォン",
+        "illustrator": "Kagemaru Himeno",
+        "hp": 80,
+        "evolvesFrom": "コンパン",
+        "ability": {
+          "name": "しみるりんぷん",
+          "effect": "自分の番に1回使える。ダメージを受けている相手のポケモン全員に10ダメージ。"
+        },
+        "attacks": [
+          {
+            "name": "はばたく",
+            "damage": "50",
+            "effect": ""
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "翅に　りんぷんが　ついていて\nヒラヒラと　羽ばたくたびに\n毒蛾の粉を　ばらまく。",
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "ability0": "しみるりんぷん",
+        "abilityText0": "自分の番に1回使える。ダメージを受けている相手のポケモン全員に10ダメージ。",
+        "attack0": "はばたく",
+        "flavor": "翅に りんぷんが ついていて ヒラヒラと 羽ばたくたびに 猛毒の粉を ばらまく。"
+      }
+    }
+  ]
+}

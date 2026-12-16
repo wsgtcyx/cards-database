@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-080",
+  "locale": "de",
+  "sourceImageSha256": "3bd9f2518513af2fc72763207b41bf4fbd5ee77a133766ab88ae7cc2914bf651",
+  "sourceImageBytes": 58336,
+  "chosen": {
+    "name": "Kommandutan",
+    "description": "Wegen der Art und Weise, wie sie den Pokémon des Waldes ständig Befehle erteilen, hielt man sie vor langer Zeit für Menschen.",
+    "attacks": [
+      {
+        "name": "Verdreschen"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Kommmandutan",
+        "illustrator": "Toshinao Aoki",
+        "hp": 100,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Verdreschen",
+            "damage": "50",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Wegen der Art und Weise, wie sie den Pokémon des Waldes ständig Befehle erteilen, hielt man sie vor langer Zeit für Menschen.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Verdreschen",
+        "flavor": "Wegen der Art und Weise, wie sie den Pokémon des Waldes ständig Befehle erteilen, hielt man sie vor langer Zeit für Menschen."
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-035",
+  "locale": "pt-br",
+  "sourceImageSha256": "d18589dcf14fe5e0f6449161f1c3a43b6414f6eb074a64a2441237898d1d1c4b",
+  "sourceImageBytes": 49256,
+  "chosen": {
+    "name": "Eelektrik",
+    "evolveFrom": "Tynamo",
+    "description": "Eles se enrolam nos adversários e disparam choques com órgãos geradores de eletricidade que parecem simplesmente ser padrões circulares.",
+    "attacks": [
+      {
+        "name": "Choque de Estática"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Eelektrik",
+        "illustrator": "Mitsuhiro Arita",
+        "hp": 80,
+        "evolvesFrom": "Tynamo",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Choque de Estática",
+            "damage": "30",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Eles se enrolam nos adversários e disparam choques com órgãos geradores de eletricidade que parecem simplesmente ser padrões circulares.",
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Choque de Estática",
+        "flavor": "Eles se enrolam nos adversários e disparam choques com órgãos geradores de eletricidade que parecem simplesmente ser padrões circulares."
+      }
+    }
+  ]
+}

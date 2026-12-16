@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-100",
+  "locale": "es",
+  "sourceImageSha256": "0924271772d74a06252948d8fe3dbb23dbcf7012f3fb1a4250a09563fa00825e",
+  "sourceImageBytes": 74750,
+  "chosen": {
+    "name": "Mega-Delphox ex",
+    "evolveFrom": "Braixen",
+    "attacks": [
+      {
+        "name": "Llamarada Mística",
+        "effect": "El Pokémon Activo de tu rival pasa a estar Quemado y Confundido."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Mega-Delphox ex",
+        "illustrator": "Kisuke Aizawa",
+        "hp": 210,
+        "evolvesFrom": "Braixen",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Llamarada Mística",
+            "damage": "110",
+            "effect": "El Pokémon Activo de tu rival pasa a estar Quemado y Confundido."
+          }
+        ],
+        "trainerEffect": "Debilidad [Water] +20; Retirada [Colorless]",
+        "flavor": "Regla Megaevolución ex: Megaevolución quita Fuera de Combate, y tu rival coge 3 puntos.",
+        "uncertain": []
+      }
+    }
+  ]
+}

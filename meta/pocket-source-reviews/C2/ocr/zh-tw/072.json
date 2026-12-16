@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-072",
+  "locale": "zh-tw",
+  "sourceImageSha256": "fdf1e969064d41e7df68fcde0ee345ea58da21a6d7c0927e7b75d73850269475",
+  "sourceImageBytes": 67122,
+  "chosen": {
+    "name": "基拉祈",
+    "description": "每１０００年讓牠聽一次清澈的歌聲，就能讓牠維持７天的清醒。",
+    "attacks": [
+      {
+        "name": "破滅之願",
+        "effect": "將這隻寶可夢身上的能量全部丟棄。在下個對手的回合結束時，將受到這個招式的寶可夢昏厥。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "基拉祈",
+        "illustrator": "mashu",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": {
+          "name": "破滅之願",
+          "effect": "將這隻寶可夢身上的能量全部丟棄。在下個對手的回合結束時，將受到這個招式的寶可夢「瀕死」."
+        },
+        "attacks": [
+          {
+            "name": "弱點",
+            "damage": "+20",
+            "effect": ""
+          },
+          {
+            "name": "散退",
+            "damage": "",
+            "effect": ""
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "全即圖鑑NO.0385 視聽寶可夢 身高：0.3m 體重：1.1kg",
+        "uncertain": [
+          "ability.effect",
+          "attacks[0].name",
+          "attacks[1].damage"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "破滅之願",
+        "effect0": "將這隻寶可夢身上的能量全部丟棄。在下個對手的回合結束時，將受到這個招式的寶可夢昏厥。",
+        "flavor": "每１０００年甦醒一次， 洗滌的歌聲，就能讓牠 維持７天的清醒。"
+      }
+    }
+  ]
+}

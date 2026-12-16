@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-057",
+  "locale": "pt-br",
+  "sourceImageSha256": "a8e2b95c85aa64d202f936b4b37a4e20103ee12f19cab97bf00c7685c678ecf5",
+  "sourceImageBytes": 60132,
+  "chosen": {
+    "name": "Relicanth",
+    "description": "Escamas rígidas e uma bexiga natatória cheia de óleo permitem que este Pokémon sobreviva na pressão intensa do fundo do mar.",
+    "attacks": [
+      {
+        "name": "Mergulho",
+        "effect": "Jogue uma moeda. Se sair cara, durante o próximo turno do seu oponente, previna todo o dano e os efeitos de ataques causados a este Pokémon."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Relicanth",
+        "illustrator": "Tovio Kosai",
+        "hp": 90,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Mergulho",
+            "damage": "50",
+            "effect": "Jogue uma moeda. Se sair cara, durante o próximo turno do seu oponente, previna todo o dano e os efeitos de ataques causados a este Pokémon."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Escamas rígidas e uma bexiga natatória cheia de óleo permitem que este Pokémon sobreviva na pressão intensa do fundo do mar.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Mergulho",
+        "effect0": "Jogue uma moeda. Se sair cara, durante o próximo turno do seu oponente, previna todo o dano e os efeitos de ataques causados a este Pokémon.",
+        "flavor": "Escamas rígidas e uma bexiga natatória cheia de óleo permitem que este Pokémon sobreviva à pressão intensa do fundo do mar."
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-082",
+  "locale": "pt-br",
+  "sourceImageSha256": "713ecae5f920dedfdce889b2e30c54938baa8fa672b06180ccdd3dd680ca14fb",
+  "sourceImageBytes": 57662,
+  "chosen": {
+    "name": "Grafaiai",
+    "evolveFrom": "Shroodle",
+    "description": "A cor da saliva venenosa deste Pokémon depende da sua dieta. Grafaiai cobre seus dedos com saliva e desenha em árvores da floresta.",
+    "attacks": [
+      {
+        "name": "Golpe Venenoso",
+        "effect": "O Pokémon Ativo do seu oponente agora está Envenenado."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Grafaiai",
+        "illustrator": "Natsumi Miyano",
+        "hp": 90,
+        "evolvesFrom": "Shroodle",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Golpe Venenoso",
+            "damage": "50",
+            "effect": "O Pokémon Ativo do seu oponente agora está Envenenado."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "A cor da saliva venenosa deste Pokémon depende da sua dieta. Grafaiai cobre seus dedos com saliva e desenha em árvores da floresta.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Golpe Venenoso",
+        "effect0": "O Pokémon Ativo do seu oponente agora está Envenenado.",
+        "flavor": "A cor da saliva venenosa deste Pokémon depende da sua dieta. Grafizai cobre seus dedos com saliva e desenha em árvores da floresta."
+      }
+    }
+  ]
+}

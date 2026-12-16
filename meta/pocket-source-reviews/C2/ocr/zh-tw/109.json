@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-109",
+  "locale": "zh-tw",
+  "sourceImageSha256": "2d2efa108d97f1adbb615392d18130193590dd27e1f45ad95f5a2bfb47e2258a",
+  "sourceImageBytes": 81208,
+  "chosen": {
+    "name": "超級妖火紅狐ex",
+    "evolveFrom": "長尾火狐",
+    "attacks": [
+      {
+        "name": "神秘閃焰",
+        "effect": "將對手的戰鬥寶可夢灼傷與混亂。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "超級妖火紅狐ex",
+        "illustrator": "Yoko Matsuno",
+        "hp": 210,
+        "evolvesFrom": "超級火狐狸進化",
+        "ability": {
+          "name": "妖火寶劍超級進化贈禮",
+          "effect": "當這隻寶可夢進化登場時，從自己的牌庫抽出3張卡。"
+        },
+        "attacks": [
+          {
+            "name": "神秘閃焰",
+            "damage": "110",
+            "effect": "將對手的戰鬥寶可夢燒傷與混亂。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [
+          "ability.name",
+          "ability.effect"
+        ]
+      }
+    }
+  ]
+}

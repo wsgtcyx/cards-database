@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-061",
+  "locale": "de",
+  "sourceImageSha256": "3d9dcc200911858993db7bd3155ede7390600d5ddcdfa849f67ad97d5fa2a5ca",
+  "sourceImageBytes": 71706,
+  "chosen": {
+    "name": "Tohaido",
+    "evolveFrom": "Kanivanha",
+    "description": "Wittert es Beute, schießt es Wasser aus seinem Hinterteil und jagt ihr mit einer Geschwindigkeit von 120 km/h hinterher.",
+    "attacks": [
+      {
+        "name": "Knirscher",
+        "effect": "Lege 1 zufällige Energie vom Aktiven Pokémon deines Gegners ab."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Tohaido",
+        "illustrator": "Toni Infante",
+        "hp": 100,
+        "evolvesFrom": "Karvanha",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Knirscher",
+            "damage": "70",
+            "effect": "Lege 1 zufällige Energie vom Aktiven Pokémon deines Gegners ab."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Wirbelt es Beute, schießt es Wasser aus seinem Hinterteil und jagt ihr mit einer Geschwindigkeit von 120 km/h hinterher.",
+        "uncertain": [
+          "evolvesFrom",
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Knirscher",
+        "effect0": "Lege 1 zufällige Energie vom Aktiven Pokémon deines Gegners ab.",
+        "flavor": "Wittert es Beute, schießt es Wasser aus seinem Hinterteil und jagt ihr mit einer Geschwindigkeit von 120 km/h hinterher."
+      }
+    }
+  ]
+}

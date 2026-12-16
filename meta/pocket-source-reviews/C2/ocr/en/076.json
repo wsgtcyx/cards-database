@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-076",
+  "locale": "en",
+  "sourceImageSha256": "4b64b4649f2715f0a9e4d432d783c4678d444826048688422429fcd3101d29a8",
+  "sourceImageBytes": 62740,
+  "chosen": {
+    "name": "Pidgey",
+    "description": "A common sight in forests and woods. It flaps its wings at ground level to kick up blinding sand.",
+    "attacks": [
+      {
+        "name": "Quick Attack",
+        "effect": "Flip a coin. If heads, this attack does 20 more damage."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Pidgey",
+        "illustrator": "Sumiyoshi Kizuki",
+        "hp": 50,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Quick Attack",
+            "damage": "10+",
+            "effect": "Flip a coin. If heads, this attack does 20 more damage."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "A common sight in forests and woods. It flaps its wings at ground level to kick up blinding sand.",
+        "uncertain": []
+      }
+    }
+  ]
+}

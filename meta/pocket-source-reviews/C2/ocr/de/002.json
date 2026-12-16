@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-002",
+  "locale": "de",
+  "sourceImageSha256": "da402598af00cbae17597e14ffe07cc257b1e3731b26a29e43b0c225094e6a8c",
+  "sourceImageBytes": 60592,
+  "chosen": {
+    "name": "Duflor",
+    "evolveFrom": "Myrapla",
+    "description": "Was aus seinem Mund sickert, ist kein Speichel, sondern eine Art Nektar, mit dem es seine Beute anlockt.",
+    "attacks": [
+      {
+        "name": "Hieb"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Duflor",
+        "illustrator": "Haru Akasako",
+        "hp": 70,
+        "evolvesFrom": "Myrapla",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Hieb",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Was aus seinem Mund sickert, ist kein Speichel, sondern eine Art Nektar, mit dem es seine Beute anlockt.",
+        "uncertain": [
+          "evolvesFrom"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Hieb",
+        "flavor": "Was aus seinem Mund sickert, ist kein Speichel, sondern eine Art Nektar, mit dem es seine Beute anlockt."
+      }
+    }
+  ]
+}

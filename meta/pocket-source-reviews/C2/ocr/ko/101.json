@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-101",
+  "locale": "ko",
+  "sourceImageSha256": "3276017d02b6679dd9dde0462f024b64dcc242a2122e41eb95a931af6869e4ad",
+  "sourceImageBytes": 76848,
+  "chosen": {
+    "name": "메가아쿠스타 ex",
+    "evolveFrom": "별가사리",
+    "attacks": [
+      {
+        "name": "갤럭시너클",
+        "effect": "이 포켓몬에게도 20데미지를 준다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "메가쿠스타 ex",
+        "illustrator": "5ban Graphics",
+        "hp": 190,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "갤럭시너블",
+            "damage": "150",
+            "effect": "이 포켓몬에게도 20데미지를 준다."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "메가진화 ex가 기절한 경우 상대는 3점을 가져간다.",
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    }
+  ]
+}

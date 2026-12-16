@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-084",
+  "locale": "pt-br",
+  "sourceImageSha256": "20456e8ec4549109550b864570c89889011425ed16c5b697c20c697588e0ea54",
+  "sourceImageBytes": 51836,
+  "chosen": {
+    "name": "Bomba Gigante",
+    "effect": "Se esta carta estiver ligada a um Pokémon, descarte-a no final do turno do seu oponente. Se o Pokémon ao qual esta carta está ligada estiver no Campo Ativo e receber 120 pontos de dano ou mais de um ataque dos Pokémon do seu oponente, cause 80 pontos de dano ao Pokémon Atacante."
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Bomba Gigante",
+        "illustrator": "Studio Bora Inc.",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "Se esta carta estiver ligada a um Pokémon, descarte-a no final do turno do seu oponente. Se o Pokémon ao qual esta carta está ligada estiver no Campo Ativo e receber 120 pontos de dano ou mais de um ataque dos Pokémon do seu oponente, cause 80 pontos de dano ao Pokémon Atacante.",
+        "flavor": null,
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "trainerEffect": "Se esta carta estiver ligada a um Pokémon, descarte-a no final do turno do seu oponente. Se o Pokémon ao qual esta carta está ligada estiver no Campo Ativo e receber 120 pontos de dano ou mais de um ataque dos Pokémon do seu oponente, cause 80 pontos de dano ao Pokémon Atacante."
+      }
+    }
+  ]
+}

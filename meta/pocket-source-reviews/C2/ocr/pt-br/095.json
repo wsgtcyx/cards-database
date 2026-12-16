@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-095",
+  "locale": "pt-br",
+  "sourceImageSha256": "3fc19248b6295cc9e5e5113f6c205a16391185b8768340536823a1f3a29a9f1e",
+  "sourceImageBytes": 89348,
+  "chosen": {
+    "name": "Machamp",
+    "evolveFrom": "Machoke",
+    "description": "Ele balança velozmente seus quatro braços para atingir seus oponentes com socos e pancadas incessantes de todos os ângulos.",
+    "attacks": [
+      {
+        "name": "Golpe Defensor",
+        "effect": "Durante o próximo turno do seu oponente, ele não poderá receber nenhum ponto."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Machamp",
+        "illustrator": "Yokichi Takada",
+        "hp": 150,
+        "evolvesFrom": "Machoke",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Golpe Defensor",
+            "damage": "100",
+            "effect": "Durante o próximo turno do seu oponente, ele não poderá receber nenhum ponto."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Ele balança somente seus quatro braços para atingir seus oponentes sem sogas e mancando.",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

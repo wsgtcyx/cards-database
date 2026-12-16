@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-056",
+  "locale": "de",
+  "sourceImageSha256": "3fd28e1742d7806c029aaab373bc75b4712484a7449ed4d3e40a70ef90d7cd5a",
+  "sourceImageBytes": 68354,
+  "chosen": {
+    "name": "Lepumentas",
+    "evolveFrom": "Puppance",
+    "description": "Dieses rätselhafte Pokémon ist aus einer Lehmpuppe entstanden, die vor 20 000 Jahren von einem uralten Volk angefertigt wurde.",
+    "attacks": [
+      {
+        "name": "Rundumangriff"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Lehmsiegel",
+        "effect": "Solange dieses Pokémon im Spiel ist, kann kein Spieler Pokémon-Ausrüstungen aus seiner Hand anlegen."
+      }
+    ]
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Lepumentas",
+        "illustrator": "Shibuzoh.",
+        "hp": 100,
+        "evolvesFrom": "Puppance",
+        "ability": {
+          "name": "Lehmsiegel",
+          "effect": "Solange dieses Pokémon im Spiel ist, kann kein Spieler Pokémon-Ausrüstungen aus seiner Hand anlegen."
+        },
+        "attacks": [
+          {
+            "name": "Rundumangriff",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Dieses rätselhafte Pokémon ist aus einer Lehmpuppe entstanden, die vor 20 000 Jahren von einem uralten Volk angefertigt wurde.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "ability0": "Lehmsiegel",
+        "abilityText0": "Solange dieses Pokémon im Spiel ist, kann kein Spieler Pokémon-Ausrüstungen aus seiner Hand anlegen.",
+        "attack0": "Rundumangriff",
+        "flavor": "Dieses rätselhafte Pokémon ist aus einer Lehmpuppe entstanden, die vor 20 000 Jahren von einem uralten Volk angefertigt wurde."
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-046",
+  "locale": "fr",
+  "sourceImageSha256": "727ffd2a8058daf018cfbfaf74e1c9e421b5a7fd14e552d61f304251a5774c26",
+  "sourceImageBytes": 51046,
+  "chosen": {
+    "name": "Moyade",
+    "evolveFrom": "Viskuse",
+    "description": "Son corps est composé presque entièrement d’une substance identique à l’eau de mer. Les épaves de navires sont ses bastions.",
+    "attacks": [
+      {
+        "name": "Grosse Vague"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Moyade",
+        "illustrator": "Takeshi Nakamura",
+        "hp": 120,
+        "evolvesFrom": "Viskuse",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Grosse Vague",
+            "damage": "70",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Son corps est composé presque entièrement d’une substance identique à l’eau de mer. Les épaves de navires sont ses bastions.",
+        "uncertain": [
+          "evolvesFrom"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Grosse Vague",
+        "flavor": "Son corps est composé presque entièrement d'une substance identique à l'eau de mer. Les épaves de navires sont ses bastions."
+      }
+    }
+  ]
+}

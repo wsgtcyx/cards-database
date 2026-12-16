@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-129",
+  "locale": "fr",
+  "sourceImageSha256": "8bdc63cd7a502f21ecfbf88209b697e74c812dfcf67cc03ece2787bbd21ad81a",
+  "sourceImageBytes": 60764,
+  "chosen": {
+    "name": "Motisma-ex",
+    "attacks": [
+      {
+        "name": "Étincelle Récup",
+        "effect": "Cette attaque inflige 10 dégâts supplémentaires pour chaque carte Objet dans votre pile de défausse."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Motisma ex",
+        "illustrator": "PLANETA I CG Works",
+        "hp": 120,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Étincelle Récup",
+            "damage": "30+",
+            "effect": "Cette attaque inflige 10 dégâts supplémentaires pour chaque carte Objet dans votre pile de défausse."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Étincelle Récup",
+        "effect0": "Cette attaque inflige 10 dégâts supplémentaires pour chaque carte Objet dans votre pile de défausse."
+      }
+    }
+  ]
+}

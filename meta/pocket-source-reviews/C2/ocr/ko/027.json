@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-027",
+  "locale": "ko",
+  "sourceImageSha256": "83f0f0b77fe5804c7b57aaff3ad9d226f5a5a798488f3335a8a552f8d505b725",
+  "sourceImageBytes": 69580,
+  "chosen": {
+    "name": "시마사리",
+    "description": "먹이를 찾아 해변을 배회한다. 부러진 찌르성게의 가시를 먹으려다 마비되어 있는 경우가 많다.",
+    "attacks": [
+      {
+        "name": "쪼기"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "시마사리",
+        "illustrator": "Sanosuke Sakuma",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "쪼기",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "먹이를 찾아 헤엄을 배회한다. 부러진 껍데기의 가시를 먹으러다 마비되어 있는 경우가 많다.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "쪼기",
+        "flavor": "먹이를 찾아 해변을 배회한다. 부러진 찌르성게의 가시를 먹으려다 마비되어 있는 경우가 많다."
+      }
+    }
+  ]
+}

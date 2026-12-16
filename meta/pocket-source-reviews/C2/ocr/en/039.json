@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-039",
+  "locale": "en",
+  "sourceImageSha256": "6f19fdb7218a5c62fe3e0adfee1fcbb6ec30926ed93167bf55c0bf7612f6dc27",
+  "sourceImageBytes": 70072,
+  "chosen": {
+    "name": "Togepi",
+    "description": "The shell seems to be filled with joy. It is said that it will share good luck when treated kindly.",
+    "attacks": [
+      {
+        "name": "Fairy Wind"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Togepi",
+        "illustrator": "Natsumi Yoshida",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Fairy Wind",
+            "damage": "10",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "The shell seems to be filled with joy. It is said that it will share good luck when treated kindly.",
+        "uncertain": []
+      }
+    }
+  ]
+}

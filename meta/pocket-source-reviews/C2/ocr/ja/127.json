@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-127",
+  "locale": "ja",
+  "sourceImageSha256": "85ae3a9fa532d78428018fd92dcc6c62ad8b46612a15d406b4dfcd251f89456b",
+  "sourceImageBytes": 68456,
+  "chosen": {
+    "name": "アローラナッシーex",
+    "evolveFrom": "タマタマ",
+    "attacks": [
+      {
+        "name": "くびながハンマー",
+        "effect": "相手のベンチポケモンがランダムに1回選ばれ、選ばれたポケモンにも、50ダメージ。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "アローラナッシーex",
+        "illustrator": "PLANETA CG Works",
+        "hp": 180,
+        "evolvesFrom": "タマタマ",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "ひねりハンマー",
+            "damage": "100",
+            "effect": "相手のベンチポケモンがランダムに1回選ばれ、選ばれたポケモンにも、50ダメージ。"
+          },
+          {
+            "name": "にげる",
+            "damage": null,
+            "effect": ""
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [
+          "ability",
+          "attacks"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "くびながハンマー",
+        "effect0": "相手のベンチポケモンがランダムに1回選ばれ、選ばれたポケモンにも、50ダメージ。"
+      }
+    }
+  ]
+}

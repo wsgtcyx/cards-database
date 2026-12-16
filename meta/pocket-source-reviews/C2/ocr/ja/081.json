@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-081",
+  "locale": "ja",
+  "sourceImageSha256": "cefb7247eb0632174b2bc5785baff6523e7594160385070ba2f8fa9a6f43bb39",
+  "sourceImageBytes": 57042,
+  "chosen": {
+    "name": "シルシュルー",
+    "description": "温厚だが 怒らせると 毒が染みこんだ 鋭い 前歯で咬みつき 痺れさせてくるぞ。",
+    "attacks": [
+      {
+        "name": "しるをとばす"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "シルシュルー",
+        "illustrator": "Anesaki Dynamic",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "しるをとばす",
+            "damage": "20",
+            "effect": "弱点 [闘] +20 にげる [無]"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "湿原だが　怒らせると　毒が染みこんだ　鋭い　前肢で　吸みつき　傷をさせてくるぞ。",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "しるをとばす",
+        "flavor": "温厚だが 怒らせると 毒が 染みこんだ 鋭い 前歯で 咬みつき 痺れさせてくるぞ。"
+      }
+    }
+  ]
+}

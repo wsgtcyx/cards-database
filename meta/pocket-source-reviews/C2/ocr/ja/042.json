@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-042",
+  "locale": "ja",
+  "sourceImageSha256": "daa8d4fd7eb051315b5cc3596d93d8dfad54a6103ea66a3d0aed0d66f8d2cb01",
+  "sourceImageBytes": 52684,
+  "chosen": {
+    "name": "ネイティ",
+    "description": "器用に 木の幹を 駆け登る。 枝先に できた 新しい 木の芽を 好んで ついばむ。",
+    "attacks": [
+      {
+        "name": "さんれんづき",
+        "effect": "コインを3回投げ、オモテの数×10ダメージ。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "ネイティ",
+        "illustrator": "ryoma uratsuka",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "さんれんづき",
+            "damage": "10×",
+            "effect": "コインを3回投げ、オモテの数×10ダメージ。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "うもうに　木の幹を　蹴ける。特にに　できた　新しい木の芽を　好んで　ついばむ。",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "さんれんづき",
+        "effect0": "コインを3回投げ、オモテの数×10ダメージ。",
+        "flavor": "器用に 木の幹を 駆け登る。 枝先に できた 新しい 木の芽を 好んで ついばむ。"
+      }
+    }
+  ]
+}

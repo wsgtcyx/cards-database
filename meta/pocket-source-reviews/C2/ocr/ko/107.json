@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-107",
+  "locale": "ko",
+  "sourceImageSha256": "c238a5bfe3bfa87d441205778c08e1ecdd59d91c129994392998657b7cf0b289",
+  "sourceImageBytes": 67730,
+  "chosen": {
+    "name": "블래리",
+    "effect": "동전을 1번 던져서 앞면이 나오면 이 차례에 자신의 「레파르다스」「절각참」이 사용하는 기술이 상대의 배틀 포켓몬에게 주는 데미지를 +100한다."
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "블래리",
+        "illustrator": "bnae1",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "동전을 1번 던져서 앞면이 나오면 이 차례에 자신의 「대파드 마스」 절격점이 사용하는 기술이 상대의 배틀 포켓몬에게 주는 데미지를 +100한다.",
+        "flavor": "서포트는 자신의 차례에 1장만 사용할 수 있다.",
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    }
+  ]
+}

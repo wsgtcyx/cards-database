@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-095",
+  "locale": "fr",
+  "sourceImageSha256": "d09099c96d416d9c4c2e5b3f069bdd51445bda9670351e94003e7a49d22689d6",
+  "sourceImageBytes": 89840,
+  "chosen": {
+    "name": "Mackogneur",
+    "evolveFrom": "Machopeur",
+    "description": "Il peut bouger ses quatre bras à grande vitesse et frapper du poing ou du tranchant de la main dans toutes les directions sans se fatiguer.",
+    "attacks": [
+      {
+        "name": "Interception Musclée",
+        "effect": "Pendant son prochain tour, votre adversaire ne peut pas obtenir de point."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Mackogneur",
+        "illustrator": "Yoshi Takahashi",
+        "hp": 150,
+        "evolvesFrom": "Machopeur",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Interception Musclée",
+            "damage": "100",
+            "effect": "Pendant son prochain tour, votre adversaire ne peut pas obtenir de point."
+          },
+          {
+            "name": "Retraite",
+            "damage": null,
+            "effect": "[Colorless][Colorless][Colorless]"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Il se sert de ses quatre bras à grande vitesse et frappe à peine au tranchant de la main dans toutes les directions sans se fatiguer.",
+        "uncertain": [
+          "attack 2 damage",
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

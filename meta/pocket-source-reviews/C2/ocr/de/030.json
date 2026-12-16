@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-030",
+  "locale": "de",
+  "sourceImageSha256": "fa7de72bb475999e2914b3ca07ab2545e655f82e9c381545fe842f27f71c00ea",
+  "sourceImageBytes": 55192,
+  "chosen": {
+    "name": "Alola-Raichu",
+    "evolveFrom": "Pikachu",
+    "description": "Man vermutet, das Wetter, das Klima und die Nahrungsmittel der Alola-Region seien der Grund für diese Entwicklung.",
+    "attacks": [
+      {
+        "name": "Schockwellensurfer",
+        "effect": "Wenn dieses Pokémon während dieses Zuges von deiner Bank in die Aktive Position gewechselt ist, ist das Aktive Pokémon deines Gegners jetzt paralysiert."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Alola-Raichu",
+        "illustrator": "Kouki Saitou",
+        "hp": 110,
+        "evolvesFrom": "Pikachu",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Schockwellensurfer",
+            "damage": "80",
+            "effect": "Wenn dieses Pokémon während dieses Zuges von deiner Bank in die Aktive Position gewechselt ist, ist das Aktive Pokémon deines Gegners jetzt paralysiert."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Man vermutet, das Wetter, das Klima und die Nahrungsmittel der Alola-Region seien der Grund für diese Entwicklung.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Schockwellensurfer",
+        "effect0": "Wenn dieses Pokémon während dieses Zuges von deiner Bank in die Aktive Position gewechselt ist, ist das Aktive Pokémon deines Gegners jetzt paralysiert.",
+        "flavor": "Man vermutet, das Wetter, das Klima und die Nahrungsmittel der Alola-Region seien der Grund für diese Entwicklung."
+      }
+    }
+  ]
+}

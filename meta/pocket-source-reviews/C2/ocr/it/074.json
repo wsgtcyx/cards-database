@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-074",
+  "locale": "it",
+  "sourceImageSha256": "45ad4fecd3be422a06b18680f5a24da8c890ab3933707464c04c580aeb005546",
+  "sourceImageBytes": 57688,
+  "chosen": {
+    "name": "Drakloak",
+    "evolveFrom": "Dreepy",
+    "description": "Vola a una velocità di 200 km/h. Se viene sconfitto in una lotta, il Dreepy che è con lui lo pianta in asso senza troppi complimenti.",
+    "attacks": [
+      {
+        "name": "Dragozuccata"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Drakloak",
+        "illustrator": "Kouki Saitou",
+        "hp": 90,
+        "evolvesFrom": "Dreepy",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Dragozuccata",
+            "damage": "60",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Vola a una velocità di 200 km/h. Se viene sconfitto in una lotta, il Dreepy che è con lui lo pianta in asso senza troppi complimenti.",
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Dragozuccata",
+        "flavor": "Vola a una velocità di 200 km/h. Se viene sconfitto in una lotta, il Dreepy che è con lui lo pianta in asso senza troppi complimenti."
+      }
+    }
+  ]
+}

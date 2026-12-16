@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-078",
+  "locale": "it",
+  "sourceImageSha256": "98540d13feae8d699e52f6704e4b9bd5eaf1fea5eb9fd4b7b4513f1af08a3c7c",
+  "sourceImageBytes": 66332,
+  "chosen": {
+    "name": "Pidgeot",
+    "evolveFrom": "Pidgeotto",
+    "description": "Quando caccia, vola velocissimo sul pelo dell’acqua e cattura ignare prede come Magikarp.",
+    "attacks": [
+      {
+        "name": "Attacco d'Ala"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Pescata Mach",
+        "effect": "Una sola volta durante il tuo turno, puoi usare questa abilità. Pesca una carta."
+      }
+    ]
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Pidgeot",
+        "illustrator": "Tomokazu Komiya",
+        "hp": 130,
+        "evolvesFrom": "Pidgeotto",
+        "ability": {
+          "name": "Pescata Mach",
+          "effect": "Una sola volta durante il tuo turno, puoi usare questa abilità. Pesca una carta."
+        },
+        "attacks": [
+          {
+            "name": "Attacco d'Ala",
+            "damage": "70",
+            "effect": "debolezza [Lightning] +20 ritirata [Colorless]"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Quando caccia, vola velocissimo sul pelo dell'acqua e cattura ignare prede come Magikarp.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "ability0": "Pescata Mach",
+        "abilityText0": "Una sola volta durante il tuo turno, puoi usare questa abilità. Pesca una carta.",
+        "attack0": "Attacco d'Ala",
+        "flavor": "Quando caccia, vola velocissimo sul pelo dell'acqua e cattura ignare prede come Magikarp."
+      }
+    }
+  ]
+}

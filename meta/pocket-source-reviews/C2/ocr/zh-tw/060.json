@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-060",
+  "locale": "zh-tw",
+  "sourceImageSha256": "f0b5f554003e75f711e11c665724001d1852908dc69fed39a708837708c6a1f3",
+  "sourceImageBytes": 67234,
+  "chosen": {
+    "name": "利牙魚",
+    "description": "只有１隻時即使發現了獵物也不會發動攻擊。會等到夥伴來之後，再結隊襲擊。",
+    "attacks": [
+      {
+        "name": "暗之牙"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "利牙魚",
+        "illustrator": "Kyoko Umemoto",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "暗之牙",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "全國圖鑑NO.0318 凶暴鯉魚 身高：0.8m 體重：20.8kg",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "暗之牙",
+        "flavor": "只有1雙的叫作熟鴛，牠不會等到夜晚。會等到夥伴來之後，再高聲鳴叫。"
+      }
+    }
+  ]
+}

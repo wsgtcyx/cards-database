@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-073",
+  "locale": "fr",
+  "sourceImageSha256": "3a18aeb03f01edebc1e527011275406f955edcc0aaa9a255487d7dd5abbdf238",
+  "sourceImageBytes": 62676,
+  "chosen": {
+    "name": "Fantyrm",
+    "description": "Au crépuscule, on voit des groupes de Fantyrm qui volent à vive allure au-dessus des mers et s’amusent à taquiner les Pokémon dans l’eau.",
+    "attacks": [
+      {
+        "name": "Morsure"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Fantyrm",
+        "illustrator": "Akira Komayama",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Morsure",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Au crépuscule, on voit des groupes de Fantyrm qui volent à vive allure au-dessus des mers et s'amusent à taquiner les Pokémon dans l'eau.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Morsure",
+        "flavor": "Au crépuscule, on voit des groupes de Fantyrm qui volent à vive allure au-dessus des mers et s’amusent à taquiner les Pokémon dans l’eau."
+      }
+    }
+  ]
+}

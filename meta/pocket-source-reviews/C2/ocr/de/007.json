@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-007",
+  "locale": "de",
+  "sourceImageSha256": "0467715c320111742adf693811d0215d1b930a11e44366ac3898db998e863293",
+  "sourceImageBytes": 46998,
+  "chosen": {
+    "name": "Reißlaus",
+    "description": "Sie sind natürliche Reinigungskräfte und fressen alles, inklusive vergammeltem Essen und Müll. In der Nähe ihrer Nester ist es immer sauber.",
+    "attacks": [
+      {
+        "name": "Ramme"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Reißlaus",
+        "illustrator": "sowsow",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Ramme",
+            "damage": "40",
+            "effect": ""
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Sie sind natürliche Reinigungskräfte und fressen alles, inklusive vergammeltem Essen und Müll. In der Nähe ihrer Nester ist es immer sauber.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Ramme",
+        "flavor": "Sie sind natürliche Reinigungskräfte und fressen alles, inklusive vergammeltem Essen und Müll. In der Nähe ihrer Nester ist es immer sauber."
+      }
+    }
+  ]
+}

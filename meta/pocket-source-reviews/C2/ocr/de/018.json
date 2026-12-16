@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-018",
+  "locale": "de",
+  "sourceImageSha256": "2f2c1797c06f1fba3f2126015a8791c2deb958c2db3d2cdb886046b83303657b",
+  "sourceImageBytes": 64486,
+  "chosen": {
+    "name": "Seemon",
+    "evolveFrom": "Seeper",
+    "description": "Das Männchen zieht den Nachwuchs auf. Nähert sich in dieser Zeit ein Störenfried, setzt es hochgiftige Stacheln ein, um ihn zu vertreiben.",
+    "attacks": [
+      {
+        "name": "Schneidige Flosse"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Seemon",
+        "illustrator": "AYUMI ODASHIMA",
+        "hp": 80,
+        "evolvesFrom": "Seeper",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Schneidige Flosse",
+            "damage": "30",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Das Männchen ziehe den Nachwuchs auf. Nähert sich in dieser Zeit ein Störenfried, setzt es hochgiftige Stacheln ein, um ihn zu vertreiben.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Schneidige Flosse",
+        "flavor": "Das Männchen zieht den Nachwuchs auf. Nähert sich in dieser Zeit ein Störenfried, setzt es hochgiftige Stacheln ein, um ihn zu vertreiben."
+      }
+    }
+  ]
+}

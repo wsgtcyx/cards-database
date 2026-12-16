@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-062",
+  "locale": "zh-tw",
+  "sourceImageSha256": "3c212a654cd6888a36bac05e33e46836664e49afc962f42250a82dd2194d11d8",
+  "sourceImageBytes": 65340,
+  "chosen": {
+    "name": "扒手貓",
+    "description": "為了要看見人們困擾的樣子而去偷盜他們的物品。和偷兒狐是競爭對手。",
+    "attacks": [
+      {
+        "name": "喵踢"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "扒手貓",
+        "illustrator": "0313",
+        "hp": 50,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "喵踢",
+            "damage": "30",
+            "effect": "弱點 [Grass] +20\n撤退 [Colorless]"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "為了要有只人內圈挖的墅子\n而生存來去的狀態\n將會見強勢的男子",
+        "uncertain": [
+          "flavor"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "喵踢",
+        "flavor": "為了要有見人力服整的樣子，而上著這件們的行為。牠四處以此跟對手"
+      }
+    }
+  ]
+}

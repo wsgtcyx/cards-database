@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-067",
+  "locale": "it",
+  "sourceImageSha256": "83960f18133f576b641f02c6aa938d21ad6ff4e9e561e8d1bc8bcda209de2eb0",
+  "sourceImageBytes": 82048,
+  "chosen": {
+    "name": "Skrelp",
+    "description": "Galleggia nel mare fra le alghe fluttuanti per nascondersi agli occhi dei nemici. Genera il suo veleno divorando alghe putrefatte.",
+    "attacks": [
+      {
+        "name": "Sputaveleno",
+        "effect": "Il Pokémon attivo del tuo avversario viene avvelenato."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Skrelp",
+        "illustrator": "Tomokazu Komiya",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Sputaveleno",
+            "damage": null,
+            "effect": "Il Pokémon attivo del tuo avversario viene avvelenato."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Galleggia nel mare tra le alghe fluttuanti per nascondersi agli occhi dei nemici. Genera il suo veleno divorando alghe putrefatte.",
+        "uncertain": [
+          "damage"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Sputaveleno",
+        "effect0": "Il Pokémon attivo del tuo avversario viene avvelenato.",
+        "flavor": "Galleggia nel mare fra le alghe fluttuanti per nascondersi agli occhi dei nemici. Genera il suo veleno divorando alghe putrefatte."
+      }
+    }
+  ]
+}

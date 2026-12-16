@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-092",
+  "locale": "fr",
+  "sourceImageSha256": "da5adda303fe20a213bb1304b565e57489935a89c5a53ca2cca13ae954305d77",
+  "sourceImageBytes": 83976,
+  "chosen": {
+    "name": "Froussardine",
+    "description": "Individuellement, ils sont très faibles. Ils ont donc développé une tactique de déplacement en banc pour résister aux ennemis.",
+    "attacks": [
+      {
+        "name": "Plongée",
+        "effect": "Lancez une pièce. Si c'est face, pendant le prochain tour de votre adversaire, évitez tous les dégâts et les effets d'attaques infligés à ce Pokémon."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Froussardine",
+        "illustrator": "chibi",
+        "hp": 30,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Plongée",
+            "damage": "40",
+            "effect": "Lancez une pièce. Si c’est face, pendant le prochain tour de votre adversaire, évitez tous les dégâts et les effets d’attaques infligés à ce Pokémon."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Individuellement, les rares, gris pâles, ils se donnent une apparence de déplacement en banc pour résister aux ennemis.",
+        "uncertain": [
+          "illustrator",
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

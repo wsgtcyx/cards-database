@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-071",
+  "locale": "en",
+  "sourceImageSha256": "b8ecb8819495bfefcc6f09a67c54b1b6b4be9310e1de7dafe6f663e1ddc44086",
+  "sourceImageBytes": 67006,
+  "chosen": {
+    "name": "Mawile",
+    "description": "It uses its docile-looking face to lull foes into complacency, then bites with its huge, relentless jaws.",
+    "attacks": [
+      {
+        "name": "Surprise Attack",
+        "effect": "Flip a coin. If tails, this attack does nothing."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Mawile",
+        "illustrator": "sowsow",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Surprise Attack",
+            "damage": "60",
+            "effect": "Flip a coin. If tails, this attack does nothing."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "It uses its docile-looking face to lull foes into complacency, then bites with its huge, relentless jaws.",
+        "uncertain": []
+      }
+    }
+  ]
+}

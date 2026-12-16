@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-057",
+  "locale": "zh-tw",
+  "sourceImageSha256": "4ff0e89ed5dc5092b423d6cb7a1af050eb2adb8eda79384e4691199765be88f5",
+  "sourceImageBytes": 57500,
+  "chosen": {
+    "name": "古空棘魚",
+    "description": "如岩石般堅硬的鱗片以及裝滿了油脂的鰾囊，讓牠能承受深海的水壓。",
+    "attacks": [
+      {
+        "name": "潛水",
+        "effect": "擲1次硬幣若為正面，則在下個對手的回合，這隻寶可夢不會受到招式的傷害與效果的影響。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "古空棘魚",
+        "illustrator": "Taigo Kosai",
+        "hp": 90,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "潛水",
+            "damage": "50",
+            "effect": "擲1次硬幣若為正面，則在下個對手的回合，這隻寶可夢不會受到招式的傷害與效果的影響。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "全國圖鑑NO.0369 長壽寶可夢 身高：1.0m 體重：23.4kg",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "潛水",
+        "effect0": "擲1次硬幣若為正面，則在下個對手的回合，這隻寶可夢不會受到招式的傷害與效果的影響。",
+        "flavor": "如岩石般堅硬的鱗片以及裝滿了油脂的氣囊，讓牠能承受深海的水壓。"
+      }
+    }
+  ]
+}

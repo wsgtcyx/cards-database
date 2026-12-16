@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-060",
+  "locale": "fr",
+  "sourceImageSha256": "9e457999c446a298dcabb7ad627bbcb6f54b723698f2ff8a5cf6fa97c90899ef",
+  "sourceImageBytes": 67420,
+  "chosen": {
+    "name": "Carvanha",
+    "description": "Il ne s’attaque jamais à une proie tout seul, préférant attendre l’arrivée de ses congénères pour lancer l’assaut.",
+    "attacks": [
+      {
+        "name": "Croc Obscur"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Carvanha",
+        "illustrator": "Kyoko Umemoto",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Croc Obscur",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Il ne s'attaque jamais à une proie tout seul, préférant attendre l'arrivée de ses congénères pour lancer l'assaut.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Croc Obscur",
+        "flavor": "Il ne s'attaque jamais à une proie tout seul, préférant attendre l'arrivée de ses congénères pour lancer l'assaut."
+      }
+    }
+  ]
+}

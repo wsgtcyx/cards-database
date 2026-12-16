@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-058",
+  "locale": "it",
+  "sourceImageSha256": "faff0839b63b8ea5f76bc55aed24230fd8b7b99aef5e09a6db12635fb6fe8f9b",
+  "sourceImageBytes": 61020,
+  "chosen": {
+    "name": "Sandygast",
+    "description": "Se gli capita di perdere la paletta si infila in testa un ramo o un altro oggetto per distrarsi in attesa di trovarne una nuova.",
+    "attacks": [
+      {
+        "name": "Uncino"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Sandygast",
+        "illustrator": "Mitsuhiro Arita",
+        "hp": 80,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Uncino",
+            "damage": "50",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Se gli capita di perdere la paletta si infila in testa un ramo o un altro oggetto per distrarsi in attesa di trovarne una nuova.",
+        "uncertain": [
+          "illustrator",
+          "ability",
+          "attacks"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Uncino",
+        "flavor": "Se gli capita di perdere la paletta si infila in testa un ramo o un altro oggetto per distrarsi in attesa di trovarne una nuova."
+      }
+    }
+  ]
+}

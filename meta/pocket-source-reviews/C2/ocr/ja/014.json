@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-014",
+  "locale": "ja",
+  "sourceImageSha256": "775db1ee7154fd48aefbf6c505563d82467f2f46aa03f125ab0ceaef890bec41",
+  "sourceImageBytes": 79218,
+  "chosen": {
+    "name": "メガマフォクシーex",
+    "evolveFrom": "テールナー",
+    "attacks": [
+      {
+        "name": "ミスティックフレア",
+        "effect": "相手のバトルポケモンをやけどとこんらんにする。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "メガマフォクシーex",
+        "illustrator": "Katsura Yosuke",
+        "hp": 210,
+        "evolvesFrom": "テールナー",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "ミスティックフレア",
+            "damage": "110",
+            "effect": "相手のバトルポケモンをやけどとこんらんにする。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "ミスティックフレア",
+        "effect0": "相手のバトルポケモンをやけどとこんらんにする。"
+      }
+    }
+  ]
+}

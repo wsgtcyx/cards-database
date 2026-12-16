@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-083",
+  "locale": "ko",
+  "sourceImageSha256": "eeca6e1cb4b0618b1a9fe7039a570f4df3ba82714074b22f677b9e52a2b35f4f",
+  "sourceImageBytes": 38222,
+  "chosen": {
+    "name": "은빛깃털",
+    "effect": "자신의 트래쉬에서 {W}에너지를 2개 배틀필드의 「루기아 ex」에게 붙인다."
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "은빛깃털",
+        "illustrator": "Toysfe Beach",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "자신의 트래쉬에서 [Water]에너지를 2개 배틀필드의 「루기아 ex」에게 붙인다.",
+        "flavor": "이아이템은 자신의 차례에 몇 장이라도 사용할 수 있다.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "trainerEffect": "자신의 트래쉬에서 {W}에너지를 2개 배틀필드의 「루기아 ex」에게 붙인다."
+      }
+    }
+  ]
+}

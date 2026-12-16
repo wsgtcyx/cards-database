@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-054",
+  "locale": "es",
+  "sourceImageSha256": "d0c42c867d4895692971981dc1b62fecf3faf8660764ac21fd1e704f75a57918",
+  "sourceImageBytes": 63376,
+  "chosen": {
+    "name": "Whiscash",
+    "evolveFrom": "Barboach",
+    "description": "Protege su territorio por encima de todo. Si se acerca un enemigo, lo ataca con violentos temblores de tierra.",
+    "attacks": [
+      {
+        "name": "Devolver Golpe",
+        "effect": "Si este Pokémon ya tiene daño, este ataque hace 60 puntos de daño más."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Whiscash",
+        "illustrator": "kawayoo",
+        "hp": 120,
+        "evolvesFrom": "Barboach",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Devolver Golpe",
+            "damage": "40+",
+            "effect": "Si este Pokémon ya tiene daño, este ataque hace 60 puntos de daño más."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Protege su territorio por encima de todo. Si se acerca un enemigo, lo ataca con violentos temblores de tierra.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Devolver Golpe",
+        "effect0": "Si este Pokémon ya tiene daño, este ataque hace 60 puntos de daño más.",
+        "flavor": "Protege su territorio por encima de todo. Si se acerca un enemigo, lo ataca con violentos temblores de tierra."
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-093",
+  "locale": "pt-br",
+  "sourceImageSha256": "9dfbb0326cd05df059ed04f08cefb917455e780d9ea8083bfcc126dae7d35167",
+  "sourceImageBytes": 79664,
+  "chosen": {
+    "name": "Togekiss",
+    "evolveFrom": "Togetic",
+    "description": "Estes Pokémon nunca são vistos perto de conflitos ou confusão. Na verdade, têm sido vistos muito raramente em tempos recentes.",
+    "attacks": [
+      {
+        "name": "Asa da Velocidade"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Vento Estimulante",
+        "effect": "Enquanto este Pokémon estiver em jogo, os ataques usados pelos seus Pokémon Básicos causam +30 pontos de dano ao Pokémon Ativo do seu oponente."
+      }
+    ]
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Togekiss",
+        "illustrator": "Miki Kudo",
+        "hp": 140,
+        "evolvesFrom": "Evolui de Togetic",
+        "ability": {
+          "name": "Vento Estimulante",
+          "effect": "Enquanto este Pokémon estiver em jogo, os ataques usados pelos seus Pokémon Básicos causam +30 pontos de dano ao Pokémon Ativo do seu oponente."
+        },
+        "attacks": [
+          {
+            "name": "Asa da Velocidade",
+            "damage": "60",
+            "effect": ""
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Este Pokémon entrega às crianças um presente da felicidade; no entanto, com visto poucos tempos, sua presença é rara.",
+        "uncertain": []
+      }
+    }
+  ]
+}

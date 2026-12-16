@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-105",
+  "locale": "ja",
+  "sourceImageSha256": "fabf15d7f27578c3f9199f9ebf3ab138121cd73e28831d5e55f3b6c7f1211a54",
+  "sourceImageBytes": 76156,
+  "chosen": {
+    "name": "ルギアex",
+    "attacks": [
+      {
+        "name": "カッターウインド"
+      },
+      {
+        "name": "わだつみのあらし",
+        "effect": "このポケモンからエネルギーをすべてトラッシュ。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "ルギアex",
+        "illustrator": "PLANETA Tsuji",
+        "hp": 150,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "カッターウインド",
+            "damage": "50",
+            "effect": null
+          },
+          {
+            "name": "わたつみのあらし",
+            "damage": "200",
+            "effect": "このポケモンからエネルギーをすべてトラッシュ。"
+          }
+        ],
+        "trainerEffect": "ポケモンexがきぜつしたとき、相手は2ポイントとる。",
+        "flavor": null,
+        "uncertain": []
+      }
+    }
+  ]
+}

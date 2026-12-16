@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-107",
+  "locale": "de",
+  "sourceImageSha256": "c27e95c0f2592135669a06b0ca3c5c82f1f0bdf2b89fc92080ce21f8c7c1a84b",
+  "sourceImageBytes": 70108,
+  "chosen": {
+    "name": "Astor",
+    "effect": "Wirf 1 Münze. Bei Kopf fügen die Attacken deines Kleoparda oder Caesurio dem Aktiven Pokémon deines Gegners während dieses Zuges + 100 Schadenspunkte zu."
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Astor",
+        "illustrator": "Musu, Inc.",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "Wirf 1 Münze. Bei Kopf fügen die Attacken deines Kleoparda oder Caesurio dem Aktiven Pokémon deines Gegners während dieses Zuges +100 Schadenspunkte zu. Du kannst während deines Zuges nur 1 Unterstützerkarte spielen.",
+        "flavor": null,
+        "uncertain": []
+      }
+    }
+  ]
+}

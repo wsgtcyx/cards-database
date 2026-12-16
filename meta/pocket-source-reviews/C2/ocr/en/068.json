@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-068",
+  "locale": "en",
+  "sourceImageSha256": "8c945cbb30e03da9f8e6ee7bd0c800b3d9be9efb4371717aafbf0af1318dedbd",
+  "sourceImageBytes": 80941,
+  "chosen": {
+    "name": "Dragalge",
+    "evolveFrom": "Skrelp",
+    "description": "Using a liquid poison, Dragalge indiscriminately attacks anything that wanders into its territory. This poison can corrode the undersides of boats.",
+    "attacks": [
+      {
+        "name": "Smokescreen",
+        "effect": "During your opponent's next turn, if the Defending Pokémon tries to use an attack, your opponent flips a coin. If tails, that attack doesn't happen."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Dragalge",
+        "illustrator": "M.C. Empire",
+        "hp": 90,
+        "evolvesFrom": "Skrelp",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Smokescreen",
+            "damage": "40",
+            "effect": "During your opponent's next turn, if the Defending Pokémon tries to use an attack, your opponent flips a coin. If tails, that attack doesn't happen."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Using a liquid poison, Dragalge indiscriminately attacks anything that wanders into its territory. This poison can corrode the undersides of boats.",
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    }
+  ]
+}

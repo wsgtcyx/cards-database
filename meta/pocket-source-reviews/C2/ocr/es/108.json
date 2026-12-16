@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-108",
+  "locale": "es",
+  "sourceImageSha256": "3fe5707e901f12b6fd946b94d8581f9d94dce8c0beb29e70a734b7a7cab691d2",
+  "sourceImageBytes": 68814,
+  "chosen": {
+    "name": "Joven Explorador",
+    "effect": "Durante el próximo turno de tu rival, los ataques de los Pokémon de tu rival hacen -20 puntos de daño a todos tus Pokémon Básicos."
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Joven Explorador",
+        "illustrator": "Mizue",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "Durante el próximo turno de tu rival, los ataques de los Pokémon de tu rival hacen -20 puntos de daño a todos tus Pokémon Básicos.",
+        "flavor": null,
+        "uncertain": []
+      }
+    }
+  ]
+}

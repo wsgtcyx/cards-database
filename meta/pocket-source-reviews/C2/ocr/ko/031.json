@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-031",
+  "locale": "ko",
+  "sourceImageSha256": "93ba225d91836dbe14359c8f71804b3f2f4a004064f02fb3f7d01a5ca403429d",
+  "sourceImageBytes": 40066,
+  "chosen": {
+    "name": "초라기",
+    "description": "빛이 닿지 않는 해저에 산다. 촉수를 빛내 동료들과 커뮤니케이션을 한다.",
+    "attacks": [
+      {
+        "name": "세게때리기"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "초라기",
+        "illustrator": "Yuko Morii",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "세게때리기",
+            "damage": "30",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "전국도감No. 0170 아귀포켓몬 키 : 0,5m 몸무게 : 12,0kg",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "세게때리기",
+        "flavor": "빛이 닿지 않는 해저에 산다. 촉수를 빛내 동료들과 커뮤니케이션을 한다."
+      }
+    }
+  ]
+}

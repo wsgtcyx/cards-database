@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-066",
+  "locale": "it",
+  "sourceImageSha256": "f3825b46fc6cf29a24aa2c1ffcf65c8b3450f26bde0908116725e24745f7b939",
+  "sourceImageBytes": 77734,
+  "chosen": {
+    "name": "Kingambit",
+    "evolveFrom": "Bisharp",
+    "description": "Solo il Bisharp che si erge alla vetta della propria armata può evolversi in Kingambit.",
+    "attacks": [
+      {
+        "name": "Lacerattacco",
+        "effect": "Durante il tuo prossimo turno, questo Pokémon non può usare Lacerattacco."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Kingambit",
+        "illustrator": "Ryota Murayama",
+        "hp": 150,
+        "evolvesFrom": "Bisharp",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Lacerattacco",
+            "damage": "130",
+            "effect": "Durante il tuo prossimo turno, questo Pokémon non può usare Lacerattacco."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Solo il Bisharp che si erge alla vetta della propria armata può evolversi in Kingambit.",
+        "uncertain": [
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Lacerattacco",
+        "effect0": "Durante il tuo prossimo turno, questo Pokémon non può usare Lacerattacco.",
+        "flavor": "Solo il Bisharp che si erge alla vetta della propria armata può evolversi in Kingambit."
+      }
+    }
+  ]
+}

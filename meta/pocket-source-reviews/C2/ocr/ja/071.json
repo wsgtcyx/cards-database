@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-071",
+  "locale": "ja",
+  "sourceImageSha256": "706f8d2088d77a260a3ec5b880e1fc5861923223e0093b7e6c9ad4b82a934013",
+  "sourceImageBytes": 65646,
+  "chosen": {
+    "name": "クチート",
+    "description": "おとなしい 顔で 相手を 油断 させてから おおあごで がぶり。 噛みつくと 絶対に 放さない。",
+    "attacks": [
+      {
+        "name": "ふいをつく",
+        "effect": "コインを1回投げウラなら、このワザは失敗。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "クチート",
+        "illustrator": "sowsow",
+        "hp": 70,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "ふいをつく",
+            "damage": "60",
+            "effect": "コインを1回投げウラなら、このワザは失敗。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "おとなしい 顔で 相手を 油断 させてから おおあごで がぶり、 噛みつくと 絶対に 放さない。",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "ふいをつく",
+        "effect0": "コインを1回投げウラなら、このワザは失敗。",
+        "flavor": "おとなしい 顔で 相手を 油断 させてから おおあごで かぶり。 噛みつくと 絶対に 放さない。"
+      }
+    }
+  ]
+}

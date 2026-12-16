@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-070",
+  "locale": "en",
+  "sourceImageSha256": "ea857502bec47e97fd0bb8b34e4f793e7e6cde5b53624cc1c8a8b7bdc1c95325",
+  "sourceImageBytes": 89255,
+  "chosen": {
+    "name": "Galarian Perrserker ex",
+    "evolveFrom": "Galarian Meowth",
+    "attacks": [
+      {
+        "name": "Scritch-Scratch Nails",
+        "effect": "Flip 2 coins. For each heads, discard a random Energy from your opponent's Active Pokémon."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Galarian Perrserker ex",
+        "illustrator": "Nisoto Niso",
+        "hp": 150,
+        "evolvesFrom": "Galarian Meowth",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Scritch-Scratch Nails",
+            "damage": "70",
+            "effect": "Flip 2 coins. For each heads, discard a random Energy from your opponent's Active Pokémon."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": []
+      }
+    }
+  ]
+}

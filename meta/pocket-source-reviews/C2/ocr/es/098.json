@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-098",
+  "locale": "es",
+  "sourceImageSha256": "fd4fe8563344518297a0ccbf9f781ee304278546d5d2cf3ad02732f7c0e8a271",
+  "sourceImageBytes": 103514,
+  "chosen": {
+    "name": "Shroodle",
+    "description": "Es manso, pero muerde y paraliza a quien lo enfada con sus afilados incisivos impregnados de toxinas.",
+    "attacks": [
+      {
+        "name": "Fluido Rociado"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Shroodle",
+        "illustrator": "saino misaki",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Fluido Rociado",
+            "damage": "20",
+            "effect": null
+          },
+          {
+            "name": "Debilidad",
+            "damage": "+20",
+            "effect": null
+          },
+          {
+            "name": "Retirada",
+            "damage": null,
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Se alimenta de micróbios o parásitos que le ofrecen los animales de su hábitat.",
+        "uncertain": [
+          "illustrator",
+          "flavor",
+          "attacks"
+        ]
+      }
+    }
+  ]
+}

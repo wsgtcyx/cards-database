@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-012",
+  "locale": "ja",
+  "sourceImageSha256": "ae5ce5c15b7e53a406ed6cd6b16c32ecccb3722a8ff1caf3fb07fdc784558e09",
+  "sourceImageBytes": 56584,
+  "chosen": {
+    "name": "フォッコ",
+    "description": "気持ちが 昂りやすい 性格。体温も 上がり過ぎるので 耳で放熱して 冷静になるのだ。",
+    "attacks": [
+      {
+        "name": "ひっかく"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "フォッコ",
+        "illustrator": "kirisAki",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "ひっかく",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "気持ちが　昂りやすい　性格。　体温も　上がりやすいので　耳で　放熱して　冷静になるのだ。",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "ひっかく",
+        "flavor": "気持ちが 昂りやすい 性格。 体温も 上がり過ぎるので 耳で 放熱して 冷静になるのだ。"
+      }
+    }
+  ]
+}

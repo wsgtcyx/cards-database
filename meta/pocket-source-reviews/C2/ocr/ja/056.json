@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-056",
+  "locale": "ja",
+  "sourceImageSha256": "b27f45b84bb4f15b81ef4a2cf6f7994480fb1b4d653ca3bf753d3cbf6194ba73",
+  "sourceImageBytes": 67318,
+  "chosen": {
+    "name": "ネンドール",
+    "evolveFrom": "ヤジロン",
+    "description": "２万年前の 古代人が つくった 泥人形から 生まれたらしい 謎の ポケモン。",
+    "attacks": [
+      {
+        "name": "かいてんアタック"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "どぐうのふういん",
+        "effect": "このポケモンがいるかぎり、おたがいのプレイヤーは、手札から「ポケモンのどうぐ」を出してつけられない。"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "ネンドール",
+        "illustrator": "Shibuzoh.",
+        "hp": 100,
+        "evolvesFrom": "ヤジロン",
+        "ability": {
+          "name": "どくうのふういん",
+          "effect": "このポケモンがいるかぎり、おたがいのプレイヤーは、手札から「ポケモンのどうぐ」を出してつけられない。"
+        },
+        "attacks": [
+          {
+            "name": "かいてんアタック",
+            "damage": "40",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "2万年前の 古代人が つくった 泥人形から 生まれたらしい 謎の ポケモン。",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "ability0": "どぐうのふういん",
+        "abilityText0": "このポケモンがいるかぎり、おたがいのプレイヤーは、手札から「ポケモンのどうぐ」を出してつけられない。",
+        "attack0": "かいてんアタック",
+        "flavor": "2万年前の 古代人が つくった 泥人形から 生まれたらしい 謎の ポケモン。"
+      }
+    }
+  ]
+}

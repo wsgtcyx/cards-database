@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-052",
+  "locale": "zh-tw",
+  "sourceImageSha256": "a026fee3dccb6c4fa1d584053059cb03458d55955bb57eed1e6662a9598e78b9",
+  "sourceImageBytes": 69586,
+  "chosen": {
+    "name": "怪力",
+    "evolveFrom": "豪力",
+    "description": "能夠迅速活動４隻手臂，從各種角度毫不停歇地使出拳擊或手刀。",
+    "attacks": [
+      {
+        "name": "神勇撲救劈",
+        "effect": "在下個對手的回合，對手無法得分。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "怪力",
+        "illustrator": "Nisota Niso",
+        "hp": 150,
+        "evolvesFrom": "隆隆石",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "神勇摔救劈",
+            "damage": "100",
+            "effect": "在下個對手的回合，對手無法得分。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "全圖圖鑑NO.0068 怪力寶可夢 身高：1.6m 體重：130.0kg",
+        "uncertain": [
+          "attack name"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "神勇撲救臂",
+        "effect0": "在下個對手的回合，對手無法得分。",
+        "flavor": "能夠迅速活動4隻手臂，從各種角度毫不停歇地使出掌摑或手刀。"
+      }
+    }
+  ]
+}

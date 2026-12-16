@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-068",
+  "locale": "zh-tw",
+  "sourceImageSha256": "ae76d0756aa1e6db8c5728b795ee003d43e814f0085df840bc56e1c703430df5",
+  "sourceImageBytes": 70510,
+  "chosen": {
+    "name": "毒藻龍",
+    "evolveFrom": "垃垃藻",
+    "description": "會不分青紅皂白地用毒液攻擊闖入自己地盤的對手。毒液所含的劇毒能夠腐蝕船底。",
+    "attacks": [
+      {
+        "name": "煙幕",
+        "effect": "在下個對手的回合，若受到這個招式的寶可夢使用招式時，對手擲1次硬幣。若為反面，則該招式失敗。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "毒藻龍",
+        "illustrator": "NC Empire",
+        "hp": 90,
+        "evolvesFrom": "麻麻刺",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "煙幕",
+            "damage": "40",
+            "effect": "在下個對手的回合，若受到這個招式的寶可夢使用招式時，對手擲1次硬幣。若為反面，則該招式失敗"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "全國圖鑑NO.0691  姣姣真可愛  身高：1.8m  體重：81.5kg",
+        "uncertain": [
+          "evolvesFrom",
+          "trainerEffect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "煙幕",
+        "effect0": "在下回對手的回合，若受到這個招式的寶可夢使用招式時，對手擲1次硬幣。若為反面，則該招式失敗",
+        "flavor": "曾不分青空皓也都用壤英 及哥關人自己的身體的舌十 事最新合的封海話分必做點近"
+      }
+    }
+  ]
+}

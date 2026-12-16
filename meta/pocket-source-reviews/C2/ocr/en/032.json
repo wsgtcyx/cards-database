@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-032",
+  "locale": "en",
+  "sourceImageSha256": "8a90268eafc5ea9e5ed7d31ee2bb9a5b7307a9985515c748e9350e3cf96c946a",
+  "sourceImageBytes": 77987,
+  "chosen": {
+    "name": "Lanturn",
+    "evolveFrom": "Chinchou",
+    "description": "Portions of its dorsal fin mutated, becoming the parts that glow brightly to lure prey.",
+    "attacks": [
+      {
+        "name": "Aqua Spark",
+        "effect": "If this Pokémon has any {W} Energy attached, this attack does 60 more damage."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Lanturn",
+        "illustrator": "Gemi",
+        "hp": 120,
+        "evolvesFrom": "Chinchou",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Aqua Spark",
+            "damage": "60+",
+            "effect": "If this Pokémon has any [Water] Energy attached, this attack does 60 more damage."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Portions of its dorsal fin mutated, becoming the parts that glow brightly to lure prey.",
+        "uncertain": []
+      }
+    }
+  ]
+}

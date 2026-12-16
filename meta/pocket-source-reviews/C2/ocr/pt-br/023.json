@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-023",
+  "locale": "pt-br",
+  "sourceImageSha256": "f198a79127c08d15e0420e9f00992f1a9f0978fe9b0ec626a0e926b08177454e",
+  "sourceImageBytes": 67900,
+  "chosen": {
+    "name": "Wailmer",
+    "description": "Exibe-se ao borrifar jatos de água marinha de suas narinas, localizadas acima dos seus olhos. Come uma tonelada de Wishiwashi todos os dias.",
+    "attacks": [
+      {
+        "name": "Ficar Parado",
+        "effect": "Cure 30 pontos de dano deste Pokémon."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Wailmer",
+        "illustrator": "Akino Fukuyi",
+        "hp": 100,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Ficar Parado",
+            "damage": null,
+            "effect": "Cure 30 pontos de dano deste Pokémon."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Exibe-se ao borrifar jatos de água marinha de suas narinas, localizadas acima dos seus olhos. Come uma tonelada de Wishiwashi todos os dias.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Ficar Parado",
+        "effect0": "Cure 30 pontos de dano deste Pokémon.",
+        "flavor": "Exibe-se ao borrifar jatos de água marinha de suas narinas, localizadas acima dos seus olhos. Come uma tonelada de Wishiwashi todos os dias."
+      }
+    }
+  ]
+}

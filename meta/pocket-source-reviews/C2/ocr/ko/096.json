@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-096",
+  "locale": "ko",
+  "sourceImageSha256": "f0562163d925966254d7be8a6520352de1e2e664fdf49cbfd256f4815b81b51a",
+  "sourceImageBytes": 83956,
+  "chosen": {
+    "name": "레파르다스",
+    "evolveFrom": "쌔비냥",
+    "description": "아름다운 털과 스타일에 쉽게 매료되지만 변덕스럽고 흉포한 포켓몬이다.",
+    "attacks": [
+      {
+        "name": "스파이크드로",
+        "effect": "자신의 덱을 1장 뽑는다."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "레파르다스",
+        "illustrator": "Miki Tanaka",
+        "hp": 90,
+        "evolvesFrom": "샤바리",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "스파이크드로",
+            "damage": "30",
+            "effect": "자신의 덱을 1장 뽑는다."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [
+          "evolvesFrom",
+          "ability.name",
+          "attacks[0].name",
+          "illustrator"
+        ]
+      }
+    }
+  ]
+}

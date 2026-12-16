@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-123",
+  "locale": "pt-br",
+  "sourceImageSha256": "4346c4bc1fe6fd5bbf4ee5997dc92be32306e2a67f80357f5788c1af2452bcb3",
+  "sourceImageBytes": 50034,
+  "chosen": {
+    "name": "Tynamo",
+    "description": "Enquanto um sozinho não é tão poderoso, uma corrente de vários Tynamo pode ser tão forte quanto um raio.",
+    "attacks": [
+      {
+        "name": "Onda de Trovão",
+        "effect": "Jogue uma moeda. Se sair cara, o Pokémon Ativo do seu oponente agora estará Paralisado."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Tynamo",
+        "illustrator": "Souichirou Gunjima",
+        "hp": 40,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Onda de Trovão",
+            "damage": "10",
+            "effect": "Jogue uma moeda. Se sair cara, o Pokémon Ativo do seu oponente agora estará Paralisado."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Enquanto um sozinho não é tão poderoso, uma corrente de vários Tynamo pode ser tão forte quanto um raio.",
+        "uncertain": []
+      }
+    }
+  ]
+}

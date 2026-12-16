@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-082",
+  "locale": "fr",
+  "sourceImageSha256": "69979b41a89c5f4577c746a795a725ad8a8fb67b695ea59e4a748ebcf59f9ec0",
+  "sourceImageBytes": 57850,
+  "chosen": {
+    "name": "Tag-Tag",
+    "evolveFrom": "Gribouraigne",
+    "description": "Sa salive toxique change de couleur selon son alimentation. Il en enduit ses doigts pour dessiner des motifs sur les arbres de la forêt.",
+    "attacks": [
+      {
+        "name": "Frappe Venimeuse",
+        "effect": "Le Pokémon Actif de votre adversaire est maintenant Empoisonné."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Tag-Tag",
+        "illustrator": "Natsumi Miyonose",
+        "hp": 90,
+        "evolvesFrom": "Ginbougure",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Frappe Venimeuse",
+            "damage": "50",
+            "effect": "Le Pokémon Actif de votre adversaire est maintenant Empoisonné."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Sa salive toxique change de couleur selon son alimentation. Il en enduit ses doigts pour dessiner des motifs sur les arbres de la forêt.",
+        "uncertain": [
+          "evolvesFrom"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Frappe Venimeuse",
+        "effect0": "Le Pokémon Actif de votre adversaire est maintenant Empoisonné.",
+        "flavor": "Sa salive toxique change de couleur selon son alimentation. Il en enduit ses doigts pour dessiner des motifs sur les arbres de la forêt."
+      }
+    }
+  ]
+}

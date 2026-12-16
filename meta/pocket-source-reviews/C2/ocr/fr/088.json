@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-088",
+  "locale": "fr",
+  "sourceImageSha256": "22b99e6dcbaa60af5b0bd978c9857d432e94da628592645074ee2d4e8920ed16",
+  "sourceImageBytes": 50182,
+  "chosen": {
+    "name": "Temple Submergé",
+    "effect": "Évitez tous les dégâts infligés aux Pokémon de Banc (les vôtres et ceux de votre adversaire) par les attaques et les talents de l'adversaire."
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Temple Submergé",
+        "illustrator": "AYUMI ODASHIMA",
+        "hp": null,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [],
+        "trainerEffect": "Évitez tous les dégâts infligés aux Pokémon de Banc (les vôtres et ceux de votre adversaire) par les attaques et les talents de l'adversaire.",
+        "flavor": null,
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "trainerEffect": "Évitez tous les dégâts infligés aux Pokémon de Banc (les vôtres et ceux de votre adversaire) par les attaques et les talents de l'adversaire."
+      }
+    }
+  ]
+}

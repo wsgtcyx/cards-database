@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-127",
+  "locale": "fr",
+  "sourceImageSha256": "668606874ac0e1ccbc3479544ae3a6834c3387ca8e24e94e460edb6c55ea53f4",
+  "sourceImageBytes": 70120,
+  "chosen": {
+    "name": "Noadkoko d'Alola-ex",
+    "evolveFrom": "Noeunoeuf",
+    "attacks": [
+      {
+        "name": "Long Cou Martelleur",
+        "effect": "Un des Pokémon de Banc de votre adversaire est choisi au hasard. Cette attaque lui inflige aussi 50 dégâts."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Noadkoko d'Alola ex",
+        "illustrator": "PLANETA ICG Works",
+        "hp": 180,
+        "evolvesFrom": "Noeunoeuf",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Long Cou Martelleur",
+            "damage": "100",
+            "effect": "Un des Pokémon de Banc de votre adversaire est choisi au hasard. Cette attaque lui inflige aussi 50 dégâts."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Long Cou MarteIleur",
+        "effect0": "Un des Pokémon de Banc de votre adversaire est choisi au hasard. Cette attaque lui inflige aussi 50 dégâts."
+      }
+    }
+  ]
+}

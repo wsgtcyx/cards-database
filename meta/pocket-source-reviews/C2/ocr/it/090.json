@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-090",
+  "locale": "it",
+  "sourceImageSha256": "fff7e0a69953912c74d2543597f53c9dacdc2105edf664ade389fc187081d370",
+  "sourceImageBytes": 93708,
+  "chosen": {
+    "name": "Fennekin",
+    "description": "Si infervora facilmente e, quando capita, il suo corpo si surriscalda, quindi rilascia calore dalle orecchie per calmarsi.",
+    "attacks": [
+      {
+        "name": "Graffio"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Fennekin",
+        "illustrator": "Mika Matsunaga",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "debolezza",
+            "damage": "+20",
+            "effect": "debolezza"
+          },
+          {
+            "name": "ritirata",
+            "damage": null,
+            "effect": "ritirata"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Si travestono dal fianco, e quando colpisci i loro corpi si scompaiono, quindi riesce dalle specialità per gli errori.",
+        "uncertain": [
+          "flavor",
+          "attacks"
+        ]
+      }
+    }
+  ]
+}

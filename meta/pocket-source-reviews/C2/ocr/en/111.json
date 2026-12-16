@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-111",
+  "locale": "en",
+  "sourceImageSha256": "fc0e06ec6db5bd3e85ce070893c5c3440d31b9b822b16ca4bf0eb535a3d3e6c8",
+  "sourceImageBytes": 85767,
+  "chosen": {
+    "name": "Piplup ex",
+    "attacks": [
+      {
+        "name": "Bratty Bubble",
+        "effect": "Take a {W} Energy from your Energy Zone and attach it to 1 of your Benched Pokémon."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Piplup ex",
+        "illustrator": "Takeshi Nakamura",
+        "hp": 120,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Bratty Bubble",
+            "damage": "40",
+            "effect": "Take a [Water] Energy from your Energy Zone and attach it to 1 of your Benched Pokémon."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [
+          "name",
+          "trainerEffect"
+        ]
+      }
+    }
+  ]
+}

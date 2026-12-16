@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-104",
+  "locale": "fr",
+  "sourceImageSha256": "2a7cba5428b3ef0ccf5d87a10585b81551c4bd109d78b4a116e487c72116a2eb",
+  "sourceImageBytes": 84000,
+  "chosen": {
+    "name": "Berserkatt de Galar-ex",
+    "evolveFrom": "Miaouss de Galar",
+    "attacks": [
+      {
+        "name": "Ongles Griffants",
+        "effect": "Lancez 2 pièces. Pour chaque côté face, défaussez au hasard une Énergie du Pokémon Actif de votre adversaire."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Berserkatt de Galar ex",
+        "illustrator": "PLANETA ICG Works",
+        "hp": 150,
+        "evolvesFrom": "Miaouss de Galar",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Ongles Griffants",
+            "damage": "70",
+            "effect": "Lancez 2 pièces. Pour chaque côté face, défaussez au hasard une Énergie du Pokémon Actif de votre adversaire."
+          }
+        ],
+        "trainerEffect": "Quand votre Pokémon ex est mis K.O., votre adversaire gagne 2 points.",
+        "flavor": null,
+        "uncertain": []
+      }
+    }
+  ]
+}

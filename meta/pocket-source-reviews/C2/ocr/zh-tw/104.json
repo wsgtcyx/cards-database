@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-104",
+  "locale": "zh-tw",
+  "sourceImageSha256": "b60310fd2a3efa8a789158de06b55519e5c74ca448106cbefd4845b391c8e6d6",
+  "sourceImageBytes": 80678,
+  "chosen": {
+    "name": "伽勒爾喵頭目ex",
+    "evolveFrom": "伽勒爾喵喵",
+    "attacks": [
+      {
+        "name": "嚓喀銳爪",
+        "effect": "擲2次硬幣，將對手的戰鬥寶可夢身上的能量隨機丟棄與正面出現的次數相同的數量。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "伽勒爾 喵頭目 ex",
+        "illustrator": "ryoma uratsuka",
+        "hp": 150,
+        "evolvesFrom": "喵喵進化",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "嚎嗚銳爪",
+            "damage": "70",
+            "effect": "掷2次硬幣。將對手的戰鬥寶可夢上面的能量和機器上面的正面出現的次數相同的數量。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": null,
+        "uncertain": [
+          "evolvesFrom",
+          "attack effect"
+        ]
+      }
+    }
+  ]
+}

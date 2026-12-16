@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-005",
+  "locale": "pt-br",
+  "sourceImageSha256": "c1011828461700f42a82383fa74167ea1c644434d70da4b7f09fa861ed244685",
+  "sourceImageBytes": 62508,
+  "chosen": {
+    "name": "Venomoth",
+    "evolveFrom": "Venonat",
+    "description": "As suas asas são cobertas por escamas semelhantes a poeira. Toda vez que bate as asas, libera uma poeira altamente tóxica.",
+    "attacks": [
+      {
+        "name": "Asa"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Escamas Dolorosas",
+        "effect": "Uma vez durante o seu turno, você poderá usar esta Habilidade. Cause 10 pontos de dano a cada um dos Pokémon do seu oponente que estiver danificado."
+      }
+    ]
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Venomoth",
+        "illustrator": "Kagemaru Himeno",
+        "hp": 80,
+        "evolvesFrom": "Venonat",
+        "ability": {
+          "name": "Escamas Dolorosas",
+          "effect": "Uma vez durante o seu turno, você poderá usar esta Habilidade. Cause 10 pontos de dano a cada um dos Pokémon do seu oponente que estiver danificado."
+        },
+        "attacks": [
+          {
+            "name": "Asa",
+            "damage": "50",
+            "effect": ""
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "As suas asas são cobertas por escamas semelhantes a poeira. Toda vez que bate as asas, libera uma poeira altamente tóxica.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "ability0": "Escamas Dolorosas",
+        "abilityText0": "Uma vez durante o seu turno, você poderá usar esta Habilidade. Cause 10 pontos de dano a cada um dos Pokémon do seu oponente que estiver danificado.",
+        "attack0": "Asa",
+        "flavor": "As suas asas são cobertas por escamas semelhantes a poeira. Toda vez que bate as asas, libera uma poeira altamente tóxica."
+      }
+    }
+  ]
+}

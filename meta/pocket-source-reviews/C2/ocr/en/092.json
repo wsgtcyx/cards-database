@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-092",
+  "locale": "en",
+  "sourceImageSha256": "9d16d00d66f5f790188a3f007a410261413e305a98f0f51187a6176de19eca91",
+  "sourceImageBytes": 96283,
+  "chosen": {
+    "name": "Wishiwashi",
+    "description": "Individually, they're incredibly weak. It's by gathering up into schools that they're able to confront opponents.",
+    "attacks": [
+      {
+        "name": "Dive",
+        "effect": "Flip a coin. If heads, during your opponent's next turn, prevent all damage from—and effects of—attacks done to this Pokémon."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Wishiwashi",
+        "illustrator": "Chuu",
+        "hp": 30,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Dive",
+            "damage": "40",
+            "effect": "Flip a coin. If heads, during your opponent’s next turn, prevent all damage from — and effects of — attacks done to this Pokémon."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Inhabiting a school, they’re incredibly weak. It’s by gathering up into schools that they’re able to overwhelm opponents.",
+        "uncertain": [
+          "illustrator"
+        ]
+      }
+    }
+  ]
+}

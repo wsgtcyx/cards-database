@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-003",
+  "locale": "en",
+  "sourceImageSha256": "37406a9499647b1a0d3cd42d1b56e469a72be970485d7dfa523329ea92f86f5d",
+  "sourceImageBytes": 74985,
+  "chosen": {
+    "name": "Bellossom",
+    "evolveFrom": "Gloom",
+    "description": "Due to the effects of the Sun Stone, it is now active during the daytime. It likes to dance in pools of sunlight.",
+    "attacks": [
+      {
+        "name": "Petal Blizzard",
+        "effect": "This attack does 40 damage to each of your opponent's Pokémon."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Bellossom",
+        "illustrator": "Kouki Saitou",
+        "hp": 130,
+        "evolvesFrom": "Gloom",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Petal Blizzard",
+            "damage": null,
+            "effect": "This attack does 40 damage to each of your opponent's Pokémon."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Due to the effects of the Sun Stone, it is now active during the daytime. It likes to dance in pools of sunlight.",
+        "uncertain": [
+          "damage"
+        ]
+      }
+    }
+  ]
+}

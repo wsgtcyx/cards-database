@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-072",
+  "locale": "de",
+  "sourceImageSha256": "1745e0deeb09a0fff8ad3a93ecee1bea4f2683b505c1fc3e706559962aeb2639",
+  "sourceImageBytes": 68482,
+  "chosen": {
+    "name": "Jirachi",
+    "description": "Durch den Klang einer reinen Singstimme kann es ein Mal alle 1 000 Jahre für genau sieben Tage aus seinem Schlaf erwachen.",
+    "attacks": [
+      {
+        "name": "Kismetwunsch",
+        "effect": "Lege alle Energien von diesem Pokémon ab. Mache das Verteidigende Pokémon am Ende des nächsten Zuges deines Gegners kampfunfähig."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Jirachi",
+        "illustrator": "mashu",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Kismetwunsch",
+            "damage": null,
+            "effect": "Lege alle Energien von diesem Pokémon ab. Mache das verteidigende Pokémon am Ende des nächsten Zuges deines Gegners kampfunfähig."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Durch den Klang einer reinen Singstimme kann es ein Mal alle 1000 Jahre für genau sieben Tage aus seinem Schlaf erwachen.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Kismetwunsch",
+        "effect0": "Lege alle Energien von diesem Pokémon ab. Mache das Verteidigende Pokémon am Ende des nächsten Zuges deines Gegners kampfunfähig.",
+        "flavor": "Durch den Klang einer reinen Singstimme kann es ein Mal alle 1000 Jahre für genau sieben Tage aus seinem Schlaf erwachen."
+      }
+    }
+  ]
+}

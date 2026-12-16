@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-105",
+  "locale": "it",
+  "sourceImageSha256": "58de56163b79233941cbf1e80feab71597390879997928a3f588f3e61b2ec75c",
+  "sourceImageBytes": 77496,
+  "chosen": {
+    "name": "Lugia-ex",
+    "attacks": [
+      {
+        "name": "Vento Tagliente"
+      },
+      {
+        "name": "Furia del Guardiano dei Mari",
+        "effect": "Rimuovi tutte le Energie assegnate a questo Pokémon."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Lugia ex",
+        "illustrator": "PLANETA CG Works",
+        "hp": 150,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Vento Tagliente",
+            "damage": "50",
+            "effect": null
+          },
+          {
+            "name": "Furia del Guardiano dei Mari",
+            "damage": "200",
+            "effect": "Rimuovi tutte le Energie assegnate a questo Pokémon."
+          }
+        ],
+        "trainerEffect": "debolezza [Lightning] +20\nritirata [Colorless] [Colorless]\nRegola ex\nIl tuo avversario guadagna 2 punti ogni volta che uno dei tuoi Pokémon-ex va KO.",
+        "flavor": null,
+        "uncertain": [
+          "attacks",
+          "trainerEffect"
+        ]
+      }
+    }
+  ]
+}

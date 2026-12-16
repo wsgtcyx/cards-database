@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-045",
+  "locale": "de",
+  "sourceImageSha256": "bc0120955c8850d003002a74e546adaf19069c62a7645df7de26053a65914c79",
+  "sourceImageBytes": 48328,
+  "chosen": {
+    "name": "Quabbel",
+    "description": "Es hält seine Beute mit seinen schleierartigen Armen fest und zerrt sie 8 000 m tief ins Meer.",
+    "attacks": [
+      {
+        "name": "Regenplatscher"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Quabbel",
+        "illustrator": "miki kudo",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Regenplatscher",
+            "damage": "30",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Es hält seine Beute mit seinen schleierartigen Armen fest und zerrt sie 8000 m tief ins Meer.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Regenplatscher",
+        "flavor": "Es hält seine Beute mit seinen schleierartigen Armen fest und zerrt sie 8000 m tief ins Meer."
+      }
+    }
+  ]
+}

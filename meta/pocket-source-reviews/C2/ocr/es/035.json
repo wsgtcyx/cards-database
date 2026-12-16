@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-035",
+  "locale": "es",
+  "sourceImageSha256": "3e12f0c68e43d614e33b9ee5270c07e036c12c18b113b5cdb49217f116e4c6b9",
+  "sourceImageBytes": 47408,
+  "chosen": {
+    "name": "Eelektrik",
+    "evolveFrom": "Tynamo",
+    "description": "Las motas redondas componen su aparato electrificador. Enrolla a su rival y deja que la corriente fluya por ellas.",
+    "attacks": [
+      {
+        "name": "Impacto Estático"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Eelektrik",
+        "illustrator": "Uta",
+        "hp": 80,
+        "evolvesFrom": "Tynamo",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Impacto Estático",
+            "damage": "30",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Las moscas redondas componen su aparato electrificador. Enrolla a su rival y deja que la corriente fluya por ellas.",
+        "uncertain": [
+          "evolvesFrom"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Impacto Estático",
+        "flavor": "Las motas redondas componen su aparato electrificador. Enrolla a su rival y deja que la corriente fluya por ellas."
+      }
+    }
+  ]
+}

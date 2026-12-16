@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-044",
+  "locale": "en",
+  "sourceImageSha256": "6f3642b94fd59c59af499d12162f4d25483ecbeb7009cbca0e08251f5324803b",
+  "sourceImageBytes": 68535,
+  "chosen": {
+    "name": "Sigilyph",
+    "description": "Psychic power allows these Pokémon to fly. Some say they were the guardians of an ancient city. Others say they were the guardians' emissaries.",
+    "attacks": [
+      {
+        "name": "Powerjack",
+        "effect": "If your opponent's Active Pokémon has an Ability, this attack does 40 more damage."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Sigilyph",
+        "illustrator": "Yuyu Oko",
+        "hp": 80,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Powerjack",
+            "damage": "10+",
+            "effect": "If your opponent's Active Pokémon has an Ability, this attack does 40 more damage."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Psychic power allows these Pokémon to fly. Some say they were the guardians of an ancient city. Others say they were the guardians' emissaries.",
+        "uncertain": []
+      }
+    }
+  ]
+}

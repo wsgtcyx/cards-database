@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-040",
+  "locale": "de",
+  "sourceImageSha256": "86af2ecb277a48ed89c1ce48e1e426354528f735ccde1e8595d8769f6fcc3aef",
+  "sourceImageBytes": 59696,
+  "chosen": {
+    "name": "Togetic",
+    "evolveFrom": "Togepi",
+    "description": "Man sagt, es zeige sich nur gutherzigen und einfühlsamen Menschen und überschütte sie dann mit Freude.",
+    "attacks": [
+      {
+        "name": "Flattern"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Togetic",
+        "illustrator": "Norumi Sato",
+        "hp": 90,
+        "evolvesFrom": "Togepi",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Flattern",
+            "damage": "20",
+            "effect": null
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Man sagt, es zeige sich nur gutherzigen und einfühlsamen Menschen und überschütte sie dann mit Freude.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Flattern",
+        "flavor": "Man sagt, es zeige sich nur gutherzigen und einfühlsamen Menschen und überschütte sie dann mit Freude."
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-022",
+  "locale": "it",
+  "sourceImageSha256": "8980286972b29c5e54bb601c72674e343baf7cbd2fe6ec02a2736f4ccf826b50",
+  "sourceImageBytes": 70552,
+  "chosen": {
+    "name": "Lapras",
+    "description": "Trasporta la gente per il mare sul suo dorso. Se è di buon umore emette un verso dolce e melodioso.",
+    "attacks": [
+      {
+        "name": "Colpo Tornado",
+        "effect": "Rimuovi un'Energia {W} da questo Pokémon. Questo attacco infligge anche 30 danni a uno dei Pokémon nella panchina del tuo avversario."
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Lapras",
+        "illustrator": "kodama",
+        "hp": 100,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Colpo Tornado",
+            "damage": "40",
+            "effect": "Rimuovi un'Energia [Water] da questo Pokémon. Questo attacco infligge anche 30 danni a uno dei Pokémon nella panchina del tuo avversario."
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Trasporta la gente per il mare sul suo dorso. Se è di buon umore emette un verso dolce e melodioso.",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Colpo Tornado",
+        "effect0": "Rimuovi un'Energia {W} da questo Pokémon. Questo attacco infligge anche 30 danni a uno dei Pokémon nella panchina del tuo avversario.",
+        "flavor": "Trasporta la gente per il mare sul suo dorso. Se è di buon umore emette un verso dolce e melodioso."
+      }
+    }
+  ]
+}

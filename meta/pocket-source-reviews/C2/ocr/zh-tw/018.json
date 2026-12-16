@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-018",
+  "locale": "zh-tw",
+  "sourceImageSha256": "5a973ef97542173786153c53decd0297558f3c19cdb88e692015d148f06a95ed",
+  "sourceImageBytes": 62620,
+  "chosen": {
+    "name": "海刺龍",
+    "evolveFrom": "墨海馬",
+    "description": "是由雄性來養育孩子。育兒時會用帶有劇毒的刺趕走靠近牠們的對象。",
+    "attacks": [
+      {
+        "name": "銳利鰭"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "海刺龍",
+        "illustrator": "AYUMI ODASHIMA",
+        "hp": 80,
+        "evolvesFrom": "墨海馬",
+        "ability": null,
+        "attacks": [
+          {
+            "name": "銳利鰭",
+            "damage": "30",
+            "effect": "[Lightning]+20"
+          },
+          {
+            "name": "敵退",
+            "damage": null,
+            "effect": "[Colorless]"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "是由拉住海葵來養育孩子，育兒時會用帶有毒性的刺起生靠近指向的姿態。",
+        "uncertain": [
+          "flavor",
+          "attacks.effect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "銳利鰭",
+        "flavor": "足由遊住作來擊掉孩子。育兒時會用帶有刻痕的河邊走近牠們的對象。"
+      }
+    }
+  ]
+}

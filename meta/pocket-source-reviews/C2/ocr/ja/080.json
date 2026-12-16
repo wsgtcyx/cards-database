@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-080",
+  "locale": "ja",
+  "sourceImageSha256": "92f8690630f7c514c547050019c4d2dce831f12210c1d1fdbb4038bf398a2c32",
+  "sourceImageBytes": 58094,
+  "chosen": {
+    "name": "ヤレユータン",
+    "description": "森の ポケモンたちにつぎつぎと 指示を だす 姿から昔は 人間だと 思われていた。",
+    "attacks": [
+      {
+        "name": "はりたおす"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "ヤレユータン",
+        "illustrator": "Toshino Aoki",
+        "hp": 100,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "はりたおす",
+            "damage": "50",
+            "effect": "[Fighting] +20"
+          },
+          {
+            "name": "にげる",
+            "damage": "null",
+            "effect": "[Colorless][Colorless]"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "森の ポケモンたちに つぎつぎと 指示を だす ためから 昔は 人間だと 思われていた。",
+        "uncertain": [
+          "attacks"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "はりたおす",
+        "flavor": "森の ポケモンたちに つぎつぎと 指示を だす 姿から 吾輩は 人間だと 思われていた。"
+      }
+    }
+  ]
+}

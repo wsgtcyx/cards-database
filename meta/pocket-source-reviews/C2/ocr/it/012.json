@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-012",
+  "locale": "it",
+  "sourceImageSha256": "103bf187cdec625c075530dd129b19c6eeb1d6eba704cacb06a6c1ed3d0c7402",
+  "sourceImageBytes": 57280,
+  "chosen": {
+    "name": "Fennekin",
+    "description": "Si infervora facilmente e, quando capita, il suo corpo si surriscalda, quindi rilascia calore dalle orecchie per calmarsi.",
+    "attacks": [
+      {
+        "name": "Graffio"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "Fennekin",
+        "illustrator": "kirisAki",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "Graffio",
+            "damage": "20",
+            "effect": "debolezza [Water] +20 ritirata [Colorless]"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "Si innervora facilmente e, quando capta, il suo corpo si surriscalda, quindi rilascia calore dalle orecchie per calmarsi.",
+        "uncertain": [
+          "trainerEffect",
+          "attack effect"
+        ]
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "Graffio",
+        "flavor": "Si infervora facilmente e, quando capita, il suo corpo si surriscalda, quindi rilascia calore dalle orecchie per calmarsi."
+      }
+    }
+  ]
+}

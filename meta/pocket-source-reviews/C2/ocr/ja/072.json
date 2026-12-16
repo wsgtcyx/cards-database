@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "cardId": "C2-072",
+  "locale": "ja",
+  "sourceImageSha256": "e81fa97119d3be235f53688b94d1d09926bc618eea0b09b3546b19dbdd865097",
+  "sourceImageBytes": 68440,
+  "chosen": {
+    "name": "ジラーチ",
+    "description": "１０００年に 一度 清らかな 歌声を 聞くことで ７日の あいだ だけ 目を 覚ます。",
+    "attacks": [
+      {
+        "name": "はめつのねがい",
+        "effect": "このポケモンからエネルギーをすべてトラッシュ。次の相手の番の終わりに、このワザを受けたポケモンをきぜつさせる。"
+      }
+    ],
+    "abilities": []
+  },
+  "pages": [
+    {
+      "pass": "native",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "candidate": {
+        "name": "ジラーチ",
+        "illustrator": "mashu",
+        "hp": 60,
+        "evolvesFrom": null,
+        "ability": null,
+        "attacks": [
+          {
+            "name": "はめつのねがい",
+            "damage": null,
+            "effect": "このポケモンからエネルギーをすべてトラッシュ。次の相手の番の終わりに、このワザを受けたポケモンをきぜつさせる。"
+          }
+        ],
+        "trainerEffect": null,
+        "flavor": "１０００年に　一度　清らかな　歌声を　聞くことで　７日の　めざめ　だと　目を　覚ます。",
+        "uncertain": []
+      }
+    },
+    {
+      "pass": "second",
+      "model": "gpt-5.4-2026-03-05",
+      "candidate": {
+        "attack0": "はめつのねがい",
+        "effect0": "このポケモンからエネルギーをすべてトラッシュ。次の相手の番の終わりに、このワザを受けたポケモンをきぜつさせる。",
+        "flavor": "1000年に 一度 清らかな 歌声を 聞くことで 7日の あいだ だけ 目を 覚ます。"
+      }
+    }
+  ]
+}
