@@ -11,6 +11,9 @@ const REPO = process.cwd()
 const manifestPath = getArg('manifest')
 if (!manifestPath) throw new Error('--manifest is required')
 const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'))
+if (manifest.set?.nonPackIds !== undefined) {
+	throw new Error('Use scripts/import-reviewed-pocket-set.mjs for manifests with nonPackIds')
+}
 const ASSET_SOURCE = manifest.source?.checkout
 const POKEAPI_FLAVOR = process.env.POKEAPI_FLAVOR ?? '/tmp/pokeapi-flavor.csv'
 const POKEAPI_SPECIES_NAMES = process.env.POKEAPI_SPECIES_NAMES ?? '/tmp/pokeapi-species-names.csv'

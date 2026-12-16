@@ -1,6 +1,9 @@
 {
   "recommended_threshold": 0.33,
   "should_trigger": [
+    "$sync-pocket-set 添加 C3 卡集",
+    "$sync-pocket-set 添加 C3a，只在本地联调，不收费、不发布",
+    "$sync-pocket-set 修复 P-C，从上次中断的读回继续",
     "$sync-pocket-set 添加 C2",
     "$sync-pocket-set 预检 C2",
     "$sync-pocket-set 修复 C2",

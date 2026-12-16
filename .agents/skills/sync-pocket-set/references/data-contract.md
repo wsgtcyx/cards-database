@@ -33,19 +33,43 @@ R2 object key：
 <language>/tcgp/<set-id>/<NNN>/<size>.webp
 ```
 
-Booster 图片固定为：
+Booster 图片的默认路径为
 
 ```text
 <language>/tcgp/<set-id>/boosters/<booster-id>/logo.webp
 <language>/tcgp/<set-id>/boosters/<booster-id>/artwork_front.webp
 ```
 
-已有 R2 key 的内容不同时禁止覆盖；可使用带内容哈希的 `logo-<hash>.webp` / `artwork_front-<hash>.webp` 新路径，并把实际 URL 传到 metadata。不要假定所有 booster URL 必然是无哈希文件名。
+已有 R2 key 的内容不同时禁止覆盖。获批后，在 `<ID>.source-config.json` 和 `<ID>.manifest.json` 顶层同步填写需要更换的地址。省略的卡号、语言和包装文件沿用默认路径。以下示例只更换 `T1-001` 的日语卡图和 `one` 包的日语包装。
 
-Set 的 `logo` / `symbol` 为不带扩展名的基址；Booster 图片为完整 WebP URL。语言独有的可选资产允许其他语言保持缺省；不能让韩语指向英文图。
+```json
+{
+  "imageBaseOverrides": {
+    "T1-001": {
+      "ja": "https://game.pokemontcgpocket.app/ja/tcgp/T1/001/0123456789abcdef"
+    }
+  },
+  "imageEvidence": {
+    "boosters": [
+      {
+        "slug": "one",
+        "assetUrls": {
+          "logo": {
+            "ja": "https://game.pokemontcgpocket.app/ja/tcgp/T1/boosters/one/logo-123456789abcdef0.webp"
+          },
+          "artwork_front": {
+            "ja": "https://game.pokemontcgpocket.app/ja/tcgp/T1/boosters/one/artwork_front-bcdef0123456789a.webp"
+          }
+        }
+      }
+    ]
+  }
+}
+```
 
-Set metadata 中保存 booster 图片的完整 WebP URL；Card metadata 中只保存
-不含 `/high.webp`、`/low.webp` 的图片基址。
+- 版本取成品文件 SHA-256 的前 16 位小写十六进制字符。卡图以 `high.webp` 为准，`low.webp` 共用同一版本目录。`logo` 与 `artwork_front` 各取自身摘要。准备脚本按输出字节复核，原生 WebP 高图和包装逐字节保留。需要计算新版本时，先在独立目录生成默认路径的成品，再按清单摘要填入获批地址，用另一空目录重新准备。
+- 地址必须以 `https://game.pokemontcgpocket.app/` 开头，路径精确对应本集、已声明的原生图片语言、完整卡号或唯一包装 `slug` 和文件种类。仅允许示例中的版本位置，不接受其他后缀、查询参数或片段。配置的 `ruleLocales` 和 `imagesPolicy.boosterImageLocales` 分别对应清单中 `images.cardLanguages` 和 `images.packLanguages` 的输出语言。
+- Card 仅保存基址。Booster 保存完整 WebP URL。Set 的 `logo` 从首个 booster 对应语言的 `logo` 去掉 `.webp`，保留版本。`symbol` 同样不带扩展名。日语和韩语必须使用原生图片。
 
 ## Booster
 
@@ -87,8 +111,7 @@ boosters: [] // 不从该 set 的普通 booster 掉落
 
 ## 下游 gacha rarity
 
-上游每张 Card 的 `rarity` 是 gacha 的必需数据，不只是卡片详情展示字段。用户明确
-要求同步下游时，必须同时把目标 set 的全部 rarity 写入下游
+上游每张 Card 的 `rarity` 是 gacha 的必需数据。双仓同步时，必须同时把目标 set 的全部 rarity 写入下游
 `lib/config/cardRarity.additions.json`。运行时合并历史基础索引与该增量索引。
 
 固定映射：
@@ -99,6 +122,7 @@ One/Two/Three Star         -> s1/s2/s3
 One/Two Shiny              -> h1/h2
 Crown                      -> cr
 None (Promo)               -> pr
+Anomaly                    -> an
 ```
 
 `P-*` 是 set ID 命名，不是逐卡 rarity。Promo set 内也可能存在 Diamond、Star 等正常

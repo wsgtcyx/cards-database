@@ -1,6 +1,9 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { loadSharp } from '../../../../scripts/utils/load-sharp.mjs'
+import { assertImageKeyHash, boosterImageKey, cardImageBase } from '../../../../scripts/utils/pocket-image-paths.mjs'
+import { expectedKeys } from './r2.mjs'
+import { sha256 } from './r2-curl.mjs'
 
 function getArg(name) {
 	const exact = process.argv.indexOf(`--${name}`)
@@ -24,6 +27,7 @@ if (!config.set?.id
 	|| !config.images?.packLanguages) {
 	throw new Error('Manifest is missing source set or image discovery fields')
 }
+const expected = expectedKeys(config)
 const INPUT_ROOT = getArg('input')
 	?? process.env.POCKET_ASSET_INPUT
 	?? `/tmp/tcgp-import-${config.set.id}`
@@ -90,14 +94,15 @@ for (const set of SETS) {
 		for (let number = 1; number <= set.count; number++) {
 			const localId = String(number).padStart(3, '0')
 			const input = path.join(INPUT_ROOT, 'cards', sourceLanguage, set.source, `${number}.${sourceFormat}`)
-			const highKey = `${outputLanguage}/tcgp/${set.id}/${localId}/high.webp`
-			const lowKey = `${outputLanguage}/tcgp/${set.id}/${localId}/low.webp`
+			const base = cardImageBase(config, `${set.id}-${localId}`, outputLanguage)
+			const highKey = `${base}/high.webp`
+			const lowKey = `${base}/low.webp`
 			tasks.push(async () => {
 				const source = await ensureImage(input, sourceFormat)
 				await Promise.all([
-					sharp(input)
-						.webp({ quality: 90, effort: 4 })
-						.toFile(outputPath(highKey)),
+					source.format === 'webp'
+						? fs.promises.copyFile(input, outputPath(highKey))
+						: sharp(input).webp({ quality: 90, effort: 4 }).toFile(outputPath(highKey)),
 					sharp(input)
 						.resize({ width: 245, withoutEnlargement: true })
 						.webp({ quality: 82, effort: 4 })
@@ -114,8 +119,8 @@ for (const set of SETS) {
 					throw new Error(`Invalid low image: ${lowKey}`)
 				}
 				manifest.push(
-					{ key: highKey, source: input, width: high.width, height: high.height },
-					{ key: lowKey, source: input, width: low.width, height: low.height },
+					{ key: highKey, width: high.width, height: high.height },
+					{ key: lowKey, width: low.width, height: low.height },
 				)
 			})
 		}
@@ -128,17 +133,16 @@ for (const set of SETS) {
 				['packs-logos', 'logo'],
 			]) {
 				const input = path.join(INPUT_ROOT, 'packs', sourceLanguage, sourceFolder, `${booster.source}.webp`)
-				const key = `${outputLanguage}/tcgp/${set.id}/boosters/${booster.id}/${outputName}.webp`
+				const key = boosterImageKey(config, booster.id, outputName, outputLanguage)
 				tasks.push(async () => {
 					await ensureImage(input, 'webp')
-					await sharp(input)
-						.webp({ quality: 90, effort: 4 })
-						.toFile(outputPath(key))
+					await sharp(input).stats()
+					await fs.promises.copyFile(input, outputPath(key))
 					const output = await sharp(path.join(OUTPUT_ROOT, key)).metadata()
 					if (output.format !== 'webp' || !output.width || !output.height) {
 						throw new Error(`Invalid booster image: ${key}`)
 					}
-					manifest.push({ key, source: input, width: output.width, height: output.height })
+					manifest.push({ key, width: output.width, height: output.height })
 				})
 			}
 		}
@@ -149,21 +153,14 @@ console.log(`Running ${tasks.length} image conversion tasks...`)
 await runPool(tasks)
 
 manifest.sort((left, right) => left.key.localeCompare(right.key))
-const expectedCards = SETS.reduce((total, set) => total + set.count, 0)
-	* Object.keys(CARD_LANGUAGES).length
-	* 2
-const expectedBoosters = SETS.reduce((total, set) => total + set.boosters.length, 0)
-	* Object.keys(PACK_LANGUAGES).length
-	* 2
-const expectedTotal = expectedCards + expectedBoosters
-if (config.images.expectedObjects?.cards !== expectedCards
-	|| config.images.expectedObjects?.boosters !== expectedBoosters
-	|| config.images.expectedObjects?.total !== expectedTotal) {
-	throw new Error('Manifest expected object counts do not match its set and image fields')
+for (const object of manifest) {
+	if (!expected.delete(object.key)) throw new Error(`Unexpected output: ${object.key}`)
+	const bytes = fs.readFileSync(path.join(OUTPUT_ROOT, object.key))
+	object.bytes = bytes.length
+	object.sha256 = sha256(bytes)
+	assertImageKeyHash(object.key, object.sha256)
 }
-if (manifest.length !== expectedTotal) {
-	throw new Error(`Expected ${expectedTotal} objects, prepared ${manifest.length}`)
-}
+if (expected.size) throw new Error(`Missing ${expected.size} objects`)
 const preparedKeys = manifest.map(object => object.key).sort()
 const actualKeys = listWebpKeys(OUTPUT_ROOT).sort()
 if (JSON.stringify(actualKeys) !== JSON.stringify(preparedKeys)) {
@@ -171,9 +168,8 @@ if (JSON.stringify(actualKeys) !== JSON.stringify(preparedKeys)) {
 }
 
 fs.writeFileSync(path.join(OUTPUT_ROOT, 'manifest.json'), `${JSON.stringify(manifest, null, 2)}\n`)
+fs.writeFileSync(path.join(OUTPUT_ROOT, 'r2-manifest.json'), `${JSON.stringify({ objects: manifest }, null, 2)}\n`)
 console.log(JSON.stringify({
-	cards: expectedCards,
-	boosters: expectedBoosters,
-	total: expectedTotal,
+	...config.images.expectedObjects,
 	outputRoot: OUTPUT_ROOT,
 }, null, 2))
