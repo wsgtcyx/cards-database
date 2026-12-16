@@ -3,6 +3,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { pathToFileURL } from 'node:url'
 import { createHash } from 'node:crypto'
+import { boosterImageKey, cardImageBase, validateImageOverrides } from './utils/pocket-image-paths.mjs'
 import { nonPackCardIds } from './utils/pocket-pack-membership.mjs'
 
 const objectSource = value => JSON.stringify(value, null, 4).replace(/^(\s*)"([A-Za-z_$][\w$]*)":/gm, '$1$2:')
@@ -33,12 +34,20 @@ export function renderReviewedSet(config, cards, audit) {
   for (const booster of config.boosters) assertNativeText(booster.names?.[locale], `${config.setId}.${booster.slug}.name`, locale)
  }
 
-	const image = (number) => Object.fromEntries(config.ruleLocales.map(locale => [locale, `${config.r2Origin}/${locale}/tcgp/${config.setId}/${number}`]))
 	const boosterLocales = config.imagesPolicy?.boosterImageLocales ?? ['en', ...strictLocales]
 	assert(Array.isArray(boosterLocales) && ['en', ...strictLocales].every(locale => boosterLocales.includes(locale))
 		&& boosterLocales.every(locale => config.nameLocales.includes(locale)), 'Invalid booster image locales')
-	const boosterImages = (slug, file) => Object.fromEntries(config.nameLocales.map(locale => [
-		locale, `${config.r2Origin}/${boosterLocales.includes(locale) ? locale : 'en'}/tcgp/${config.setId}/boosters/${slug}/${file}.webp`,
+	const manifest = {
+		set: { id: config.setId, total: config.total, boosters: config.boosters.map(({ slug }) => ({ id: slug })) },
+		images: { cardLanguages: config.ruleLocales, packLanguages: boosterLocales },
+		r2: { origin: config.r2Origin },
+		imageBaseOverrides: config.imageBaseOverrides,
+		imageEvidence: config.imageEvidence,
+	}
+	validateImageOverrides(manifest)
+	const boosterUrl = (slug, kind, locale) => `${config.r2Origin}/${boosterImageKey(manifest, slug, kind, locale)}`
+	const boosterImages = (slug, kind) => Object.fromEntries(config.nameLocales.map(locale => [
+		locale, boosterUrl(slug, kind, boosterLocales.includes(locale) ? locale : 'en'),
 	]))
 	const files = {}
 	for (let number = 1; number <= config.total; number++) {
@@ -75,12 +84,14 @@ export function renderReviewedSet(config, cards, audit) {
 		const fallbackText = text => ({ ...text, ...Object.fromEntries(config.nameLocales.filter(locale => !config.ruleLocales.includes(locale)).map(locale => [locale, text.en])) })
 		for (const field of ['effect', 'description', 'evolveFrom']) if (renderedCard[field]) renderedCard[field] = fallbackText(renderedCard[field])
 		for (const group of ['attacks', 'abilities']) for (const item of renderedCard[group] ?? []) for (const field of ['name', 'effect']) if (item[field]) item[field] = fallbackText(item[field])
-		const json = objectSource(strictLocales.length ? { ...renderedCard, image: image(localId) } : { image: image(localId), ...renderedCard }).slice(1)
+		const image = Object.fromEntries(config.ruleLocales.map(locale => [locale, `${config.r2Origin}/${cardImageBase(manifest, id, locale)}`]))
+		delete renderedCard.image
+		const json = objectSource(strictLocales.length ? { ...renderedCard, image } : { image, ...renderedCard }).slice(1)
 		files[`${config.setFile}/${localId}.ts`] = `import { Card } from "../../../interfaces";\nimport Set from ${JSON.stringify(`../${config.setFile}`)};\n\nconst card: Card = {\n    set: Set,${json};\n\nexport default card;\n`
 	}
 	const set = {
 		id: config.setId, name: config.setNames,
-		logo: Object.fromEntries(boosterLocales.map(locale => [locale, `${config.r2Origin}/${locale}/tcgp/${config.setId}/boosters/${config.boosters[0].slug}/logo`])),
+		logo: Object.fromEntries(boosterLocales.map(locale => [locale, boosterUrl(config.boosters[0].slug, 'logo', locale).replace(/\.webp$/, '')])),
 		cardCount: { official: config.officialCount },
 		boosters: Object.fromEntries(config.boosters.map(booster => [booster.slug, {
 			name: booster.names,

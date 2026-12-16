@@ -1,6 +1,6 @@
 import { createHash } from "node:crypto";
 import { execFile, execFileSync, spawnSync } from "node:child_process";
-import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { mkdir, readFile, realpath, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import process from "node:process";
 import { promisify } from "node:util";
@@ -19,6 +19,7 @@ function hasFlag(name) {
 const downloadsFile = arg("--downloads");
 const outputDir = arg("--output-dir");
 const workDir = arg("--work-dir");
+const sourceRoot = hasFlag("--source-root") ? await realpath(arg("--source-root")) : undefined;
 const locales = arg("--locales", "de,it").split(",").filter(Boolean);
 const cards = new Set(
     arg("--cards", "").split(",").map((value) => value.trim()).filter(Boolean)
@@ -27,6 +28,7 @@ const concurrency = Number(arg("--concurrency", "12"));
 const paddleCaller = arg("--paddle-caller");
 const paddleConcurrency = Number(arg("--paddle-concurrency", "4"));
 const skipTesseract = hasFlag("--skip-tesseract");
+const prepareOnly = hasFlag("--prepare-only");
 
 if (!downloadsFile || !outputDir || !workDir) {
     throw new Error(
@@ -40,6 +42,8 @@ if (paddleCaller && !path.isAbsolute(paddleCaller)) {
 }
 
 const languageIds = {
+    en: "en-US",
+    ko: "ko-KR",
     ja: "ja-JP",
     de: "de-DE",
     it: "it-IT",
@@ -49,6 +53,8 @@ const languageIds = {
     "zh-tw": "zh-Hant"
 };
 const tesseractIds = {
+    en: "eng",
+    ko: "kor+eng",
     ja: "jpn",
     de: "deu+eng",
     it: "ita+eng",
@@ -62,6 +68,10 @@ const records = input.records.filter((record) =>
     locales.includes(record.locale) &&
     (cards.size === 0 || cards.has(record.id) || cards.has(record.id.split("-").at(-1)))
 );
+if (![concurrency, paddleConcurrency].every(value => Number.isSafeInteger(value) && value > 0)) {
+    throw new Error("OCR concurrency must be a positive integer");
+}
+if (!records.length || new Set(locales).size !== locales.length) throw new Error("Empty selection or duplicate OCR locale");
 
 const identities = new Set();
 for (const record of records) {
@@ -74,9 +84,10 @@ for (const record of records) {
 }
 
 for (const locale of locales) {
-    if (!languageIds[locale] || (!skipTesseract && !tesseractIds[locale])) {
+    if (!Object.hasOwn(languageIds, locale) || (!skipTesseract && !tesseractIds[locale])) {
         throw new Error(`unsupported locale: ${locale}`);
     }
+    if (!records.some(record => record.locale === locale)) throw new Error(`no images for locale: ${locale}`);
 }
 
 await mkdir(outputDir, { recursive: true });
@@ -131,13 +142,21 @@ await mapLimit(records, concurrency, async (record) => {
     const localeDir = path.join(workDir, record.locale);
     await mkdir(localeDir, { recursive: true });
     const imagePath = path.join(localeDir, `${cardId}.png`);
-    const response = await fetch(record.sourceUrl);
-    if (!response.ok) {
-        throw new Error(`${record.id}/${record.locale}: HTTP ${response.status}`);
+    let bytes;
+    if (sourceRoot) {
+        const file = await realpath(path.resolve(sourceRoot, record.path));
+        const relative = path.relative(sourceRoot, file);
+        if (relative.startsWith("..") || path.isAbsolute(relative)) throw new Error("Image outside --source-root");
+        bytes = await readFile(file);
+    } else {
+        const response = await fetch(record.sourceUrl);
+        if (!response.ok) {
+            throw new Error(`${record.id}/${record.locale}: HTTP ${response.status}`);
+        }
+        bytes = Buffer.from(await response.arrayBuffer());
     }
-    const bytes = Buffer.from(await response.arrayBuffer());
     const sha256 = createHash("sha256").update(bytes).digest("hex");
-    if (sha256 !== record.sha256) {
+    if (!bytes.length || sha256 !== record.sha256 || (record.bytes !== undefined && record.bytes !== bytes.length)) {
         throw new Error(`${record.id}/${record.locale}: source SHA-256 changed`);
     }
     await writeFile(imagePath, bytes);
@@ -153,6 +172,23 @@ await mapLimit(records, concurrency, async (record) => {
 
 manifest.sort((a, b) => a.locale.localeCompare(b.locale) || a.id.localeCompare(b.id));
 
+const persistedManifest = manifest.map(({ imagePath: _imagePath, ...entry }) => entry);
+await writeFile(
+    path.join(outputDir, "input-manifest.json"),
+    `${JSON.stringify({
+        schemaVersion: 1,
+        generatedAt: new Date().toISOString(),
+        downloadsFile,
+        ...(prepareOnly ? { prepareOnly } : {}),
+        count: persistedManifest.length,
+        records: persistedManifest
+    }, null, 2)}\n`
+);
+if (prepareOnly) {
+    console.log(JSON.stringify({ prepared: manifest.length, engines: [] }));
+    process.exit(0);
+}
+
 const visionSource = path.resolve("scripts/apple-vision-ocr.m");
 const visionBinary = path.join(workDir, "apple-vision-ocr");
 execFileSync("clang", [
@@ -164,18 +200,6 @@ execFileSync("clang", [
     visionSource,
     "-o", visionBinary
 ], { stdio: "inherit" });
-
-const persistedManifest = manifest.map(({ imagePath: _imagePath, ...entry }) => entry);
-await writeFile(
-    path.join(outputDir, "input-manifest.json"),
-    `${JSON.stringify({
-        schemaVersion: 1,
-        generatedAt: new Date().toISOString(),
-        downloadsFile,
-        count: persistedManifest.length,
-        records: persistedManifest
-    }, null, 2)}\n`
-);
 
 for (const locale of locales) {
     const localeRecords = manifest.filter((record) => record.locale === locale);
@@ -233,9 +257,21 @@ for (const locale of locales) {
 
     if (paddleCaller) {
         const paddle = new Array(localeRecords.length);
+        const paddleOutput = path.join(outputDir, `paddleocr-${locale}.json`);
+        const previous = await readFile(paddleOutput, "utf8").catch(error => {
+            if (error.code !== "ENOENT") throw error;
+            return "[]";
+        });
+        const cached = new Map(JSON.parse(previous).map(entry => [entry.id, entry]));
         await mapLimit(localeRecords.map((record, index) => ({ record, index })), paddleConcurrency, async ({ record, index }) => {
             const cardId = record.id;
+            const entry = cached.get(cardId);
+            if (entry?.ok && entry.locale === locale && entry.sourceSha256 === record.sourceSha256 && entry.text?.trim()) {
+                paddle[index] = entry;
+                return;
+            }
             const rawOutput = path.join(workDir, `paddleocr-${locale}-${cardId}.json`);
+            await rm(rawOutput, { force: true });
             try {
                 await execFileAsync("python", [
                     paddleCaller,
@@ -258,7 +294,7 @@ for (const locale of locales) {
             paddle[index] = normalizePaddleResult(payload, record);
         });
         await writeFile(
-            path.join(outputDir, `paddleocr-${locale}.json`),
+            paddleOutput,
             `${JSON.stringify(paddle, null, 2)}\n`
         );
     }

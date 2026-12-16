@@ -22,7 +22,7 @@ test('persisted OCR drops provider identifiers and binds source image plus chose
 	await writeFile(path.join(input, '001.json'), JSON.stringify({
 		jobId: 'provider-job-secret',
 		ocrImageUrl: 'https://provider.example/job?token=secret',
-		pages: [{ prunedResult: { rec_texts: ['Reviewed text'], rec_boxes: [[1, 2, 3, 4]], rec_scores: [0.99] } }],
+		pages: [{ api_key: 'secret', cookie: 'secret', prunedResult: { rec_texts: ['Reviewed text'], rec_boxes: [[1, 2, 3, 4]], rec_scores: [0.99] } }],
 	}))
 	const chosen = path.join(root, 'chosen.json')
 	await writeFile(chosen, JSON.stringify({ cards: { 'B4a-001': { locales: { de: { name: 'Volbeat' } } } } }))
@@ -34,6 +34,17 @@ test('persisted OCR drops provider identifiers and binds source image plus chose
 	assert.deepEqual(persisted.chosen, { name: 'Volbeat' })
 	assert.equal(persisted.jobId, undefined)
 	assert.equal(persisted.ocrImageUrl, undefined)
+	assert.ok(!JSON.stringify(persisted).includes('secret'))
+	for (const bad of [
+		{ cardId: 'B4a-002' }, { locale: 'fr' }, { sourceImageSha256: '0'.repeat(64) },
+		{ pages: [{ pass: 'native', lines: [{ text: 'Volbeat' }] }, { pass: 'second', id: 'B4a-002' }] },
+		{ pages: [{ pass: 'second' }] },
+		{ pages: [{ pass: 'native', candidate: { name: null }, lines: [{ text: '  ' }] }, { pass: 'second', candidate: { name: 'Volbeat' } }] },
+		{ pages: [{ pass: 'native', crop: { left: 0 }, candidate: { name: 'Volbeat' } }] },
+	]) {
+		await writeFile(path.join(input, '001.json'), JSON.stringify({ ...persisted, ...bad }))
+		await assert.rejects(exec(process.execPath, [path.join(scripts, 'persist-ocr-directory.mjs'), '--input', input, '--output', output, '--set-id', 'B4a', '--locale', 'de', '--source-images', images, '--chosen', chosen]), /mismatch|crop cannot replace/)
+	}
 })
 
 test('PokeOS illustrator placeholders stay unresolved unless a reviewed card-image override exists', async () => {

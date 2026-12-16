@@ -142,6 +142,70 @@ test('localization audit rejects reviewed raw that differs from the audited loca
 const japaneseConfig = { setId: 'T1', total: 1, setFile: 'Fixture', officialCount: 1, releaseDate: '2026-10-29', r2Origin: 'https://game.pokemontcgpocket.app', nameLocales: ['en', 'ja'], ruleLocales: ['en', 'ja'], setNames: { en: 'Fixture', ja: 'セット' }, boosters: [{ slug: 'one', names: { en: 'One', ja: 'パック' } }] }
 const japaneseCards = { 'T1-001': { name: { en: 'Fixture', ja: 'カード' }, illustrator: 'Artist', rarity: 'Two Diamond', category: 'Trainer', trainerType: 'Item', effect: { en: 'Draw a card.', ja: '自分の山札を1枚引く。' }, boosters: ['one'] } }
 
+test('unversioned C2 import preserves all published module bytes', () => {
+	const read = name => JSON.parse(fs.readFileSync(`meta/pocket-source-reviews/C2/C2.${name}.json`))
+	const config = read('source-config')
+	const files = renderReviewedSet(config, read('reviewed-raw'), read('localization-audit'))
+	assert.equal(Object.keys(files).length, config.total + 1)
+	for (const [name, source] of Object.entries(files)) {
+		assert.equal(source, fs.readFileSync(`data/Pokémon TCG Pocket/${name}`, 'utf8'), name)
+	}
+})
+
+test('reviewed paths take precedence over raw images and drive Set logo and English fallback', () => {
+	const base = `${japaneseConfig.r2Origin}/en/tcgp/T1`
+	const card = `${base}/001/0123456789abcdef`
+	const logo = `${base}/boosters/one/logo-123456789abcdef0`
+	const front = `${base}/boosters/one/artwork_front-bcdef0123456789a.webp`
+	const config = {
+		...japaneseConfig, nameLocales: ['en', 'fr'], ruleLocales: ['en'],
+		imageBaseOverrides: { 'T1-001': { en: card } },
+		imageEvidence: { boosters: [{ slug: 'one', assetUrls: { logo: { en: `${logo}.webp` }, artwork_front: { en: front } } }] },
+	}
+	const cards = structuredClone(japaneseCards)
+	cards['T1-001'].name.fr = 'Carte'
+	cards['T1-001'].image = { en: 'https://example.test/ignored' }
+	const files = renderReviewedSet(config, cards, bindAudit(cards))
+	assert(files['Fixture/001.ts'].includes(`en: "${card}"`))
+	assert(files['Fixture.ts'].includes(`en: "${logo}"`))
+	for (const locale of config.nameLocales) {
+		assert(files['Fixture.ts'].includes(`${locale}: "${logo}.webp"`))
+		assert(files['Fixture.ts'].includes(`${locale}: "${front}"`))
+	}
+	const native = renderReviewedSet({ ...japaneseConfig, imageBaseOverrides: config.imageBaseOverrides }, cards, bindAudit(cards))
+	assert(native['Fixture/001.ts'].includes(`en: "${card}"`))
+	assert(native['Fixture/001.ts'].includes(`ja: "${japaneseConfig.r2Origin}/ja/tcgp/T1/001"`))
+})
+
+test('invalid or unused image overrides fail before rendering', () => {
+	const base = `${japaneseConfig.r2Origin}/ja/tcgp/T1`
+	const card = `${base}/001/0123456789abcdef`
+	const logo = `${base}/boosters/one/logo-0123456789abcdef.webp`
+	const render = options => renderReviewedSet({ ...japaneseConfig, ...options }, japaneseCards, bindAudit(japaneseCards))
+	for (const imageBaseOverrides of [null, [], { 'T1-001': [] }, { 'T1-002': { ja: card } }, { 'T1-01': { ja: card } },
+		{ 'T2-001': { ja: card } }, { 'T1-001': { fr: card } }, { 'T1-001': { en: card } }]) {
+		assert.throws(() => render({ imageBaseOverrides }), /image/i)
+	}
+	for (const ja of [null, card.replace('https:', 'http:'), card.replace('/001/', '/002/'), card.replace('T1', 'T2'),
+		card.replace('.app/', '.app.evil/'), card.replace('/001/', '/002/../001/'), card.toUpperCase(),
+		`${card}/high.webp`, `${card}?v=1`, `${card}#hash`, card.slice(0, -1), `${card}0`, `${base}/001`]) {
+		assert.throws(() => render({ imageBaseOverrides: { 'T1-001': { ja } } }), /image override/)
+	}
+	assert.throws(() => render({ r2Origin: 'https://example.test', imageBaseOverrides: { 'T1-001': { ja: card } } }), /image override/)
+	assert.throws(() => render({ ruleLocales: ['en', 'ja', 'xx'], imageBaseOverrides: { 'T1-001': { xx: card.replace('/ja/', '/xx/') } } }), /card image locale/)
+	assert.throws(() => render({ boosters: [...japaneseConfig.boosters, ...japaneseConfig.boosters] }), /duplicate image booster/)
+	assert.throws(() => render({ boosters: [{ ...japaneseConfig.boosters[0], slug: '../one' }] }), /image booster ID/)
+	for (const boosters of [null, {}, [{ slug: 'unknown' }], [{ slug: 'one' }, { slug: 'one' }],
+		[{ slug: 'one', assetUrls: null }], [{ slug: 'one', assetUrls: { other: { ja: logo } } }],
+		[{ slug: 'one', assetUrls: { logo: { fr: logo } } }]]) {
+		assert.throws(() => render({ imageEvidence: { boosters } }), /image|assetUrls/i)
+	}
+	for (const ja of [null, logo.replace('game.', 'other.'), logo.replace('/ja/', '/en/'), logo.replace('one', 'two'),
+		logo.replace('logo-', 'artwork_front-'), logo.replace('-0', '-A'), logo.replace('.webp', ''), `${logo}?v=1`]) {
+		assert.throws(() => render({ imageEvidence: { boosters: [{ slug: 'one', assetUrls: { logo: { ja } } }] } }), /image override/)
+	}
+})
+
 test('Japanese imports require full native rules and reject invalid input before any CLI writes', () => {
 	assert.throws(() => renderReviewedSet({ ...japaneseConfig, ruleLocales: ['en'] }, japaneseCards, bindAudit(japaneseCards)), /Japanese.*ruleLocales/)
 	assert.throws(() => renderReviewedSet({ ...japaneseConfig, nameLocales: ['en'] }, japaneseCards, bindAudit(japaneseCards)), /Japanese.*nameLocales/)

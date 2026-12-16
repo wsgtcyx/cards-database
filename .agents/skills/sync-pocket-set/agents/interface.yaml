@@ -1,6 +1,6 @@
 interface:
   display_name: "Sync Pocket Set"
-  short_description: "按 Set ID 预检、添加或修复 Pocket 卡集，协调双仓发布"
+  short_description: "按 Set ID 先给计划、一次授权，再完成 Pocket 双仓发布与验收"
   default_prompt: "$sync-pocket-set 添加 <Set ID>"
 compatibility:
   canonical_format: "agent-skills"

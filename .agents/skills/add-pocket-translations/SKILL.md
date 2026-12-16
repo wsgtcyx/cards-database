@@ -9,6 +9,8 @@ description: Add multilingual (fr/es/it/de/pt-br/zh-tw/ja/ko) localizations for 
 
 为新集合卡片与 set 元信息补齐 fr/es/it/de/pt-br/zh-tw/ja/ko，多语言仅增补缺失键并保持 en 不变。
 
+继承[同一任务的已获授权和限制](../sync-pocket-set/references/day0-launch-playbook.md#1-单次授权)，包括后续明确答复。沿用主任务目录、模型范围和整次费用上限，不重复询问，不传递密钥。仅预检时保持只读，未获准的动作先跳过并报告缺口。单独调用本技能也不自动获得浏览器、凭据、付费或发布权限。
+
 ## Workflow (Batch-based)
 
 1) 选择本次批次目录（例如 `data/Pokémon TCG Pocket/<Set Name>/**/*.ts`）。
@@ -16,7 +18,7 @@ description: Add multilingual (fr/es/it/de/pt-br/zh-tw/ja/ko) localizations for 
    fallback、CJK 名称拉丁占位、截断/括号不平衡，以及同 canonical 名称的不同 printing
    翻译不一致。
 3) 收集官方译名并更新全局映射 `scripts/tmp/pocket-translations.json`；不确定的条目标注 TODO，不要强行机翻落地。
-   RaenonX 可作为 `fr/es/pt/zh/ja/ko` 的本地化候选源；它不覆盖本项目所需的 `de/it`，且不能替代第二个独立来源。直接请求上游遇 403/Cloudflare 且用户当次已明确预授权时，可切换 `ego-browser` 抓取实时源并固定时间、URL 与响应体 SHA-256；当 `de/it` 等语种缺字典、字典路由异常或本地 OCR 受限/限流时，只要用户当次明确预授权复用现有 OpenAI API key，即可直接切换已授权多模态图像模型视觉转录并结合官方卡面交叉核验（严禁未审定机翻）。记录抓取 URL/时间/response hash，并对卡名、招式/特性名及规则文本做逐字段交叉验证。
+   优先使用游戏原生字典和可靠结构化数据，逐语检查路由和内容。RaenonX 可提供 `fr/es/pt/zh/ja/ko` 候选，`de/it` 等缺口另取原生来源。不同站点共享的同一份字典只算一个来源。按[原图比对与裁切复核](../merge-pocket-card-sources/references/ocr-review.md)独立核对全量卡面，仅对缺失、低置信或冲突字段追加复核。转录与机翻均不得自动定稿。
 4) 先 dry-run 注入缺失语言，再执行写入；保持语言顺序：`en` 在前，追加 `fr/es/it/de/pt-br/zh-tw/ja/ko`。
 5) 复扫确认缺口为 0，并运行语义审计。英文 fallback、TODO/markup、token multiset
    不一致、分隔符错误或同名卡翻译不一致都必须为 0；有逐卡卡面证据的真实 token 排版

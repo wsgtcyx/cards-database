@@ -1,8 +1,48 @@
 # Pocket set manifest
 
-`discover-pocket-set.mjs` 根据一个 set ID 和固定版本的
+## 正式发布路径
+
+新卡集统一走审定导入。以 `meta/pocket-source-reviews/<ID>/` 存放脱敏证据。`<ID>.source-config.json` 定义 `setId`、`setFile`、`slug`、`officialCount`、`total`、`releaseDate`、`setNames`、语言矩阵、逐包 `slug/sku/names`、`nonPackIds` 和图片策略。核对 `<ID>.manifest.json` 中 `set`、`metadata`、`images`、`r2`、`research` 与实际审定结果。归档引用使用仓库相对路径，不提交工作目录、浮动版本、密钥或凭据文件。可参考 `C2` 的字段形状，不复制其卡号、时间和来源结论。
+
+用 `$merge-pocket-card-sources` 合并并裁决，`$add-pocket-translations` 核对原文、卡面和语言证据。对每个编号在 `reviewed-raw.json` 的完整卡号下显式声明审核过的 `boosters`。单包例外在配置及清单中同时登记。导入器只在写出时省略单包中可抽卡的 `boosters`。从上游根目录执行：
+
+```sh
+review="meta/pocket-source-reviews/$ID/$ID"
+node .agents/skills/merge-pocket-card-sources/scripts/audit-pocket-localizations.mjs \
+  --canonical "$review.canonical.json" --localizations "$review.localizations.json" \
+  --config "$review.source-config.json" --reviewed-cards "$review.reviewed-raw.json" \
+  --output "$RUN/localization-audit.json"
+node scripts/import-reviewed-pocket-set.mjs --config "$review.source-config.json" \
+  --cards "$review.reviewed-raw.json" --audit "$RUN/localization-audit.json" \
+  --output "data/Pokémon TCG Pocket"
+node .agents/skills/sync-pocket-set/scripts/audit-pocket-set.mjs \
+  --manifest "$review.manifest.json" --set-config "$review.source-config.json"
+```
+
+导入命令只用于全新集合。修复和 Promo 增量在独立输出目录生成并比较，按批准范围合入差异，保留其他卡号。经核实沿用历史整组模拟器的 `P-<大写字母>` 系列可在 `source-config` 标明 `sitePromoSimulator: true`。仅站点模拟器使用整组 `slug`，上游 `boosters`、`nonPackIds` 及 API 验收仍按官方实际分包处理。
+
+## 发布前归档
+
+在 `meta/pocket-source-reviews/$ID/` 仅放可公开的脱敏材料。以下文件均以 `$ID.` 开头并以 `.json` 结尾。
+
+- `index`、`review`、`sources` 与合并工具输入逐字节相同。保留 `audit`、`details`、`provenance` 和 `canonical`。本地化复核保留 `localizations`、`reviewed-raw`、`localization-audit`。
+- `review-bindings` 供下游建立实体。使用经过独立核对的游戏 ID，不根据编号猜测。每个印次一项 `{"id":"T1-001","gameId":"PK_10_000010_00"}`，或按[双图绑定](../../merge-pocket-card-sources/references/source-contract.md#image-evidence-config)每个印次每种语言一项。旧字段 `cardId` 可代替 `id`，若同时出现则必须相同。仅部分语言使用独立图源时，另存 OCR 子集映射，不缩减实体表。
+- `image-evidence` 及其引用的 `ocr/<locale>/<NNN>.json` 来自[原图复核](../../merge-pocket-card-sources/references/ocr-review.md)。`r2-objects` 是对象数组。保留[四份 R2 台账](r2.md)和对应的 `manifest`，保持原始字节。
+- 在包含审定数据的候选提交上执行[本地 HTTP 全量核验](api-verification.md)，保存该次报告为 `api-audit`。后续仅补交审计证据时保留候选 SHA。生产报告另存并使用实际合入 SHA。
+
+先预览，确认完整后才写入。`archive` 校验来源、卡表、实体、OCR、图片、R2 及本地 API 报告，绑定该目录所有本集 JSON 和引用的 OCR 字节。写入只创建新的 `final-audit.json`，未完成或重复执行不能覆盖。已有归档用 `replay`，修复时在独立候选中保留原版证据再重新审定。网站实测、独立审查和生产验收另存 `$RUN`。
+
+```sh
+node "$skill/scripts/pocket-run.mjs" archive --set-id "$ID"
+node "$skill/scripts/pocket-run.mjs" archive --set-id "$ID" --write
+node "$skill/scripts/pocket-run.mjs" replay --set-id "$ID"
+```
+
+## 兼容旧素材索引
+
+`discover-pocket-set.mjs --set-id "$ID" --source-root "$ASSETS" --output "$RUN/discovery.json"` 可从固定版本的
 [`shelken/ptcgp-assets`](https://github.com/shelken/ptcgp-assets) checkout
-生成 manifest。它是本次导入的单一事实清单，保存在临时目录，不提交仓库。
+生成临时发现清单。以下绝对路径和旧数组格式仅适用于该工作文件。`import-metadata.mjs` 仅用于兼容历史输入，不能导入含 `nonPackIds` 的新清单。
 
 ## 状态门禁
 
@@ -146,8 +186,7 @@ booster objects = boosters × pack image languages × 2 files
 total objects = card objects + booster objects
 ```
 
-`prepare-r2-assets.mjs`、`preflight-r2.mjs` 和 `verify-r2.mjs`
-会分别验证本地输出、覆盖风险和公网结果。任何一个数量不一致都不能上传或宣称完成。
+按[图片与 R2](end-to-end-playbook.md#3-图片语言与-r2)检查本地输出、源站碰撞及源站与 CDN 读回。任何一个数量不一致都不能上传或宣称完成。
 验收报告中的期望值必须由该公式和当前 manifest 动态生成，禁止复制上一集合的对象总数。
 
 ## 韩语新卡集
